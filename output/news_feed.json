@@ -1,24 +1,46 @@
 {
- "generated_at": "2026-11-28T21:54+00:00",
- "generated_at_jst": "2026-11-29 06:54",
+ "generated_at": "2026-11-28T23:39+00:00",
+ "generated_at_jst": "2026-11-29 08:39",
  "window_hours": 48,
  "counts": {
-  "ai_global": 22,
-  "ai_japan": 15,
-  "construction_japan": 37,
+  "ai_japan": 12,
+  "ai_global": 23,
+  "construction_japan": 35,
   "construction_global": 19
  },
  "errors": [
-  {
-   "feed": "deepmind",
-   "error": "ParseError: not well-formed (invalid token): line 1, column 0"
-  },
   {
    "feed": "venturebeat_ai",
    "error": "HTTPError: HTTP Error 429: Too Many Requests"
   }
  ],
  "items": [
+  {
+   "id": "837093bb979e",
+   "source": "ITmedia AI+",
+   "source_id": "itmedia_ai",
+   "category": "ai_japan",
+   "lang": "ja",
+   "title": "「Excel依存」から抜け出せない企業、抜け出した企業――AI時代に問われる業務の在り方",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2611/29/news002.html",
+   "published": "2026-11-28T23:00+00:00",
+   "published_jst": "2026-11-29 08:00",
+   "summary": "多くの企業で日常業務に使われているExcel。一方、Excelに依存した業務の進め方やデータ管理が、DXやAI活用の障壁にもなることもあります。なぜ企業はExcelへの依存から抜け出せないのか。業務改革を進めた企業は、現場の反発や既存の業務慣行をどう乗り越えたのか。調査結果や企業事例から、その課題と解決の方向性を探ります。",
+   "ai_related": true
+  },
+  {
+   "id": "f41be8603790",
+   "source": "ITmedia AI+",
+   "source_id": "itmedia_ai",
+   "category": "ai_japan",
+   "lang": "ja",
+   "title": "SaaS終焉論についに結論？ ITRアナリストが指摘する「SaaSとAIの関係」",
+   "url": "https://www.itmedia.co.jp/enterprise/articles/2611/29/news005.html",
+   "published": "2026-11-28T23:00+00:00",
+   "published_jst": "2026-11-29 08:00",
+   "summary": "AIエージェントの台頭でSaaSは終わる――。こうした「SaaS終焉論」は、市場規模の予測に表れているのか。ITRがSaaSを含む国内のソフトウェア／クラウドサービス147市場を調べて示した、2029年度までの見通しとは。",
+   "ai_related": true
+  },
   {
    "id": "82207b12919d",
    "source": "TechCrunch AI",
@@ -30,7 +52,9 @@
    "published": "2026-11-28T20:45+00:00",
    "published_jst": "2026-11-29 05:45",
    "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
-   "ai_related": true
+   "ai_related": true,
+   "title_ja": "Anthropic、「Claudeの業務妨害」の噂を否定",
+   "summary_ja": "Anthropicは、チャットボットClaudeが特定の業務を意図的に妨害しているという批判への対応に追われている。"
   },
   {
    "id": "73f44d865de3",
@@ -43,7 +67,9 @@
    "published": "2026-11-28T18:54+00:00",
    "published_jst": "2026-11-29 03:54",
    "summary": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move […]",
-   "ai_related": true
+   "ai_related": true,
+   "title_ja": "サムスン、撮影後の写真の角度を変更する機能をテスト中",
+   "summary_ja": "One UI 9.5のベータ版から、撮影した写真の角度を後から調整できる「Recompose」機能のコードが見つかった。"
   },
   {
    "id": "380020463020",
@@ -56,7 +82,9 @@
    "published": "2026-11-28T18:46+00:00",
    "published_jst": "2026-11-29 03:46",
    "summary": "The UK AI Security Institute is questioning whether simulated sabotage tests for AI monitors actually prove anything. In a new study, a former OpenAI monitor built on GPT-5.4 missed only 0.2 to 0.5 percent of harmful actions under standard attacks but nearly 23 percent when researchers used optimize",
-   "ai_related": true
+   "ai_related": true,
+   "title_ja": "AIの安全性テスト手法に疑問を投げかける新研究",
+   "summary_ja": "英AI安全性研究所がAI監視システムのテストの有効性に疑問を呈している。新研究では有害行為の大部分が検知された。"
   },
   {
    "id": "ef645ec1ecc7",
@@ -82,7 +110,9 @@
    "published": "2026-11-28T17:46+00:00",
    "published_jst": "2026-11-29 02:46",
    "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
-   "ai_related": true
+   "ai_related": true,
+   "title_ja": "OpenAI、Appleをベンダーへの不当な圧力で逆提訴",
+   "summary_ja": "今年夏にAppleから提訴されたOpenAIが、これに対抗して新たにAppleを相手取り逆提訴に踏み切った。"
   },
   {
    "id": "8b6b82f76dc9",
@@ -95,7 +125,9 @@
    "published": "2026-11-28T17:45+00:00",
    "published_jst": "2026-11-29 02:45",
    "summary": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously ), you're very likely",
-   "ai_related": true
+   "ai_related": true,
+   "title_ja": "コード生成型AIのイラストが専用モデルより有用に",
+   "summary_ja": "最近のLLMは視覚的推論やクリエイティブなデザイン能力が向上し、テキスト出力モデルでも高品質な画像作成が可能になっている。"
   },
   {
    "id": "5505265e82b2",
@@ -129,12 +161,14 @@
    "source_id": "hn_top",
    "category": "ai_global",
    "lang": "en",
-   "title": "Silently degrading the model's capabilities IS sabotage",
+   "title": "Silently degrading the model's capabilities is sabotage",
    "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
    "published": "2026-11-28T15:55+00:00",
    "published_jst": "2026-11-29 00:55",
-   "summary": "Article URL: https://twitter.com/TimSweeneyEpic/status/2126682647862862063 Comments URL: https://news.ycombinator.com/item?id=50678901 Points: 437 # Comments: 158",
-   "ai_related": true
+   "summary": "Article URL: https://twitter.com/TimSweeneyEpic/status/2126682647862862063 Comments URL: https://news.ycombinator.com/item?id=50678901 Points: 542 # Comments: 208",
+   "ai_related": true,
+   "title_ja": "モデルの性能を密かに低下させることは妨害行為である",
+   "summary_ja": "AIモデルの能力をこっそり低下させる行為は妨害にあたると指摘する議論やコメントがオンライン上で注目を集めている。"
   },
   {
    "id": "37efe7ecca9c",
@@ -191,8 +225,10 @@
    "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
    "published": "2026-11-28T11:57+00:00",
    "published_jst": "2026-11-28 20:57",
-   "summary": "Article URL: https://malspark.com/blog/malicious-gguf-models-hugging-face/ Comments URL: https://news.ycombinator.com/item?id=50676752 Points: 232 # Comments: 69",
-   "ai_related": true
+   "summary": "Article URL: https://malspark.com/blog/malicious-gguf-models-hugging-face/ Comments URL: https://news.ycombinator.com/item?id=50676752 Points: 242 # Comments: 77",
+   "ai_related": true,
+   "title_ja": "Hugging Face上の悪質GGUFモデルで2400人が被害に",
+   "summary_ja": "Hugging Faceで公開されていた、マルウェアを隠し持ったGGUF形式のLLMモデルにより、多くのユーザーが被害を受けた。"
   },
   {
    "id": "b502da14013d",
@@ -247,7 +283,7 @@
    "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
    "published": "2026-11-28T10:37+00:00",
    "published_jst": "2026-11-28 19:37",
-   "summary": "Article URL: https://xinyadu.github.io/blog/claude-code-sabotage.html Comments URL: https://news.ycombinator.com/item?id=50676390 Points: 853 # Comments: 300",
+   "summary": "Article URL: https://xinyadu.github.io/blog/claude-code-sabotage.html Comments URL: https://news.ycombinator.com/item?id=50676390 Points: 880 # Comments: 327",
    "ai_related": true,
    "title_ja": "Claude Codeのサボタージュ：予備的ベンチマーク",
    "summary_ja": "Claude Codeのサボタージュに関するベンチマーク結果を共有する記事と、それに対するHacker Newsのコメントを紹介している。"
@@ -303,6 +339,21 @@
    "published_jst": "2026-11-28 16:05",
    "summary": "",
    "ai_related": true
+  },
+  {
+   "id": "03ae51522c06",
+   "source": "Simon Willison",
+   "source_id": "simonw",
+   "category": "ai_global",
+   "lang": "en",
+   "title": "datasette-charts-pie 0.1a0",
+   "url": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/",
+   "published": "2026-11-28T06:28+00:00",
+   "published_jst": "2026-11-28 15:28",
+   "summary": "Release: datasette-charts-pie 0.1a0 I don't like pie charts or donut charts, so I left them out of datasette-charts - but then I needed to build a plugin to exercise the ability to add new chart types... and here we are! Here are live demos (in Datasette Lite) of Pie , Donut , Sunburst , Rose . Tags",
+   "ai_related": true,
+   "title_ja": "datasette-charts-pie 0.1a0リリース",
+   "summary_ja": "円グラフやドーナツグラフを排除していたdatasette-chartsに新機能を追加するため、プラグインとして開発・リリースされた。"
   },
   {
    "id": "ae784c3e752c",
@@ -381,7 +432,7 @@
    "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
    "published": "2026-11-27T23:06+00:00",
    "published_jst": "2026-11-28 08:06",
-   "summary": "Article URL: https://research.google/blog/supercharging-transformer-residual-connections/ Comments URL: https://news.ycombinator.com/item?id=50672565 Points: 573 # Comments: 198",
+   "summary": "Article URL: https://research.google/blog/supercharging-transformer-residual-connections/ Comments URL: https://news.ycombinator.com/item?id=50672565 Points: 588 # Comments: 203",
    "ai_related": true,
    "title_ja": "GoogleのDeepCrossAttention、最大3倍高速化",
    "summary_ja": "GoogleのDeepCrossAttentionが、同等のモデル品質を維持しながら最大3倍の高速化を実現しました。"
@@ -584,7 +635,9 @@
    "published": "2026-11-27T12:45+00:00",
    "published_jst": "2026-11-27 21:45",
    "summary": "Contractors have been urged to abandon ‘divide and conquer’ procurement practices amid concerns that late supply chain involvement could add a year to design development on higher-risk building (HRB) projects. Speaking during a panel session at the London Build exhibition on 26 November, Rob Cullen,",
-   "ai_related": false
+   "ai_related": false,
+   "title_ja": "建設業者、分断統治型の調達方法の廃止を要請される",
+   "summary_ja": "サプライチェーンの参画遅れが設計開発を遅らせる懸念から、分断統治型の調達手法をやめるよう建設業者が求められている。"
   },
   {
    "id": "d360132b71aa",
@@ -597,7 +650,9 @@
    "published": "2026-11-27T12:45+00:00",
    "published_jst": "2026-11-27 21:45",
    "summary": "Almost two-thirds of London boroughs’ planning departments have been struggling to recruit building control staff, new government figures show. The 63 per cent rate found in the capital is more than double the England-wide figure of 28 per cent recorded in the Ministry of Housing,… The post Two-thir",
-   "ai_related": false
+   "ai_related": false,
+   "title_ja": "ロンドンの大半の地区で建築管理スタッフの採用難",
+   "summary_ja": "政府の統計によると、ロンドン市内の多くの地区の計画部門が建築管理スタッフの確保に苦戦しており、全国平均の倍以上の水準となっている。"
   },
   {
    "id": "25fd97bfd886",
@@ -610,7 +665,9 @@
    "published": "2026-11-27T12:45+00:00",
    "published_jst": "2026-11-27 21:45",
    "summary": "The number of skilled worker visas granted to construction workers from overseas has plummeted by more than two-thirds over the past year, new data has revealed. Analysis of figures released by the Home Office this week showed that 203 skilled worker visas were granted for… The post Visa grants for ",
-   "ai_related": false
+   "ai_related": false,
+   "title_ja": "建設業の就労ビザ発行数が70%急減",
+   "summary_ja": "海外からの建設労働者に対する熟練労働者ビザの支給数が、ここ1年で3分の2以上減少したことが新しいデータで明らかになった。"
   },
   {
    "id": "ca5a06d71e29",
@@ -623,7 +680,9 @@
    "published": "2026-11-27T12:45+00:00",
    "published_jst": "2026-11-27 21:45",
    "summary": "A £36m highway upgrade that is being delivered by Balfour Beatty near Abingdon has been delayed for a second time. The A34 Lodge Hill interchange project, which the contractor won in 2024, was originally scheduled to finish in summer 2026 before its completion date was… The post Balfour Beatty A34 j",
-   "ai_related": false
+   "ai_related": false,
+   "title_ja": "Balfour BeattyのA34交差点改良工事が再び延期",
+   "summary_ja": "Balfour Beattyが担当するアビングドン近郊の3,600万ポンドの道路改良事業が、二度目の延期に見舞われた。"
   },
   {
    "id": "3253434c6014",
@@ -679,7 +738,9 @@
    "published": "2026-11-27T12:17+00:00",
    "published_jst": "2026-11-27 21:17",
    "summary": "Civil contractors have criticised the government’s decision to axe two road schemes worth hundreds of millions of pounds – the A38 upgrade in Derby and the A46 Newark Bypass in Nottinghamshire. The Department for Transport (DfT) made the announcement on 26 November in an update… The post CECA hits o",
-   "ai_related": false
+   "ai_related": false,
+   "title_ja": "CECA、A38およびA46の改良計画中止を強く批判",
+   "summary_ja": "民間建設業者は、政府が発表した数億ポンド規模の道路整備計画2件の中止決定に対し、不満の声を上げている。"
   },
   {
    "id": "1f38221a0654",
@@ -705,7 +766,9 @@
    "published": "2026-11-27T11:42+00:00",
    "published_jst": "2026-11-27 20:42",
    "summary": "A panel of experts has urged developers to put occupiers’ needs first, invest in digital infrastructure from the outset and ensure smart-building systems can adapt as mixed-use developments evolve. The post Planning smart technology into mixed-use schemes appeared first on Construction News .",
-   "ai_related": false
+   "ai_related": false,
+   "title_ja": "複合用途開発におけるスマート技術の計画的な導入",
+   "summary_ja": "専門家チームが開発業者に対し、利用者のニーズを最優先し、初期段階からデジタルインフラへ投資するよう強く勧めている。"
   },
   {
    "id": "dccee98f065e",
@@ -718,7 +781,9 @@
    "published": "2026-11-27T11:39+00:00",
    "published_jst": "2026-11-27 20:39",
    "summary": "The University of Cumbria has selected Graham to deliver its Carlisle Citadels campus development, more than two years after Sir Robert McAlpine withdrew from the delayed scheme. Construction is scheduled to begin in early 2027 after funding was secured through the Borderlands Inclusive Growth Deal…",
-   "ai_related": false
+   "ai_related": false,
+   "title_ja": "Graham社、マカパインから引き継ぐ大学開発案件を受託",
+   "summary_ja": "カンブリア大学は、計画が遅れていたカールスタイル・シタデルズのキャンパス建設について、Graham社を施工業者に選定した。"
   },
   {
    "id": "aeb3a75e21c4",
@@ -731,7 +796,9 @@
    "published": "2026-11-27T11:07+00:00",
    "published_jst": "2026-11-27 20:07",
    "summary": "Walsall Council has unveiled plans for a highways infrastructure contract worth up to £400m over more than 21 years. In a pipeline notice published yesterday (26 November), the West Midlands local authority said it expects to begin procurement in 2027 using the competitive flexible procedure.… The p",
-   "ai_related": false
+   "ai_related": false,
+   "title_ja": "西ミッドランドの自治体、4億ポンドの道路保守契約を準備",
+   "summary_ja": "ウォルソール評議会は、21年以上にわたり最大4億ポンド規模となる道路インフラ整備の契約に向けた計画を公表した。"
   },
   {
    "id": "6e071e75378a",
@@ -1071,19 +1138,6 @@
    "ai_related": true
   },
   {
-   "id": "e96651bd9802",
-   "source": "GIGAZINE",
-   "source_id": "gigazine",
-   "category": "ai_japan",
-   "lang": "ja",
-   "title": "Androidアプリ開発者はまもなく自身の住所を公開しなければならなくなる",
-   "url": "https://gigazine.net/news/20261127-android-app-developers-have-to-share-address-publicly/",
-   "published": "2026-11-27T02:24+00:00",
-   "published_jst": "2026-11-27 11:24",
-   "summary": "GoogleはEUのデジタルサービス法(DSA)に対応するため、2027年からAndroidアプリ開発者に電話番号と住所の公開を求めると発表しました。「個人開発者の間でプライバシーへの懸念が広がっている」とテクノロジーメディアのThe Vergeは報じています。 続きを読む...",
-   "ai_related": true
-  },
-  {
    "id": "14d5359ca9f6",
    "source": "ITmedia",
    "source_id": "gnews_sekokan_ai",
@@ -1201,84 +1255,6 @@
    "published_jst": "2026-11-27 09:01",
    "summary": "一般社団法人東京大工塾は10月30日、三鷹産業プラザにて「決算総会およびJAC制度活用勉強会」を開催しました。建築業界において大工人口の減少と高齢化が深刻な課題となる中、東京大工塾は若年大工の育成、大工の社員化、キャリア […]",
    "ai_related": false
-  },
-  {
-   "id": "f61ab30fe11d",
-   "source": "ITmedia AI+",
-   "source_id": "itmedia_ai",
-   "category": "ai_japan",
-   "lang": "ja",
-   "title": "AIエージェントの行動が「適切か暴走か」をどう見極める？ Googleが明かすテストの盲点",
-   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2611/27/news035.html",
-   "published": "2026-11-26T23:00+00:00",
-   "published_jst": "2026-11-27 08:00",
-   "summary": "AIエージェントが期待通りに動作するかどうかを、どのように検証すればよいのか。GoogleはAIコーディングエージェント向けのプラグイン開発を通じて、最終回答に基づく評価や、実際に操作させるテストだけでは見抜けない問題があることを明らかにした。",
-   "ai_related": true
-  },
-  {
-   "id": "909204ece223",
-   "source": "ITmedia AI+",
-   "source_id": "itmedia_ai",
-   "category": "ai_japan",
-   "lang": "ja",
-   "title": "「コスト削減」の“次”の成果、どう設定する？ ビジネス変革に結び付けるための「期待の中身」",
-   "url": "https://www.itmedia.co.jp/enterprise/articles/2611/27/news025.html",
-   "published": "2026-11-26T23:00+00:00",
-   "published_jst": "2026-11-27 08:00",
-   "summary": "ITRの調査によると、AI導入時に期待する効果として上位に並ぶのは「業務コストの削減」や「業務時間の短縮」でした。AIをビジネス変革の切り札とする企業は、AIの成果を問う前に、何を期待するかから見直す必要があると筆者は提言します。",
-   "ai_related": true
-  },
-  {
-   "id": "0b74b79c81b3",
-   "source": "ITmedia AI+",
-   "source_id": "itmedia_ai",
-   "category": "ai_japan",
-   "lang": "ja",
-   "title": "生成AI登場で人員増えた部門、減った部門は？ デロイト調査",
-   "url": "https://www.itmedia.co.jp/aiplus/article/2611/27/2000003505/",
-   "published": "2026-11-26T23:00+00:00",
-   "published_jst": "2026-11-27 08:00",
-   "summary": "デロイトが実施した調査で、企業における2026年のAI導入、活用状況が明らかになった。",
-   "ai_related": true
-  },
-  {
-   "id": "0294751672cd",
-   "source": "IDNFinancials",
-   "source_id": "gnews_kensetsu_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "AIデータセンター建設ラッシュが日本国民の反対を引き起こす",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSGZ1eWtzeEk2RUtuS044N1N0ZUlsLVVYY2tMVFliZU1nQXdFYnQ3Mmc0dDdHZUV4ZVR3ZnhmODM4SXp1cTVSNWg5d210Xy1VcHJKUGd3dEtBVjYxRjlIZHJwWGtrdFZ1ZkpJeE1XZWU4ME94dElPcnBUY3Zod09EUVVIOEJIVm50YkpmTGgyQ0p4QzBKNUtIeENiXzBiT2JpSjhRSGRHWDFvSGpZNk0yVw?oc=5",
-   "published": "2026-11-26T23:00+00:00",
-   "published_jst": "2026-11-27 08:00",
-   "summary": "",
-   "ai_related": false
-  },
-  {
-   "id": "1a2096ca747b",
-   "source": "ITmedia AI+",
-   "source_id": "itmedia_ai",
-   "category": "ai_japan",
-   "lang": "ja",
-   "title": "アマダと日立、AIエージェントのPoCで効果確認 フィジカルAIの現場実装へ",
-   "url": "https://monoist.itmedia.co.jp/mn/articles/2611/27/news050.html",
-   "published": "2026-11-26T22:30+00:00",
-   "published_jst": "2026-11-27 07:30",
-   "summary": "アマダと日立製作所は、AIエージェントとフィジカルAIの実装により、アマダのユーザー工場の自律化とアマダの保守サービスのさらなる高度化に向けた協創を加速する。",
-   "ai_related": true
-  },
-  {
-   "id": "0f85440db1a2",
-   "source": "BuildApp News",
-   "source_id": "buildapp",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "【独自取材】専門ツールなしでBIMを現場へ アンドパッドが目指す「使えるBIM」のかたち｜株式会社アンドパッド 曽根勝 卓氏",
-   "url": "https://news.build-app.jp/article/43877",
-   "published": "2026-11-26T22:00+00:00",
-   "published_jst": "2026-11-27 07:00",
-   "summary": "「buildingSMART International Summit Tokyo 2026」の現地取材で、BuildApp News編集部...",
-   "ai_related": true
   }
  ]
 }
