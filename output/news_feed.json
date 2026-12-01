@@ -1,14 +1,18 @@
 {
- "generated_at": "2026-12-01T05:11+00:00",
- "generated_at_jst": "2026-12-01 14:11",
+ "generated_at": "2026-12-01T05:48+00:00",
+ "generated_at_jst": "2026-12-01 14:48",
  "window_hours": 48,
  "counts": {
   "ai_japan": 33,
-  "construction_japan": 78,
+  "construction_japan": 72,
   "construction_global": 28,
-  "ai_global": 58
+  "ai_global": 57
  },
  "errors": [
+  {
+   "feed": "deepmind",
+   "error": "ParseError: not well-formed (invalid token): line 1, column 0"
+  },
   {
    "feed": "venturebeat_ai",
    "error": "HTTPError: HTTP Error 429: Too Many Requests"
@@ -116,19 +120,6 @@
    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4ySU1GTDg2UWdGYUhnVXJNZkhxSks2cGdaYWNPUHB2VmtFR0Z0MEZOcjc0cDRyQzByOUNMQnNUc0lFMmQ1Q3JBTExheGU3RWl4Ul91aHYtaw?oc=5",
    "published": "2026-12-01T03:09+00:00",
    "published_jst": "2026-12-01 12:09",
-   "summary": "",
-   "ai_related": false
-  },
-  {
-   "id": "0917d053699c",
-   "source": "南日本新聞",
-   "source_id": "gnews_kensetsu_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "セリタ建設、11月19日にAIによる地盤改良工事の施工区割り図自動作図システムの開発プロジェクトを始動",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOc21hM3Z4eWRTdGN0U1pISENDTzg1bTdmUlpRRWtzWXJyRnE3bDNBNDltZVBHMmE3RmRsWDJJMU8zVmx6ZFJxekRSQkFwS1ctb2JBdWRMMXBzaU1uLTBUOVhqOVdyOUl0V1NQLXY3R2tPVjJKdm10R2pydVlvMUJjZG93?oc=5",
-   "published": "2026-12-01T03:01+00:00",
-   "published_jst": "2026-12-01 12:01",
    "summary": "",
    "ai_related": false
   },
@@ -244,6 +235,19 @@
    "lang": "ja",
    "title": "AI投資がPoCで止まる本当の理由 建設／プラントの「情報断片化」を断つには？",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBqN3o5WUg4WkVJaG1lQlZRcndQZnlKUHhuSTdTaEdnclFZbVh6Rjd4S3p0dHBXbzdZUlVHVkt2UWxteE9ibW5EWFo1OWhOQnJscU1RX3FXS0NyMWg3NWhZaGQ3SWlwQlZYbmNmeg?oc=5",
+   "published": "2026-12-01T01:00+00:00",
+   "published_jst": "2026-12-01 10:00",
+   "summary": "",
+   "ai_related": false
+  },
+  {
+   "id": "c5ec7b7e067d",
+   "source": "大分合同新聞",
+   "source_id": "gnews_kensetsu_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "セリタ建設、11月19日にAIによる地盤改良工事の施工区割り図自動作図システムの開発プロジェクトを始動",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9aNWs5amJvaWlNNUtiM1BiekZyQmJ3WG5JQ0lIR1dVZ1l0OWVwdDl4NzlaZktON3IyVEdUbUJ0bjRrTVVvaFdla18zaEdnQW96WmhHN2JBSWZ4NmUtTkYtZWxaRmNLczB3REFqbFF3?oc=5",
    "published": "2026-12-01T01:00+00:00",
    "published_jst": "2026-12-01 10:00",
    "summary": "",
@@ -402,7 +406,7 @@
    "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
    "published": "2026-11-30T23:00+00:00",
    "published_jst": "2026-12-01 08:00",
-   "summary": "Article URL: https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf Comments URL: https://news.ycombinator.com/item?id=50707904 Points: 215 # Comments: 103",
+   "summary": "Article URL: https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf Comments URL: https://news.ycombinator.com/item?id=50707904 Points: 217 # Comments: 105",
    "ai_related": true
   },
   {
@@ -419,16 +423,16 @@
    "ai_related": true
   },
   {
-   "id": "cca000f6b00f",
+   "id": "4debd8bd0134",
    "source": "Hacker News (150pt+)",
    "source_id": "hn_top",
    "category": "ai_global",
    "lang": "en",
-   "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)",
-   "url": "https://cirg.org/statements/1/?dedupe",
+   "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+   "url": "https://cirg.org/statements/1/",
    "published": "2026-11-30T22:55+00:00",
    "published_jst": "2026-12-01 07:55",
-   "summary": "Article URL: https://cirg.org/statements/1/?dedupe Comments URL: https://news.ycombinator.com/item?id=50707834 Points: 434 # Comments: 264",
+   "summary": "Article URL: https://cirg.org/statements/1/ Comments URL: https://news.ycombinator.com/item?id=50707834 Points: 453 # Comments: 269",
    "ai_related": true
   },
   {
@@ -723,6 +727,19 @@
    "ai_related": true
   },
   {
+   "id": "583fc5d4af8e",
+   "source": "建設通信新聞",
+   "source_id": "kensetsunews",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "東京都交通局/発注規模は40-50億/浅草線三田駅リニューアル/12月11日まで受付",
+   "url": "https://www.kensetsunews.com/archives/1316154",
+   "published": "2026-11-30T19:55+00:00",
+   "published_jst": "2026-12-01 04:55",
+   "summary": "東京都交通局は１１月３０日、「浅草線三田駅リニューアル工事」の一般競争入札を公告した。工事発注規模… The post 東京都交通局/発注規模は40-50億/浅草線三田駅リニューアル/12月11日まで受付 first appeared on 建設通信新聞Digital .",
+   "ai_related": false
+  },
+  {
    "id": "2ef33b54348f",
    "source": "建設通信新聞",
    "source_id": "kensetsunews",
@@ -775,19 +792,6 @@
    "ai_related": false
   },
   {
-   "id": "583fc5d4af8e",
-   "source": "建設通信新聞",
-   "source_id": "kensetsunews",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "東京都交通局/発注規模は40-50億/浅草線三田駅リニューアル/12月11日まで受付",
-   "url": "https://www.kensetsunews.com/archives/1316154",
-   "published": "2026-11-30T19:55+00:00",
-   "published_jst": "2026-12-01 04:55",
-   "summary": "東京都交通局は１１月３０日、「浅草線三田駅リニューアル工事」の一般競争入札を公告した。工事発注規模… The post 東京都交通局/発注規模は40-50億/浅草線三田駅リニューアル/12月11日まで受付 first appeared on 建設通信新聞Digital .",
-   "ai_related": false
-  },
-  {
    "id": "3117468762f0",
    "source": "Hacker News (150pt+)",
    "source_id": "hn_top",
@@ -797,7 +801,7 @@
    "url": "https://www.crowdgpt.net/",
    "published": "2026-11-30T19:48+00:00",
    "published_jst": "2026-12-01 04:48",
-   "summary": "Article URL: https://www.crowdgpt.net/ Comments URL: https://news.ycombinator.com/item?id=50705136 Points: 375 # Comments: 143",
+   "summary": "Article URL: https://www.crowdgpt.net/ Comments URL: https://news.ycombinator.com/item?id=50705136 Points: 384 # Comments: 143",
    "ai_related": true
   },
   {
@@ -883,7 +887,7 @@
    "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
    "published": "2026-11-30T18:11+00:00",
    "published_jst": "2026-12-01 03:11",
-   "summary": "Article URL: https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/ Comments URL: https://news.ycombinator.com/item?id=50703563 Points: 195 # Comments: 171",
+   "summary": "Article URL: https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/ Comments URL: https://news.ycombinator.com/item?id=50703563 Points: 197 # Comments: 170",
    "ai_related": true
   },
   {
@@ -941,7 +945,7 @@
    "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
    "published": "2026-11-30T16:45+00:00",
    "published_jst": "2026-12-01 01:45",
-   "summary": "Article URL: https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses Comments URL: https://news.ycombinator.com/item?id=50702171 Points: 220 # Comments: 39",
+   "summary": "Article URL: https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses Comments URL: https://news.ycombinator.com/item?id=50702171 Points: 229 # Comments: 39",
    "ai_related": true
   },
   {
@@ -1040,7 +1044,7 @@
    "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
    "published": "2026-11-30T15:52+00:00",
    "published_jst": "2026-12-01 00:52",
-   "summary": "Article URL: https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud Comments URL: https://news.ycombinator.com/item?id=50701430 Points: 150 # Comments: 63",
+   "summary": "Article URL: https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud Comments URL: https://news.ycombinator.com/item?id=50701430 Points: 152 # Comments: 63",
    "ai_related": true
   },
   {
@@ -1494,7 +1498,7 @@
    "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
    "published": "2026-11-30T13:35+00:00",
    "published_jst": "2026-11-30 22:35",
-   "summary": "https://www.cnn.com/2026/11/30/tech/anthropic-pause-ai-model... Comments URL: https://news.ycombinator.com/item?id=50699609 Points: 420 # Comments: 859",
+   "summary": "https://www.cnn.com/2026/11/30/tech/anthropic-pause-ai-model... Comments URL: https://news.ycombinator.com/item?id=50699609 Points: 424 # Comments: 868",
    "ai_related": true,
    "title_ja": "フロンティアの歩調を合わせる パート2",
    "summary_ja": "AIモデルの開発ペースや安全性に関する議論を取り上げたCNNの記事と、Hacker Newsでのコメントや議論を紹介するページ。"
@@ -1530,21 +1534,6 @@
    "summary_ja": "AIの著名研究者らが支援するチューリッヒのスタートアップEnact Intelligenceが、ロボットに感覚を持たせる技術で3000万ドルを資金調達。"
   },
   {
-   "id": "aaf7a170ff7e",
-   "source": "Hacker News (150pt+)",
-   "source_id": "hn_top",
-   "category": "ai_global",
-   "lang": "en",
-   "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
-   "url": "https://weights-as-code.pages.dev/",
-   "published": "2026-11-30T13:00+00:00",
-   "published_jst": "2026-11-30 22:00",
-   "summary": "Article URL: https://weights-as-code.pages.dev/ Comments URL: https://news.ycombinator.com/item?id=50699217 Points: 497 # Comments: 166",
-   "ai_related": true,
-   "title_ja": "Gemini 4がコードで初期重みを書いたLLMを構築",
-   "summary_ja": "Gemini 4を使用して、モデルの初期重みをコードとして記述したLLMを自作したプロジェクトに関する記事とHacker Newsの議論。"
-  },
-  {
    "id": "bb62c582697b",
    "source": "Hacker News (150pt+)",
    "source_id": "hn_top",
@@ -1554,7 +1543,7 @@
    "url": "https://github.com/QuixiAI/nvdriver",
    "published": "2026-11-30T12:24+00:00",
    "published_jst": "2026-11-30 21:24",
-   "summary": "Article URL: https://github.com/QuixiAI/nvdriver Comments URL: https://news.ycombinator.com/item?id=50698903 Points: 847 # Comments: 418",
+   "summary": "Article URL: https://github.com/QuixiAI/nvdriver Comments URL: https://news.ycombinator.com/item?id=50698903 Points: 849 # Comments: 418",
    "ai_related": true,
    "title_ja": "Nvidia GPU向けオープンソースRustドライバ",
    "summary_ja": "クリーンルーム設計による、Nvidia製GPU向けのオープンソースなRust製Linuxカーネルドライバ「Nvdriver」に関するプロジェクト。"
@@ -1609,19 +1598,6 @@
    "published": "2026-11-30T11:00+00:00",
    "published_jst": "2026-11-30 20:00",
    "summary": "If construction companies wait until their morning toolbox talk to identify what fall protection they need for the upcoming day, it may already be too late. The post A Proactive Approach to Providing Fall Protection and Saving Lives in Construction first appeared on Construction Executive .",
-   "ai_related": false
-  },
-  {
-   "id": "83f0d7a410d9",
-   "source": "Infoseek",
-   "source_id": "gnews_sekokan_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "製造・受付・施工管理の求人3サイトで、応募料金が初回掲載から3か月間無料に",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1WZ3U0cTJKYlROMFdVZFRUNWJ4R0lXUF9MYllybTB5YXNaSElqQnlmV0VrajFqV29ja01pWktoRmJJalhHanVkdE1HQzNYNmhNYnliYlhVX2duWjhfODVHWF9jUkIxVG45M1VDM0I5dE1wQQ?oc=5",
-   "published": "2026-11-30T10:45+00:00",
-   "published_jst": "2026-11-30 19:45",
-   "summary": "",
    "ai_related": false
   },
   {
@@ -1879,19 +1855,6 @@
    "summary_ja": "新しい調達制度の導入に伴い、公共部門のバイヤーの10人中6人がプロジェクトの引き渡し遅延を報告している。"
   },
   {
-   "id": "e9afcfef1b26",
-   "source": "ITmedia",
-   "source_id": "gnews_bim_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "32階建て大規模オフィス「梅田センタービル」にAI警備システム 既設カメラで異常行動を検知、巡回業務効率化へ",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ZdEdHQno3WTRvdzlROEZXdDBWNnhrVXIyeXNTaElTdHVOT1ctWUU3bFV2VzJNam9qOXpiY0ZWVld6OWZPcHhtTk0xWEZFYl9za3B6MlBydDZxWXpjY1RpQXJkV1B4Y2wyS3ZwaQ?oc=5",
-   "published": "2026-11-30T07:00+00:00",
-   "published_jst": "2026-11-30 16:00",
-   "summary": "",
-   "ai_related": false
-  },
-  {
    "id": "41817a5b2e90",
    "source": "IoTNEWS AI+",
    "source_id": "gnews_kensetsu_ai",
@@ -1931,6 +1894,19 @@
    "ai_related": false
   },
   {
+   "id": "8756ab7ecafd",
+   "source": "Yahoo!ニュース",
+   "source_id": "gnews_kensetsu_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "ＡＩの運用を支えるデータセンター、全米で少なくとも３６州が建設や運営の規制導入…読売新聞集計で判明（読売新聞オンライン）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4tSUVtWGtBMVo3d2M3ZHIybmNwcUNKZlg0a2ZTVDMtUGRaZ0tSWGZISk1INXM5SWZkSmwyZ2NZV1VfRC03WC03ZE9kS0JiYmRZZHk2ei1YVTQwMGNFdHA5SzZRWjB4RTh3MDF3dm51UFNueWtRSkVXOFcwMGZkQTg?oc=5",
+   "published": "2026-11-30T05:06+00:00",
+   "published_jst": "2026-11-30 14:06",
+   "summary": "",
+   "ai_related": true
+  },
+  {
    "id": "da7094d74b5c",
    "source": "Yahoo!ニュース",
    "source_id": "gnews_kensetsu_ai",
@@ -1940,19 +1916,6 @@
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQmw1bEdQbFN5U2J0clltUnlVTjZHb2h6WTlZUnE3bDRsUEV0RTNmUjVvMzh5dXJ1WUxQMUlUd21PM1poQW5xR3laQ294S2NFME5kOURUeVFkb2EwY1c0dDNPc3BJUEFWVmRNWWpaQjJKX2Y3ZzZqVTJ3V1hkeG4taGM5cEl2Vkdn?oc=5",
    "published": "2026-11-30T05:06+00:00",
    "published_jst": "2026-11-30 14:06",
-   "summary": "",
-   "ai_related": true
-  },
-  {
-   "id": "598341d8d70b",
-   "source": "イザ！",
-   "source_id": "gnews_kensetsu_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "【建設DX】施主の要望の反映漏れを、AIと建物の3D設計データで設計段階からチェック",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5mQzFScHZwNkhJbHBPdndlSWdLTTdkcEl4QUxOdEFRUGtHRnpqUUpWYWNGMkdOVjl2dldjN2EzMVJjWTJRMmVTS2pPMXBwNWhOQ1RUZDdDeUxOdnA3SXBhQVV2OGY4WGM5VWJXRDRQeWdIeHJkUS1TWml3?oc=5",
-   "published": "2026-11-30T05:00+00:00",
-   "published_jst": "2026-11-30 14:00",
    "summary": "",
    "ai_related": true
   },
@@ -1985,7 +1948,7 @@
   {
    "id": "f31222cc162a",
    "source": "PR TIMES",
-   "source_id": "gnews_bim_ai",
+   "source_id": "gnews_kensetsu_dx",
    "category": "construction_japan",
    "lang": "ja",
    "title": "建設DX展「建設DXアワード2026」に当社代表が登壇、BIMSTOKのピッチを行います",
@@ -2081,19 +2044,6 @@
    "lang": "ja",
    "title": "積算データと施工管理基準を自動照合する新サービス「積算データ照合」を12月21日提供開始",
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB4QzFKQko2eVp3U1E2V3NEVWMyd0tEYmtHRzBSeTRlZUgwOEJUT1BWNS1icjRjakMxb0xienhsNlRFeWZIcmhKOU12aG9sbW4zSmQtdGNSNEJ1QTNHbnhSSGhKa1piTFZFZ25zcGhDTU85dw?oc=5",
-   "published": "2026-11-30T04:00+00:00",
-   "published_jst": "2026-11-30 13:00",
-   "summary": "",
-   "ai_related": false
-  },
-  {
-   "id": "3ca53727d70a",
-   "source": "ライブドアニュース",
-   "source_id": "gnews_sekokan_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "製造・受付・施工管理の求人3サイトで、応募料金が初回掲載から3か月間無料に (2026年11月30日掲載)",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE04SXIwcGVWMnBBZnZvOUMySGhuc3E3ajhaQWhQeVA2cEpnc0lpeElSSjhHRDZDSW1UQVdhSG1DVGlyQWtsOE5OVzh3MVY1aVh3ZnlLbkdDeEgtRjBtcV93aG1R?oc=5",
    "published": "2026-11-30T04:00+00:00",
    "published_jst": "2026-11-30 13:00",
    "summary": "",
@@ -2394,19 +2344,6 @@
    "ai_related": false
   },
   {
-   "id": "6f5991b3fb9b",
-   "source": "PR TIMES",
-   "source_id": "gnews_sekokan_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "8社・20超の業務設計から見えた「使われるAIツール」3原則を公開",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBnWWtMZExKNmktSVpYaXRQTUF3N0taUEtZX3ktVEp4ZllEUDBralRrdWlwNWoyY2ljUzNaUUx5Zm9peG13WldWM0ZyMEZCTkc5LWMyUlNZVllIRUIxa3hWTFJYVkpJQkxxb3c?oc=5",
-   "published": "2026-11-29T22:00+00:00",
-   "published_jst": "2026-11-30 07:00",
-   "summary": "",
-   "ai_related": false
-  },
-  {
    "id": "cc89761acfdc",
    "source": "TechCrunch AI",
    "source_id": "techcrunch_ai",
@@ -2504,32 +2441,6 @@
    "ai_related": true
   },
   {
-   "id": "b76ddeec62fb",
-   "source": "建設通信新聞Digital",
-   "source_id": "gnews_bim_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "特集・進展する関西の建設ICT2026(6)-3昭和設計",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9Cb1hyZ0Z5bVZHLUZ4N3FXYWMzSkMxR2dXblNUVGFDZERrZWVfWTg5dUFDSURpT2ZFdTlYdjEwM0VCVF9TYjdWZkhsLUthM1FV?oc=5",
-   "published": "2026-11-29T19:55+00:00",
-   "published_jst": "2026-11-30 04:55",
-   "summary": "",
-   "ai_related": false
-  },
-  {
-   "id": "9a4f6b4fab4f",
-   "source": "建設通信新聞",
-   "source_id": "kensetsunews",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "32年度竣工目指す/多機能融合の複合施設/渋谷の公園通り西再開発組合、東急不",
-   "url": "https://www.kensetsunews.com/archives/1315296",
-   "published": "2026-11-29T19:55+00:00",
-   "published_jst": "2026-11-30 04:55",
-   "summary": "公園通り西地区市街地再開発組合と東急不動産は１１月２７日、東京都渋谷区で計画を進めている「公園通り… The post 32年度竣工目指す/多機能融合の複合施設/渋谷の公園通り西再開発組合、東急不 first appeared on 建設通信新聞Digital .",
-   "ai_related": false
-  },
-  {
    "id": "b63b08a7d501",
    "source": "建設通信新聞",
    "source_id": "kensetsunews",
@@ -2579,6 +2490,19 @@
    "published": "2026-11-29T19:55+00:00",
    "published_jst": "2026-11-30 04:55",
    "summary": "北海道開発局営繕部は３０日、ＷＴＯ対象となる「名寄税務署２６新営建築その他工事」の一般競争入札を公… The post 27年1月5日まで申請書/WTO名寄税務署新営/北海道開発局 first appeared on 建設通信新聞Digital .",
+   "ai_related": false
+  },
+  {
+   "id": "358e77703784",
+   "source": "建設通信新聞",
+   "source_id": "kensetsunews",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "横浜・花通信・GREEN×EXPO2027 展示や体験コンセプト発表",
+   "url": "https://www.kensetsunews.com/archives/1315458",
+   "published": "2026-11-29T19:55+00:00",
+   "published_jst": "2026-11-30 04:55",
+   "summary": "【ゼネコン４社が登壇／開催１００日前の節目迫る】 ２０２７年国際園芸博覧会（ＧＲＥＥＮ×ＥＸＰＯ２０… The post 横浜・花通信・GREEN×EXPO2027 展示や体験コンセプト発表 first appeared on 建設通信新聞Digital .",
    "ai_related": false
   },
   {
@@ -2692,19 +2616,6 @@
    "ai_related": true,
    "title_ja": "ブラックフライデーでAIエージェントが1万ドル超の買い物を記録",
    "summary_ja": "Stripeのデータによると、ブラックフライデーにおけるAIエージェントの取引量と支出額が大幅に増加した。"
-  },
-  {
-   "id": "d391ba691e4b",
-   "source": "재경일보",
-   "source_id": "gnews_kensetsu_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "「肉体労働」のイメージを脱した建設業…ドローンやロボットを見て進路を探す若者たち…建設業が変わった",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1qUWk0WnNJdlBRX0NINWU4QkpTTF9fX3JCdno4R29MdW9LVnlqc1Jxa3BLQmcwcU1XNjM2NUU5TEVnYWJYdnYyb0lYRGlkN2I1NzBzOWRCWnhfY25MRG5KbE8wRQ?oc=5",
-   "published": "2026-11-29T05:25+00:00",
-   "published_jst": "2026-11-29 14:25",
-   "summary": "",
-   "ai_related": true
   }
  ]
 }
