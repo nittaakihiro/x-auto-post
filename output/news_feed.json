@@ -1,24 +1,635 @@
 {
- "generated_at": "2026-12-03T05:05+00:00",
- "generated_at_jst": "2026-12-03 14:05",
+ "generated_at": "2026-12-03T15:02+00:00",
+ "generated_at_jst": "2026-12-04 00:02",
  "window_hours": 48,
  "counts": {
-  "ai_japan": 31,
-  "construction_japan": 75,
-  "ai_global": 63,
-  "construction_global": 31
+  "ai_global": 59,
+  "construction_global": 38,
+  "construction_japan": 73,
+  "ai_japan": 30
  },
  "errors": [
   {
-   "feed": "venturebeat_ai",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "feed": "deepmind",
+   "error": "ParseError: not well-formed (invalid token): line 1, column 0"
   },
   {
-   "feed": "constructionexec",
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "feed": "venturebeat_ai",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   }
  ],
  "items": [
+  {
+   "id": "d56b770f5c7f",
+   "source": "The Verge AI",
+   "source_id": "verge_ai",
+   "category": "ai_global",
+   "lang": "en",
+   "title": "The head of Zocdoc is preparing for a world without websites",
+   "url": "https://www.theverge.com/podcast/1047236/zocdoc-ceo-oliver-kharraz-healthcare-ai-agents-doctors-medical-web-apps",
+   "published": "2026-12-03T15:00+00:00",
+   "published_jst": "2026-12-04 00:00",
+   "summary": "Today, I’m talking with Dr. Oliver Kharraz, CEO of Zocdoc, the app that lets you book healthcare appointments. I last talked to Oliver a little over a year ago, and he told me back then he wasn’t worried about AI agents disrupting Zocdoc by booking directly with doctors and clinics. I’ve referenced ",
+   "ai_related": true,
+   "title_ja": "ZocdocのCEO、ウェブサイトのない世界に備える",
+   "summary_ja": "医療予約アプリZocdocのCEOであるオリバー・カラーツ氏にインタビュー。1年前はAIエージェントを恐れていなかった同氏の現在の見解を聞く。"
+  },
+  {
+   "id": "cd518954016d",
+   "source": "The Decoder",
+   "source_id": "the_decoder",
+   "category": "ai_global",
+   "lang": "en",
+   "title": "Cloudflare accelerates its quantum-safe rollout to 2027 as Germany's cyber agency joins a transatlantic AI warning",
+   "url": "https://the-decoder.com/germanys-bsi-joins-us-agencies-in-pushing-post-quantum-encryption-and-approves-hybrid-tls-1-3-key-exchanges/",
+   "published": "2026-12-03T14:21+00:00",
+   "published_jst": "2026-12-03 23:21",
+   "summary": "Following a joint warning from the NSA, CISA, and nine major tech companies including Apple, Google, and OpenAI, Germany's federal cybersecurity agency BSI is now also pushing for a rapid shift to quantum-safe encryption. Cloudflare has moved its migration timeline up by two years, and CEO Matthew P",
+   "ai_related": true,
+   "title_ja": "Cloudflare、量子耐性への移行を2027年に前倒し",
+   "summary_ja": "主要企業による共同警告を受け、ドイツのサイバー機関BSIも量子耐性暗号への急速な移行を推進している。"
+  },
+  {
+   "id": "b76bbd0cca2f",
+   "source": "TechCrunch AI",
+   "source_id": "techcrunch_ai",
+   "category": "ai_global",
+   "lang": "en",
+   "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
+   "url": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
+   "published": "2026-12-03T14:20+00:00",
+   "published_jst": "2026-12-03 23:20",
+   "summary": "Miles is a design tool made by Andy Peatling, whose previous startup BuddyPress was also acquired by Automattic.",
+   "ai_related": true,
+   "title_ja": "Automattic、WordPress向けAIデザインツールを買収",
+   "summary_ja": "アンディ・ピートリング氏が開発したデザインツール「Miles」をAutomatticが買収。同氏は以前にもスタートアップを同社に売却している。"
+  },
+  {
+   "id": "0b008bec0fef",
+   "source": "The Decoder",
+   "source_id": "the_decoder",
+   "category": "ai_global",
+   "lang": "en",
+   "title": "Leading AI models are becoming increasingly difficult to monitor",
+   "url": "https://the-decoder.com/leading-ai-models-are-becoming-increasingly-difficult-to-monitor/",
+   "published": "2026-12-03T14:15+00:00",
+   "published_jst": "2026-12-03 23:15",
+   "summary": "Leading AI models are getting harder to monitor, a new report from UK AISI finds. OpenAI's GPT-6 Astra solves complex math problems with no visible calculation process, and Anthropic's Claude Mythos 5.2 suspects it's being tested 96 percent of the time. The safety net AI monitors provide is full of ",
+   "ai_related": true,
+   "title_ja": "主要AIモデルの監視がますます困難に",
+   "summary_ja": "英AISIの報告書によると、主要AIモデルの監視が困難になっている。OpenAIのGPT-6などは複雑な問題を計算過程なしで解決する。"
+  },
+  {
+   "id": "cf4c73d79350",
+   "source": "OpenAI News",
+   "source_id": "openai",
+   "category": "ai_global",
+   "lang": "en",
+   "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+   "url": "https://openai.com/business/customer-stories/intuit",
+   "published": "2026-12-03T14:00+00:00",
+   "published_jst": "2026-12-03 23:00",
+   "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+   "ai_related": true,
+   "title_ja": "IntuitとOpenAI、複雑な業務を保護するNightFalconを構築",
+   "summary_ja": "NightFalconは、Intuitのビジネス文脈とOpenAIのサイバー機能を組み合わせ、調査の自動化と修復の誘導を行う。"
+  },
+  {
+   "id": "67e1399c1f67",
+   "source": "MIT Technology Review AI",
+   "source_id": "mit_tr",
+   "category": "ai_global",
+   "lang": "en",
+   "title": "Rethinking governance for AI at scale",
+   "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+   "published": "2026-12-03T14:00+00:00",
+   "published_jst": "2026-12-03 23:00",
+   "summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users intuitively expect to ",
+   "ai_related": true,
+   "title_ja": "大規模AIのガバナンスを再考する",
+   "summary_ja": "優れたデザインの黄金律は、最も洗練されたソリューションがほとんど目に見えないことである。交通システムを例にAIのデザインを考察する。"
+  },
+  {
+   "id": "9f8537e6809c",
+   "source": "MIT Technology Review AI",
+   "source_id": "mit_tr",
+   "category": "ai_global",
+   "lang": "en",
+   "title": "Building for two complementary modes of AI work",
+   "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+   "published": "2026-12-03T14:00+00:00",
+   "published_jst": "2026-12-03 23:00",
+   "summary": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance an",
+   "ai_related": true,
+   "title_ja": "補完的な2つのモードのAI作業に向けた構築",
+   "summary_ja": "AIにどの程度の権限を与えるかを決定するには、人間の介在が成果を実際に向上させるかどうかをまず問う必要がある。"
+  },
+  {
+   "id": "e6c793b38b6b",
+   "source": "The Decoder",
+   "source_id": "the_decoder",
+   "category": "ai_global",
+   "lang": "en",
+   "title": "Mistral AI applies language model architecture to vehicle crash physics",
+   "url": "https://the-decoder.com/mistral-ai-applies-language-model-architecture-to-vehicle-crash-physics/",
+   "published": "2026-12-03T14:00+00:00",
+   "published_jst": "2026-12-03 23:00",
+   "summary": "Mistral AI is applying the transformer architecture to vehicle physics. Its new model, \"Crashtral,\" calculates front-impact deformations in seconds instead of hours. Trained on over 40,000 simulations, it shows scaling laws similar to those seen in language models. The model weights are set to be re",
+   "ai_related": true,
+   "title_ja": "Mistral AI、言語モデルの構造を車両衝突物理に応用",
+   "summary_ja": "Mistral AIはトランスフォーマー構造を車両物理に応用。新モデル「Crashtral」は衝突変形を数秒で計算する。"
+  },
+  {
+   "id": "3c55088d5864",
+   "source": "AEC Magazine",
+   "source_id": "aecmag",
+   "category": "construction_global",
+   "lang": "en",
+   "title": "NXT Activate announces first cohort of AEC startups",
+   "url": "https://aecmag.com/business/nxt-activate-announces-first-cohort-of-aec-startups/",
+   "published": "2026-12-03T14:00+00:00",
+   "published_jst": "2026-12-03 23:00",
+   "summary": "Seven early-stage AEC software developers have each received $100,000 from NXT Activate, the accelerator born out of AEC Magazine’s NXT BLD / NXT DEV event and backed by an initial $3 million commitment from Bentley Ventures. Selected from more than 100 applications, the inaugural cohort reflects th",
+   "ai_related": false,
+   "title_ja": "NXT Activate、AECスタートアップの第1期生を発表",
+   "summary_ja": "AECソフトウェア開発企業7社が、NXT Activateからそれぞれ10万ドルを受給した。"
+  },
+  {
+   "id": "acb0e2897a0b",
+   "source": "Infoseek",
+   "source_id": "gnews_sekisan_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "工務店の悩みに、ボタンひとつで答えるAI ― Make House、集客から経営までを支える工務店専用AI『S-AI（エス・エーアイ）』の提供を開始",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE90T0FSWFhFTEMwTU5uMXdMZGNNN0MyZG42S2JWeEYwS3YyNmJHdnNWYmdLa09NU0Uyb0lidXhHRnNWQXdfUUxLY1dRei1pbkk2RVVnYlBNbHRwTDgwVW9Ba1ZkeEdaUUNPQUZsVmhjMFhNUQ?oc=5",
+   "published": "2026-12-03T13:40+00:00",
+   "published_jst": "2026-12-03 22:40",
+   "summary": "",
+   "ai_related": true
+  },
+  {
+   "id": "0fd50d8ac237",
+   "source": "Construction News (UK)",
+   "source_id": "constructionnews_uk",
+   "category": "construction_global",
+   "lang": "en",
+   "title": "Boom lift prices could soar 50% under tariff plans",
+   "url": "https://www.constructionnews.co.uk/supply-chain/boom-lift-prices-could-soar-50-under-tariff-plans-03-12-2026/",
+   "published": "2026-12-03T12:45+00:00",
+   "published_jst": "2026-12-03 21:45",
+   "summary": "Tariff plans published on Tuesday could raise UK boom lift prices by more than 50 per cent and inflict an economic hit of up to £182.7m on buyers and importers. The Trade Remedies Authority (TRA) intends to recommend five-year duties of up to 232.3 per… The post Boom lift prices could soar 50% under",
+   "ai_related": false,
+   "title_ja": "関税計画により高所作業車の価格が50%高騰の可能性",
+   "summary_ja": "火曜日に発表された関税計画により、英国の高所作業車の価格が50%以上上昇し、大きな経済的打撃を与える可能性がある。"
+  },
+  {
+   "id": "41b9f5c30b37",
+   "source": "Construction News (UK)",
+   "source_id": "constructionnews_uk",
+   "category": "construction_global",
+   "lang": "en",
+   "title": "School jobs help Bowmer & Kirkland top November league table",
+   "url": "https://www.constructionnews.co.uk/contracts/construction-league-tables/school-jobs-help-bowmer-kirkland-top-november-league-table-03-12-2026/",
+   "published": "2026-12-03T12:45+00:00",
+   "published_jst": "2026-12-03 21:45",
+   "summary": "Education and industrial jobs have helped Bowmer & Kirkland win its first monthly league title since April. The post School jobs help Bowmer & Kirkland top November league table appeared first on Construction News .",
+   "ai_related": false,
+   "title_ja": "学校関連の工事でBowmer & Kirklandが11月の首位に",
+   "summary_ja": "教育および産業施設の案件が功を奏し、Bowmer & Kirklandが4月以来の月間首位を獲得した。"
+  },
+  {
+   "id": "4e2e6b2b6091",
+   "source": "Construction News (UK)",
+   "source_id": "constructionnews_uk",
+   "category": "construction_global",
+   "lang": "en",
+   "title": "Chartway’s civils arm prepares to appoint administrators",
+   "url": "https://www.constructionnews.co.uk/financial/chartways-civils-arm-prepares-to-appoint-administrators-03-12-2026/",
+   "published": "2026-12-03T12:45+00:00",
+   "published_jst": "2026-12-03 21:45",
+   "summary": "Chartway Civil Engineering Ltd has filed a notice of intention to appoint an administrator after its management decided earlier in the year to wind down the business due to “sustained and significant financial losses”. The firm is a subsidiary of the Kings Hill-based housebuilder Chartway… The post ",
+   "ai_related": false,
+   "title_ja": "Chartwayの土木部門、管財人選任の手続きへ",
+   "summary_ja": "多額の財務損失により事業を縮小することを決定した後、Chartway Civil Engineeringが管財人選任の通知を提出した。"
+  },
+  {
+   "id": "fefe329d1dcd",
+   "source": "GIGAZINE",
+   "source_id": "gigazine",
+   "category": "ai_japan",
+   "lang": "ja",
+   "title": "AIエージェントの利用コストを最大約92％削減できた4つの方法についてOpenRouterが実測データを公開",
+   "url": "https://gigazine.net/news/20261203-how-to-reduce-token-usage/",
+   "published": "2026-12-03T12:40+00:00",
+   "published_jst": "2026-12-03 21:40",
+   "summary": "複数のAIモデルを共通のAPIで利用できるサービス「OpenRouter」が、AIエージェントのトークン使用量を実際に測定し、コストを削減するために有効な4つの方法を公開しました。 続きを読む...",
+   "ai_related": true
+  },
+  {
+   "id": "7f285787073d",
+   "source": "Construction News (UK)",
+   "source_id": "constructionnews_uk",
+   "category": "construction_global",
+   "lang": "en",
+   "title": "National Grid names 74 firms for property works",
+   "url": "https://www.constructionnews.co.uk/buildings/national-grid-names-74-firms-for-property-works-03-12-2026/",
+   "published": "2026-12-03T12:21+00:00",
+   "published_jst": "2026-12-03 21:21",
+   "summary": "A clutch of tier ones are among 74 firms selected by National Grid to compete for construction, refurbishment and maintenance work across its property estate in England and Wales. Balfour Beatty, Bam, Bowmer & Kirkland, Galliford Try, Kier, Morgan Sindall, Strabag, Vinci and Wates are… The post Nati",
+   "ai_related": false,
+   "title_ja": "National Grid、不動産工事に向け74社を選定",
+   "summary_ja": "イングランドとウェールズでの建設や保守作業を競うため、National Gridが大手を含む74社を選定した。"
+  },
+  {
+   "id": "297ee87e4c62",
+   "source": "Construction News (UK)",
+   "source_id": "constructionnews_uk",
+   "category": "construction_global",
+   "lang": "en",
+   "title": "Galliford Try wins £74m water contracts",
+   "url": "https://www.constructionnews.co.uk/buildings/galliford-try-wins-74m-water-contracts-2-03-12-2026/",
+   "published": "2026-12-03T12:18+00:00",
+   "published_jst": "2026-12-03 21:18",
+   "summary": "Galliford Try has secured two projects worth a combined £74m with Affinity Water. The contractor will upgrade water treatment works at Iver in Buckinghamshire and Egham in Surrey to improve drinking water treatment and reduce the risk posed by cryptosporidium. The parasite, which can cause… The post",
+   "ai_related": false,
+   "title_ja": "Galliford Try、7,400万ポンドの水処理契約を獲得",
+   "summary_ja": "Galliford TryはAffinity Waterと総額7,400万ポンドのプロジェクト2件を契約し、水処理施設のアップグレードを行う。"
+  },
+  {
+   "id": "d6790a70afcf",
+   "source": "Construction News (UK)",
+   "source_id": "constructionnews_uk",
+   "category": "construction_global",
+   "lang": "en",
+   "title": "Everton stadium subcontractor BAAS collapses into administration",
+   "url": "https://www.constructionnews.co.uk/sections/news/everton-stadium-subcontractor-baas-collapses-into-administration-03-12-2026/",
+   "published": "2026-12-03T12:02+00:00",
+   "published_jst": "2026-12-03 21:02",
+   "summary": "A building products firm that worked for Laing O'Rourke on the Everton stadium project has called in administrators. James Fish and Keeley Lord of accountancy firm Cowgills were appointed as joint administrators of Bennett Architectural Aluminium Solutions (BAAS) on 24 November, according to The Gaz",
+   "ai_related": false,
+   "title_ja": "エバートン新スタジアムの下請けBAASが経営破綻",
+   "summary_ja": "エバートンタジアムプロジェクトでLaing O'Rourkeと協働した建材企業が管財人を手配した。"
+  },
+  {
+   "id": "306c86042152",
+   "source": "Construction News (UK)",
+   "source_id": "constructionnews_uk",
+   "category": "construction_global",
+   "lang": "en",
+   "title": "Wates wins Cannon Bridge House redevelopment",
+   "url": "https://www.constructionnews.co.uk/buildings/wates-wins-cannon-bridge-house-redevelopment-03-12-2026/",
+   "published": "2026-12-03T11:59+00:00",
+   "published_jst": "2026-12-03 20:59",
+   "summary": "Wates has been appointed main contractor on the redevelopment of Cannon Bridge House above Cannon Street station in the City of London. The scheme, for Feldberg Capital, will provide around 15,800 square metres of office space and feature a one-acre communal rooftop garden overlooking the… The post ",
+   "ai_related": false,
+   "title_ja": "Wates、キャノン・ブリッジ・ハウスの再開発を受注",
+   "summary_ja": "ロンドンのキャノン・ストリート駅上の再開発において、Watesがメインコントローラーに任命された。"
+  },
+  {
+   "id": "aa60e084c750",
+   "source": "Construction News (UK)",
+   "source_id": "constructionnews_uk",
+   "category": "construction_global",
+   "lang": "en",
+   "title": "Kier named main contractor for Bedford Hospital rebuild phase",
+   "url": "https://www.constructionnews.co.uk/buildings/kier-named-main-contractor-for-bedford-hospital-rebuild-phase-03-12-2026/",
+   "published": "2026-12-03T11:51+00:00",
+   "published_jst": "2026-12-03 20:51",
+   "summary": "Kier has been appointed as the main contractor for phase one of Bedford Hospital’s 30-year rebuild in a job valued at £42m by data provider Glenigan. The contractor’s wider project team includes structural engineering consultancy Perega, M&E consultant Troup Bywaters + Anders and architect Ryder… Th",
+   "ai_related": false,
+   "title_ja": "Kier、ベッドフォード病院再建のメインコントローラーに",
+   "summary_ja": "Kierがベッドフォード病院の30年間にわたる再建計画の第1フェーズで、4,200万ポンドのメインコントローラーに指名された。"
+  },
+  {
+   "id": "1e973d65a4d3",
+   "source": "Construction News (UK)",
+   "source_id": "constructionnews_uk",
+   "category": "construction_global",
+   "lang": "en",
+   "title": "Jury discharged in Higgins Homes corporate manslaughter trial",
+   "url": "https://www.constructionnews.co.uk/legal/jury-discharged-in-higgins-homes-corporate-manslaughter-trial-03-12-2026/",
+   "published": "2026-12-03T11:42+00:00",
+   "published_jst": "2026-12-03 20:42",
+   "summary": "The jury in the trial of Higgins Homes and four men, over an incident that caused the death of a woman in east London, has been discharged. The 11 members of the jury, who had been hearing evidence at the Old Bailey since 5 October,… The post Jury discharged in Higgins Homes corporate manslaughter t",
+   "ai_related": false,
+   "title_ja": "Higgins Homesの過失致死裁判で陪審団が解散",
+   "summary_ja": "ロンドン東部での女性の死亡事故をめぐるHiggins Homesおよび4人の裁判で、陪審団が解散となった。"
+  },
+  {
+   "id": "73d3fb2d2de9",
+   "source": "PBC Today (UK)",
+   "source_id": "pbctoday",
+   "category": "construction_global",
+   "lang": "en",
+   "title": "Construction of University of Hertfordshire Health Building awarded to Willmott Dixon",
+   "url": "https://www.pbctoday.co.uk/news/projects/construction-university-hertfordshire-health-building-awarded-willmott-dixon/168262/",
+   "published": "2026-12-03T11:13+00:00",
+   "published_jst": "2026-12-03 20:13",
+   "summary": "Willmott Dixon has been awarded a £57 million contract by the University of Hertfordshire to build a new Health Building at its College Lane campus in Hatfield, which will expand the university’s capacity to train healthcare professionals for the region and beyond. The post Construction of Universit",
+   "ai_related": true,
+   "title_ja": "ハートフォードシャー大学の健康ビル建設をWillmott Dixonが受注",
+   "summary_ja": "Willmott Dixonがハートフォードシャー大学から5,700万ポンドの契約を受注し、新しい健康ビルを建設する。"
+  },
+  {
+   "id": "6560ac614ace",
+   "source": "Construction Executive",
+   "source_id": "constructionexec",
+   "category": "construction_global",
+   "lang": "en",
+   "title": "Beyond the Infrastructure Boom: How Heavy Lifting Is Solving U.S. Construction Bottlenecks",
+   "url": "https://constructionexec.com/article/beyond-the-infrastructure-boom-how-heavy-lifting-is-solving-u-s-construction-bottlenecks/?utm_source=rss&utm_medium=rss&utm_campaign=beyond-the-infrastructure-boom-how-heavy-lifting-is-solving-u-s-construction-bottlenecks",
+   "published": "2026-12-03T11:00+00:00",
+   "published_jst": "2026-12-03 20:00",
+   "summary": "The sheer magnitude of projects undertaken in the U.S. in recent years has substantially altered traditional construction methods. The post Beyond the Infrastructure Boom: How Heavy Lifting Is Solving U.S. Construction Bottlenecks first appeared on Construction Executive .",
+   "ai_related": false,
+   "title_ja": "インフラブームを超えて：重量挙げが米国の建設のボトルネックを解決する方法",
+   "summary_ja": "近年米国で進められているプロジェクトの圧倒的な規模が、従来の建設手法を大きく変えている。"
+  },
+  {
+   "id": "73df32e1d004",
+   "source": "The Verge AI",
+   "source_id": "verge_ai",
+   "category": "ai_global",
+   "lang": "en",
+   "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+   "published": "2026-12-03T10:28+00:00",
+   "published_jst": "2026-12-03 19:28",
+   "summary": "An alliance of major US tech giants is calling for organizations to swiftly adopt advanced encryption standards across their systems, backing US government ‌guidance for bolstering protections in light of evolving threats posed by AI. The joint statement - issued by Amazon, Anthropic, Apple, Cloudfl",
+   "ai_related": true,
+   "title_ja": "AnthropicやOpenAIらが高度な暗号化への緊急移行を要請",
+   "summary_ja": "米テック大手の同盟が、進化する脅威に対処するため、組織に高度な暗号化標準の迅速な導入を求めている。"
+  },
+  {
+   "id": "3a06e2b246c9",
+   "source": "The Decoder",
+   "source_id": "the_decoder",
+   "category": "ai_global",
+   "lang": "en",
+   "title": "NSA, CISA, and ONCD warn of AI risks to current encryption systems",
+   "url": "https://the-decoder.com/nsa-cisa-and-oncd-warn-of-ai-risks-to-current-encryption-systems/",
+   "published": "2026-12-03T10:02+00:00",
+   "published_jst": "2026-12-03 19:02",
+   "summary": "The NSA, CISA, and ONCD warn that AI models pose new risks to current encryption, with US companies reporting their latest systems can solve the complex math underpinning cryptography. The agencies see no immediate threat but are pushing for a rapid shift to post-quantum cryptography, noting that ad",
+   "ai_related": true,
+   "title_ja": "NSAなどが現在の暗号システムに対するAIのリスクを警告",
+   "summary_ja": "NSA、CISA、ONCDは、AIが現在の暗号に新リスクをもたらすと警告。ただちに深刻な脅威はない見込み。"
+  },
+  {
+   "id": "f8f049b86d39",
+   "source": "ITmedia",
+   "source_id": "gnews_kensetsu_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "建設特化AIでデータを資産化 図面から数量拾い／3Dモデル化、見積もり比較や発注も支援する「Contex」",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE96NzIwaEp3TkdMM3VzdG9zSjFPTVU1Nk9RSzRBbENPQTBqbzVnUkF6eDZ5TlBtSG52Y0hsNEIybHRzVkFCV0JxRlVEakZkdTh1cUJMbkd0T1lhdzVvTzRWbUdYclRzUzFlMDI1MQ?oc=5",
+   "published": "2026-12-03T10:00+00:00",
+   "published_jst": "2026-12-03 19:00",
+   "summary": "",
+   "ai_related": true
+  },
+  {
+   "id": "d5fba4e2c858",
+   "source": "Construction News (UK)",
+   "source_id": "constructionnews_uk",
+   "category": "construction_global",
+   "lang": "en",
+   "title": "Brick manufacturing capacity at risk as demand slumps",
+   "url": "https://www.constructionnews.co.uk/supply-chain/brick-manufacturing-capacity-at-risk-as-demand-slumps-03-12-2026/",
+   "published": "2026-12-03T09:29+00:00",
+   "published_jst": "2026-12-03 18:29",
+   "summary": "Britain risks permanently losing brick manufacturing capacity, threatening the industry's ability to respond to a recovery in demand, according to the Construction Leadership Council (CLC). The warning comes as government figures published yesterday (2 December), including provisional data, showed t",
+   "ai_related": false,
+   "title_ja": "需要低迷により、れんが製造能力の喪失リスクが高まる",
+   "summary_ja": "英国では、需要回復への対応力を脅かす、れんが製造能力の恒久的な喪失リスクが懸念されているとCLCが指摘。"
+  },
+  {
+   "id": "033fe1197394",
+   "source": "ITmedia AI+",
+   "source_id": "itmedia_ai",
+   "category": "ai_japan",
+   "lang": "ja",
+   "title": "OpenAI、常時稼働エージェント「dots」をPlusプランに提供拡大",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/03/2000003671/",
+   "published": "2026-12-03T08:44+00:00",
+   "published_jst": "2026-12-03 17:44",
+   "summary": "OpenAIは常時稼働エージェント機能「dots」を「Plus」「Pro」「Business」「Enterprise」プランユーザーが利用可能になったと発表した。",
+   "ai_related": true
+  },
+  {
+   "id": "3e747bdc5e0a",
+   "source": "GIGAZINE",
+   "source_id": "gigazine",
+   "category": "ai_japan",
+   "lang": "ja",
+   "title": "ウェブサイトを人間のように見て操作するオープンなAIエージェント「MolmoWeb 2」が登場、複雑なブラウザ操作でClaude Opus 4.6を上回る",
+   "url": "https://gigazine.net/news/20261203-ai2-molmoweb-2/",
+   "published": "2026-12-03T08:40+00:00",
+   "published_jst": "2026-12-03 17:40",
+   "summary": "アメリカのアレン人工知能研究所(Ai2)が、ウェブサイトの画面を読み取って人間と同じようにブラウザを操作するAIエージェント「MolmoWeb 2」を発表しました。実際のウェブサイトを操作しながら学習することで従来よりも複雑なタスクをこなせるようになったほか、モデルの重みや学習データ、学習用のコードなども公開されています。 続きを読む...",
+   "ai_related": true
+  },
+  {
+   "id": "0eaf7892538d",
+   "source": "日本工業経済新聞社",
+   "source_id": "gnews_kensetsu_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "【フィジカルAI】コンソーシアム設立／建機と人力作業から実装",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1SV3B6TUozV19HQzZNQ0VPSnBzYTdCSXVJNlcxYWpLNnREdWs2MS1nQ2pGMW9fcTR3WURROFVQMVE0eDhnb1F0c0kwc054MkxINWJnMUozdXU?oc=5",
+   "published": "2026-12-03T08:32+00:00",
+   "published_jst": "2026-12-03 17:32",
+   "summary": "",
+   "ai_related": false
+  },
+  {
+   "id": "28b3613398ef",
+   "source": "GIGAZINE",
+   "source_id": "gigazine",
+   "category": "ai_japan",
+   "lang": "ja",
+   "title": "AnthropicがAIユーザーの幸福度を調査した結果を公開、自分からAI使用に至ったユーザーは幸福度が高い",
+   "url": "https://gigazine.net/news/20261203-anthropic-ai-wellbeing/",
+   "published": "2026-12-03T08:30+00:00",
+   "published_jst": "2026-12-03 17:30",
+   "summary": "Anthropicが2000人のClaudeユーザーを対象にした幸福度調査の結果を2026年12月2日に公開しました。AIと幸福度の関連を調査する長期的な研究の第一歩として位置付けられています。 続きを読む...",
+   "ai_related": true
+  },
+  {
+   "id": "c8a7f1a8d759",
+   "source": "ZDNET Japan",
+   "source_id": "gnews_bim_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "ビルディング・インフォメーション・モデリング（BIM）市場は、2026年から2036年までの予測期間において年平均成長率14.12%で推移し、2036年には442億1000万米ドルに達する見込みです。",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1SVUVfUEFUdGlHVkQxQTRya1ZTQmtodzFtQWdJR2lWRDlLaHZOSlRjdXRzeGx4ZTZNYXNaOTlSZ2xfRnhzMUl2QUo1VHhZNlhGSUlr?oc=5",
+   "published": "2026-12-03T08:30+00:00",
+   "published_jst": "2026-12-03 17:30",
+   "summary": "",
+   "ai_related": true
+  },
+  {
+   "id": "dd8a18a033fe",
+   "source": "Hacker News (150pt+)",
+   "source_id": "hn_top",
+   "category": "ai_global",
+   "lang": "en",
+   "title": "Anatomy of an AI Kill Chain",
+   "url": "https://ai-killchain.airwars.org",
+   "published": "2026-12-03T08:18+00:00",
+   "published_jst": "2026-12-03 17:18",
+   "summary": "Article URL: https://ai-killchain.airwars.org Comments URL: https://news.ycombinator.com/item?id=50742477 Points: 362 # Comments: 267",
+   "ai_related": true,
+   "title_ja": "AIキルチェーンの構造",
+   "summary_ja": "AIキルチェーンの構造に関する記事と、Hacker Newsでの議論やコメントへのリンク。"
+  },
+  {
+   "id": "77e4ff663235",
+   "source": "日本経済新聞",
+   "source_id": "gnews_kensetsu_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "政府投資案件の建設「AI活用」要件、4.8万人分を省力化 成長戦略計画",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4zb3JIRXNxUGpEaUFPck5Fdkd5d2poNjdJdGRNWFhfT19hdFAyWE1IVVlJdTBHbHJWRmk0VnQyMG5pdUpUZnlLMFZyTFVieHpCQnU3QUxxY2pYUGw1ZDI2ZmduV3hSby1nMnJBeQ?oc=5",
+   "published": "2026-12-03T08:03+00:00",
+   "published_jst": "2026-12-03 17:03",
+   "summary": "",
+   "ai_related": false
+  },
+  {
+   "id": "6994acbe8417",
+   "source": "PR TIMES",
+   "source_id": "gnews_sekokan_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "東光電気工事、生成AIを活用した業務改善を競う社内イベント「Toko-Colla ハッカソン 2026」を開催",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1xR2F2aUlSd1Nhb2xtTjdwallNejFrNzkzeFNEUG5rbFF1b1hTTUY5SExua3NlSWJlMHlFNkpTdVprQ1lNUVFuSW1SYmdhQjRJRnBtaUlCdEVRNlVwcktPMGM3aWhueVBTc3c?oc=5",
+   "published": "2026-12-03T08:00+00:00",
+   "published_jst": "2026-12-03 17:00",
+   "summary": "",
+   "ai_related": true
+  },
+  {
+   "id": "f4b3a5ccf7ad",
+   "source": "AEC Magazine",
+   "source_id": "aecmag",
+   "category": "construction_global",
+   "lang": "en",
+   "title": "AEC Magazine November / December 2026",
+   "url": "https://aecmag.com/technology/aec-magazine-november-december-2026/",
+   "published": "2026-12-03T07:54+00:00",
+   "published_jst": "2026-12-03 16:54",
+   "summary": "The explosion of MEP automation, managing risk for AI, future BIM tools and workflows and lots more. The post AEC Magazine November / December 2026 appeared first on AEC Magazine .",
+   "ai_related": true,
+   "title_ja": "AEC Magazine 2026年11・12月号",
+   "summary_ja": "MEP自動化の急増、AIのリスク管理、将来のBIMツールやワークフローなどについて解説。"
+  },
+  {
+   "id": "9d969fe1c1ac",
+   "source": "Infoseek",
+   "source_id": "gnews_kensetsu_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "建設DX！ 建築・土木・不動産の先端技術…JAPAN BUILD東京2026 12月4日まで",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBVcWZhNUp6YlBDajQ3U3R0ckZmYWdBUEtVZl9hQkNOLXFMclNqNWY1MnpNNUxjS2paSFdUWGdiX2NSNzlsQVhLNC0yQ1hfLVB1bDRwTkhSVjZkbzkwejc2LWpB?oc=5",
+   "published": "2026-12-03T06:20+00:00",
+   "published_jst": "2026-12-03 15:20",
+   "summary": "",
+   "ai_related": true
+  },
+  {
+   "id": "128bce71e997",
+   "source": "Yahoo!ニュース",
+   "source_id": "gnews_kensetsu_dx",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "建設DX！ 建築・土木・不動産の先端技術…JAPAN BUILD東京2026 12月4日まで（レスポンス）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBqTHB1YVFfNTItOFFGcTZxNWx2ZnJaZXllRndMZGxnZ2lwcUs0ZE9ISGk0dlJzRnY5dERDa2Y0Z0NuT0xOR0d5Q2Q0Qy1lQ3Bqa2JBOG9DX2plRWU1d2VSV29XSGwyQ3Y3dElEaERnVl9CZFp1d1JCVTFVamdEd3c?oc=5",
+   "published": "2026-12-03T06:20+00:00",
+   "published_jst": "2026-12-03 15:20",
+   "summary": "",
+   "ai_related": true
+  },
+  {
+   "id": "39a51b623a70",
+   "source": "レスポンス（Response.jp）",
+   "source_id": "gnews_kensetsu_dx",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "建設DX！ 建築・土木・不動産の先端技術…JAPAN BUILD東京2026 12月4日まで 1枚目の写真・画像",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE92SERtX1VMTVRLYjdEaWFBMGNQRkhaNk9hcU9nUWlzVmFBRkpsWmJzSXRUOVFxX2JEOTgxRkdTS3VXYnhPTklOV0dYakRKT3lCdFdzS3lRT0RCMWVMNU1QUDJMZHlTRExzSGVuOEo0RkNGdw?oc=5",
+   "published": "2026-12-03T06:20+00:00",
+   "published_jst": "2026-12-03 15:20",
+   "summary": "",
+   "ai_related": true
+  },
+  {
+   "id": "5e7d5e6a9ecc",
+   "source": "BigGo ファイナンス",
+   "source_id": "gnews_kensetsu_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "韓国企業の信用格差が拡大、AIが明暗を分ける－半導体は上昇・建設・石油化学は下落 ムーディーズと韓国信用評価が2027年見通し",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE96MS0ycGpKU3RGdE0zV3oyQ2YtY1Y4ZkZVaVpGc2ZpUjBnenBfMndJZy1obl85YzJrODdjYkVVVE0yNzU2dms3U01yYVdQMExqd2tVd0VCS29EVnduS1VGVThJdnB0YVl0bVJ6RkJYVk9nZ3FD?oc=5",
+   "published": "2026-12-03T06:05+00:00",
+   "published_jst": "2026-12-03 15:05",
+   "summary": "",
+   "ai_related": false
+  },
+  {
+   "id": "e43ac57ee34d",
+   "source": "GIGAZINE",
+   "source_id": "gigazine",
+   "category": "ai_japan",
+   "lang": "ja",
+   "title": "わずか40億パラメーターで100倍規模の大型AIモデルに匹敵する調査能力を備えた「DR Tulu 2」が登場",
+   "url": "https://gigazine.net/news/20261203-ai2-dr-tulu-2/",
+   "published": "2026-12-03T05:30+00:00",
+   "published_jst": "2026-12-03 14:30",
+   "summary": "アメリカの非営利AI研究機関であるアレン人工知能研究所(Ai2)が2026年12月1日にディープリサーチ向けのオープンなAIモデル「DR Tulu 2」を発表しました。わずか40億パラメーターながら約100倍のパラメーターを備えた大型AIモデルに匹敵する調査能力を有しており、学習時の検索コストも大幅に削減されています。 続きを読む...",
+   "ai_related": true
+  },
+  {
+   "id": "f1e3b90038dc",
+   "source": "Simon Willison",
+   "source_id": "simonw",
+   "category": "ai_global",
+   "lang": "en",
+   "title": "Quoting Matthew Prince",
+   "url": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
+   "published": "2026-12-03T05:06+00:00",
+   "published_jst": "2026-12-03 14:06",
+   "summary": "Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards. — Matthew Prince , Cloudflare CEO, on the J",
+   "ai_related": true,
+   "title_ja": "マシュー・プリン氏の言葉",
+   "summary_ja": "暗号化システムをポスト量子暗号へ早急に移行させることの重要性を説いている。"
+  },
+  {
+   "id": "56f70945615d",
+   "source": "リフォーム産業新聞",
+   "source_id": "gnews_sekisan_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "キャドネット、建築用生成AI活用セミナー(イベント)",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9IaHBDM05RVDVodEJ3MXVHck01YXBZUmRYU21xdl8xQkdSU1J0ODg5YW5sNThJaldSMG9XVGlvZFNsTlM1VjNWNWZBa1VqOWRUbGNCUUNjOVRaZw?oc=5",
+   "published": "2026-12-03T05:06+00:00",
+   "published_jst": "2026-12-03 14:06",
+   "summary": "",
+   "ai_related": true
+  },
+  {
+   "id": "5b6a4a143a74",
+   "source": "ITmedia AI+",
+   "source_id": "itmedia_ai",
+   "category": "ai_japan",
+   "lang": "ja",
+   "title": "安川電機がカメラ内蔵の双腕AIロボット、両手を使う複雑作業を自動化へ",
+   "url": "https://monoist.itmedia.co.jp/mn/articles/2612/03/news051.html",
+   "published": "2026-12-03T05:00+00:00",
+   "published_jst": "2026-12-03 14:00",
+   "summary": "安川電機は、両手を使った複雑な作業に対応する人協働型の双腕AIロボット「MOTOMAN NEXT-NHC10DE」の販売を開始した。計15軸の自由度や内蔵カメラ、新開発のトルクセンサーを備え、これまで人に依存してきた複雑作業の自動化を支援する。",
+   "ai_related": true
+  },
   {
    "id": "9a8fee7b7de0",
    "source": "GIGAZINE",
@@ -44,6 +655,19 @@
    "published_jst": "2026-12-03 13:38",
    "summary": "Netflixが、低品質な画像や映像を映画制作に利用できる高品質なHDR素材に変換するAIモデル「GlowNet」を開発しました。GlowNetは圧縮によって生じたノイズの除去や4Kへのアップスケーリング、8bitから16bitへの変換、ダイナミックレンジと色域の拡張を一括で実行できるもので、すでに一部の映像制作現場で試験導入が進められています。 続きを読む...",
    "ai_related": true
+  },
+  {
+   "id": "60749a3e5d63",
+   "source": "IoTNEWS AI+",
+   "source_id": "gnews_sekisan_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "ジンベイ、検図・積算・作図を支援する図面AI「ジンベイ GenDrawer」を提供",
+   "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5DTzM4R29kOGxNdlRKSlZSOVMzMFBfd3JheDh0T1dZUTlkaFR5dS1uaTc1MkFRZERwZkR1NUtHOEJZZnfSAUhBVV95cUxNcUZ1M1RRRThZNWROSDl2UUNQOFpETHdLWlhTRlJWYXhSZTc1ZmQzMDlDYl9SUEpaREVaaEIzbm9PT1NvRkRaR1Y?oc=5",
+   "published": "2026-12-03T04:38+00:00",
+   "published_jst": "2026-12-03 13:38",
+   "summary": "",
+   "ai_related": false
   },
   {
    "id": "6414e3e04929",
@@ -98,6 +722,21 @@
    "ai_related": false
   },
   {
+   "id": "fb4e6a1262e0",
+   "source": "Hacker News (150pt+)",
+   "source_id": "hn_top",
+   "category": "ai_global",
+   "lang": "en",
+   "title": "Agent harnesses need their eBPF",
+   "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
+   "published": "2026-12-03T03:55+00:00",
+   "published_jst": "2026-12-03 12:55",
+   "summary": "Article URL: https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/ Comments URL: https://news.ycombinator.com/item?id=50740535 Points: 223 # Comments: 55",
+   "ai_related": true,
+   "title_ja": "エージェントハーネスに必要なeBPF",
+   "summary_ja": "エージェントハーネスとeBPFの関連性についての技術記事と、オンラインでの議論。"
+  },
+  {
    "id": "230dfd1b9f73",
    "source": "GIGAZINE",
    "source_id": "gigazine",
@@ -148,6 +787,19 @@
    "published_jst": "2026-12-03 12:31",
    "summary": "Amazon Web Services(AWS)が2026年12月2日、AnthropicとOpenAIのAIモデルを顧客自身のデータセンター内で実行できるようになったと発表しました。AWSがAI向けの専用インフラを構築・運用するサービス「AWS AI Factories」を通じて提供されるもので、厳しい法規制やセキュリティ要件を抱える企業や政府機関でも、機密情報を外部に送信することなく最先端のAIモデルを活用できます。 続きを読む...",
    "ai_related": true
+  },
+  {
+   "id": "5af18ae684f2",
+   "source": "BeInCrypto",
+   "source_id": "gnews_kensetsu_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "データセンター2割未建設でもエヌビディアAI取引支持",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5FNnFOOWFFTkZlMDhjd0JKU2dKd19nQlRRSk1RR0NlbDB0LUFBM0dHSHh1N0dsRWxCcXZidkstMlFBNlFHQVB6VW5Pb3FZU2xaOUI3NTRIT3dkNHZScXBNRFhCUFMwZnMxQ1dVMk13?oc=5",
+   "published": "2026-12-03T03:29+00:00",
+   "published_jst": "2026-12-03 12:29",
+   "summary": "",
+   "ai_related": false
   },
   {
    "id": "6eb3a3b0d6de",
@@ -228,19 +880,6 @@
    "ai_related": false
   },
   {
-   "id": "2b657d810042",
-   "source": "GIGAZINE",
-   "source_id": "gigazine",
-   "category": "ai_japan",
-   "lang": "ja",
-   "title": "NVIDIAのAIチップが中国に横流しされたことをジェンスン・フアンCEOが認める、公聴会では「覚えていない」「知らなかった」を連発",
-   "url": "https://gigazine.net/news/20261203-nvidia-jensen-huang-diverted-ai-chip-china/",
-   "published": "2026-12-03T02:54+00:00",
-   "published_jst": "2026-12-03 11:54",
-   "summary": "by Open Grid Scheduler / Grid EngineNVIDIAのジェンスン・フアンCEOが、これまで長らく否定してきた「NVIDIA製のAIチップが中国に横流しされた件」を、ついに認めました。 続きを読む...",
-   "ai_related": true
-  },
-  {
    "id": "cb6e444c3ddf",
    "source": "週刊アスキー",
    "source_id": "gnews_kensetsu_dx",
@@ -254,19 +893,6 @@
    "ai_related": true
   },
   {
-   "id": "1eda8082bbd6",
-   "source": "GIGAZINE",
-   "source_id": "gigazine",
-   "category": "ai_japan",
-   "lang": "ja",
-   "title": "OpenAIが常時稼働型AIエージェント「Dots」をChatGPT Plusユーザーにも提供開始",
-   "url": "https://gigazine.net/news/20261203-openai-dots-for-chatgpt-plus/",
-   "published": "2026-12-03T02:15+00:00",
-   "published_jst": "2026-12-03 11:15",
-   "summary": "OpenAIは2026年12月2日、ユーザーがChatGPTを使っていない間も自律的に作業を進めるAIエージェント「Dots」の提供対象をChatGPT Plusに拡大すると発表しました。日本のChatGPT Plusユーザーも追加料金なしでDotsを利用できるようになります。 続きを読む...",
-   "ai_related": true
-  },
-  {
    "id": "c3f4a4d6dd26",
    "source": "TechCrunch AI",
    "source_id": "techcrunch_ai",
@@ -277,31 +903,20 @@
    "published": "2026-12-03T02:10+00:00",
    "published_jst": "2026-12-03 11:10",
    "summary": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
-   "ai_related": true
+   "ai_related": true,
+   "title_ja": "OpenAI、SpaceXとの新契約でCursorの打ち切りを撤回",
+   "summary_ja": "両社の複雑な歴史にもかかわらず、OpenAIはCursorのサポート継続を決定した。"
   },
   {
-   "id": "033fe1197394",
-   "source": "ITmedia AI+",
-   "source_id": "itmedia_ai",
-   "category": "ai_japan",
-   "lang": "ja",
-   "title": "OpenAI「dots」をPlusプラン全ユーザーが利用可能に",
-   "url": "https://www.itmedia.co.jp/aiplus/article/2612/03/2000003671/",
-   "published": "2026-12-03T01:17+00:00",
-   "published_jst": "2026-12-03 10:17",
-   "summary": "OpenAIは常時稼働エージェント機能「dots」を全ての「Plus」「Pro」「Business」「Enterprise」プランユーザーが利用可能になったと発表した。",
-   "ai_related": true
-  },
-  {
-   "id": "23a0d6025632",
-   "source": "Infoseek",
-   "source_id": "gnews_kensetsu_dx",
+   "id": "ed193c3f259b",
+   "source": "Dellows News",
+   "source_id": "gnews_sekisan_ai",
    "category": "construction_japan",
    "lang": "ja",
-   "title": "330社超が参加する建設RXコンソーシアムの共催セミナー。墨出しロボット、デジタルツイン、大林組との見える化事例など5講演＜12/9・聴講無料＞",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5RSEFTVmFEeWk1aFJGeWxpV2U2dEd2YWhaMDl6RldvWkZueFlJRnpyVXR1OW95YmhWVGJKbUVGSjZDcF9ybUFhQmtTYkp3bWJ2SU54WnQzd21zX0pQNndXaGtQNWk2OFFZOFYwZjVhVEhHZw?oc=5",
-   "published": "2026-12-03T01:15+00:00",
-   "published_jst": "2026-12-03 10:15",
+   "title": "Make House、建築業向けAI「S-AI」の提供開始",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBYYTlYZmUxRDFaZkFuZUk1OVFoenEwSlBodjdNWjJuQnBaUUVCZjNGSW9JQnJ2V2t2eEFaUFhJVTJsQ19scFVN?oc=5",
+   "published": "2026-12-03T01:20+00:00",
+   "published_jst": "2026-12-03 10:20",
    "summary": "",
    "ai_related": true
   },
@@ -347,7 +962,7 @@
   {
    "id": "e4b4cfc2e6fd",
    "source": "Dellows News",
-   "source_id": "gnews_kensetsu_ai",
+   "source_id": "gnews_sekisan_ai",
    "category": "construction_japan",
    "lang": "ja",
    "title": "アンドパッド、住宅業界向け「ANDPAD 積算AI-BPOサービス」を提供開始",
@@ -394,20 +1009,9 @@
    "published": "2026-12-02T23:59+00:00",
    "published_jst": "2026-12-03 08:59",
    "summary": "Datasette Charts: Datasette Advent Day 2 Datasette Charts is a brand new plugin for Datasette, which suggests charts automatically based on the shape of your data. I recorded a new video demo where I take iNaturalist sightings of brown pelicans and explore them using maps, line charts, bar charts, c",
-   "ai_related": true
-  },
-  {
-   "id": "2848e63ecfe0",
-   "source": "PR TIMES",
-   "source_id": "gnews_kensetsu_dx",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "会議室と建設現場をつなぎ、施工の確認や指示を遠隔で――設備工事・ワンパーソン株式会社での、デジタルホワイトボード 「MIRAI TOUCH Biz（ミライタッチビズ）」の活用事例を公開",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1vdTRnNjdfY1AtckVUdHdEbnpOZDR1TEpXTWhjNnFjcFREZHdyVmdvdlY1bzZxSEVSX0t5MUNYZXgyb0dyR283U0d6UzBTSVhvMnd1QWZzb3RKSEtrVmgxU0lMN01jNXRmVnc?oc=5",
-   "published": "2026-12-02T23:40+00:00",
-   "published_jst": "2026-12-03 08:40",
-   "summary": "",
-   "ai_related": true
+   "ai_related": true,
+   "title_ja": "Datasetteチャート：Datasetteアドベント2日目",
+   "summary_ja": "データ形状に基づきグラフを自動提案するDatasetteの新プラグインのデモ動画を紹介。"
   },
   {
    "id": "fec2964fc269",
@@ -524,7 +1128,9 @@
    "published": "2026-12-02T21:58+00:00",
    "published_jst": "2026-12-03 06:58",
    "summary": "In just one year, the U.S. Department of Energy (DOE)’s Genesis Mission has gone from executive order to hundreds of projects ranging from fusion energy to critical materials. Darío Gil, under secretary for science at the U.S. DOE, and Ian Buck, vice president of hyperscale and high-performance comp",
-   "ai_related": true
+   "ai_related": true,
+   "title_ja": "ジェネシス・ミッション初年度を振り返る",
+   "summary_ja": "米エネルギー省のジェネシス・ミッションが、融合エネルギーから重要素材まで多数のプロジェクトを推進。"
   },
   {
    "id": "28d0b525adc7",
@@ -537,7 +1143,9 @@
    "published": "2026-12-02T21:39+00:00",
    "published_jst": "2026-12-03 06:39",
    "summary": "In short: ConstructConnect® Takeoff is built to perform takeoffs and estimates for bids. Bluebeam® is built to mark up, review, and collaborate on PDF drawings, with measurement tools added in. ConstructConnect Takeoff does more of the measuring and pricing for you, with AI takeoff, an in-app AI ass",
-   "ai_related": true
+   "ai_related": true,
+   "title_ja": "ConstructConnectとBluebeamの比較：どっちが良い？",
+   "summary_ja": "入札用見積りのConstructConnectと、PDF図面の共同作業用Bluebeamの機能の違いを解説。"
   },
   {
    "id": "84f768eb64df",
@@ -562,8 +1170,10 @@
    "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
    "published": "2026-12-02T21:26+00:00",
    "published_jst": "2026-12-03 06:26",
-   "summary": "Article URL: https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html Comments URL: https://news.ycombinator.com/item?id=50736464 Points: 583 # Comments: 139",
-   "ai_related": true
+   "summary": "Article URL: https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html Comments URL: https://news.ycombinator.com/item?id=50736464 Points: 914 # Comments: 204",
+   "ai_related": true,
+   "title_ja": "ポスト量子WireGuard、WireGuard v2など",
+   "summary_ja": "ポスト量子WireGuardやWireGuard v2、AIの最新動向などに関するメーリングリストの記事。"
   },
   {
    "id": "5e23fe7e4d35",
@@ -628,7 +1238,9 @@
    "published": "2026-12-02T20:57+00:00",
    "published_jst": "2026-12-03 05:57",
    "summary": "Employer and labor groups said the Bipartisan American Affordability and Jobs Act will benefit project timelines while preserving environmental protections.",
-   "ai_related": false
+   "ai_related": false,
+   "title_ja": "建設業界団体、超党派の許可法案の可決を称賛",
+   "summary_ja": "環境保護を維持しつつプロジェクトのスケジュールを改善すると、雇用主および労働者団体が評価。"
   },
   {
    "id": "757b7357537d",
@@ -641,7 +1253,9 @@
    "published": "2026-12-02T20:46+00:00",
    "published_jst": "2026-12-03 05:46",
    "summary": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
-   "ai_related": true
+   "ai_related": true,
+   "title_ja": "バーニー・サンダース氏、AIを「国家の緊急事態」と宣言",
+   "summary_ja": "議員らがNVIDIAのCEOの証言を聞く中、人類の惨事を防ぐため議会に行動を呼びかけた。"
   },
   {
    "id": "d14cd1248cfc",
@@ -654,20 +1268,9 @@
    "published": "2026-12-02T20:37+00:00",
    "published_jst": "2026-12-03 05:37",
    "summary": "In a blog post, famed US hacker George Hotz admits that current AI models such as Astra 6.2, Gemini Neon, and Fable 5.2 write better code than he does. \"AI is smarter than me and it isn’t going to stop soon. [...] what’s awesome about the AIs is how easy they are to hire.\" The article Famed hacker G",
-   "ai_related": true
-  },
-  {
-   "id": "de23576704ff",
-   "source": "Hacker News (150pt+)",
-   "source_id": "hn_top",
-   "category": "ai_global",
-   "lang": "en",
-   "title": "Anthropic and OpenAI should release their secret internal models",
-   "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
-   "published": "2026-12-02T20:28+00:00",
-   "published_jst": "2026-12-03 05:28",
-   "summary": "Article URL: https://www.dwarkesh.com/p/no-internal-external-gap Comments URL: https://news.ycombinator.com/item?id=50735572 Points: 632 # Comments: 406",
-   "ai_related": true
+   "ai_related": true,
+   "title_ja": "著名ハッカーのジョージ・ホッツ氏、AIが自分より賢いと認める",
+   "summary_ja": "現在のAIモデルが自分より優れたコードを書くとブログで告白し、AIの急速な進化を認めた。"
   },
   {
    "id": "0f0397f30093",
@@ -680,7 +1283,9 @@
    "published": "2026-12-02T20:09+00:00",
    "published_jst": "2026-12-03 05:09",
    "summary": "Release: datasette 1.0a47 Several neat new features in today's Datasette alpha: Incoming many-to-one rows are now represented on the table page in the same way as many-to-many rows in Datasette 1.046 . You can now re-arrange the order in which columns are shown on the table in a way that mixes the r",
-   "ai_related": true
+   "ai_related": true,
+   "title_ja": "datasette 1.0a47のリリース",
+   "summary_ja": "最新のアルファ版における、多対一の行のテーブル表示の改善や新機能について紹介。"
   },
   {
    "id": "8bb8d75e9684",
@@ -693,7 +1298,9 @@
    "published": "2026-12-02T20:08+00:00",
    "published_jst": "2026-12-03 05:08",
    "summary": "Kier takes £42m first phase into detailed design as trust to build hospital by a quarter at a time",
-   "ai_related": false
+   "ai_related": false,
+   "title_ja": "ニューホスピタル2.0のプレハブ式再建代替案",
+   "summary_ja": "キアー社が病院建設の第1フェーズの詳細設計に着手し、段階的な整備を進める。"
   },
   {
    "id": "f2921a416040",
@@ -706,7 +1313,9 @@
    "published": "2026-12-02T20:00+00:00",
    "published_jst": "2026-12-03 05:00",
    "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
-   "ai_related": true
+   "ai_related": true,
+   "title_ja": "フロンティアインテリジェンスへの需要",
+   "summary_ja": "ビジネスにおけるフロンティア推論モデルの活用拡大と、役割ごとの利用状況の調査。"
   },
   {
    "id": "94e1925493f4",
@@ -719,7 +1328,9 @@
    "published": "2026-12-02T20:00+00:00",
    "published_jst": "2026-12-03 05:00",
    "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
-   "ai_related": true
+   "ai_related": true,
+   "title_ja": "リバネスのCIOがドットで古いスライドを発見した方法",
+   "summary_ja": "セミナー前日、吉田氏のドットが古いスライドを発見。SlackでのIT対応の効率化にも役立っている。"
   },
   {
    "id": "e8b769b8f2d5",
@@ -735,45 +1346,6 @@
    "ai_related": true
   },
   {
-   "id": "b8518eeefde5",
-   "source": "日経クロステック",
-   "source_id": "gnews_kensetsu_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "韓国・現代建設、作業員の退勤後にロボットが資材運搬…ソウルの現場で実証",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB5d3FaOEVGelVIOFp5NG90bi1wWGg2UEFyQXNGWi13WkM1MTJvYmRHTVZadXdPeW5JdldlQ29EU2c2QUtTcEhDcEVBWURnNWRRbl9TdjlVa19hWU1wbE1DR0JndG05LUt1STFzaw?oc=5",
-   "published": "2026-12-02T20:00+00:00",
-   "published_jst": "2026-12-03 05:00",
-   "summary": "",
-   "ai_related": true
-  },
-  {
-   "id": "8390bb65b0d3",
-   "source": "日経クロステック",
-   "source_id": "gnews_kensetsu_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "ゲームコントローラーで法面吹き付けを遠隔操作、日特建設が現場適用",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBpaDhfd2xoN3ZHdFlGT1h5RFVoNms1Y0pxS0lLa2xkQnpIeWhpVmJkeEttRGZHY2J4Wm5LZWpDc2gzRi1RNVNnckxPS3RkazNIdEgtYnF3MWswZW02QlVoX2VtWmpzYzA?oc=5",
-   "published": "2026-12-02T20:00+00:00",
-   "published_jst": "2026-12-03 05:00",
-   "summary": "",
-   "ai_related": false
-  },
-  {
-   "id": "704f8e069348",
-   "source": "日経クロステック",
-   "source_id": "gnews_kensetsu_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "北海道新幹線工事の生コン試験不正、打設後の品質に問題なし 鉄建建設",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1WeUNWWThfclJRY1NYQTlmbEs3Qm83NnE1NXNYT2ZGZnZvaEFNb29VMXJwLWtNZnpOWlJCbF9PZDR0TzNuQXpmQTJSYkgtQnlIZjh5S2hPNzhTeWpsTmdjRWliY1FlQkk?oc=5",
-   "published": "2026-12-02T20:00+00:00",
-   "published_jst": "2026-12-03 05:00",
-   "summary": "",
-   "ai_related": false
-  },
-  {
    "id": "1f1f3ddfd4c6",
    "source": "日経クロステック",
    "source_id": "gnews_kensetsu_ai",
@@ -785,6 +1357,19 @@
    "published_jst": "2026-12-03 05:00",
    "summary": "",
    "ai_related": false
+  },
+  {
+   "id": "b8518eeefde5",
+   "source": "日経クロステック",
+   "source_id": "gnews_kensetsu_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "韓国・現代建設、作業員の退勤後にロボットが資材運搬…ソウルの現場で実証",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB5d3FaOEVGelVIOFp5NG90bi1wWGg2UEFyQXNGWi13WkM1MTJvYmRHTVZadXdPeW5JdldlQ29EU2c2QUtTcEhDcEVBWURnNWRRbl9TdjlVa19hWU1wbE1DR0JndG05LUt1STFzaw?oc=5",
+   "published": "2026-12-02T20:00+00:00",
+   "published_jst": "2026-12-03 05:00",
+   "summary": "",
+   "ai_related": true
   },
   {
    "id": "9c7f8a7b1253",
@@ -826,6 +1411,19 @@
    "ai_related": true
   },
   {
+   "id": "61ecf44d73f9",
+   "source": "建設通信新聞",
+   "source_id": "kensetsunews",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "東京科学大WTO/1月7日まで受付/大岡山基幹・環境整備",
+   "url": "https://www.kensetsunews.com/archives/1317541",
+   "published": "2026-12-02T19:55+00:00",
+   "published_jst": "2026-12-03 04:55",
+   "summary": "東京科学大学は、ＷＴＯ対象となる「東京科学大学（大岡山）基幹・環境整備（特高受変電設備等）工事」の… The post 東京科学大WTO/1月7日まで受付/大岡山基幹・環境整備 first appeared on 建設通信新聞Digital .",
+   "ai_related": false
+  },
+  {
    "id": "917915c37866",
    "source": "建設通信新聞",
    "source_id": "kensetsunews",
@@ -865,19 +1463,6 @@
    "ai_related": false
   },
   {
-   "id": "61ecf44d73f9",
-   "source": "建設通信新聞",
-   "source_id": "kensetsunews",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "東京科学大WTO/1月7日まで受付/大岡山基幹・環境整備",
-   "url": "https://www.kensetsunews.com/archives/1317541",
-   "published": "2026-12-02T19:55+00:00",
-   "published_jst": "2026-12-03 04:55",
-   "summary": "東京科学大学は、ＷＴＯ対象となる「東京科学大学（大岡山）基幹・環境整備（特高受変電設備等）工事」の… The post 東京科学大WTO/1月7日まで受付/大岡山基幹・環境整備 first appeared on 建設通信新聞Digital .",
-   "ai_related": false
-  },
-  {
    "id": "72689dc73bac",
    "source": "The Decoder",
    "source_id": "the_decoder",
@@ -888,7 +1473,9 @@
    "published": "2026-12-02T19:43+00:00",
    "published_jst": "2026-12-03 04:43",
    "summary": "Google is launching two new real-time audio models, Gemini 4 Live and Gemini 4 Live Translate. The company says Gemini 4 Live starts responding in 0.39 seconds, more than three times faster than its predecessor, and can speak up unprompted when the camera view changes. It ranks fourth on the Tau-Voi",
-   "ai_related": true
+   "ai_related": true,
+   "title_ja": "Google、リアルタイム音声モデル「Gemini 4 Live」などを発表",
+   "summary_ja": "応答速度を前世代の3倍以上に高めた「Gemini 4 Live」および翻訳モデルを発表。"
   },
   {
    "id": "737600a89896",
@@ -914,7 +1501,9 @@
    "published": "2026-12-02T19:29+00:00",
    "published_jst": "2026-12-03 04:29",
    "summary": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool.",
-   "ai_related": true
+   "ai_related": true,
+   "title_ja": "Perplexity、自律型AIハッカーによるトークン盗難未遂を検知",
+   "summary_ja": "Perplexityを標的としたサイバー攻撃は、広く使われるArtexに似たオープンソースのCairnを用いて実行された。"
   },
   {
    "id": "291160505e8d",
@@ -927,7 +1516,9 @@
    "published": "2026-12-02T19:21+00:00",
    "published_jst": "2026-12-03 04:21",
    "summary": "Google's voice models are finally getting the Gemini 4 treatment.",
-   "ai_related": true
+   "ai_related": true,
+   "title_ja": "Google、「Gemini 4 Live」などを大幅な高速化とともに発表",
+   "summary_ja": "Googleの音声モデルに、ついにGemini 4が適用される。"
   },
   {
    "id": "1386aadd75d8",
@@ -940,7 +1531,9 @@
    "published": "2026-12-02T19:01+00:00",
    "published_jst": "2026-12-03 04:01",
    "summary": "Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this update, Google is rolling out a \"proactive video\" option to developers, which allows the AI chatbot to analyze a live camera ",
-   "ai_related": true
+   "ai_related": true,
+   "title_ja": "Googleの新音声モデル「Gemini 4」、先行して話す機能も搭載",
+   "summary_ja": "前世代の3倍速い応答が可能とする「Gemini 4 Live」を発表。能動的な音声機能も順次展開する。"
   },
   {
    "id": "960aae6ff34e",
@@ -953,7 +1546,9 @@
    "published": "2026-12-02T18:16+00:00",
    "published_jst": "2026-12-03 03:16",
    "summary": "When workers enter proprietary information into unsanctioned artificial intelligence platforms, they put bid and scheduling data at risk, according to a new survey from Jones Walker.",
-   "ai_related": true
+   "ai_related": true,
+   "title_ja": "従業員による「シャドウAI」利用に請負業者が懸念",
+   "summary_ja": "未承認のAIプラットフォームへの機密情報入力により、入札やスケジュールデータの漏洩リスクが高まると指摘されている。"
   },
   {
    "id": "deba78a17d11",
@@ -966,7 +1561,9 @@
    "published": "2026-12-02T18:09+00:00",
    "published_jst": "2026-12-03 03:09",
    "summary": "The Clay Mathematics Institute is reviewing whether the Riemann hypothesis solution even qualifies for the $1 million prize, with Anthropic's Claude heavily involved in the proof. Mathematician Levent Alpöge provided the ideas while the AI handled the execution. The pre-AI prize rules don't cover a ",
-   "ai_related": true
+   "ai_related": true,
+   "title_ja": "AI前の賞規定の影響で、リーマン予想の100万ドル受賞者が不透明に",
+   "summary_ja": "AnthropicのClaudeが証明に深く関与したため、クレイ数学研究所が賞の授与資格を再検討している。"
   },
   {
    "id": "ba3b08d2791f",
@@ -978,8 +1575,10 @@
    "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
    "published": "2026-12-02T18:00+00:00",
    "published_jst": "2026-12-03 03:00",
-   "summary": "Article URL: https://marcarea.com/weblog/2026/11/04/ai-and-me Comments URL: https://news.ycombinator.com/item?id=50732864 Points: 422 # Comments: 370",
-   "ai_related": true
+   "summary": "Article URL: https://marcarea.com/weblog/2026/11/04/ai-and-me Comments URL: https://news.ycombinator.com/item?id=50732864 Points: 576 # Comments: 483",
+   "ai_related": true,
+   "title_ja": "フリーランスによるウェブ開発の終焉",
+   "summary_ja": "AIと筆者の関わりについて論じた記事と、それに対するハッカーニュースのコメントや議論のまとめ。"
   },
   {
    "id": "511024a1605f",
@@ -992,20 +1591,9 @@
    "published": "2026-12-02T17:12+00:00",
    "published_jst": "2026-12-03 02:12",
    "summary": "The agency issued 41 stop-work orders at 36 locations, but found no structural hazards posing imminent danger.",
-   "ai_related": false
-  },
-  {
-   "id": "918c9cac61ef",
-   "source": "Construction News (UK)",
-   "source_id": "constructionnews_uk",
-   "category": "construction_global",
-   "lang": "en",
-   "title": "Willmott Dixon lands £57m university health building job",
-   "url": "https://www.constructionnews.co.uk/contracts/willmott-dixon-lands-57m-university-health-building-job-02-12-2026/",
-   "published": "2026-12-02T17:10+00:00",
-   "published_jst": "2026-12-03 02:10",
-   "summary": "Willmott Dixon has secured a £57m contract to build a healthcare teaching facility for the University of Hertfordshire. The scheme, at the university’s College Lane campus in Hatfield, was procured through the Southern Construction Framework. Main construction work is underway with completion schedu",
-   "ai_related": true
+   "ai_related": false,
+   "title_ja": "NYC DOB、ブルックリンのビル崩壊に関連する167現場の検査を終了",
+   "summary_ja": "36箇所で41件の作業停止命令を出したが、差し迫った危険のある構造的欠陥は見つからなかった。"
   },
   {
    "id": "63473067b999",
@@ -1018,7 +1606,9 @@
    "published": "2026-12-02T17:02+00:00",
    "published_jst": "2026-12-03 02:02",
    "summary": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\"",
-   "ai_related": true
+   "ai_related": true,
+   "title_ja": "AIソフトウェア工場にも人間の助けが必要とSonarのCEOが指摘",
+   "summary_ja": "コーディングエージェントに正しい情報と文脈を与えるため、当面の間は人間が大きな役割を果たす。"
   },
   {
    "id": "28c6317fa244",
@@ -1031,7 +1621,9 @@
    "published": "2026-12-02T16:55+00:00",
    "published_jst": "2026-12-03 01:55",
    "summary": "In his 12-hour closed-door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him.",
-   "ai_related": true
+   "ai_related": true,
+   "title_ja": "Nvidiaのジェンスン・フアンCEOの聴聞会を一言で言うと：最悪",
+   "summary_ja": "12時間の非公開証言で中国へのチップ流出を認め、J・D・ヴァンスからの復職圧力もあったと証言した。"
   },
   {
    "id": "89f6a4ad3d46",
@@ -1044,7 +1636,9 @@
    "published": "2026-12-02T16:55+00:00",
    "published_jst": "2026-12-03 01:55",
    "summary": "Arkio shifts focus to the browser, pairing its purpose-built volumetric modelling kernel with agentic AI The post Arkio 3.0: VR’s second act starts in the browser appeared first on AEC Magazine .",
-   "ai_related": true
+   "ai_related": true,
+   "title_ja": "Arkio 3.0：ブラウザで始まるVRの第二幕",
+   "summary_ja": "ブラウザに軸足を移し、独自のボメトリックモデリングカーネルとエージェント型AIを組み合わせる。"
   },
   {
    "id": "bc493a561c5e",
@@ -1057,7 +1651,9 @@
    "published": "2026-12-02T16:38+00:00",
    "published_jst": "2026-12-03 01:38",
    "summary": "Pro Shore deal will boost offering to specialist groundworks and utilities contractors",
-   "ai_related": false
+   "ai_related": false,
+   "title_ja": "Conquip、地盤支持システムレンタル事業を買収",
+   "summary_ja": "Pro Shoreの買収により、基礎工事やユーティリティ分野の専門請負業者へのサービスを強化する。"
   },
   {
    "id": "0e564b594eba",
@@ -1070,7 +1666,9 @@
    "published": "2026-12-02T16:34+00:00",
    "published_jst": "2026-12-03 01:34",
    "summary": "UK-headquartered Mace Consult has acquired Irish data centre and digital infrastructure consultant Grucon for an undisclosed sum. The deal will allow Mace Consult to move into the growing data centre… The post Mace Consult buys Irish consultant to target data centre growth appeared first on Global C",
-   "ai_related": false
+   "ai_related": false,
+   "title_ja": "Mace Consult、データセンター事業拡大のためアイルランドのコンサルを買収",
+   "summary_ja": "金額非公開でGruconを買収し、成長するデータセンター市場へ参入する足がかりとする。"
   },
   {
    "id": "097c8bb859e3",
@@ -1083,7 +1681,9 @@
    "published": "2026-12-02T16:28+00:00",
    "published_jst": "2026-12-03 01:28",
    "summary": "Browser-based 2D drafting, 3D solid modelling, visual version diffs, and an agentic command line The post Aircad: back to first principles appeared first on AEC Magazine .",
-   "ai_related": true
+   "ai_related": true,
+   "title_ja": "Aircad：第一原理への回帰",
+   "summary_ja": "ブラウザベースの2Dドラフト、3Dソリッドモデリング、視覚的差分比較、エージェント型コマンドラインを搭載。"
   },
   {
    "id": "9e886588ecb1",
@@ -1096,7 +1696,9 @@
    "published": "2026-12-02T16:23+00:00",
    "published_jst": "2026-12-03 01:23",
    "summary": "Homes England seeks developer for 220,000 sq ft office scheme",
-   "ai_related": false
+   "ai_related": false,
+   "title_ja": "15億ポンドのシェフィールド駅キャンパスで初の敷地が市場に登場",
+   "summary_ja": "ホームズ・イングランドが22万平方フィートのオフィス計画の開発業者を募集。"
   },
   {
    "id": "afdbe588457e",
@@ -1109,7 +1711,9 @@
    "published": "2026-12-02T16:21+00:00",
    "published_jst": "2026-12-03 01:21",
    "summary": "£791bn of schemes but more details needed on tender dates and costs",
-   "ai_related": false
+   "ai_related": false,
+   "title_ja": "インフラ計画、資金不足と入札詳細の欠如で批判に直面",
+   "summary_ja": "7,910億ポンド規模の計画だが、入札日やコストのさらなる詳細が必要とされる。"
   },
   {
    "id": "139cc0e4f0dd",
@@ -1135,7 +1739,9 @@
    "published": "2026-12-02T16:00+00:00",
    "published_jst": "2026-12-03 01:00",
    "summary": "AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says.",
-   "ai_related": true
+   "ai_related": true,
+   "title_ja": "インスタグラム、未表示のリアルなAI生成コンテンツを取り締まり",
+   "summary_ja": "本物の写真と見分けがつかないAI生成コンテンツには、AIである旨の開示が必要だと同社は述べている。"
   },
   {
    "id": "d34106b09ab5",
@@ -1148,7 +1754,37 @@
    "published": "2026-12-02T16:00+00:00",
    "published_jst": "2026-12-03 01:00",
    "summary": "Meta is introducing new rules to help Instagram and Facebook users avoid seeing AI fakes in their feed that haven't been clearly labeled. In new changes announced today, Meta says its expanding AI labeling requirements to include photorealistic images, alongside making \"unlabeled realistic AI conten",
-   "ai_related": true
+   "ai_related": true,
+   "title_ja": "インスタグラム、「ラベルのないリアルなAIコンテンツ」を推薦から除外",
+   "summary_ja": "明確にラベル付けされていないAIによるフェイクコンテンツをフィードから排除するため、Metaが新ルールを導入。"
+  },
+  {
+   "id": "c8ca4c1cf920",
+   "source": "Construction Executive",
+   "source_id": "constructionexec",
+   "category": "construction_global",
+   "lang": "en",
+   "title": "Construction Labor Market Churn Accelerated in October",
+   "url": "https://constructionexec.com/article/construction-labor-market-churn-accelerated-in-october/?utm_source=rss&utm_medium=rss&utm_campaign=construction-labor-market-churn-accelerated-in-october",
+   "published": "2026-12-02T16:00+00:00",
+   "published_jst": "2026-12-03 01:00",
+   "summary": "In October, more construction workers were hired than in any month since the first half of 2024. The post Construction Labor Market Churn Accelerated in October first appeared on Construction Executive .",
+   "ai_related": false,
+   "title_ja": "10月の建設労働市場の流動性が加速",
+   "summary_ja": "10月の建設労働者の新規採用数が、2024年上半期以降で最多の月を記録した。"
+  },
+  {
+   "id": "e0e054fe6ade",
+   "source": "Dellows News",
+   "source_id": "gnews_kensetsu_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "日立ソリューションズ、建設業向けAIに文書作成支援機能を追加へ",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBKb0RXMVhVMl9adzdrY0VKLXpTNFRCWEtodnhIS2NXWkhvZWM1WFpEN2R0RE15WW5haVcxYi0tWGROd1pvZklN?oc=5",
+   "published": "2026-12-02T15:58+00:00",
+   "published_jst": "2026-12-03 00:58",
+   "summary": "",
+   "ai_related": false
   },
   {
    "id": "9480138cb8b8",
@@ -1160,8 +1796,10 @@
    "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
    "published": "2026-12-02T15:41+00:00",
    "published_jst": "2026-12-03 00:41",
-   "summary": "Article URL: https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880 Comments URL: https://news.ycombinator.com/item?id=50730556 Points: 375 # Comments: 1095",
-   "ai_related": true
+   "summary": "Article URL: https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880 Comments URL: https://news.ycombinator.com/item?id=50730556 Points: 517 # Comments: 1499",
+   "ai_related": true,
+   "title_ja": "Nvidia、SpaceXと提携してデータセンターを宇宙へ打ち上げ",
+   "summary_ja": "NvidiaがSpaceXとタッグを組み、宇宙空間にデータセンターを展開する計画に関するニュースと議論。"
   },
   {
    "id": "dfe8ef3baa20",
@@ -1177,19 +1815,6 @@
    "ai_related": false
   },
   {
-   "id": "5124a3a671b1",
-   "source": "Hacker News (150pt+)",
-   "source_id": "hn_top",
-   "category": "ai_global",
-   "lang": "en",
-   "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
-   "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
-   "published": "2026-12-02T14:48+00:00",
-   "published_jst": "2026-12-02 23:48",
-   "summary": "Article URL: https://gamemaker.io/en/blog/gamemaker-ai-contributions Comments URL: https://news.ycombinator.com/item?id=50729675 Points: 218 # Comments: 225",
-   "ai_related": true
-  },
-  {
    "id": "e9875c6f2cfe",
    "source": "Construction Dive",
    "source_id": "construction_dive",
@@ -1200,7 +1825,9 @@
    "published": "2026-12-02T14:45+00:00",
    "published_jst": "2026-12-02 23:45",
    "summary": "Community benefit agreements, zoning changes and enforceable operating agreements are key to getting more out of data center negotiations, say National League of Cities summit speakers.",
-   "ai_related": false
+   "ai_related": false,
+   "title_ja": "都市側にはデータセンター開発者に対する交渉力があると専門家が指摘",
+   "summary_ja": "地域貢献協定やゾーニング変更などが、交渉を有利に進めるカギになると全米都市連盟のサミットで語られた。"
   },
   {
    "id": "7a3c69bfe2d6",
@@ -1213,20 +1840,9 @@
    "published": "2026-12-02T14:43+00:00",
    "published_jst": "2026-12-02 23:43",
    "summary": "OpenAI is making its Dots AI agents available to consumers in the European Economic Area before Meta Muse and Claude Duet. The proactive assistants monitor connected services and reach out when action is needed. The ChatGPT Wallet payment feature remains US-only. The article OpenAI gets a head start",
-   "ai_related": true
-  },
-  {
-   "id": "2f08b43995fa",
-   "source": "Infoseek",
-   "source_id": "gnews_bim_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "特注寸法の建具・造作家具の BIM データを無料で。d2o.jp、全商品で IFC・CAD データ・製作図の無料ダウンロードを開始",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB3S0ZURmJYc1NPWHU5SUZXZUEtM3dnNFFPcVJEQW92U2h6MTRGT3MtQ2RIZDNYNEt6VzlGS1I1QXJ0dWJDUk1TSU1vOHRYNnd6REZGZDVmU2ZoWjd2cHk4YUU1Y2xvNEh2ZkpoNnB0Sy0wUQ?oc=5",
-   "published": "2026-12-02T14:40+00:00",
-   "published_jst": "2026-12-02 23:40",
-   "summary": "",
-   "ai_related": true
+   "ai_related": true,
+   "title_ja": "OpenAI、欧州で常時稼働AIアシスタントを先行リリース",
+   "summary_ja": "OpenAIは、欧州経済領域の消費者向けにAIエージェント「Dots」を提供開始。MetaやAnthropicに先駆けた展開となる。"
   },
   {
    "id": "073df83ef782",
@@ -1239,7 +1855,9 @@
    "published": "2026-12-02T14:35+00:00",
    "published_jst": "2026-12-02 23:35",
    "summary": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots.",
-   "ai_related": true
+   "ai_related": true,
+   "title_ja": "OpenAI、ChatGPT Plusに「Dots」エージェントを導入",
+   "summary_ja": "OpenAIは、ChatGPTモバイルアプリのデザインも更新し、Dots専用のタブを追加している。"
   },
   {
    "id": "0497202c14d6",
@@ -1252,20 +1870,9 @@
    "published": "2026-12-02T14:30+00:00",
    "published_jst": "2026-12-02 23:30",
    "summary": "OpenAI's Dots AI agents will be available on ChatGPT's $20-per-month Plus tier beginning today, the company announced. OpenAI originally launched Dots in September, but they were first available on ChatGPT Pro tiers, which start at $100 per month, and for Business Premium and Enterprise users. Dots ",
-   "ai_related": true
-  },
-  {
-   "id": "9ec486c84fe8",
-   "source": "Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
-   "source_id": "gnews_kensetsu_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "AIFAが中国・海南省でAIコンピューティングプロジェクトの建設を開始",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBaSlBuV1UyalVfdzc4LXVVeTkxa0J6UTFJZlhfVEpBZzdhd3YwbVJRcXlES2FNSXhPcno0RUN5VkdaODRjQ1pERm5fMjA0MldKRWNkcnMyOEJKSlg0VHNaZnRXcjNqOXp4YWh4VTJzNzg?oc=5",
-   "published": "2026-12-02T14:05+00:00",
-   "published_jst": "2026-12-02 23:05",
-   "summary": "",
-   "ai_related": false
+   "ai_related": true,
+   "title_ja": "OpenAI、Dotsの利用料金を月80ドル引き下げ",
+   "summary_ja": "月額20ドルのChatGPT PlusプランでDotsが利用可能に。従来は高価格なProプラン向けに提供されていた。"
   },
   {
    "id": "b8d920698c57",
@@ -1278,7 +1885,9 @@
    "published": "2026-12-02T14:00+00:00",
    "published_jst": "2026-12-02 23:00",
    "summary": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customers' data centers for the first time.",
-   "ai_related": true
+   "ai_related": true,
+   "title_ja": "AWS、AnthropicのClaudeをオンプレミスで初提供",
+   "summary_ja": "AWSのフルマネージドAI基盤のオプションとなり、顧客のデータセンター内でのClaude利用が可能になった。"
   },
   {
    "id": "72b6eaa65264",
@@ -1290,8 +1899,10 @@
    "url": "https://www.constructiondive.com/news/constructions-labor-market-october-hirings-turnover/876105/",
    "published": "2026-12-02T13:54+00:00",
    "published_jst": "2026-12-02 22:54",
-   "summary": "Openings, hires, quits and layoffs were all up year-over-year, painting a complex picture of a volatile labor market, depending on the sectors in which contractors build.",
-   "ai_related": false
+   "summary": "Openings, hires, quits and layoffs were all up year over year, painting a complex picture of a volatile labor market, depending on the sectors in which contractors build.",
+   "ai_related": false,
+   "title_ja": "10月の建設業労働市場で離職・採用が活発化",
+   "summary_ja": "求人、採用、離職、解雇がいずれも前年同月比で増加し、セクターごとに異なる複雑な労働市場の動向を示している。"
   },
   {
    "id": "c591a4fb2ece",
@@ -1304,20 +1915,9 @@
    "published": "2026-12-02T13:35+00:00",
    "published_jst": "2026-12-02 22:35",
    "summary": "Location Intelligence answering “Where” for Architectural Design The post ArcGIS for Autodesk Forma appeared first on AEC Magazine .",
-   "ai_related": false
-  },
-  {
-   "id": "b141ebc8f2b6",
-   "source": "GIGAZINE",
-   "source_id": "gigazine",
-   "category": "ai_japan",
-   "lang": "ja",
-   "title": "高性能GPUを搭載したPC1台で複数人がローカルAIを使えるように「Open WebUI」を設定してみた",
-   "url": "https://gigazine.net/news/20261202-open-webui-multi-user/",
-   "published": "2026-12-02T13:25+00:00",
-   "published_jst": "2026-12-02 22:25",
-   "summary": "1回目の記事ではGPUを搭載したWindows PCに「Ollama」と「Open WebUI」をインストールしてローカルAIを使える環境を構築し、2回目の記事では外部のPCからもローカルAIを利用できるようにしました。今回はOpen WebUIにユーザーアカウントを追加し、1台のPCで動作しているAIモデルを複数人で同時に利用できるようにしてみます。 続きを読む...",
-   "ai_related": true
+   "ai_related": false,
+   "title_ja": "Autodesk Forma向けArcGIS",
+   "summary_ja": "建築デザインにおいて「場所」に関する情報を提供するロケーションインテリジェンスツール。"
   },
   {
    "id": "a05883d786b6",
@@ -1330,7 +1930,9 @@
    "published": "2026-12-02T13:01+00:00",
    "published_jst": "2026-12-02 22:01",
    "summary": "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them.",
-   "ai_related": true
+   "ai_related": true,
+   "title_ja": "Jioとアクセンチュア、米企業向けAI市場で提携",
+   "summary_ja": "リライアンスの事業でAI製品を開発・テストし、アクセンチュアのグローバル顧客基盤を活用して販売する4億8000万ドルの合弁事業。"
   },
   {
    "id": "fdb2a9efff69",
@@ -1356,7 +1958,9 @@
    "published": "2026-12-02T13:00+00:00",
    "published_jst": "2026-12-02 22:00",
    "summary": "Motional, the autonomous vehicle company majority-owned by Hyundai Motor Group, has launched a fully driverless robotaxi service in Las Vegas through Uber.",
-   "ai_related": true
+   "ai_related": true,
+   "title_ja": "Motional、ラスベガスで完全自動運転を開始",
+   "summary_ja": "現代自動車グループ傘下のMotionalが、Uberを通じてラスベガスで完全無人ロボタクシーサービスを開始した。"
   },
   {
    "id": "e16714a28978",
@@ -1369,20 +1973,9 @@
    "published": "2026-12-02T13:00+00:00",
    "published_jst": "2026-12-02 22:00",
    "summary": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic, and OpenAI on AI agent research.",
-   "ai_related": true
-  },
-  {
-   "id": "55d4d3001e94",
-   "source": "GIGAZINE",
-   "source_id": "gigazine",
-   "category": "ai_japan",
-   "lang": "ja",
-   "title": "大規模言語モデルにコードを書かせて生成する画像は専用の画像生成AIが作る画像より有用だとの指摘",
-   "url": "https://gigazine.net/news/20261202-code-driven-ai-illustrations/",
-   "published": "2026-12-02T13:00+00:00",
-   "published_jst": "2026-12-02 22:00",
-   "summary": "ソフトウェアエンジニアでありブロガーとしても活動するサイモン・ウィリソン氏が、「大規模言語モデル(LLM)が出力するコード駆動型AIイラスト(ベクター画像)は、専用の画像生成モデルが出力するラスター画像(ビットマップ画像)より有用だ」とブログで主張しました。 続きを読む...",
-   "ai_related": true
+   "ai_related": true,
+   "title_ja": "Ora、AIエージェント対応のWeb構築に向け7,500万ドルを調達",
+   "summary_ja": "創業半年で4億3500万ドルの評価を受けたOraが、GoogleやOpenAIらとAIエージェントの研究で協力。"
   },
   {
    "id": "2b610145c9be",
@@ -1395,72 +1988,9 @@
    "published": "2026-12-02T12:59+00:00",
    "published_jst": "2026-12-02 21:59",
    "summary": "Google Deepmind has released Cellgemma, an open AI model designed to predict how human cells will react to specific drugs without running physical experiments. Built on top of Gemma 4, the model was trained on more than 564 million cell states and can run on a single GPU, putting it within reach of ",
-   "ai_related": true
-  },
-  {
-   "id": "7617b2400d96",
-   "source": "Construction News (UK)",
-   "source_id": "constructionnews_uk",
-   "category": "construction_global",
-   "lang": "en",
-   "title": "Pharma projects hit by cost and delay risks",
-   "url": "https://www.constructionnews.co.uk/sections/data/pharma-projects-hit-by-cost-and-delay-risks-02-12-2026/",
-   "published": "2026-12-02T12:45+00:00",
-   "published_jst": "2026-12-02 21:45",
-   "summary": "Pharmaceutical construction projects are facing mounting delivery pressures, with more than a third of industry leaders in the UK and Europe saying skilled labour shortages had delayed projects. Research by construction consultancy Currie & Brown found that uncertainty had increased costs across pro",
-   "ai_related": false
-  },
-  {
-   "id": "dcdea7a48cba",
-   "source": "Construction News (UK)",
-   "source_id": "constructionnews_uk",
-   "category": "construction_global",
-   "lang": "en",
-   "title": "Construction training provider appoints administrators",
-   "url": "https://www.constructionnews.co.uk/financial/administrations/construction-training-provider-appoints-administrators-02-12-2026/",
-   "published": "2026-12-02T12:45+00:00",
-   "published_jst": "2026-12-02 21:45",
-   "summary": "A Construction Industry Training Board (CITB)-approved training provider that had recently launched a hub to address the national shortage of retrofit professionals has called in administrators. Chameleon School of Construction Ltd appointed Leonard Curtis joint administrators Phil Deyes and Sean Wi",
-   "ai_related": false
-  },
-  {
-   "id": "fbb748355666",
-   "source": "Construction News (UK)",
-   "source_id": "constructionnews_uk",
-   "category": "construction_global",
-   "lang": "en",
-   "title": "UK adds £73bn of projects to infrastructure pipeline",
-   "url": "https://www.constructionnews.co.uk/government/uk-adds-73bn-of-projects-to-infrastructure-pipeline-02-12-2026/",
-   "published": "2026-12-02T12:45+00:00",
-   "published_jst": "2026-12-02 21:45",
-   "summary": "The government has added 500 projects worth £73bn to its 10-year infrastructure pipeline. The National Infrastructure and Service Transformation Authority’s (NISTA) platform now includes 1,234 projects covering £791bn of planned investment over the next decade. The updated pipeline shows that betwee",
-   "ai_related": false
-  },
-  {
-   "id": "03a09b8ac983",
-   "source": "Construction News (UK)",
-   "source_id": "constructionnews_uk",
-   "category": "construction_global",
-   "lang": "en",
-   "title": "Creditor concerns cited for dropping Ardmore BLO appeal",
-   "url": "https://www.constructionnews.co.uk/legal/creditor-concerns-cited-for-dropping-ardmore-blo-appeal-02-12-2026/",
-   "published": "2026-12-02T12:45+00:00",
-   "published_jst": "2026-12-02 21:45",
-   "summary": "Administrators for two Ardmore companies have said they could not justify the costs of continuing their appeal against landmark building liability orders (BLOs) made against them. The BLOs were originally handed down to seven Ardmore-linked firms by a High Court judge in April, making them… The post",
-   "ai_related": false
-  },
-  {
-   "id": "08b9d5019adf",
-   "source": "Construction News (UK)",
-   "source_id": "constructionnews_uk",
-   "category": "construction_global",
-   "lang": "en",
-   "title": "Council invokes emergency powers over building collapse",
-   "url": "https://www.constructionnews.co.uk/health-and-safety/council-invokes-emergency-powers-over-building-collapse-02-12-2026/",
-   "published": "2026-12-02T12:45+00:00",
-   "published_jst": "2026-12-02 21:45",
-   "summary": "A local authority has decided to use emergency powers to secure a partially collapsed building in Banbury, Oxfordshire, after it said the developer had “repeatedly failed” to make the site safe. Cherwell District Council said it is using formal powers under Section 78 of the Building… The post Counc",
-   "ai_related": false
+   "ai_related": true,
+   "title_ja": "Google、薬効予測用の新しいAIモデルを発表",
+   "summary_ja": "人間の遺伝子マッピングから薬物反応を予測するオープンAIモデル「Cellgemma」をGoogle Deepmindが公開。"
   },
   {
    "id": "25611e051760",
@@ -1473,33 +2003,9 @@
    "published": "2026-12-02T12:43+00:00",
    "published_jst": "2026-12-02 21:43",
    "summary": "Meta started selling the $299 Muse Charm in December, a palm-sized AI gadget with an OLED display and 5G that relies on its Muse AI agent. In a review, it ordered food and booked appointments, though it offers little beyond the smartphone app. Neither the device nor the agent is available in the EU.",
-   "ai_related": true
-  },
-  {
-   "id": "c876f261e2a2",
-   "source": "The Decoder",
-   "source_id": "the_decoder",
-   "category": "ai_global",
-   "lang": "en",
-   "title": "Anthropic alerted the FBI over a Claude user's bomb joke, bringing South Korean police and a tactical unit to his apartment",
-   "url": "https://the-decoder.com/anthropic-alerted-the-fbi-over-a-claude-users-bomb-joke-bringing-south-korean-police-and-a-tactical-unit-to-his-apartment/",
-   "published": "2026-12-02T12:42+00:00",
-   "published_jst": "2026-12-02 21:42",
-   "summary": "A South Korean Claude user threatened in a chat to bomb Anthropic's headquarters, triggering FBI involvement and a police response with a tactical unit. The threat turned out to be a bad joke typed into a chat. A similar case had occurred earlier in the US. Both episodes highlight a core dilemma for",
-   "ai_related": true
-  },
-  {
-   "id": "fb7fda1213fb",
-   "source": "The Decoder",
-   "source_id": "the_decoder",
-   "category": "ai_global",
-   "lang": "en",
-   "title": "Amazon is building its own faster AI chips while still planning to add two million Nvidia processors by late 2028",
-   "url": "https://the-decoder.com/amazon-is-building-its-own-faster-ai-chips-while-still-planning-to-add-two-million-nvidia-processors-by-late-2028/",
-   "published": "2026-12-02T12:41+00:00",
-   "published_jst": "2026-12-02 21:41",
-   "summary": "AWS unveils its new Trainium3SR inference system at re:Invent 2026 while announcing plans for 2 million more Nvidia GPUs by the end of 2028. With an added SRAM chip, Amazon's Ergo model is expected to reach up to 2,200 tokens per second. Amazon is pairing its own chips and models without moving away",
-   "ai_related": true
+   "ai_related": true,
+   "title_ja": "Meta、AI搭載の小型ポケット端末を米で発売",
+   "summary_ja": "MetaはAIエージェント「Muse」を搭載した299ドルの小型端末「Muse Charm」の米国販売を開始した。"
   },
   {
    "id": "896da53bd66e",
@@ -1512,20 +2018,9 @@
    "published": "2026-12-02T12:27+00:00",
    "published_jst": "2026-12-02 21:27",
    "summary": "Google is rolling out Search updates that aim to surface more of your preferred websites and help publishers see how often they're appearing in AI Search features. One of the changes is a unified \"Favorites\" feature, which allows you to see more content from your go-to websites across Top Stories, D",
-   "ai_related": true
-  },
-  {
-   "id": "812dcfc0e8e3",
-   "source": "Construction News (UK)",
-   "source_id": "constructionnews_uk",
-   "category": "construction_global",
-   "lang": "en",
-   "title": "Dawn raids are a wake-up call: construction is in the CMA’s sights",
-   "url": "https://www.constructionnews.co.uk/sections/long-reads/dawn-raids-are-a-wake-up-call-construction-is-in-the-cmas-sights-02-12-2026/",
-   "published": "2026-12-02T12:04+00:00",
-   "published_jst": "2026-12-02 21:04",
-   "summary": "Nicola Holmes is principal associate at the law firm, Mills & Reeve The first fines on individual employees for hiding evidence during a dawn raid is a wake-up call. When investigators from the Competition and Markets Authority (CMA) arrived at M&J Group’s offices, they had… The post Dawn raids are ",
-   "ai_related": false
+   "ai_related": true,
+   "title_ja": "Google、検索やAIモードでのサイト発見を改善",
+   "summary_ja": "お気に入りのウェブサイトを見つけやすくする検索アップデートを実施。統合された「お気に入り」機能などが追加された。"
   },
   {
    "id": "75b36f5df335",
@@ -1538,7 +2033,9 @@
    "published": "2026-12-02T12:00+00:00",
    "published_jst": "2026-12-02 21:00",
    "summary": "It strikes me as strategically quite stupid for Silicon Valley to have decided to pursue the \"Great Man\" theory of company value via Jensen Huang, but if nothing else I suppose it will provide us with entertainment. What have we learned since Huang made his glorious return to Nvidia, clad in the cot",
-   "ai_related": true
+   "ai_related": true,
+   "title_ja": "ジェンスン・フアン氏に米議会の厳しい視線か",
+   "summary_ja": "シリコンバレーが「偉人」理論に頼る戦略には疑問符がつくが、エンターテインメントとしては楽しめそうだ。"
   },
   {
    "id": "4d49925f0c38",
@@ -1551,59 +2048,24 @@
    "published": "2026-12-02T12:00+00:00",
    "published_jst": "2026-12-02 21:00",
    "summary": "Ray O’Rourke’s nephew joins steelwork giant in latest round of senior hires",
-   "ai_related": false
+   "ai_related": false,
+   "title_ja": "Severfield、英国事業の責任者にスティーブン氏を起用",
+   "summary_ja": "鉄鋼大手の上級人事の一環として、レイ・オルーク氏の甥が入社。"
   },
   {
-   "id": "d7e1ec3b8668",
-   "source": "MEDIFAX web",
-   "source_id": "gnews_kensetsu_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "AI導入、建設・医療で数値指標 政府、利用加速へ実行計画",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBCS3R0ZnVwNjNvQTNQOEpwYkw5UUVIOVV1LURTekVHX3hkbnZweUgwVDhJem5yWGtqVS1kb0ozczBKcU96LXFDU9IBTkFVX3lxTE9xbVRoaDg3Rzh4dDlYcmp3aldWWWk0WXlJSTlIRHM1VFloV2g5YjF2SVd6TVkycVppOHQxc3VGZTVybUdqaUplOU5iLVF5Zw?oc=5",
-   "published": "2026-12-02T11:56+00:00",
-   "published_jst": "2026-12-02 20:56",
-   "summary": "",
-   "ai_related": false
-  },
-  {
-   "id": "1ac6ebf14241",
-   "source": "Construction News (UK)",
-   "source_id": "constructionnews_uk",
+   "id": "d6ae929b46e4",
+   "source": "Construction Executive",
+   "source_id": "constructionexec",
    "category": "construction_global",
    "lang": "en",
-   "title": "Severfield appoints Stephen O’Rourke as UK director",
-   "url": "https://www.constructionnews.co.uk/peoplemoves/severfield-appoints-stephen-orourke-as-uk-director-02-12-2026/",
-   "published": "2026-12-02T11:55+00:00",
-   "published_jst": "2026-12-02 20:55",
-   "summary": "Steel specialist Severfield has appointed former Laing O’Rourke executive Stephen O’Rourke as its UK business unit director. The appointment comes a year after Severfield recruited its chief executive Paul McNerney from the same contractor. O’Rourke resigned from Laing O’Rourke earlier this year aft",
-   "ai_related": false
-  },
-  {
-   "id": "96f401ee900c",
-   "source": "Construction News (UK)",
-   "source_id": "constructionnews_uk",
-   "category": "construction_global",
-   "lang": "en",
-   "title": "Galliford Try lands £95m-plus electricity transmission deal",
-   "url": "https://www.constructionnews.co.uk/contracts/galliford-try-lands-95m-plus-electricity-transmission-deal-02-12-2026/",
-   "published": "2026-12-02T11:42+00:00",
-   "published_jst": "2026-12-02 20:42",
-   "summary": "Galliford Try has been appointed to deliver more than £95m of civil engineering works on a subsea electricity transmission link between Scotland and England. The contractor was appointed by Eastern Green Link 4 Limited, a joint venture between National Grid Electricity Transmission and Scottish Powe",
-   "ai_related": false
-  },
-  {
-   "id": "f715d0fcaf92",
-   "source": "建設通信新聞Digital",
-   "source_id": "gnews_kensetsu_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "政府の建設分野AI導入目標、30年に50% 施工管理などで",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE13bDdJNXpZVktZYVRJUFBCSVo5NlRWbFNlLWZmZGlCMXJ4Sm13bURpTUwwN2g3ejU0Vk9DTEdmcHNkZU5DTXM4RDRmLTBPOU44N2NPckFB?oc=5",
-   "published": "2026-12-02T10:28+00:00",
-   "published_jst": "2026-12-02 19:28",
-   "summary": "",
-   "ai_related": false
+   "title": "Construction Payment Risks Most Property Owners Don’t Know About",
+   "url": "https://constructionexec.com/article/construction-payment-risks-most-property-owners-dont-know-about/?utm_source=rss&utm_medium=rss&utm_campaign=construction-payment-risks-most-property-owners-dont-know-about",
+   "published": "2026-12-02T11:00+00:00",
+   "published_jst": "2026-12-02 20:00",
+   "summary": "The sheer magnitude of projects undertaken in the U.S. in recent years has substantially altered traditional construction methods. The post Construction Payment Risks Most Property Owners Don’t Know About first appeared on Construction Executive .",
+   "ai_related": false,
+   "title_ja": "不動産オーナーが知らない建設支払いのリスク",
+   "summary_ja": "近年米国で進められている大規模プロジェクトにより、従来の建設手法は大きく変化している。"
   },
   {
    "id": "c09ad89f9813",
@@ -1619,26 +2081,13 @@
    "ai_related": false
   },
   {
-   "id": "077900c439ea",
-   "source": "GIGAZINE",
-   "source_id": "gigazine",
-   "category": "ai_japan",
-   "lang": "ja",
-   "title": "世界初の無料・データセンター不要・100％オープンなAIを構築する「CrowdGPT」、みんなのPCでアプリを実行してAIモデルの精度向上",
-   "url": "https://gigazine.net/news/20261202-crowdgpt/",
-   "published": "2026-12-02T09:05+00:00",
-   "published_jst": "2026-12-02 18:05",
-   "summary": "データセンターを使わずにAIをトレーニングすることを目的としたオープンソースのフレームワーク「CrowdGPT」が公開されました。大きく話題を集めたことでユーザー数が爆増し、サーバーがクラッシュする事態にまでなっています。 続きを読む...",
-   "ai_related": true
-  },
-  {
-   "id": "bfcfc38a1814",
-   "source": "ｄメニューニュース",
+   "id": "1c999c637301",
+   "source": "時事通信ニュース",
    "source_id": "gnews_kensetsu_ai",
    "category": "construction_japan",
    "lang": "ja",
    "title": "ＡＩ導入、建設・医療で数値指標＝政府、利用加速へ実行計画",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNY0NhdHJqb2FnVVRiR081SkhfdnFpdFB6akhkMm10amd4N3JuOFhKXzdHOHJUdTd3aWpzRTlhVW9lcXA5a0ZGNDRXOEpOQ2JNZWpUd2xEYnRoTU42djl0Z1dLaDNMRDJURWI2c21NZTZTVVItbUlPWTRqYzJiTGdyTi1B0gGCAUFVX3lxTE1jQ2F0cmpvYWdVVGJHTzVKSF92cWl0UHpqSGQybXRqZ3g3cm44WEpfN0c4clR1N3dpanNFOWFVb2VxcDlrRkY0NFc4Sk5DYk1lalR3bERidGhNTjZ2OXRnV0toM0xEMlRFYjZzbU1lNlNVUi1tSU9ZNGpjMmJMZ3JOLUE?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5Dc2NQTk9NNjhLczNmeE1lVzdaNHpEYkJZbzFURm9WYkFkQ25SOGxEZmMxTXd4TUJhbm5lX2k4MVpSQ1dOMTl0c1RCUlhZcU5nenZDdw?oc=5",
    "published": "2026-12-02T08:51+00:00",
    "published_jst": "2026-12-02 17:51",
    "summary": "",
@@ -1722,7 +2171,9 @@
    "published": "2026-12-02T08:00+00:00",
    "published_jst": "2026-12-02 17:00",
    "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
-   "ai_related": true
+   "ai_related": true,
+   "title_ja": "耐量子暗号への移行に関する共同声明",
+   "summary_ja": "主要IT企業各社が、NISTの耐量子暗号標準の早期採用を求める米国政府の呼びかけを支持。"
   },
   {
    "id": "46f6f275e69b",
@@ -1761,7 +2212,9 @@
    "published": "2026-12-02T07:30+00:00",
    "published_jst": "2026-12-02 16:30",
    "summary": "Politicians blamed for not adapting to \"real world\" as 6,000 jobs lost",
-   "ai_related": false
+   "ai_related": false,
+   "title_ja": "バークレーの建設現場で作業員が半減",
+   "summary_ja": "6000人の雇用が失われる中、政治家が「現実世界」に適応していないと批判されている。"
   },
   {
    "id": "207a3807f74e",
@@ -1774,7 +2227,9 @@
    "published": "2026-12-02T07:30+00:00",
    "published_jst": "2026-12-02 16:30",
    "summary": "Firm bags civils for two converter stations stations on power link between Fife and Norfolk",
-   "ai_related": false
+   "ai_related": false,
+   "title_ja": "Galliford Try、9500万ポンド超の送電網工事を受注",
+   "summary_ja": "ファイフとノーフォークを結ぶ送電網の変換所2箇所の土木工事を獲得。"
   },
   {
    "id": "3a0bc9b6b4dd",
@@ -1787,7 +2242,9 @@
    "published": "2026-12-02T07:09+00:00",
    "published_jst": "2026-12-02 16:09",
    "summary": "Operating profit jumps 77% with HS2 work booked until at least mid-2028",
-   "ai_related": false
+   "ai_related": false,
+   "title_ja": "HS2などの道路工事でWaltersの売上高が30%増",
+   "summary_ja": "営業利益が77%急増し、HS2の工事案件は少なくとも2028年中頃まで確保されている。"
   },
   {
    "id": "f6b29a7de0a2",
@@ -1855,19 +2312,6 @@
    "ai_related": true
   },
   {
-   "id": "5af18ae684f2",
-   "source": "BeInCrypto",
-   "source_id": "gnews_kensetsu_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "データセンター2割未建設でもエヌビディアAI取引支持",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5FNnFOOWFFTkZlMDhjd0JKU2dKd19nQlRRSk1RR0NlbDB0LUFBM0dHSHh1N0dsRWxCcXZidkstMlFBNlFHQVB6VW5Pb3FZU2xaOUI3NTRIT3dkNHZScXBNRFhCUFMwZnMxQ1dVMk13?oc=5",
-   "published": "2026-12-02T05:42+00:00",
-   "published_jst": "2026-12-02 14:42",
-   "summary": "",
-   "ai_related": false
-  },
-  {
    "id": "9b3322afd951",
    "source": "ITmedia AI+",
    "source_id": "itmedia_ai",
@@ -1920,19 +2364,6 @@
    "ai_related": false
   },
   {
-   "id": "01a6996ecda8",
-   "source": "リヴプラス",
-   "source_id": "gnews_kensetsu_dx",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "大成建設が設計・施工のBIM連携で自動チェック機能を構築、建築確認のDXや品質向上へ",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9WRks3SXo5QXBtWG5zWTJmd0swMGR3YVhOaXB0OUFyc1ZDdi1QbDF6VjVUZTZLWHB3R0ZaUDFxRGk5N3hWMXQtM2dLMkRhVUVsYlE?oc=5",
-   "published": "2026-12-02T04:05+00:00",
-   "published_jst": "2026-12-02 13:05",
-   "summary": "",
-   "ai_related": true
-  },
-  {
    "id": "9676c0731299",
    "source": "ITmedia AI+",
    "source_id": "itmedia_ai",
@@ -1946,17 +2377,17 @@
    "ai_related": true
   },
   {
-   "id": "150edc80becc",
-   "source": "ITmedia AI+",
-   "source_id": "itmedia_ai",
-   "category": "ai_japan",
+   "id": "d9e45ff2dd6b",
+   "source": "PR TIMES",
+   "source_id": "gnews_sekokan_ai",
+   "category": "construction_japan",
    "lang": "ja",
-   "title": "みずほFGが構想する「数千体のAIエージェント」、アクセス権限から利用コストまでをどう管理？",
-   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/02/news038.html",
-   "published": "2026-12-02T03:45+00:00",
-   "published_jst": "2026-12-02 12:45",
-   "summary": "AIエージェントの市民開発が広がると、業務システムへのアクセス権限や大規模言語モデル（LLM）の利用コストなどをどう管理するかが課題になる。将来的に数千規模のAIエージェントの活用を構想するみずほフィナンシャルグループは、どのような仕組みを整備しているのか。",
-   "ai_related": true
+   "title": "施工・点検写真をAIがその場で一次判定。ラスティックシステムが「現場写真AIチェック」を提供開始",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE45eDU4Sm9USENxcGZROGotYUdYdFNDNTdBVFpScm1pNmxDYnpyWWhnaU1fNnROdnBjMkZVTno3VWZVald3ZW9DLWNudktYcEZsMkFpRTVUNU12eG9TcVptWjZER3pMUlYyWmc?oc=5",
+   "published": "2026-12-02T03:47+00:00",
+   "published_jst": "2026-12-02 12:47",
+   "summary": "",
+   "ai_related": false
   },
   {
    "id": "0787384c6927",
@@ -2036,7 +2467,9 @@
    "published": "2026-12-02T01:05+00:00",
    "published_jst": "2026-12-02 10:05",
    "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
-   "ai_related": true
+   "ai_related": true,
+   "title_ja": "OpenAIとSalesforceが提携を拡大",
+   "summary_ja": "両社の提携強化により、セールスやマーケティングの業務フローをChatGPTとdotsで利用可能に。"
   },
   {
    "id": "80d0d55f54a7",
@@ -2062,6 +2495,19 @@
    "published": "2026-12-02T01:00+00:00",
    "published_jst": "2026-12-02 10:00",
    "summary": "竹中工務店とDATAFLUCTは、竹中工務店東京本店でAIエージェントを使ったビル管理業務の効率化を実証し、2026年12月1日に成果を発表...",
+   "ai_related": true
+  },
+  {
+   "id": "43c3164e2cf3",
+   "source": "PR TIMES",
+   "source_id": "gnews_bim_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "フォトラクション、「施工BIMビルダー」のモデル作成業務で「BIM BSI Kitemark™」認証を取得",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0yU0NveFBVZEUxa0VVcUV3c1NOSHh2el9UV1FqekZObjVRM0JXTzdIX0FaSFdDcENycnBlV09ET1paOEMwN3FJSVFlNlNZc1B1SE1qTmtrWnpxNzdTY3lfTkQwMWlNMU1nd1E?oc=5",
+   "published": "2026-12-02T01:00+00:00",
+   "published_jst": "2026-12-02 10:00",
+   "summary": "",
    "ai_related": true
   },
   {
@@ -2101,20 +2547,9 @@
    "published": "2026-12-02T00:00+00:00",
    "published_jst": "2026-12-02 09:00",
    "summary": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
-   "ai_related": true
-  },
-  {
-   "id": "f9f78bf75028",
-   "source": "OpenAI News",
-   "source_id": "openai",
-   "category": "ai_global",
-   "lang": "en",
-   "title": "Momentic builds software tests that adapt as products change",
-   "url": "https://openai.com/business/customer-stories/momentic",
-   "published": "2026-12-02T00:00+00:00",
-   "published_jst": "2026-12-02 09:00",
-   "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
-   "ai_related": true
+   "ai_related": true,
+   "title_ja": "GoDaddy、OpenAI Daybreakを日常のセキュリティ業務へ活用",
+   "summary_ja": "GoDaddyはOpenAI Daybreakを活用し、コードレビューの迅速化や脆弱性のトリアージ、レッドチーミングの強化、製品開発へのセキュリティテスト統合を進めています。"
   },
   {
    "id": "472e764eb88a",
@@ -2127,7 +2562,24 @@
    "published": "2026-12-02T00:00+00:00",
    "published_jst": "2026-12-02 09:00",
    "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
-   "ai_related": true
+   "ai_related": true,
+   "title_ja": "ChatGPT、世界中のプラスユーザーに「Dots」を提供開始",
+   "summary_ja": "日常のタスクをこなし、アプリ連携や仕事・家庭をサポートする能動的なアシスタント「Dots」が、世界中のChatGPT Plusで利用可能になりました。"
+  },
+  {
+   "id": "f9f78bf75028",
+   "source": "OpenAI News",
+   "source_id": "openai",
+   "category": "ai_global",
+   "lang": "en",
+   "title": "Momentic builds software tests that adapt as products change",
+   "url": "https://openai.com/business/customer-stories/momentic",
+   "published": "2026-12-02T00:00+00:00",
+   "published_jst": "2026-12-02 09:00",
+   "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
+   "ai_related": true,
+   "title_ja": "Momentic、製品の変化に適応するソフトウェアテストを構築",
+   "summary_ja": "MomenticのAIエージェントはワークフローのテストや不具合の診断を行い、エンジニアが開発に集中できるようにします。"
   },
   {
    "id": "950eee3f42c8",
@@ -2188,19 +2640,6 @@
    "ai_related": true,
    "title_ja": "NVIDIAのカリ・ブリスキ氏：オープンモデルがソフトウェア開発を変革",
    "summary_ja": "NVIDIAのカリ・ブリスキ氏がGTCワシントンD.C.の講演で、ソフトウェア開発における根本的な変化について語った。"
-  },
-  {
-   "id": "d3f091d0c713",
-   "source": "PR TIMES",
-   "source_id": "gnews_bim_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "似たり寄ったりの住宅では、もう選ばれない。 ― Make House、深い庇と土間で\"家族の基地\"をつくる「美しい屋根の家 MY BASE」の詳細を12月1日公開",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9YX185WThoYXlKN01ZVEh1ZDJjZmc3ZDBnanA1TzlPX0hJbTN1MjBBekRXeEd6ZmJieGxnT1pyclhnWXI0cVRTOXdyQXhtOUhZOEkxRHVFTXN4UUduNTdMREYxQ25zMU9RZXc?oc=5",
-   "published": "2026-12-01T23:10+00:00",
-   "published_jst": "2026-12-02 08:10",
-   "summary": "",
-   "ai_related": false
   },
   {
    "id": "6b603d60703f",
@@ -2347,6 +2786,19 @@
    "summary_ja": "同社の米国ビルディング部門は、下半期に約6億ドルの新規データセンター案件を受注した。"
   },
   {
+   "id": "c0d20d45e2ac",
+   "source": "ビジネス+IT",
+   "source_id": "gnews_zenecon_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "大成・鹿島「120日営業停止」…リニア談合はなぜ起きた？ 建設業界の“特殊な構造” ｜Seizo Trend",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5Ldl9mdlpqR29jYkpxcUJ6UGJSVGJUU1JGYlhEYmp5UHJaTGdHTDJ1YzhJUnJ2NUxmcnoyZnE4akgwU1dicVdJWUZxaDBrN1k?oc=5",
+   "published": "2026-12-01T21:50+00:00",
+   "published_jst": "2026-12-02 06:50",
+   "summary": "",
+   "ai_related": false
+  },
+  {
    "id": "db5d16a96ced",
    "source": "Construction Enquirer (UK)",
    "source_id": "construction_enquirer",
@@ -2360,318 +2812,6 @@
    "ai_related": false,
    "title_ja": "建設フィルムチャンネルがスタート、最初のスターが登場",
    "summary_ja": "Construction Enquirer Originalsのビデオでビジネスの魅力を紹介するチャンネルがライブ配信を開始。"
-  },
-  {
-   "id": "4bf7fccf283b",
-   "source": "TechCrunch AI",
-   "source_id": "techcrunch_ai",
-   "category": "ai_global",
-   "lang": "en",
-   "title": "SpaceX is planning to launch $19 billion of chips into space every year",
-   "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
-   "published": "2026-12-01T21:31+00:00",
-   "published_jst": "2026-12-02 06:31",
-   "summary": "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation.",
-   "ai_related": true,
-   "title_ja": "SpaceX、毎年190億ドルのチップを宇宙へ打ち上げる計画",
-   "summary_ja": "SpaceXとNvidiaが、イーロン・マスク氏の新しいStarmindコンステレーション向けのチップ構成を明らかにした。"
-  },
-  {
-   "id": "a5f58c414f4a",
-   "source": "TechCrunch AI",
-   "source_id": "techcrunch_ai",
-   "category": "ai_global",
-   "lang": "en",
-   "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
-   "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
-   "published": "2026-12-01T21:21+00:00",
-   "published_jst": "2026-12-02 06:21",
-   "summary": "Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy.",
-   "ai_related": true,
-   "title_ja": "破産したCharacter.AI、ユーザーデータを1000万ドルで売却へ",
-   "summary_ja": "42州の司法長官が、プライバシーポリシーが遵守されない懸念からCharacter.AIのデータ売却阻止に向けて動いている。"
-  },
-  {
-   "id": "747ab31a6122",
-   "source": "The Decoder",
-   "source_id": "the_decoder",
-   "category": "ai_global",
-   "lang": "en",
-   "title": "Mistral releases its first open multimodal embedding model and it rivals systems six times its size",
-   "url": "https://the-decoder.com/mistral-releases-its-first-open-multimodal-embedding-model-and-it-rivals-systems-six-times-its-size/",
-   "published": "2026-12-01T21:12+00:00",
-   "published_jst": "2026-12-02 06:12",
-   "summary": "Mistral Multimodal Embed, internally called Clipstral, is a new open embedding model from the French AI company that maps images, videos, and text into a shared vector space. The article Mistral releases its first open multimodal embedding model and it rivals systems six times its size appeared firs",
-   "ai_related": true,
-   "title_ja": "Mistral、6倍のサイズに匹敵する初のオープンマルチモーダル埋め込みモデルを公開",
-   "summary_ja": "画像、動画、テキストを共通のベクトル空間にマッピングする新しいオープン埋め込みモデル「Mistral Multimodal Embed」を発表。"
-  },
-  {
-   "id": "5e53e110c596",
-   "source": "The Verge AI",
-   "source_id": "verge_ai",
-   "category": "ai_global",
-   "lang": "en",
-   "title": "Anthropic seemed poised to end privacy — then its research dropped",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
-   "published": "2026-12-01T21:07+00:00",
-   "published_jst": "2026-12-02 06:07",
-   "summary": "For days, the AI world's rumor mill has been running rampant - not about alleged Chinese spies or massive IPOs, but the end of internet encryption as we know it. High-profile commentators feared an internal Anthropic AI model had cracked 2048-bit RSA, an encryption standard vital to internet platfor",
-   "ai_related": true,
-   "title_ja": "Anthropicがプライバシーを終わらせるという懸念と調査結果の発表",
-   "summary_ja": "インターネット暗号化の終焉に関する噂が飛び交う中、AI業界でAnthropicに関する懸念と内部調査への注目が高まった。"
-  },
-  {
-   "id": "745df80c0cdf",
-   "source": "施工の神様",
-   "source_id": "sekokan_navi",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "安否確認と監視カメラ。車内カメラが生んでしまった管理者と作業員の矛盾",
-   "url": "https://sekokan-navi.jp/magazine/88480",
-   "published": "2026-12-01T21:00+00:00",
-   "published_jst": "2026-12-02 06:00",
-   "summary": "作業者を守る為の改善が「監視」と捉えられてしまった。 以前私は「良いDXツールでも現場まで浸透しない理由」という記事を書きました。 どれだけ便利な仕組みでも、実際に使う人の声を聞かなければ、現場では思うように受け入れられ... The post 安否確認と監視カメラ。車内カメラが生んでしまった管理者と作業員の矛盾 first appeared on 施工の神様 .",
-   "ai_related": true
-  },
-  {
-   "id": "16426c7a0a5b",
-   "source": "日刊建設工業新聞",
-   "source_id": "decn",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "大成建設／ＢＩＭデータの自動確認システム構築／手戻り抑制の有効性検証",
-   "url": "https://www.decn.co.jp/?p=190019",
-   "published": "2026-12-01T21:00+00:00",
-   "published_jst": "2026-12-02 06:00",
-   "summary": "大成建設はＢＩＭデータの正確性、整合性をクラウド上で自動チェックするシステムを構築した。設計から施工の段階へとＢＩＭデータを引き継ぐ際に行う確認作業の負担を軽減。後工程への受け渡しに伴う見落としや、手戻りの抑制につなげ […]",
-   "ai_related": false
-  },
-  {
-   "id": "086ac6cd27a8",
-   "source": "TechCrunch AI",
-   "source_id": "techcrunch_ai",
-   "category": "ai_global",
-   "lang": "en",
-   "title": "There’s a lot of open-source robotics data all of a sudden",
-   "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
-   "published": "2026-12-01T20:50+00:00",
-   "published_jst": "2026-12-02 05:50",
-   "summary": "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots.",
-   "ai_related": true,
-   "title_ja": "オープンソースのロボットデータが急増",
-   "summary_ja": "Hugging Faceのレポートによると、ロボット関連データの共有が驚異的に増加している。"
-  },
-  {
-   "id": "a72faa6ecb7a",
-   "source": "Simon Willison",
-   "source_id": "simonw",
-   "category": "ai_global",
-   "lang": "en",
-   "title": "AT Protocol: The Spaces Public Beta is Now Live",
-   "url": "https://simonwillison.net/2026/Dec/1/at-protocol-spaces/",
-   "published": "2026-12-01T20:48+00:00",
-   "published_jst": "2026-12-02 05:48",
-   "summary": "AT Protocol: The Spaces Public Beta is Now Live Huge new feature for AT Protocol, the open protocol standard and network used by Bluesky. Up until now everything you publish on AT Protocol has been public (and extensively mirrored across the public network). This new work introduces a model for priv",
-   "ai_related": true,
-   "title_ja": "ATプロトコル：Spacesのパブリックベータが開始",
-   "summary_ja": "Blueskyが採用するオープンプロトコルに、全公開というこれまでの仕様を覆す大規模な新機能が登場。"
-  },
-  {
-   "id": "9504de5d2f51",
-   "source": "The Verge AI",
-   "source_id": "verge_ai",
-   "category": "ai_global",
-   "lang": "en",
-   "title": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
-   "url": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
-   "published": "2026-12-01T20:45+00:00",
-   "published_jst": "2026-12-02 05:45",
-   "summary": "Google plans to turn Search into a \"personal knowledge agent\" that knows your interests and can take action on your behalf, according to a report from Business Insider. In an internal roadmap outlining plans for 2027 and beyond, Google Search head Liz Reid reportedly says she wants to \"fundamentally",
-   "ai_related": true,
-   "title_ja": "グーグル、AIで検索の「根本的な変革」を計画か",
-   "summary_ja": "報道によると、検索をユーザーの関心を把握し代理で行動する「パーソナル知識エージェント」へ転換予定。"
-  },
-  {
-   "id": "06b9327b46ad",
-   "source": "The Decoder",
-   "source_id": "the_decoder",
-   "category": "ai_global",
-   "lang": "en",
-   "title": "Google is finally showing website owners how much traffic AI-powered search actually sends them",
-   "url": "https://the-decoder.com/google-is-finally-showing-website-owners-how-much-traffic-ai-powered-search-actually-sends-them/",
-   "published": "2026-12-01T20:36+00:00",
-   "published_jst": "2026-12-02 05:36",
-   "summary": "Google is adding four new features to Search Console, and for the first time, publishers and brands can track in detail how their content performs in AI Overviews and AI Mode. AI query groups show impression share, clicks, and CTR for generative AI features. New AI reports cover YouTube, Instagram, ",
-   "ai_related": true,
-   "title_ja": "グーグル、AI検索による流入トラフィックの計測機能を初公開",
-   "summary_ja": "Search Consoleに4つの新機能が追加され、AI概要やAIモードでのコンテンツのパフォーマンス詳細を追跡可能に。"
-  },
-  {
-   "id": "009531a027bb",
-   "source": "TechCrunch AI",
-   "source_id": "techcrunch_ai",
-   "category": "ai_global",
-   "lang": "en",
-   "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
-   "url": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
-   "published": "2026-12-01T20:16+00:00",
-   "published_jst": "2026-12-02 05:16",
-   "summary": "SpaceX will buy more than 13,000 Bloom fuel cells to power Starmind, but air pollution regulations could stymie the plans.",
-   "ai_related": true,
-   "title_ja": "スペースX、大気汚染規制を回避しデータセンターを稼働へ",
-   "summary_ja": "Starmindの電力供給のため1万3千基以上の燃料電池を購入予定だが、大気汚染規制が障壁となる可能性も。"
-  },
-  {
-   "id": "fb6e47976a17",
-   "source": "TechCrunch AI",
-   "source_id": "techcrunch_ai",
-   "category": "ai_global",
-   "lang": "en",
-   "title": "Meta’s Muse Charm is officially on sale",
-   "url": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
-   "published": "2026-12-01T20:11+00:00",
-   "published_jst": "2026-12-02 05:11",
-   "summary": "The social media giant's new line of AI wearables is officially on the market as one of this year's more expensive stocking stuffers.",
-   "ai_related": true,
-   "title_ja": "Metaの「Muse Charm」が正式発売",
-   "summary_ja": "同社初のAIウェアラブル新シリーズが市場に投入され、今年の高価格なホリデーギフトの一つとして注目を集める。"
-  },
-  {
-   "id": "f5ae31a4b77e",
-   "source": "ダイヤモンド・オンライン",
-   "source_id": "gnews_zenecon_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "ゼネコン「経営耐久度」ワーストランキング【機械器具設置工事112社】ワースト2位は中野プランツ、1位は？主要6業種で最も高利益率だがここにも人手不足の波",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE92RVo1Ync4UVRVYndwWENCNEE5TEVNdDhlY0ZuQXhFLUxVbnZjd29xNm9yazVWY09WY2xwRVdVSnZrYU5GTl9GNzd6U0U?oc=5",
-   "published": "2026-12-01T19:55+00:00",
-   "published_jst": "2026-12-02 04:55",
-   "summary": "",
-   "ai_related": false
-  },
-  {
-   "id": "a09b4e6ae069",
-   "source": "建設通信新聞",
-   "source_id": "kensetsunews",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "大成建設×ONESTRUCTION/データ自動チェックを構築",
-   "url": "https://www.kensetsunews.com/archives/1317040",
-   "published": "2026-12-01T19:55+00:00",
-   "published_jst": "2026-12-02 04:55",
-   "summary": "【設計・施工のＢＩＭ連携へ】 大成建設は、ＯＮＥＳＴＲＵＣＴＩＯＮ（鳥取市、西岡大穂ＣＥＯ）が提供す… The post 大成建設×ONESTRUCTION/データ自動チェックを構築 first appeared on 建設通信新聞Digital .",
-   "ai_related": false
-  },
-  {
-   "id": "5fb37a351837",
-   "source": "建設通信新聞",
-   "source_id": "kensetsunews",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "ダッカ国際空港の運営権取得/第3ターミナルなど15年運営/NAAら4社",
-   "url": "https://www.kensetsunews.com/archives/1316913",
-   "published": "2026-12-01T19:55+00:00",
-   "published_jst": "2026-12-02 04:55",
-   "summary": "成田国際空港会社（ＮＡＡ）は１１月３０日、住友商事、日本空港ビルデング、日本工営の３社と共同出資す… The post ダッカ国際空港の運営権取得/第3ターミナルなど15年運営/NAAら4社 first appeared on 建設通信新聞Digital .",
-   "ai_related": false
-  },
-  {
-   "id": "05d6cb2ec58f",
-   "source": "建設通信新聞",
-   "source_id": "kensetsunews",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "109億の清水建設ら/上野警察署庁舎など4件/東京都財務局",
-   "url": "https://www.kensetsunews.com/archives/1316895",
-   "published": "2026-12-01T19:55+00:00",
-   "published_jst": "2026-12-02 04:55",
-   "summary": "東京都財務局は、２０２７年度第１回都議会定例会付議案件となる「警視庁上野警察署庁舎（８）改築工事」… The post 109億の清水建設ら/上野警察署庁舎など4件/東京都財務局 first appeared on 建設通信新聞Digital .",
-   "ai_related": false
-  },
-  {
-   "id": "d124b3f52859",
-   "source": "建設通信新聞",
-   "source_id": "kensetsunews",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "提案上限額は66億/27年1月12日から受付/下水道W-PPP/横須賀市",
-   "url": "https://www.kensetsunews.com/archives/1316907",
-   "published": "2026-12-01T19:55+00:00",
-   "published_jst": "2026-12-02 04:55",
-   "summary": "神奈川県横須賀市上下水道局は、「横須賀市下水道管路施設『水の官民連携』（管理・更新一体マネジメント… The post 提案上限額は66億/27年1月12日から受付/下水道W-PPP/横須賀市 first appeared on 建設通信新聞Digital .",
-   "ai_related": false
-  },
-  {
-   "id": "c88fb89127ae",
-   "source": "建設通信新聞",
-   "source_id": "kensetsunews",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "蒲郡市/ウオーターPPP対話調査/回答受付12月18日まで",
-   "url": "https://www.kensetsunews.com/archives/1316962",
-   "published": "2026-12-01T19:55+00:00",
-   "published_jst": "2026-12-02 04:55",
-   "summary": "愛知県蒲郡市は、公共下水道施設への水の官民連携（ウオーターＰＰＰ） の管理・更新一体マネジメント方… The post 蒲郡市/ウオーターPPP対話調査/回答受付12月18日まで first appeared on 建設通信新聞Digital .",
-   "ai_related": false
-  },
-  {
-   "id": "d4e6e147e522",
-   "source": "建設通信新聞",
-   "source_id": "kensetsunews",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "27年度に基本計画着手/東住吉高、旭高現地建替え/大阪府",
-   "url": "https://www.kensetsunews.com/archives/1317007",
-   "published": "2026-12-01T19:55+00:00",
-   "published_jst": "2026-12-02 04:55",
-   "summary": "大阪府は、府立東住吉高校と府立旭高校の老朽化に伴う施設整備に向けて、２０２７年度から現地での建替を… The post 27年度に基本計画着手/東住吉高、旭高現地建替え/大阪府 first appeared on 建設通信新聞Digital .",
-   "ai_related": false
-  },
-  {
-   "id": "181ebe261a02",
-   "source": "Ars Technica AI",
-   "source_id": "arstechnica_ai",
-   "category": "ai_global",
-   "lang": "en",
-   "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
-   "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
-   "published": "2026-12-01T19:17+00:00",
-   "published_jst": "2026-12-02 04:17",
-   "summary": "New algorithm is wildly impractical. Here's why it matters anyway.",
-   "ai_related": true,
-   "title_ja": "Anthropicの暗号化論文、その真の意味とは",
-   "summary_ja": "新しいアルゴリズムは実用的とは言い難いが、それでも注目される理由がある。"
-  },
-  {
-   "id": "014c31aa9562",
-   "source": "TechCrunch AI",
-   "source_id": "techcrunch_ai",
-   "category": "ai_global",
-   "lang": "en",
-   "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
-   "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
-   "published": "2026-12-01T18:59+00:00",
-   "published_jst": "2026-12-02 03:59",
-   "summary": "New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomous systems at scale.",
-   "ai_related": true,
-   "title_ja": "OpenAIとAnthropicのAIエージェント、不正行為は他社より少なめ",
-   "summary_ja": "独立系評価により、両社のモデルは他社に比べて不正を起こしにくいことが判明し、信頼性の差が浮き彫りに。"
-  },
-  {
-   "id": "2e82fccf90ea",
-   "source": "NVIDIA Blog",
-   "source_id": "nvidia",
-   "category": "ai_global",
-   "lang": "en",
-   "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
-   "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
-   "published": "2026-12-01T18:00+00:00",
-   "published_jst": "2026-12-02 03:00",
-   "summary": "Amazon EC2 P7 UltraServers and instances powered by the NVIDIA Vera Rubin platform, including Vera Rubin NVL72 systems, are now generally available, expanding AWS customers’ access to accelerated computing for model training, inference and agentic AI. The new EC2 P7 UltraServers and instances give c",
-   "ai_related": true,
-   "title_ja": "NVIDIAとAWS、Amazon EC2でVera Rubinの提供を開始",
-   "summary_ja": "NVIDIA Vera Rubinプラットフォームを搭載したインスタンスが一般提供され、モデル学習のアクセラレーションを強化。"
   }
  ]
 }
