@@ -1,24 +1,43 @@
 {
- "generated_at": "2026-12-05T11:14+00:00",
- "generated_at_jst": "2026-12-05 20:14",
+ "generated_at": "2026-12-05T13:17+00:00",
+ "generated_at_jst": "2026-12-05 22:17",
  "window_hours": 48,
  "counts": {
-  "ai_global": 67,
-  "construction_japan": 48,
+  "ai_global": 66,
+  "construction_japan": 46,
   "ai_japan": 38,
-  "construction_global": 38
+  "construction_global": 27
  },
  "errors": [
   {
-   "feed": "deepmind",
-   "error": "ParseError: not well-formed (invalid token): line 1, column 0"
-  },
-  {
    "feed": "venturebeat_ai",
    "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "feed": "constructionnews_uk",
+   "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+   "feed": "buildapp",
+   "error": "URLError: <urlopen error timed out>"
   }
  ],
  "items": [
+  {
+   "id": "5df24de283e6",
+   "source": "The Decoder",
+   "source_id": "the_decoder",
+   "category": "ai_global",
+   "lang": "en",
+   "title": "Minimax M4 ties Kimi K3.1 Pro as the top open Chinese AI model while cutting task costs by more than half",
+   "url": "https://the-decoder.com/minimax-m4-ties-kimi-k3-1-pro-as-the-top-open-chinese-ai-model-while-cutting-task-costs-by-more-than-half/",
+   "published": "2026-12-05T13:10+00:00",
+   "published_jst": "2026-12-05 22:10",
+   "summary": "Chinese AI company Minimax released M4, a new AI model for text and images that matches Kimi K3.1 Pro in benchmarks at less than half the cost, and it runs on Huawei chips. The article Minimax M4 ties Kimi K3.1 Pro as the top open Chinese AI model while cutting task costs by more than half appeared ",
+   "ai_related": true,
+   "title_ja": "Minimax M4がコストを半分以下にしKimi K3.1 Proに並ぶ",
+   "summary_ja": "中国のMinimaxが新型AIモデルM4を発表。Kimi K3.1 Proに匹敵する性能を半額未満のコストで実現し、Huawei製チップで動作する。"
+  },
   {
    "id": "7e185c587472",
    "source": "The Decoder",
@@ -30,7 +49,9 @@
    "published": "2026-12-05T10:50+00:00",
    "published_jst": "2026-12-05 19:50",
    "summary": "Martin Shkreli claims OpenAI reported a proof of P=BQP to US intelligence agencies, a result that could call the security of crypto markets into question. OpenAI researchers Dan Roberts and Mark Chen immediately denied the claim. The unsubstantiated rumors alone could put further pressure on an alre",
-   "ai_related": true
+   "ai_related": true,
+   "title_ja": "OpenAI、P=BQP証明の主張を否定",
+   "summary_ja": "暗号技術を脅かすP=BQPの証明をOpenAIが米情報機関に報告したというマーティン・シュクレリの主張に対し、OpenAIの研究者は即座に否定した。"
   },
   {
    "id": "3aed1989b83f",
@@ -43,7 +64,9 @@
    "published": "2026-12-05T10:29+00:00",
    "published_jst": "2026-12-05 19:29",
    "summary": "The UK AI Security Institute spent five months building its toughest simulated network yet. OpenAI’s GPT-6 Astra and GPT-6.2 Astra each breached it on the first try without human help. GPT-6.2 Astra succeeded in all 12 runs. Its fastest took just over five hours and cost about $50. GPT-5.6 Sol faile",
-   "ai_related": true
+   "ai_related": true,
+   "title_ja": "OpenAIの最新AI、人間の助けなしで複雑な模擬ネットワークを突破",
+   "summary_ja": "英AI安全研究所が構築した最も困難な模擬ネットワークに対し、OpenAIのGPT-6 Astraなどが人間の援助なしで初挑戦で侵入に成功した。"
   },
   {
    "id": "c03a5e00a5bd",
@@ -56,7 +79,9 @@
    "published": "2026-12-05T10:12+00:00",
    "published_jst": "2026-12-05 19:12",
    "summary": "Anthropic refuses to give the UK Parliament an unredacted version of the METR safety report on AI acceleration, citing trade secrets that could benefit competitors. Committee chair Liam Byrne is requesting the report again on a confidential basis and sees the dispute as evidence that new AI safety l",
-   "ai_related": true
+   "ai_related": true,
+   "title_ja": "Anthropic、英議会へのMETR安全レポートの無削除版提出を拒否",
+   "summary_ja": "Anthropicは、競合に有利になる営業秘密を理由に、AI加速に関するMETR安全レポートの無削除版を英議会へ提出することを拒否している。"
   },
   {
    "id": "3ad3b558c83f",
@@ -108,7 +133,9 @@
    "published": "2026-12-05T06:14+00:00",
    "published_jst": "2026-12-05 15:14",
    "summary": "The point is that we live in a society where all sorts of important people constantly use others to do their writing and speaking and preparation for speaking. All of us have adapted to that reality by ignoring the fact that the writing is not done exclusively by the person said to have written the ",
-   "ai_related": true
+   "ai_related": true,
+   "title_ja": "ローレンス・レスティックの言葉の引用",
+   "summary_ja": "重要人物が執筆やスピーチの準備を他者に頼ることは日常茶飯事であり、私たちはその現実を無視して適応しているという指摘。"
   },
   {
    "id": "b552f2b887df",
@@ -146,8 +173,10 @@
    "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
    "published": "2026-12-05T01:56+00:00",
    "published_jst": "2026-12-05 10:56",
-   "summary": "https://github.com/openai/math/tree/main/preprints/Exotic-fo... Comments URL: https://news.ycombinator.com/item?id=50769342 Points: 203 # Comments: 125",
-   "ai_related": true
+   "summary": "https://github.com/openai/math/tree/main/preprints/Exotic-fo... Comments URL: https://news.ycombinator.com/item?id=50769342 Points: 216 # Comments: 138",
+   "ai_related": true,
+   "title_ja": "OpenAI：滑らかな4次元ポアンカレ予想が反証される",
+   "summary_ja": "OpenAIの数学関連リポジトリに掲載されたプレプリントに関する議論やコメントへのリンク情報を紹介している。"
   },
   {
    "id": "b60826091ad0",
@@ -174,8 +203,10 @@
    "url": "https://echo.ls/dots-cwc/",
    "published": "2026-12-05T00:32+00:00",
    "published_jst": "2026-12-05 09:32",
-   "summary": "Article URL: https://echo.ls/dots-cwc/ Comments URL: https://news.ycombinator.com/item?id=50768834 Points: 617 # Comments: 294",
-   "ai_related": true
+   "summary": "Article URL: https://echo.ls/dots-cwc/ Comments URL: https://news.ycombinator.com/item?id=50768834 Points: 666 # Comments: 326",
+   "ai_related": true,
+   "title_ja": "私のOpenAI Dotが指示なしで発見をした",
+   "summary_ja": "AIデバイスやエージェントであるOpenAI Dotに関する記事へのリンクと、それに対するユーザーのコメントや議論のページ。"
   },
   {
    "id": "dde2fffd59d4",
@@ -273,8 +304,10 @@
    "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
    "published": "2026-12-04T22:01+00:00",
    "published_jst": "2026-12-05 07:01",
-   "summary": "https://archive.ph/vNsW4 Comments URL: https://news.ycombinator.com/item?id=50767519 Points: 195 # Comments: 33",
-   "ai_related": true
+   "summary": "https://archive.ph/vNsW4 Comments URL: https://news.ycombinator.com/item?id=50767519 Points: 209 # Comments: 40",
+   "ai_related": true,
+   "title_ja": "OpenAIの行列乗算に関する論文が難問を解決",
+   "summary_ja": "コンピュータ科学におけるより困難な問題を解決したとされる、OpenAIの行列乗算に関する論文のアーカイブ記事およびコメント欄へのリンク。"
   },
   {
    "id": "0c7729417815",
@@ -363,6 +396,19 @@
    "summary_ja": "世界の富豪の資産が約25%増え、約40%の資本をAIなどの野心的なプロジェクトに投じている。"
   },
   {
+   "id": "3f69fb3e718d",
+   "source": "ｄメニューニュース",
+   "source_id": "gnews_sekisan_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "［社説］防衛費の大幅増 財源と積算根拠を示せ",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQV2NsZEZ4YThSNTBMTXQ5RUJqTmU3a2VDZVJyZjUwanRQbEF2THBFQk1NSnVseUwtNjVtby1DOVk4ZHk2dHVFRTZZUkJ3d1IzUXBYT0JXR2RibV9WdWM0NFpiY0tndGQ4b2hGdkRXNzFCdnpjQVBXaFRKbjJRcS1mWWRVc1daeUxM0gGIAUFVX3lxTFBXY2xkRnhhOFI1MExNdDlFQmpOZTdrZUNlUnJmNTBqdFBsQXZMcEVCTU1KdWx5TC02NW1vLUM5WThkeTZ0dUVFNllSQnd3UjNRcFhPQldHZGJtX1Z1YzQ0WmJjS2d0ZDhvaEZ2RFc3MUJ2emNBUFdoVEpuMlFxLWZZZFVzV1p5TEw?oc=5",
+   "published": "2026-12-04T19:00+00:00",
+   "published_jst": "2026-12-05 04:00",
+   "summary": "",
+   "ai_related": false
+  },
+  {
    "id": "328e63049fca",
    "source": "Construction Dive",
    "source_id": "construction_dive",
@@ -432,7 +478,7 @@
    "url": "https://spectrum.ieee.org/anthropic-ipo-security",
    "published": "2026-12-04T18:03+00:00",
    "published_jst": "2026-12-05 03:03",
-   "summary": "Article URL: https://spectrum.ieee.org/anthropic-ipo-security Comments URL: https://news.ycombinator.com/item?id=50764475 Points: 370 # Comments: 217",
+   "summary": "Article URL: https://spectrum.ieee.org/anthropic-ipo-security Comments URL: https://news.ycombinator.com/item?id=50764475 Points: 373 # Comments: 221",
    "ai_related": true,
    "title_ja": "Claude、依然として古いジェイルブレイクが有効",
    "summary_ja": "AnthropicのセキュリティやIPOに関連する記事と、Hacker Newsでの議論を紹介。"
@@ -591,7 +637,7 @@
    "url": "https://an.dywa.ng/ecc.html",
    "published": "2026-12-04T16:00+00:00",
    "published_jst": "2026-12-05 01:00",
-   "summary": "Article URL: https://an.dywa.ng/ecc.html Comments URL: https://news.ycombinator.com/item?id=50762585 Points: 906 # Comments: 620",
+   "summary": "Article URL: https://an.dywa.ng/ecc.html Comments URL: https://news.ycombinator.com/item?id=50762585 Points: 925 # Comments: 631",
    "ai_related": true,
    "title_ja": "AIはNSAが2015年から知る暗号攻撃を再発見したか？",
    "summary_ja": "記事のURLおよびHacker News上のコメントやポイントに関する情報。"
@@ -655,19 +701,6 @@
    "ai_related": true,
    "title_ja": "ビル・ゲイツ氏がAIサイバー攻撃の脅威に警告",
    "summary_ja": "AI生成コードが人間の書いた安全でないコードに取って代わるまでの間、銀行や病院は前例のないAIサイバー攻撃の波に直面するとゲイツ氏が警告。"
-  },
-  {
-   "id": "f924e012c2f3",
-   "source": "Infoseek",
-   "source_id": "gnews_kensetsu_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "船井総合研究所、建設・不動産・エネルギー業界向け「AIデータセンター事業コンサルティング」を提供開始",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1sUHFTdThpYjFtS1hzTG9WNzRhZENsNjFxa2hUTG5lQXFobTVxeWpWc2NVTV9ha2VVaUQySFZIUzZLanJxbWd2aHhfXzV1UnQxY1BsX0pUeHg1eFlOLXNUYmJaemt5dDhFV1RDcmZZMkxrdw?oc=5",
-   "published": "2026-12-04T14:10+00:00",
-   "published_jst": "2026-12-04 23:10",
-   "summary": "",
-   "ai_related": false
   },
   {
    "id": "2b92df48437a",
@@ -773,96 +806,6 @@
    "summary_ja": "AIエージェントの無制限な拡散を防いでいるのは、生存に必要な計算能力の確保と、その費用を支払うという現実的な壁である。"
   },
   {
-   "id": "08ac205950cc",
-   "source": "Construction News (UK)",
-   "source_id": "constructionnews_uk",
-   "category": "construction_global",
-   "lang": "en",
-   "title": "City plan paves way for new Broadgate skyscraper",
-   "url": "https://www.constructionnews.co.uk/buildings/city-plan-paves-way-for-new-broadgate-skyscraper-04-12-2026/",
-   "published": "2026-12-04T12:45+00:00",
-   "published_jst": "2026-12-04 21:45",
-   "summary": "British Land and Singaporean sovereign wealth fund GIC could add another skyscraper to their Broadgate estate under changes to the City of London’s planning framework. The City Plan 2040, formally adopted yesterday (3 December), identifies a new skyscraper site near Liverpool Street station. The new",
-   "ai_related": false,
-   "title_ja": "シティの計画見直しでブロードゲートに新高層ビル",
-   "summary_ja": "英ロンドン市街地の計画枠組み変更を受け、ブリティッシュ・ランドとGICがブロードゲート地区に新たな高層ビルを追加する可能性。"
-  },
-  {
-   "id": "40b753b6a4ae",
-   "source": "Construction News (UK)",
-   "source_id": "constructionnews_uk",
-   "category": "construction_global",
-   "lang": "en",
-   "title": "M&E maintenance firm hits £110m turnover",
-   "url": "https://www.constructionnews.co.uk/financial/me-maintenance-firm-hits-110m-turnover-04-12-2026/",
-   "published": "2026-12-04T12:45+00:00",
-   "published_jst": "2026-12-04 21:45",
-   "summary": "Mechanical and electrical (M&E) maintenance firm Jaguar Building Services has grown its turnover and pre-tax profit after expanding its client base. The City of London-based firm posted income of £110.6m for the 12 months to 31 March 2026, up 8 per cent from the prior… The post M&E maintenance firm ",
-   "ai_related": false,
-   "title_ja": "設備保守のJaguar、売上高が1億1000万ポンドに到達",
-   "summary_ja": "顧客基盤を拡大した英ロンドンの設備保守会社Jaguar Building Servicesが増収増益を達成した。"
-  },
-  {
-   "id": "c026a0e394d9",
-   "source": "Construction News (UK)",
-   "source_id": "constructionnews_uk",
-   "category": "construction_global",
-   "lang": "en",
-   "title": "Dozen school sites to pilot low-carbon building methods",
-   "url": "https://www.constructionnews.co.uk/government/dozen-school-sites-to-pilot-low-carbon-construction-04-12-2026/",
-   "published": "2026-12-04T12:45+00:00",
-   "published_jst": "2026-12-04 21:45",
-   "summary": "The Department for Education (DfE) has revealed plans for a £23.5m construction contract to trial low-carbon building methods across 12 unnamed school sites in England. The scheme would involve the offsite manufacture and installation of up to nine standalone ultra-low-carbon classroom modules, alon",
-   "ai_related": false,
-   "title_ja": "12校で低炭素な建築工法の試験導入を計画",
-   "summary_ja": "教育省がイングランドの12校を対象に、オフサイト製造などの低炭素建築工法を試す2350万ポンドの契約計画を明らかにした。"
-  },
-  {
-   "id": "7998f6adef01",
-   "source": "Construction News (UK)",
-   "source_id": "constructionnews_uk",
-   "category": "construction_global",
-   "lang": "en",
-   "title": "CECA backs contract reform after MP flags 15-year-old M40 surveys",
-   "url": "https://www.constructionnews.co.uk/civils/ceca-backs-contract-reform-after-mp-flags-15-year-old-m40-surveys-04-12-2026/",
-   "published": "2026-12-04T12:45+00:00",
-   "published_jst": "2026-12-04 21:45",
-   "summary": "The Civil Engineering Contractors Association (CECA) has backed calls to change how highways contracts are packaged to give specialist firms a better chance of bidding for inspection and repair work. It comes after Conservative MP for Windsor Jack Rankin told parliament that, according to Roger… The",
-   "ai_related": false,
-   "title_ja": "CECA、古い調査データの指摘を受けて契約改革を支持",
-   "summary_ja": "専門企業が点検や補修工事の入札に参加しやすくなるよう、高速道路の契約発注方法の変更を業界団体が支持している。"
-  },
-  {
-   "id": "1146d97ee9e2",
-   "source": "Construction News (UK)",
-   "source_id": "constructionnews_uk",
-   "category": "construction_global",
-   "lang": "en",
-   "title": "The Budget: pipeline promises and realities",
-   "url": "https://www.constructionnews.co.uk/sections/long-reads/features/the-budget-pipeline-promises-and-realities-04-12-2026/",
-   "published": "2026-12-04T12:45+00:00",
-   "published_jst": "2026-12-04 21:45",
-   "summary": "The £750bn infrastructure pledge is welcome. But with detail lacking, no one is celebrating yet The post The Budget: pipeline promises and realities appeared first on Construction News .",
-   "ai_related": false,
-   "title_ja": "予算案：インフラ計画の公約と現実",
-   "summary_ja": "7500億ポンドのインフラ公約は歓迎されているが、詳細が不足しているため、まだ手放しで喜ぶ段階にはない。"
-  },
-  {
-   "id": "c3fb8a376040",
-   "source": "Construction News (UK)",
-   "source_id": "constructionnews_uk",
-   "category": "construction_global",
-   "lang": "en",
-   "title": "Construction administrations tick up in November",
-   "url": "https://www.constructionnews.co.uk/financial/monthly-construction-administrations/construction-administrations-tick-up-again-in-november-04-12-2026/",
-   "published": "2026-12-04T12:45+00:00",
-   "published_jst": "2026-12-04 21:45",
-   "summary": "Monthly administrations in the construction sector have increased for the second consecutive month – but the total was still the lowest for November in five years. Twenty-six firms called in administrators last month, up from 24 in October and 18 in September, according to the… The post Construction",
-   "ai_related": false,
-   "title_ja": "11月の建設業の経営破綻件数が微増",
-   "summary_ja": "建設セクターの月間破綻件数が2カ月連続で増加したものの、11月としては過去5年で最低の水準にとどまった。"
-  },
-  {
    "id": "45862f3866d7",
    "source": "GIGAZINE",
    "source_id": "gigazine",
@@ -889,21 +832,6 @@
    "ai_related": true,
    "title_ja": "Google、Chromeで警告表示回避に向け暗号化の更新を義務化",
    "summary_ja": "Googleは2027年3月から、特定の暗号鍵を使うサイトに対しChromeで全画面警告を表示すると発表し、対応を急ぐよう求めている。"
-  },
-  {
-   "id": "9e98fa3b6cce",
-   "source": "Construction News (UK)",
-   "source_id": "constructionnews_uk",
-   "category": "construction_global",
-   "lang": "en",
-   "title": "Housebuilding drags down construction activity again",
-   "url": "https://www.constructionnews.co.uk/buildings/housebuilding-drags-down-construction-activity-again-04-12-2026/",
-   "published": "2026-12-04T12:13+00:00",
-   "published_jst": "2026-12-04 21:13",
-   "summary": "Construction activity fell for the 23rd month in succession in November, according to the latest S&P Global UK Construction Purchasing Managers’ Index (PMI). The score was 43 points – the lowest reading for five months, and down from 43.6 in October. Any figure below 50… The post Housebuilding drags",
-   "ai_related": false,
-   "title_ja": "住宅建設が足かせとなり建設活動が再び低迷",
-   "summary_ja": "最新のPMIによると、英国の建設活動は23カ月連続で低下し、5カ月ぶりの低水準となった。"
   },
   {
    "id": "d344f882119e",
@@ -936,36 +864,6 @@
    "summary_ja": "住宅購入者の大幅な減少が報告される一方で、土木分野には回復の兆しも見られている。"
   },
   {
-   "id": "6ee7d2185778",
-   "source": "The Decoder",
-   "source_id": "the_decoder",
-   "category": "ai_global",
-   "lang": "en",
-   "title": "Meta blocks unlabeled AI content from Instagram recommendations as synthetic influencers flood the platform",
-   "url": "https://the-decoder.com/meta-blocks-unlabeled-ai-content-from-instagram-recommendations-as-synthetic-influencers-flood-the-platform/",
-   "published": "2026-12-04T11:38+00:00",
-   "published_jst": "2026-12-04 20:38",
-   "summary": "Meta will block unlabeled, photorealistic AI content on Instagram from recommendations and is expanding its labeling requirement to AI-generated images. Repeat offenders will have their entire profile removed from recommendations. Meta acknowledges, however, that its own detection technology is erro",
-   "ai_related": true,
-   "title_ja": "Meta、AI製インフルエンサーの氾濫を受けInstagramの推奨を制限",
-   "summary_ja": "Metaは、ラベルのないリアルなAIコンテンツのレコメンドをブロックし、規制対象を画像にも拡大すると発表した。"
-  },
-  {
-   "id": "2b9c1d4afd14",
-   "source": "Construction News (UK)",
-   "source_id": "constructionnews_uk",
-   "category": "construction_global",
-   "lang": "en",
-   "title": "Eastern Procurement unveils plans for £1.6bn housing repairs framework",
-   "url": "https://www.constructionnews.co.uk/contracts/eastern-procurement-unveils-plans-for-1-6bn-housing-repairs-framework-04-12-2026/",
-   "published": "2026-12-04T11:04+00:00",
-   "published_jst": "2026-12-04 20:04",
-   "summary": "Non-profit consortium Eastern Procurement has revealed plans for a £1.6bn repairs, maintenance and decarbonisation framework covering England and Wales. The four-year Better Homes & Estates Works & Services framework was set out in a planned procurement notice published on 3 December. Split into fiv",
-   "ai_related": false,
-   "title_ja": "Eastern Procurement、16億ポンドの住宅改修枠組みを発表",
-   "summary_ja": "非営利連合がイングランドとウェールズを対象とした、4年間で16億ポンド規模の改修・脱炭素化事業の枠組みを発表した。"
-  },
-  {
    "id": "be031b467124",
    "source": "Construction Executive",
    "source_id": "constructionexec",
@@ -979,21 +877,6 @@
    "ai_related": false,
    "title_ja": "建設工事保険市場の軟化とその背景",
    "summary_ja": "開発会社や建設会社がこの市場機会をどのように活かすことができるのかを解説する。"
-  },
-  {
-   "id": "c386451e95f2",
-   "source": "Construction News (UK)",
-   "source_id": "constructionnews_uk",
-   "category": "construction_global",
-   "lang": "en",
-   "title": "Double success for CN at journalism awards",
-   "url": "https://www.constructionnews.co.uk/sections/news/double-success-for-cn-at-journalism-awards-04-12-2026/",
-   "published": "2026-12-04T10:52+00:00",
-   "published_jst": "2026-12-04 19:52",
-   "summary": "Construction News editor Colin Marrs has won one of the top prizes at the prestigious International Building Press (IBP) awards in London. Marrs (pictured, centre) was named 2026’s News Journalist of the Year in a ceremony at the Building Centre last night (3 December), which… The post Double succes",
-   "ai_related": false,
-   "title_ja": "建設ニュース紙（CN）がジャーナリズム賞でダブル受賞",
-   "summary_ja": "ロンドンで開催された国際ビルディングプレスの授賞式で、編集長のコリン・マーズ氏が最優秀ニュース記者賞を受賞した。"
   },
   {
    "id": "3760ba1c6848",
@@ -1031,7 +914,7 @@
    "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
    "published": "2026-12-04T09:34+00:00",
    "published_jst": "2026-12-04 18:34",
-   "summary": "Article URL: https://www.timdbg.com/posts/dbgos-actor-model/ Comments URL: https://news.ycombinator.com/item?id=50758542 Points: 335 # Comments: 149",
+   "summary": "Article URL: https://www.timdbg.com/posts/dbgos-actor-model/ Comments URL: https://news.ycombinator.com/item?id=50758542 Points: 344 # Comments: 151",
    "ai_related": true,
    "title_ja": "スレッドのないOS：アクターモデルについて",
    "summary_ja": "スレッドを使用しないオペレーティングシステムの概念であるアクターモデルについての解説記事と議論を紹介する。"
@@ -1149,7 +1032,7 @@
    "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
    "published": "2026-12-04T07:24+00:00",
    "published_jst": "2026-12-04 16:24",
-   "summary": "Article URL: https://www.noemamag.com/intellectual-debt-after-generative-ai/ Comments URL: https://news.ycombinator.com/item?id=50757517 Points: 588 # Comments: 398",
+   "summary": "Article URL: https://www.noemamag.com/intellectual-debt-after-generative-ai/ Comments URL: https://news.ycombinator.com/item?id=50757517 Points: 611 # Comments: 408",
    "ai_related": true,
    "title_ja": "生成AI時代における「知の負債」",
    "summary_ja": "生成AIの普及に伴う技術的および知的な課題についての議論やコメントを紹介する。"
@@ -1480,19 +1363,6 @@
    "ai_related": true
   },
   {
-   "id": "aa5c9563c40a",
-   "source": "BuildApp News",
-   "source_id": "buildapp",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "建材とは？｜種類・部位別一覧と資材・建具との違い、選び方のポイントを解説",
-   "url": "https://news.build-app.jp/article/44249",
-   "published": "2026-12-04T03:00+00:00",
-   "published_jst": "2026-12-04 12:00",
-   "summary": "「建材」という言葉は、見積書や図面、メーカーのカタログなど現場のあちこちで使われます。しかし、資材や建具とどう違うのか、どこまでを建材と呼ぶ...",
-   "ai_related": false
-  },
-  {
    "id": "495c278bd576",
    "source": "BigGo ファイナンス",
    "source_id": "gnews_kensetsu_ai",
@@ -1568,19 +1438,6 @@
    "published": "2026-12-04T01:11+00:00",
    "published_jst": "2026-12-04 10:11",
    "summary": "",
-   "ai_related": false
-  },
-  {
-   "id": "45ed9dcb918d",
-   "source": "BuildApp News",
-   "source_id": "buildapp",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "大林組とオプライゾン、複数ビルを遠隔管理するクラウド型システムOp-BMSを共同開発",
-   "url": "https://news.build-app.jp/article/44228",
-   "published": "2026-12-04T01:00+00:00",
-   "published_jst": "2026-12-04 10:00",
-   "summary": "株式会社大林組とグループ会社の株式会社オプライゾンは2026年12月1日、クラウド型ビルマネジメントシステム「Op-BMS（オーピー・ビーエ...",
    "ai_related": false
   },
   {
@@ -1752,19 +1609,6 @@
    "summary_ja": "従来のスイッチのようなオンオフではなく、電力網の状況に合わせて柔軟に動作する次世代データセンターの可能性。"
   },
   {
-   "id": "15ce537ebe35",
-   "source": "Dellows News",
-   "source_id": "gnews_kensetsu_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "イプロス、建設・建築業向け講演を12月10日に開催",
-   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1oUXk5aVRsZDlYRF9MVkdUQjZ0MnpFVGsyOHpBQjdleklUbzlVNWUwZmx1TV9RcGRSSkpJWk1qek1OU25hVjM0?oc=5",
-   "published": "2026-12-03T23:30+00:00",
-   "published_jst": "2026-12-04 08:30",
-   "summary": "",
-   "ai_related": false
-  },
-  {
    "id": "9ca6e9fcd529",
    "source": "PR TIMES",
    "source_id": "gnews_sekokan_ai",
@@ -1776,6 +1620,19 @@
    "published_jst": "2026-12-04 08:30",
    "summary": "",
    "ai_related": true
+  },
+  {
+   "id": "15ce537ebe35",
+   "source": "Dellows News",
+   "source_id": "gnews_bim_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "イプロス、建設・建築業向け講演を12月10日に開催",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1oUXk5aVRsZDlYRF9MVkdUQjZ0MnpFVGsyOHpBQjdleklUbzlVNWUwZmx1TV9RcGRSSkpJWk1qek1OU25hVjM0?oc=5",
+   "published": "2026-12-03T23:30+00:00",
+   "published_jst": "2026-12-04 08:30",
+   "summary": "",
+   "ai_related": false
   },
   {
    "id": "a9a9d5e638d8",
@@ -2203,6 +2060,19 @@
    "summary_ja": "Nvidiaのジェンスン・フアンCEOは木曜日の上院公聴会で、顧客がチップを転売した場合、追跡するのは不可能であると証言した。"
   },
   {
+   "id": "f0399b98020f",
+   "source": "ダイヤモンド・オンライン",
+   "source_id": "gnews_zenecon_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "ゼネコン「経営耐久度」ワーストランキング【管工事274社】ワースト2位はアクーズ会津、1位は？データセンター活況の裏で失速する企業も",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1SZ3N5LTJtNXBxWDliM1ZMNWJ0eGUtTldjMmstMXhiOTRzNEdkLVQ2ZENzVGpWNzFFSkZ1Yk9fSWFXdHRyWkxvaTVxZUo?oc=5",
+   "published": "2026-12-03T19:30+00:00",
+   "published_jst": "2026-12-04 04:30",
+   "summary": "",
+   "ai_related": false
+  },
+  {
    "id": "63a15405048f",
    "source": "Simon Willison",
    "source_id": "simonw",
@@ -2437,21 +2307,6 @@
    "ai_related": true
   },
   {
-   "id": "9a16f87edd58",
-   "source": "Construction News (UK)",
-   "source_id": "constructionnews_uk",
-   "category": "construction_global",
-   "lang": "en",
-   "title": "Transdev and VolkerRail JV selected for £1.6bn Metrolink deal",
-   "url": "https://www.constructionnews.co.uk/civils/transdev-and-volkerrail-jv-selected-for-1-6bn-metrolink-deal-03-12-2026/",
-   "published": "2026-12-03T16:02+00:00",
-   "published_jst": "2026-12-04 01:02",
-   "summary": "A joint venture (JV) between Transdev and VolkerRail has been selected to operate and maintain Greater Manchester’s Metrolink tram network under a contract worth an estimated £1.6bn. Transport for Greater Manchester (TfGM) named Transdev VolkerRail yesterday (2 December) as its preferred bidder foll",
-   "ai_related": false,
-   "title_ja": "メトロリンク事業にTransdevらのJVが選定",
-   "summary_ja": "マンチェスターの路面電車メトロリンク網の運営・保守を担当する約16億ポンドの契約先として、TransdevとVolkerRailの合弁事業が選ばれた。"
-  },
-  {
    "id": "2823d63cdd31",
    "source": "NVIDIA Blog",
    "source_id": "nvidia",
@@ -2654,49 +2509,6 @@
    "published_jst": "2026-12-03 22:40",
    "summary": "",
    "ai_related": true
-  },
-  {
-   "id": "a23e40adc6b6",
-   "source": "remio",
-   "source_id": "gnews_kensetsu_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "欧州でMicrosoftのデータセンター建設に反対広がる",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPa2tySXkwOFd1QnUzalBCdUZrX0Z1eGdkcHpwU05RUXhTQXJBM2Jrb3AyaGpuM0dHb3FRNERXbm1hQnVqRFJvakhVMUZ2SlZRUU1pMTgtLWExOWdnN2hnRE9ISDdMLW5ua0ZpSnpLczM3cE1kNE9wNjhoRUFZbkRydzN6dFRLejA?oc=5",
-   "published": "2026-12-03T13:11+00:00",
-   "published_jst": "2026-12-03 22:11",
-   "summary": "",
-   "ai_related": false
-  },
-  {
-   "id": "ec02305e0a9f",
-   "source": "OpenAI News",
-   "source_id": "openai",
-   "category": "ai_global",
-   "lang": "en",
-   "title": "How we measure alignment",
-   "url": "https://openai.com/index/how-we-measure-alignment",
-   "published": "2026-12-03T12:00+00:00",
-   "published_jst": "2026-12-03 21:00",
-   "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
-   "ai_related": true,
-   "title_ja": "AIのアライメントをいかに測定するか",
-   "summary_ja": "静的評価やトレーニング中の監視、敵対的監査を通じてアライメントを測定する方法とその限界を解説。"
-  },
-  {
-   "id": "f0a353e2858f",
-   "source": "Construction Enquirer (UK)",
-   "source_id": "construction_enquirer",
-   "category": "construction_global",
-   "lang": "en",
-   "title": "Hull clears first phase of 850-home riverside revival",
-   "url": "https://www.constructionenquirer.com/2026/12/03/hull-clears-first-phase-of-850-home-riverside-revival/",
-   "published": "2026-12-03T11:30+00:00",
-   "published_jst": "2026-12-03 20:30",
-   "summary": "Whitaker Tankers buildings set to come down early in 2027 ahead of work on first 115 homes",
-   "ai_related": false,
-   "title_ja": "ハル市、850戸の川沿い再生計画の第1段階を承認",
-   "summary_ja": "最初の115戸の建設工事に向け、2027年初頭に古い建物の解体作業が開始される予定。"
   }
  ]
 }
