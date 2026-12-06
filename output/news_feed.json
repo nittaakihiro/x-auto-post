@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-06T01:16+00:00",
- "generated_at_jst": "2026-12-06 10:16",
+ "generated_at": "2026-12-06T03:13+00:00",
+ "generated_at_jst": "2026-12-06 12:13",
  "window_hours": 48,
  "counts": {
-  "construction_japan": 31,
+  "construction_japan": 27,
   "ai_global": 39,
-  "ai_japan": 26,
-  "construction_global": 29
+  "ai_japan": 21,
+  "construction_global": 20
  },
  "errors": [
   {
@@ -18,11 +18,24 @@
    "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
-   "feed": "aecmag",
-   "error": "URLError: <urlopen error [Errno 111] Connection refused>"
+   "feed": "constructionnews_uk",
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   }
  ],
  "items": [
+  {
+   "id": "0c8e5d4696d6",
+   "source": "山陽新聞",
+   "source_id": "gnews_kensetsu_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "データセンター建設に反対 米住民投票、推進１件のみ",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE40MnVkZGVvOEtRWV9uUG1XZGswWFZpX1BZY2k0QUlDVmpmVld1VFl0UGNIa2RtV0hIRDNNVXNkRDNpUGw2MG9tX0VpYTdEamVxMTdZYlF2VU0?oc=5",
+   "published": "2026-12-06T00:33+00:00",
+   "published_jst": "2026-12-06 09:33",
+   "summary": "",
+   "ai_related": false
+  },
   {
    "id": "660d9ffc0ce8",
    "source": "Yahoo!ニュース",
@@ -47,7 +60,9 @@
    "published": "2026-12-05T23:57+00:00",
    "published_jst": "2026-12-06 08:57",
    "summary": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Agent's integration with Datasette Charts ",
-   "ai_related": true
+   "ai_related": true,
+   "title_ja": "SQLiteのデータ分析を支援するAI「Datasette Agent」",
+   "summary_ja": "SQLite内のデータを分析・探索するためのAIアシスタント「Datasette Agent」の機能を紹介する動画。"
   },
   {
    "id": "78c9d60c21dd",
@@ -60,7 +75,9 @@
    "published": "2026-12-05T23:12+00:00",
    "published_jst": "2026-12-06 08:12",
    "summary": "Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM . datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This means that you can configure an API key like ",
-   "ai_related": true
+   "ai_related": true,
+   "title_ja": "Datasette向けLLM拡張機能「datasette-llm 0.2a0」リリース",
+   "summary_ja": "Datasette Agentの導入時に自動で依存関係としてインストールされ、新たなサブコマンドを追加するツール。"
   },
   {
    "id": "f9c8f6bb2c9b",
@@ -73,7 +90,9 @@
    "published": "2026-12-05T22:46+00:00",
    "published_jst": "2026-12-06 07:46",
    "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play li",
-   "ai_related": true
+   "ai_related": true,
+   "title_ja": "パランティアの忘年会を開催したブルックリンの芸術施設が批判に直面",
+   "summary_ja": "ブルックリンの非営利芸術スペース「Pioneer Works」がパランティアの忘年会を開催し、謝罪に追い込まれた。"
   },
   {
    "id": "1f9356da94f0",
@@ -98,8 +117,10 @@
    "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
    "published": "2026-12-05T20:43+00:00",
    "published_jst": "2026-12-06 05:43",
-   "summary": "Article URL: https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals Comments URL: https://news.ycombinator.com/item?id=50777628 Points: 256 # Comments: 171",
-   "ai_related": true
+   "summary": "Article URL: https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals Comments URL: https://news.ycombinator.com/item?id=50777628 Points: 309 # Comments: 207",
+   "ai_related": true,
+   "title_ja": "Anthropicはその理想を実現できていない",
+   "summary_ja": "LessWrongに投稿されたAnthropicの姿勢や理念に関する議論を取り上げた記事とコメントのページ。"
   },
   {
    "id": "03ab832ce195",
@@ -240,7 +261,7 @@
    "url": "https://www.anthropic.com/news/joint-statement-cryptography",
    "published": "2026-12-05T17:22+00:00",
    "published_jst": "2026-12-06 02:22",
-   "summary": "https://openai.com/index/joint-statement-recent-advances-cry... Comments URL: https://news.ycombinator.com/item?id=50775641 Points: 870 # Comments: 642",
+   "summary": "https://openai.com/index/joint-statement-recent-advances-cry... Comments URL: https://news.ycombinator.com/item?id=50775641 Points: 944 # Comments: 678",
    "ai_related": true,
    "title_ja": "暗号技術の最近の進展に関するAnthropicとOpenAIの共同声明",
    "summary_ja": "暗号技術の最近の進展に関するOpenAIとAnthropicの共同声明へのリンクおよびHacker News上のコメントやポイント。"
@@ -285,7 +306,7 @@
    "url": "https://mistral.ai/products/vibe/",
    "published": "2026-12-05T15:38+00:00",
    "published_jst": "2026-12-06 00:38",
-   "summary": "Article URL: https://mistral.ai/products/vibe/ Comments URL: https://news.ycombinator.com/item?id=50774578 Points: 317 # Comments: 115",
+   "summary": "Article URL: https://mistral.ai/products/vibe/ Comments URL: https://news.ycombinator.com/item?id=50774578 Points: 342 # Comments: 119",
    "ai_related": true,
    "title_ja": "Mistral Vibe：大規模コードベース向けのコーディングエージェント",
    "summary_ja": "大規模なコードベースを効率的に処理するために設計された、Mistralの新しいコーディングエージェント製品に関する情報。"
@@ -452,6 +473,19 @@
    "summary_ja": "両社はオンライン暗号の脆弱性を報告し、影響を受けないNISTの耐量子標準への早期移行を支持している。"
   },
   {
+   "id": "fd37d149ae17",
+   "source": "Dosya Haber",
+   "source_id": "gnews_kensetsu_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "政府、建設や医療にAI重点導入へ 2030年に4.8万人分の業務削減目標",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9FSHVCc0JtYWFDN2FnMHFVNUs0Y3hsNnJSc0dJNXk4SnFUaEkwYUVfYV9ReTJqbGdHWUk2Q3JRTDRkSGZONExOVnlQQzBvU25LWHQtUmFab0taWFd1NkUtVEtJMHpfOExJOEhONl9FSQ?oc=5",
+   "published": "2026-12-05T07:32+00:00",
+   "published_jst": "2026-12-05 16:32",
+   "summary": "",
+   "ai_related": false
+  },
+  {
    "id": "609b7fcf48a1",
    "source": "ArchDaily",
    "source_id": "archdaily",
@@ -590,19 +624,6 @@
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5tcVdXY2N0Y25WSW52eVpLRDlpal9tUFBVUjJvVm5ZM29KcGpjZUZNVXR3c0xMZkwya1RpREs5a3gzbHpFMkpmNFVQVzkyYjRPWW5HeVBkZUlHdnlPS0U3Ty03Z1hEaU5Xck5EVEg3clJ1UFdHUXc?oc=5",
    "published": "2026-12-04T23:30+00:00",
    "published_jst": "2026-12-05 08:30",
-   "summary": "",
-   "ai_related": false
-  },
-  {
-   "id": "a4867ee494ab",
-   "source": "Dosya Haber",
-   "source_id": "gnews_kensetsu_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "大阪・関西万博の建設費、契約変更で当初比464億円増",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ENVNuUk5OQVlSTGIyMXBIbUJXR2toUWZ0R1ZXYjFqWldIbHRlQ253X3N6aTh4aHRyUjV3QUlTczdyQkZveWhPNFZjclBzU3RHV1Q3RUtnWFJwSzJ2OUtxeVpLbVU?oc=5",
-   "published": "2026-12-04T23:26+00:00",
-   "published_jst": "2026-12-05 08:26",
    "summary": "",
    "ai_related": false
   },
@@ -862,7 +883,9 @@
    "published": "2026-12-04T16:00+00:00",
    "published_jst": "2026-12-05 01:00",
    "summary": "The construction unemployment rate was 3.2% last month. Unemployment across all industries declined to 4.0%. The post Nonresidential Construction Continues to Propel Hiring, Labor Supply Tightens first appeared on Construction Executive .",
-   "ai_related": false
+   "ai_related": false,
+   "title_ja": "非住宅建設が雇用を牽引し、労働市場は一段と逼迫",
+   "summary_ja": "先月の建設業の失業率は3.2%に低下し、全産業全体の失業率も4.0%へと低下した。"
   },
   {
    "id": "b60f50b818b9",
@@ -893,19 +916,6 @@
    "ai_related": true,
    "title_ja": "都市と開発業者の共通の基盤を見つける新しい手法",
    "summary_ja": "ニューヨーク州の郡が開発業者との連携フレームワークを作成し、AIを活用したデータベースでインフラ調整を効率化している。"
-  },
-  {
-   "id": "f924e012c2f3",
-   "source": "Infoseek",
-   "source_id": "gnews_kensetsu_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "船井総合研究所、建設・不動産・エネルギー業界向け「AIデータセンター事業コンサルティング」を提供開始",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1sUHFTdThpYjFtS1hzTG9WNzRhZENsNjFxa2hUTG5lQXFobTVxeWpWc2NVTV9ha2VVaUQySFZIUzZLanJxbWd2aHhfXzV1UnQxY1BsX0pUeHg1eFlOLXNUYmJaemt5dDhFV1RDcmZZMkxrdw?oc=5",
-   "published": "2026-12-04T14:10+00:00",
-   "published_jst": "2026-12-04 23:10",
-   "summary": "",
-   "ai_related": false
   },
   {
    "id": "2b92df48437a",
@@ -1037,84 +1047,6 @@
    "summary_ja": "AIエージェントの無制限な拡散を防いでいるのは、生存に必要な計算能力の確保と、その費用を支払うという現実的な壁である。"
   },
   {
-   "id": "08ac205950cc",
-   "source": "Construction News (UK)",
-   "source_id": "constructionnews_uk",
-   "category": "construction_global",
-   "lang": "en",
-   "title": "City plan paves way for new Broadgate skyscraper",
-   "url": "https://www.constructionnews.co.uk/buildings/city-plan-paves-way-for-new-broadgate-skyscraper-04-12-2026/",
-   "published": "2026-12-04T12:45+00:00",
-   "published_jst": "2026-12-04 21:45",
-   "summary": "British Land and Singaporean sovereign wealth fund GIC could add another skyscraper to their Broadgate estate under changes to the City of London’s planning framework. The City Plan 2040, formally adopted yesterday (3 December), identifies a new skyscraper site near Liverpool Street station. The new",
-   "ai_related": false
-  },
-  {
-   "id": "40b753b6a4ae",
-   "source": "Construction News (UK)",
-   "source_id": "constructionnews_uk",
-   "category": "construction_global",
-   "lang": "en",
-   "title": "M&E maintenance firm hits £110m turnover",
-   "url": "https://www.constructionnews.co.uk/financial/me-maintenance-firm-hits-110m-turnover-04-12-2026/",
-   "published": "2026-12-04T12:45+00:00",
-   "published_jst": "2026-12-04 21:45",
-   "summary": "Mechanical and electrical (M&E) maintenance firm Jaguar Building Services has grown its turnover and pre-tax profit after expanding its client base. The City of London-based firm posted income of £110.6m for the 12 months to 31 March 2026, up 8 per cent from the prior… The post M&E maintenance firm ",
-   "ai_related": false
-  },
-  {
-   "id": "c026a0e394d9",
-   "source": "Construction News (UK)",
-   "source_id": "constructionnews_uk",
-   "category": "construction_global",
-   "lang": "en",
-   "title": "Dozen school sites to pilot low-carbon building methods",
-   "url": "https://www.constructionnews.co.uk/government/dozen-school-sites-to-pilot-low-carbon-construction-04-12-2026/",
-   "published": "2026-12-04T12:45+00:00",
-   "published_jst": "2026-12-04 21:45",
-   "summary": "The Department for Education (DfE) has revealed plans for a £23.5m construction contract to trial low-carbon building methods across 12 unnamed school sites in England. The scheme would involve the offsite manufacture and installation of up to nine standalone ultra-low-carbon classroom modules, alon",
-   "ai_related": false
-  },
-  {
-   "id": "7998f6adef01",
-   "source": "Construction News (UK)",
-   "source_id": "constructionnews_uk",
-   "category": "construction_global",
-   "lang": "en",
-   "title": "CECA backs contract reform after MP flags 15-year-old M40 surveys",
-   "url": "https://www.constructionnews.co.uk/civils/ceca-backs-contract-reform-after-mp-flags-15-year-old-m40-surveys-04-12-2026/",
-   "published": "2026-12-04T12:45+00:00",
-   "published_jst": "2026-12-04 21:45",
-   "summary": "The Civil Engineering Contractors Association (CECA) has backed calls to change how highways contracts are packaged to give specialist firms a better chance of bidding for inspection and repair work. It comes after Conservative MP for Windsor Jack Rankin told parliament that, according to Roger… The",
-   "ai_related": false
-  },
-  {
-   "id": "1146d97ee9e2",
-   "source": "Construction News (UK)",
-   "source_id": "constructionnews_uk",
-   "category": "construction_global",
-   "lang": "en",
-   "title": "The Budget: pipeline promises and realities",
-   "url": "https://www.constructionnews.co.uk/sections/long-reads/features/the-budget-pipeline-promises-and-realities-04-12-2026/",
-   "published": "2026-12-04T12:45+00:00",
-   "published_jst": "2026-12-04 21:45",
-   "summary": "The £750bn infrastructure pledge is welcome. But with detail lacking, no one is celebrating yet The post The Budget: pipeline promises and realities appeared first on Construction News .",
-   "ai_related": false
-  },
-  {
-   "id": "c3fb8a376040",
-   "source": "Construction News (UK)",
-   "source_id": "constructionnews_uk",
-   "category": "construction_global",
-   "lang": "en",
-   "title": "Construction administrations tick up in November",
-   "url": "https://www.constructionnews.co.uk/financial/monthly-construction-administrations/construction-administrations-tick-up-again-in-november-04-12-2026/",
-   "published": "2026-12-04T12:45+00:00",
-   "published_jst": "2026-12-04 21:45",
-   "summary": "Monthly administrations in the construction sector have increased for the second consecutive month – but the total was still the lowest for November in five years. Twenty-six firms called in administrators last month, up from 24 in October and 18 in September, according to the… The post Construction",
-   "ai_related": false
-  },
-  {
    "id": "45862f3866d7",
    "source": "GIGAZINE",
    "source_id": "gigazine",
@@ -1126,32 +1058,6 @@
    "published_jst": "2026-12-04 21:32",
    "summary": "サイバーセキュリティ企業のNebuSecが、自律的にハッキングを行うAIエージェントを逆にハッキングするハニーポット「ArtexPot」を2026年11月28日に公開しました。NebuSecが実施した初期実験では、約92％のケースでAIエージェントの実行環境を乗っ取ることに成功しています。 続きを読む...",
    "ai_related": true
-  },
-  {
-   "id": "fc4134431540",
-   "source": "BigGo ファイナンス",
-   "source_id": "gnews_kensetsu_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "米テラウルフ、アンソロピック向けデータセンター建設で50億ドル債券発行を計画",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBtSFFwNGlUQjBBbXE5OFE5VmhpSWJKWWl5T1ZfTmZyYXJtWlhvNWhDdGhXbHpmdnFIREFGVWZjZlZCcEN5TVRPbUNPMWRlSHg5S21PNWN4YU9rYjFZOEZ0WHYxNjNUVFpwcE5PUTVtRXBoM29o?oc=5",
-   "published": "2026-12-04T12:25+00:00",
-   "published_jst": "2026-12-04 21:25",
-   "summary": "",
-   "ai_related": false
-  },
-  {
-   "id": "9e98fa3b6cce",
-   "source": "Construction News (UK)",
-   "source_id": "constructionnews_uk",
-   "category": "construction_global",
-   "lang": "en",
-   "title": "Housebuilding drags down construction activity again",
-   "url": "https://www.constructionnews.co.uk/buildings/housebuilding-drags-down-construction-activity-again-04-12-2026/",
-   "published": "2026-12-04T12:13+00:00",
-   "published_jst": "2026-12-04 21:13",
-   "summary": "Construction activity fell for the 23rd month in succession in November, according to the latest S&P Global UK Construction Purchasing Managers’ Index (PMI). The score was 43 points – the lowest reading for five months, and down from 43.6 in October. Any figure below 50… The post Housebuilding drags",
-   "ai_related": false
   },
   {
    "id": "d344f882119e",
@@ -1184,19 +1090,6 @@
    "summary_ja": "住宅購入者の大幅な減少が報告される一方で、土木分野には回復の兆しも見られている。"
   },
   {
-   "id": "2b9c1d4afd14",
-   "source": "Construction News (UK)",
-   "source_id": "constructionnews_uk",
-   "category": "construction_global",
-   "lang": "en",
-   "title": "Eastern Procurement unveils plans for £1.6bn housing repairs framework",
-   "url": "https://www.constructionnews.co.uk/contracts/eastern-procurement-unveils-plans-for-1-6bn-housing-repairs-framework-04-12-2026/",
-   "published": "2026-12-04T11:04+00:00",
-   "published_jst": "2026-12-04 20:04",
-   "summary": "Non-profit consortium Eastern Procurement has revealed plans for a £1.6bn repairs, maintenance and decarbonisation framework covering England and Wales. The four-year Better Homes & Estates Works & Services framework was set out in a planned procurement notice published on 3 December. Split into fiv",
-   "ai_related": false
-  },
-  {
    "id": "be031b467124",
    "source": "Construction Executive",
    "source_id": "constructionexec",
@@ -1207,20 +1100,9 @@
    "published": "2026-12-04T11:00+00:00",
    "published_jst": "2026-12-04 20:00",
    "summary": "Here is how development and construction firms can seize the opportunity. The post The Builder’s Risk Insurance Market Has Softened first appeared on Construction Executive .",
-   "ai_related": false
-  },
-  {
-   "id": "c386451e95f2",
-   "source": "Construction News (UK)",
-   "source_id": "constructionnews_uk",
-   "category": "construction_global",
-   "lang": "en",
-   "title": "Double success for CN at journalism awards",
-   "url": "https://www.constructionnews.co.uk/sections/news/double-success-for-cn-at-journalism-awards-04-12-2026/",
-   "published": "2026-12-04T10:52+00:00",
-   "published_jst": "2026-12-04 19:52",
-   "summary": "Construction News editor Colin Marrs has won one of the top prizes at the prestigious International Building Press (IBP) awards in London. Marrs (pictured, centre) was named 2026’s News Journalist of the Year in a ceremony at the Building Centre last night (3 December), which… The post Double succes",
-   "ai_related": false
+   "ai_related": false,
+   "title_ja": "建設工事保険市場が軟化、開発・建設企業に好機",
+   "summary_ja": "建設工事保険（Builder's Risk Insurance）の市場環境が軟化する中、開発・建設企業がこの機を活かす方法を解説。"
   },
   {
    "id": "3760ba1c6848",
@@ -1365,6 +1247,19 @@
    "summary_ja": "売上高25百万英ポンドを誇るコンクリート躯体工事業者が、先月現場から撤退したことを受けた債権者集会が開催される。"
   },
   {
+   "id": "6e25488aa68b",
+   "source": "DXマガジン",
+   "source_id": "gnews_kensetsu_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "【地域の電気やインフラも鍵に】AIデータセンターの事業化支援が始まる、コンテナ型の小型施設や電力確保設計",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5QYUdSQ3YxYXBEOFNGbkVVY2NMQjVoaGtsVU9ib1gzRUFFdFJ4YWduNmpFeHo4NlltckZTbGhQSDVRdWxFZEZ0UDk2YXJhWlU?oc=5",
+   "published": "2026-12-04T07:11+00:00",
+   "published_jst": "2026-12-04 16:11",
+   "summary": "",
+   "ai_related": false
+  },
+  {
    "id": "19fc109e3c35",
    "source": "建設通信新聞Digital",
    "source_id": "gnews_kensetsu_ai",
@@ -1426,6 +1321,19 @@
    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBoMF9fMnhEUmV2Z2NsSmpSeWo4TDdRZmRRSWQyN3lld0t0R2tMcEZkOXU1cXhGRlFiOHpYbzYwUVYzUjNZSmZWVG5FOXZqcFRWNFV3?oc=5",
    "published": "2026-12-04T06:36+00:00",
    "published_jst": "2026-12-04 15:36",
+   "summary": "",
+   "ai_related": false
+  },
+  {
+   "id": "5b2e6c2596a9",
+   "source": "BigGo ファイナンス",
+   "source_id": "gnews_kensetsu_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "トランプ大統領、審批改革法案に署名 中国が4年で原子力発電所11基建設と感慨",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE80eDNGdVlJZHdRX1hMVjNSdzlZaTBXUURiMF9Jek1mUkhfTnRnWWhyWDdrdGdLOUtFc0JENEs3ZDFrZ1dpWlpCc0x1RUdWdGY5SldmNDJLa1c0WFY3NWZjNXRqZFFxdExid01vN2VyRzM0a2RR?oc=5",
+   "published": "2026-12-04T06:35+00:00",
+   "published_jst": "2026-12-04 15:35",
    "summary": "",
    "ai_related": false
   },
@@ -1521,19 +1429,6 @@
    "ai_related": true
   },
   {
-   "id": "a1ec7e040773",
-   "source": "GIGAZINE",
-   "source_id": "gigazine",
-   "category": "ai_japan",
-   "lang": "ja",
-   "title": "画像生成AI「FLUX 3.1 Image」が登場、低価格＆高速でGoogleのNano Banana 2.1を超える性能",
-   "url": "https://gigazine.net/news/20261204-flux-3-1-image/",
-   "published": "2026-12-04T05:05+00:00",
-   "published_jst": "2026-12-04 14:05",
-   "summary": "AI開発企業のBlack Forest Labsが画像生成AI「FLUX 3.1 Image」を現地時間の2026年12月3日にリリースしました。 続きを読む...",
-   "ai_related": true
-  },
-  {
    "id": "6471ac94b640",
    "source": "Dellows News",
    "source_id": "gnews_kensetsu_dx",
@@ -1586,19 +1481,6 @@
    "ai_related": true
   },
   {
-   "id": "c16503af3a61",
-   "source": "GIGAZINE",
-   "source_id": "gigazine",
-   "category": "ai_japan",
-   "lang": "ja",
-   "title": "NVIDIAの顧問弁護士が「アリス・フアンはNVIDIAでの職を求めてきた」と証言",
-   "url": "https://gigazine.net/news/20261204-alice-huang-job-hunting-nvidia/",
-   "published": "2026-12-04T04:00+00:00",
-   "published_jst": "2026-12-04 13:00",
-   "summary": "NVIDIAのジェンスン・フアンCEOの不倫相手で、中国への違法な半導体輸出に関わった疑いがかけられているアリス・フアン氏について、NVIDIAの法務顧問が新たに「アリス・フアン氏から入社の希望があった」と証言したことが分かりました。 続きを読む...",
-   "ai_related": true
-  },
-  {
    "id": "8e54c7e830e0",
    "source": "トウシル",
    "source_id": "gnews_kensetsu_ai",
@@ -1647,110 +1529,6 @@
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBILVh1NFNBTFRPRm11TEVQeHlKTmU3ZEl4RHMwTXhKbzlobXByeXhLaHBObW9lX3pWa1dORmNoYVdEZGk0RnREZ0NyTGJqUTYwV3hxMF9uNGM4QWh3d2gyaGFUNmFFd3MwTkd1eEtmUzNHLXlZ?oc=5",
    "published": "2026-12-04T03:25+00:00",
    "published_jst": "2026-12-04 12:25",
-   "summary": "",
-   "ai_related": true
-  },
-  {
-   "id": "aa5c9563c40a",
-   "source": "BuildApp News",
-   "source_id": "buildapp",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "建材とは？｜種類・部位別一覧と資材・建具との違い、選び方のポイントを解説",
-   "url": "https://news.build-app.jp/article/44249",
-   "published": "2026-12-04T03:00+00:00",
-   "published_jst": "2026-12-04 12:00",
-   "summary": "「建材」という言葉は、見積書や図面、メーカーのカタログなど現場のあちこちで使われます。しかし、資材や建具とどう違うのか、どこまでを建材と呼ぶ...",
-   "ai_related": false
-  },
-  {
-   "id": "495c278bd576",
-   "source": "BigGo ファイナンス",
-   "source_id": "gnews_kensetsu_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "AI算力インフラが点火、中国建築系中央企業が「6つのネットワーク」に殺到し第2の成長曲線を目指す",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBmcDFTeEpDVHZjTlEydDdmRjVTZ0lxaWJjLUF6V2d2M3dFS2NrcHdNZVZKNE1JbjBzMWxBTzdwMzJ0OXQ2OGVqQl9sVjFmZDIzVXFRd0FTQkpMU0NvaUFseXd5VlctVE8tZzZlWE9RRTlVczd3?oc=5",
-   "published": "2026-12-04T02:36+00:00",
-   "published_jst": "2026-12-04 11:36",
-   "summary": "",
-   "ai_related": false
-  },
-  {
-   "id": "cda71c097fed",
-   "source": "Infoseek",
-   "source_id": "gnews_bim_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "ONESTRUCTION、地すべり対策工の設計に多目的最適化を適用する共同検証を実施",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAwOGEyNEpvbGgzcVNWNUN0M3B3THNlXzVaVlhBMXFEbkc1TGVkemh2VGs4SjdmS1hkREdORkxteHhFYURHbkoxb3lxMEJsb2V0OElwc0lCUktDTDRobDBiWDgyMWNWUXpBSXhuUWcyUmtMZw?oc=5",
-   "published": "2026-12-04T02:15+00:00",
-   "published_jst": "2026-12-04 11:15",
-   "summary": "",
-   "ai_related": false
-  },
-  {
-   "id": "e158428f0bd5",
-   "source": "ITmedia AI+",
-   "source_id": "itmedia_ai",
-   "category": "ai_japan",
-   "lang": "ja",
-   "title": "熟練者の知見とAIで検図効率化へ、神奈川機器工業が専用アプリ導入",
-   "url": "https://monoist.itmedia.co.jp/mn/articles/2612/04/news014.html",
-   "published": "2026-12-04T02:00+00:00",
-   "published_jst": "2026-12-04 11:00",
-   "summary": "アクセラテクノロジは、神奈川機器工業における検図業務専用のAIアプリの導入事例を発表した。過去の承認済み図面や仕様書、熟練者の判断ノウハウを活用し、マルチモーダル生成AIによる図面の照合を通じて、検図業務の効率化と設計品質の向上を目指す。",
-   "ai_related": true
-  },
-  {
-   "id": "7fa8fdba30d6",
-   "source": "ライブドアニュース",
-   "source_id": "gnews_kensetsu_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "【画像】船井総合研究所、建設・不動産・エネルギー業界向け「AIデータセンター事業コンサルティング」を提供開始",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAzQUZrdFVCME5WdE5jVXk3UEZxdlJRZHptU0ZJUzZ5OGlRcXZleVJ5bTE1Wl9JSXd4cG9CUWU5ckJyR25zdDRNOFJ4MkY2U3FpbnZJaTZyNnlRMGRGNEttdDI3bjFxZEtIbDZKLTlVdnJXS1ZtM093?oc=5",
-   "published": "2026-12-04T02:00+00:00",
-   "published_jst": "2026-12-04 11:00",
-   "summary": "",
-   "ai_related": false
-  },
-  {
-   "id": "3fb1ddc2d8e9",
-   "source": "ITmedia AI+",
-   "source_id": "itmedia_ai",
-   "category": "ai_japan",
-   "lang": "ja",
-   "title": "OpenAI、AIのアライメントを測る3つの手法を解説 AIがテストを見抜く問題も",
-   "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003714/",
-   "published": "2026-12-04T01:47+00:00",
-   "published_jst": "2026-12-04 10:47",
-   "summary": "OpenAIは、AIモデルのアライメント評価手法を解説するブログを公開した。既知リスクの定型テスト、学習・運用時の行動監視、AIエージェントによる敵対的監査の3手法を組み合わせているという。高性能化に伴いAIがテストを見抜く割合が高まっており、評価手法の改善に注力する方針だ。",
-   "ai_related": true
-  },
-  {
-   "id": "167b0f7084fe",
-   "source": "ITmedia AI+",
-   "source_id": "itmedia_ai",
-   "category": "ai_japan",
-   "lang": "ja",
-   "title": "自社データセンターでClaudeやChatGPTを運用可能に 「AWS AI Factories」がサービス拡充へ",
-   "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003713/",
-   "published": "2026-12-04T01:41+00:00",
-   "published_jst": "2026-12-04 10:41",
-   "summary": "米Amazon Web Servicesは、顧客のデータセンターにAI基盤を構築する「AWS AI Factories」の新たなサービスとして、OpenAIとAnthropicが提供するAIモデルの対応を発表しました。",
-   "ai_related": true
-  },
-  {
-   "id": "cf9e3273ccb2",
-   "source": "매일경제",
-   "source_id": "gnews_kensetsu_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "「ロボットが測量し、AIが図面を分析」…大宇建設、スマート建設技術を高度化",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBLTzZGaWs2RGE2Ykt0VmY2V3U0UXNHM1kzamtDa0drYS1MRXZ6b3NXeEpBSFhWcjBNM2JNM3p3YVBjd2xlMXgtZDF0M1c3SmhVU0VUdkFR?oc=5",
-   "published": "2026-12-04T01:39+00:00",
-   "published_jst": "2026-12-04 10:39",
    "summary": "",
    "ai_related": true
   }
