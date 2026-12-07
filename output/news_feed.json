@@ -1,36 +1,89 @@
 {
- "generated_at": "2026-12-07T09:01+00:00",
- "generated_at_jst": "2026-12-07 18:01",
+ "generated_at": "2026-12-07T09:56+00:00",
+ "generated_at_jst": "2026-12-07 18:56",
  "window_hours": 48,
  "counts": {
-  "construction_japan": 45,
-  "ai_japan": 25,
-  "construction_global": 1,
-  "ai_global": 33
+  "construction_global": 3,
+  "ai_global": 33,
+  "construction_japan": 55,
+  "ai_japan": 25
  },
  "errors": [
   {
+   "feed": "deepmind",
+   "error": "ParseError: not well-formed (invalid token): line 1, column 0"
+  },
+  {
    "feed": "venturebeat_ai",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "feed": "gnews_bim_ai",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "feed": "gnews_zenecon_ai",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "feed": "gnews_sekisan_ai",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "feed": "gnews_kensetsu_dx",
    "error": "HTTPError: HTTP Error 429: Too Many Requests"
   }
  ],
  "items": [
+  {
+   "id": "ad7ef8482ec7",
+   "source": "PBC Today (UK)",
+   "source_id": "pbctoday",
+   "category": "construction_global",
+   "lang": "en",
+   "title": "What an IFC file should preserve in a BIM model exchange",
+   "url": "https://www.pbctoday.co.uk/news/digital-construction-news/bim-news/what-an-ifc-file-should-preserve-a-bim-model-exchange/168295/",
+   "published": "2026-12-07T09:45+00:00",
+   "published_jst": "2026-12-07 18:45",
+   "summary": "Opening a model successfully is only the first exchange test. Construction teams also need to establish whether the receiving system can use the identities, properties and relationships required for the job. The post What an IFC file should preserve in a BIM model exchange appeared first on Planning",
+   "ai_related": true
+  },
+  {
+   "id": "40049c5edf6c",
+   "source": "The Decoder",
+   "source_id": "the_decoder",
+   "category": "ai_global",
+   "lang": "en",
+   "title": "US intelligence wants new limits on AI research that could one day help crack the internet's encryption",
+   "url": "https://the-decoder.com/us-intelligence-wants-new-limits-on-ai-research-that-could-one-day-help-crack-the-internets-encryption/",
+   "published": "2026-12-07T09:37+00:00",
+   "published_jst": "2026-12-07 18:37",
+   "summary": "The NSA is considering restrictions on AI-assisted cryptography research after Anthropic, OpenAI, and Google reported unexpectedly rapid progress on mathematical methods that could break encryption. According to a joint statement from OpenAI and Anthropic, there is no immediate threat, and the weakn",
+   "ai_related": true
+  },
+  {
+   "id": "8a6c40ba1256",
+   "source": "ITmedia",
+   "source_id": "gnews_sekokan_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "電設記号の拾い出し時間を約44％削減 パナソニックEWの電気工事向けAI：第11回 JAPAN BUILD TOKYO（1/2 ページ）",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE02SFZmZm9lZXRjRjJqQWtENjVCVGZfcEllaDBtdXFpTjVUNlRFVzR1R2dWZU9DenVBTUk5UVF1NDNCaERYX1NyY0VoODR5N0E3aTBudTNPZGFoMFB6R2FWWmhNdjBXb01LZzRFOA?oc=5",
+   "published": "2026-12-07T09:34+00:00",
+   "published_jst": "2026-12-07 18:34",
+   "summary": "",
+   "ai_related": false
+  },
+  {
+   "id": "e735b7682f57",
+   "source": "PBC Today (UK)",
+   "source_id": "pbctoday",
+   "category": "construction_global",
+   "lang": "en",
+   "title": "AI runs on infrastructure and somebody needs to build it",
+   "url": "https://www.pbctoday.co.uk/news/digital-construction-news/construction-technology-news/ai-runs-on-infrastructure-and-somebody-needs-to-build-it/168278/",
+   "published": "2026-12-07T09:15+00:00",
+   "published_jst": "2026-12-07 18:15",
+   "summary": "Much of the conversation about artificial intelligence focuses on models, processors and computing power, even though none of it works without the physical infrastructure being built around it. That creates a practical opportunity for our industry: use AI to help deliver the infrastructure on which ",
+   "ai_related": true
+  },
+  {
+   "id": "5fee0df0357c",
+   "source": "NHKニュース",
+   "source_id": "gnews_kensetsu_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "政府 AI活用の行動計画まとめる 医療 建設などに重点導入へ",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAtQndrOWhVY2lodnV4WFZNUWxXVEFwWExxU1VSeVJZb1dQMHRkUENrWnU3VlFRMEhrMDBqXzRVaVE4ZDJlVzNNdVpCNkJGZWgyXzFSTzlWeUpiRERaa1lZ?oc=5",
+   "published": "2026-12-07T09:15+00:00",
+   "published_jst": "2026-12-07 18:15",
+   "summary": "",
+   "ai_related": false
+  },
   {
    "id": "313d62f9d4b5",
    "source": "日本経済新聞",
@@ -41,19 +94,6 @@
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1CeTZPMXFuWi11azhzdGtMdWFSWWhXQU5qODdjNFZ5aFlvNUpQa00yN2p6dlNaYWZCWk5yc2F5SFpmcWpqZWlicmhUeUEyVW5fRHlSRFdqc1NXRDZTNlZlNTJmdFhRX3lGdVNhMg?oc=5",
    "published": "2026-12-07T08:57+00:00",
    "published_jst": "2026-12-07 17:57",
-   "summary": "",
-   "ai_related": false
-  },
-  {
-   "id": "db5ff0ff81ab",
-   "source": "北海道新聞デジタル",
-   "source_id": "gnews_kensetsu_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "病院のAI活用「50％以上に」 政府、建設など分野別で目標値",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ER0UtY1phZXNBdC16cE92cHdOOGxyNkRWb21LcEVYRzY0ZldKU2t5NWNUNkJFc29VZ2FXemN4bjhnRjVIU0FKQkIxcG1mczQ1NjZ5aWJ3cnRXUQ?oc=5",
-   "published": "2026-12-07T08:46+00:00",
-   "published_jst": "2026-12-07 17:46",
    "summary": "",
    "ai_related": false
   },
@@ -71,6 +111,19 @@
    "ai_related": false
   },
   {
+   "id": "57dc31c8a6db",
+   "source": "西日本新聞me",
+   "source_id": "gnews_kensetsu_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "病院のAI活用「50％以上に」 政府、建設など分野別で目標値",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1HRE1VTVpUMnJ1SDlCSm5fVTFCOXFIUVdoTjNDVFRDaHlqYmJCclltaEgxNVVETDdWcndPMEl6eEw3ODh3UWFabHMtZXktOVVZZ2N3YlZB?oc=5",
+   "published": "2026-12-07T08:40+00:00",
+   "published_jst": "2026-12-07 17:40",
+   "summary": "",
+   "ai_related": false
+  },
+  {
    "id": "4af7d6166b7b",
    "source": "佐賀新聞",
    "source_id": "gnews_kensetsu_ai",
@@ -78,6 +131,19 @@
    "lang": "ja",
    "title": "病院のＡＩ活用「５０％以上に」 政府、建設など分野別で目標値 | | 全国のニュース",
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1yQk52b1o3bExJQkdGVldBOFY1bnJ6aHFOOThQUDFoU2k0LW9Sb1J6d0x4c0tSVVdCMGlQV2lGdjZyaUlydzZVaDJnQjBkbjRqVTlJbWVn?oc=5",
+   "published": "2026-12-07T08:40+00:00",
+   "published_jst": "2026-12-07 17:40",
+   "summary": "",
+   "ai_related": true
+  },
+  {
+   "id": "be26dd857217",
+   "source": "南日本新聞",
+   "source_id": "gnews_kensetsu_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "【写真】病院のＡＩ活用「５０％以上に」 政府、建設など分野別で目標値",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBjVVFMaVdVYXd4ak11MzJQeFppckl2TEI2Z3VaMVRCeC0wUXZCYmxzbnc5THNUVlo0cm80TnNXcGZHanlpMlN5WXJtWG5UckVuQ0xLSTZRTVJOZlMzdnFsckdTWTJWTmx0?oc=5",
    "published": "2026-12-07T08:40+00:00",
    "published_jst": "2026-12-07 17:40",
    "summary": "",
@@ -149,6 +215,19 @@
    "ai_related": true
   },
   {
+   "id": "3d52b25c0895",
+   "source": "ｄメニューニュース",
+   "source_id": "gnews_bim_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "マウスコンピューター、建設DXを支えるPCを一挙展示 点群処理やローカルLLMにも対応",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFByQ1I0aVlXRE1OaWZJRmdIT05GRlQ4dzJQVWlwS0hWSXg4U1FTQzh0WTRIbnpDNGpHcXhlRjFfeGp0cXVwdXh6V2FieDZHZ1F2VVdqdFRLNTBWVTJmWm51SFR2MlgyWEFIRUN5MFMtekwwbFQxbFVpbzROQUzSAXxBVV95cUxQckNSNGlZV0RNTmlmSUZnSE9ORkZUOHcyUFVpcEtIVkl4OFNRU0M4dFk0SG56QzRqR3F4ZUYxX3hqdHF1cHV4eldhYng2R2dRdlVXanRUSzUwVlUyZlpudUhUdjJYMlhBSEVDeTBTLXpMMGxUMWxVaW80TkFM?oc=5",
+   "published": "2026-12-07T06:05+00:00",
+   "published_jst": "2026-12-07 15:05",
+   "summary": "",
+   "ai_related": true
+  },
+  {
    "id": "de79a2454766",
    "source": "AEC Magazine",
    "source_id": "aecmag",
@@ -188,17 +267,30 @@
    "ai_related": true
   },
   {
-   "id": "65f91d56ff65",
-   "source": "Yahoo!ニュース",
+   "id": "354081314532",
+   "source": "クラウド Watch",
    "source_id": "gnews_kensetsu_ai",
    "category": "construction_japan",
    "lang": "ja",
-   "title": "船井総研、建設・不動産・エネルギー業界向けに「AIデータセンター事業コンサルティング」を提供（クラウド Watch）",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5sTHFBRVZRblhKUW9iY1UzWnd1cExHTEphYzFpdGFSaGtRNTRoU0ptbGQ3YmNONkpCZHBXMHBKZzRjQ2pVNGpCWFpmQ3lwYXRQTnVKdkdXeXV5b2VGalNLNE8wOW9mRlJ5T1VxejloeHUtdjRoWTVGWW5RcV9wR2s?oc=5",
+   "title": "船井総研、建設・不動産・エネルギー業界向けに「AIデータセンター事業コンサルティング」を提供",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5vQU5wdGN5cVpiYWVsakhtS2xhd1pEQjlLaGR0Q3pXaVMwUHVRUjBqbTZNU2FOTW93dDhaNFF5eXZaVl9xRERlejkyVWZZVklrTXlTc1NoNndpY1pIX3hTRUZRbjh6Rkk?oc=5",
    "published": "2026-12-07T05:41+00:00",
    "published_jst": "2026-12-07 14:41",
    "summary": "",
    "ai_related": false
+  },
+  {
+   "id": "eaa187b2edd4",
+   "source": "クラフトバンク総研",
+   "source_id": "gnews_kensetsu_dx",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "FabLab Studioが建設DX研究の成果を公開",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBhdUtKTy1KVUhWaDY0NWczWTUxWjExUFVwSnlnUi1FekhpOGtUNTNYZDZOM3diZG9rai10WE4tWFBKNlF4SlJUMC1mX0dMeUFjYURvcTJIc0p1SjNVYWpzTA?oc=5",
+   "published": "2026-12-07T05:34+00:00",
+   "published_jst": "2026-12-07 14:34",
+   "summary": "",
+   "ai_related": true
   },
   {
    "id": "21811669dfc5",
@@ -292,6 +384,19 @@
    "ai_related": false
   },
   {
+   "id": "cb345df802f4",
+   "source": "新建ハウジング",
+   "source_id": "gnews_sekisan_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "アーキロイド、「住宅積算AI」正式版の提供を開始",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE56ZTNHd0JlNkpITzNqYm5VaGxrTVdZYURWTEtnR1FYTFZpcmJYbVBFWXBZNDVQLVJoOHliOTdlV3JZUTVuLUwxSl9UMmVCay0tenc?oc=5",
+   "published": "2026-12-07T03:53+00:00",
+   "published_jst": "2026-12-07 12:53",
+   "summary": "",
+   "ai_related": false
+  },
+  {
    "id": "c4c156de683f",
    "source": "ｄメニューニュース",
    "source_id": "gnews_kensetsu_ai",
@@ -370,6 +475,19 @@
    "ai_related": true
   },
   {
+   "id": "41997eeb6dd5",
+   "source": "47NEWS",
+   "source_id": "gnews_kensetsu_dx",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "「本社は金を生まない」は過去の話 宇都宮の建設会社が19億円を投じた「DX・人づくり」の全貌 成長への道しるべ",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5qejEtSmxSOGt0WjRkOTRheEZwWTNDTnF0aG5XdGQ4X3laaWs2QVBMdUVXVG5odlFxd0tSVnJRLVBYTFpEN0lvY2lCbw?oc=5",
+   "published": "2026-12-07T02:30+00:00",
+   "published_jst": "2026-12-07 11:30",
+   "summary": "",
+   "ai_related": true
+  },
+  {
    "id": "3088927e4ad3",
    "source": "디지털투데이",
    "source_id": "gnews_kensetsu_ai",
@@ -383,13 +501,13 @@
    "ai_related": false
   },
   {
-   "id": "eabeac353c97",
+   "id": "a911ba92f12c",
    "source": "ITmedia",
    "source_id": "gnews_kensetsu_ai",
    "category": "construction_japan",
    "lang": "ja",
    "title": "建設業の「根拠が見える」AI文書作成、日立ソリューションズが転記作業の効率化と証跡管理を実現",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1kQURYMHFGeHdEMFQwSVVNV2ZXcFFScXpRVmFQTlRyVTRCbnhNZVNDVWZEd3hXb3pkU2VhUFB5V0g2U2N5TjZfRnBvSl9rU1NmR3NIWjMzWDhnME0tZEl2T3ZMa0VaTVk0aXA0eWdqUQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0yY2JpazRqeWdoUDQ2MzJvbUZGcXliUkpPbWw4TERVMUR5MEIwZzdCVjVPX0x5SkdvYnViZ05IckFvZ1BiVjVOcW40QWdzeXREN3dKcXFYRUZWLWFqZldScXJfMWNVTmx5UzNyeDZxMA?oc=5",
    "published": "2026-12-07T01:36+00:00",
    "published_jst": "2026-12-07 10:36",
    "summary": "",
@@ -483,10 +601,23 @@
    "url": "https://twitter.com/game00dev/status/2129709935953076495",
    "published": "2026-12-06T22:53+00:00",
    "published_jst": "2026-12-07 07:53",
-   "summary": "Article URL: https://twitter.com/game00dev/status/2129709935953076495 Comments URL: https://news.ycombinator.com/item?id=50788769 Points: 376 # Comments: 103",
+   "summary": "Article URL: https://twitter.com/game00dev/status/2129709935953076495 Comments URL: https://news.ycombinator.com/item?id=50788769 Points: 413 # Comments: 111",
    "ai_related": true,
    "title_ja": "Claude、バグ報告の作成でユーザーのトークンを消費",
    "summary_ja": "Anthropicへのバグ報告作成にClaudeを使用する際、ユーザー自身のトークンが消費される仕様になり物議を醸している。"
+  },
+  {
+   "id": "0493e9c380a7",
+   "source": "デジコン",
+   "source_id": "gnews_bim_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "4脚ロボットがBIM/CIMと双方向で連携。イクシス、「Vision60」の「i-Con Walker」連携を完了",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBsNU9CRGFqQWxMWkwtOHJhalNPLTBLdDVPamRHVkdrQ0NQTWZqdmk1QlJLXzlGTXI1ekw0TXhMS1l5bEFZaHJkWW5VSUJBcWxheHpB?oc=5",
+   "published": "2026-12-06T22:03+00:00",
+   "published_jst": "2026-12-07 07:03",
+   "summary": "",
+   "ai_related": true
   },
   {
    "id": "71cbc7de59ad",
@@ -805,7 +936,7 @@
    "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
    "published": "2026-12-06T20:29+00:00",
    "published_jst": "2026-12-07 05:29",
-   "summary": "Article URL: https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/ Comments URL: https://news.ycombinator.com/item?id=50787397 Points: 300 # Comments: 298",
+   "summary": "Article URL: https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/ Comments URL: https://news.ycombinator.com/item?id=50787397 Points: 323 # Comments: 312",
    "ai_related": true,
    "title_ja": "米NSA、AI活用した暗号技術の研究に制限を検討",
    "summary_ja": "米国家安全保障局（NSA）が、人工知能を活用した暗号技術の開発や研究に対する新たな制限措置の導入を検討している。"
@@ -820,7 +951,7 @@
    "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
    "published": "2026-12-06T20:21+00:00",
    "published_jst": "2026-12-07 05:21",
-   "summary": "Article URL: https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi Comments URL: https://news.ycombinator.com/item?id=50787332 Points: 634 # Comments: 356",
+   "summary": "Article URL: https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi Comments URL: https://news.ycombinator.com/item?id=50787332 Points: 648 # Comments: 362",
    "ai_related": true,
    "title_ja": "ラトニック氏のNvidia調査への介入で部下がFBIへ",
    "summary_ja": "ラトニック氏によるNvidiaの調査への度重なる介入に耐かねた部下たちが、FBIに通報していたことが明らかになった。"
@@ -848,6 +979,19 @@
    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1PNmRCWGd4eDVOS2xWaXlQNDZvcmw1YWNTV3M0Y2xUYTg5Tm1hN0JTdmNrVnRwcXc4OG9DYmxiM2tyeHpPUklkOXFENA?oc=5",
    "published": "2026-12-06T20:00+00:00",
    "published_jst": "2026-12-07 05:00",
+   "summary": "",
+   "ai_related": true
+  },
+  {
+   "id": "83566ae115db",
+   "source": "建設通信新聞Digital",
+   "source_id": "gnews_kensetsu_dx",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "最優秀賞はEdgeLab/PoC実証検討権を付与/建設DXアワード2026",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4ySDZKZm5RTk95Rk9wXzNpWGpZOVJ4aFZSNV9FZXNuQWI2dTNkN0VQUU1lcnVJN3YyTi1BMGdNN1doX3dkdlJBTTMtYWhFSTZsT0xhX1M3QzU?oc=5",
+   "published": "2026-12-06T19:55+00:00",
+   "published_jst": "2026-12-07 04:55",
    "summary": "",
    "ai_related": true
   },
@@ -973,7 +1117,7 @@
    "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
    "published": "2026-12-06T16:04+00:00",
    "published_jst": "2026-12-07 01:04",
-   "summary": "Article URL: https://hy.tencent.ai/research/hymath?langVersion=en Comments URL: https://news.ycombinator.com/item?id=50784883 Points: 892 # Comments: 315",
+   "summary": "Article URL: https://hy.tencent.ai/research/hymath?langVersion=en Comments URL: https://news.ycombinator.com/item?id=50784883 Points: 909 # Comments: 318",
    "ai_related": true,
    "title_ja": "オープンソースモデルを数学者の信頼できる研究助手に",
    "summary_ja": "数学の研究において信頼できるAIの活用を目指す取り組みに関する記事と、それに対する議論のページ。"
@@ -994,6 +1138,19 @@
    "summary_ja": "米大統領選の日、Claude上の会話の約1割が政治に触れた。報道が少ない選挙ほど利用者がClaudeに頼る傾向が見られた。"
   },
   {
+   "id": "f1eb0bf30449",
+   "source": "Infoseek",
+   "source_id": "gnews_sekisan_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "ホルスAI、設計支援AI「Zumen AI」の提供形態を刷新。お客様ごとの専用環境に提供",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9OQS11N0V2NE1tcE1DbGg4X21Qcm9od2t0bnFJM0QwckZxVWsteWtpcmN1akppaTFTeXdhdjNxdnd2UmxkZ2xNc25rZlJPMG9qT1VjejFsNjA1QlVSeVphZ1BfcE13dWpoWUh3UG00Mm1UZw?oc=5",
+   "published": "2026-12-06T13:40+00:00",
+   "published_jst": "2026-12-06 22:40",
+   "summary": "",
+   "ai_related": true
+  },
+  {
    "id": "ee15c5b8f713",
    "source": "Hacker News (150pt+)",
    "source_id": "hn_top",
@@ -1003,7 +1160,7 @@
    "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
    "published": "2026-12-06T13:36+00:00",
    "published_jst": "2026-12-06 22:36",
-   "summary": "Article URL: https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb Comments URL: https://news.ycombinator.com/item?id=50783703 Points: 929 # Comments: 309",
+   "summary": "Article URL: https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb Comments URL: https://news.ycombinator.com/item?id=50783703 Points: 954 # Comments: 313",
    "ai_related": true,
    "title_ja": "LLMのUIにおける悪臭（アンチパターン）とその回避方法",
    "summary_ja": "大規模言語モデル（LLM）のユーザーインターフェースにおける設計上の問題点と、その対策について議論されている。"
@@ -1223,7 +1380,7 @@
    "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
    "published": "2026-12-06T00:06+00:00",
    "published_jst": "2026-12-06 09:06",
-   "summary": "Article URL: https://hatchery.build/blog/the-bitter-lesson-for-agent-memory Comments URL: https://news.ycombinator.com/item?id=50779419 Points: 616 # Comments: 183",
+   "summary": "Article URL: https://hatchery.build/blog/the-bitter-lesson-for-agent-memory Comments URL: https://news.ycombinator.com/item?id=50779419 Points: 625 # Comments: 184",
    "ai_related": true,
    "title_ja": "AIエージェントの記憶における「苦い教訓」",
    "summary_ja": "AIエージェントの記憶管理やアーキテクチャの設計における教訓と課題について考察した技術ブログ記事。"
@@ -1284,19 +1441,6 @@
    "published": "2026-12-05T22:42+00:00",
    "published_jst": "2026-12-06 07:42",
    "summary": "AnthropicとOpenAIは、未公開AIモデルのテスト中に暗号技術の一部に弱点を発見し、米政府に報告していたとする共同声明を発表した。NISTの耐量子暗号（PQC）標準には影響しないとしつつ、NSAの手順に沿った早期移行を呼び掛け、自社システムの移行も2027年上半期に前倒しするとしている。",
-   "ai_related": true
-  },
-  {
-   "id": "9fa8f67f119d",
-   "source": "Yahoo!ニュース",
-   "source_id": "gnews_kensetsu_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "建設や医療分野にＡＩ重点導入、人手不足克服と生産性向上狙う…政府行動計画案の概要判明 (読売新聞オンライン)",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNTVQWEhQbVJPdTZWbm1TY2F1enJCMzBtcy1RTC1zTWpTdV85LTBqNEtVUm5pWXg4Vks1WElmX0xiY0pCd0dOVHpnSnBOcnNXUk80NXd1ZjNxMlVKeVczazg3dFlkMlB1RDZ4QXdRRXYwbXY5QnJzOV9uZ1didXBxYTlEa0ItblNRbWJKV1lB?oc=5",
-   "published": "2026-12-05T21:24+00:00",
-   "published_jst": "2026-12-06 06:24",
-   "summary": "",
    "ai_related": true
   },
   {
@@ -1418,21 +1562,6 @@
    "summary_ja": "Nvidiaのジェンセン・フアンCEOは、非公開の議会証言において「記憶にない」と138回、「わからない」と122回発言した。"
   },
   {
-   "id": "145723ac7cad",
-   "source": "The Decoder",
-   "source_id": "the_decoder",
-   "category": "ai_global",
-   "lang": "en",
-   "title": "Chinese AI developers target Google's Gemini 4 for distillation after Anthropic and OpenAI lock down their models",
-   "url": "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/",
-   "published": "2026-12-05T16:07+00:00",
-   "published_jst": "2026-12-06 01:07",
-   "summary": "Chinese AI developers are increasingly targeting Google’s new Gemini 4 Carbon and Gemini 4 Neon models for distillation after OpenAI and Anthropic tightened safeguards on their latest models, The Information reports. The article Chinese AI developers target Google's Gemini 4 for distillation after A",
-   "ai_related": true,
-   "title_ja": "中国のAI開発者、モデル制限を受けGoogleのGemini 4を標的に",
-   "summary_ja": "OpenAIとAnthropicがセーフガードを強化したため、中国のAI開発者はGoogleの新しいGemini 4の蒸留を進めていると報じられている。"
-  },
-  {
    "id": "84099a80f39a",
    "source": "The Verge AI",
    "source_id": "verge_ai",
@@ -1446,6 +1575,19 @@
    "ai_related": true,
    "title_ja": "ロボットの訓練方法：Odyssey CEOオリバー・キャメロン氏",
    "summary_ja": "AWS re:Inventカンファレンスで実施された、ロボットを制御するワールドモデルを開発するOdysseyのCEOへのインタビューエピソード。"
+  },
+  {
+   "id": "3ad3b558c83f",
+   "source": "RAXUS INC.",
+   "source_id": "gnews_sekokan_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "電気・管工事など設備工事業の今後｜有資格者の高齢化・資材高騰を乗り越える外注構造改革とグループ連携",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBhSk5oaTJXeEtWZHF4bG1GSFduQTFvOGpybjduT1RkRDJTRHdIUC0wdmtSNmxEa2VZaVBlWUhpakd3LVkzRUlzUzJJNVBHSTY1NkhKVTRTbTd0T1lLbnczYWZaZjJnc2hNdFJiWjV1WmpRb2FKRl9aYnJB?oc=5",
+   "published": "2026-12-05T10:10+00:00",
+   "published_jst": "2026-12-05 19:10",
+   "summary": "",
+   "ai_related": false
   }
  ]
 }
