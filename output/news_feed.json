@@ -1,21 +1,29 @@
 {
- "generated_at": "2026-12-10T10:22+00:00",
- "generated_at_jst": "2026-12-10 19:22",
+ "generated_at": "2026-12-10T10:50+00:00",
+ "generated_at_jst": "2026-12-10 19:50",
  "window_hours": 48,
  "counts": {
   "ai_japan": 38,
-  "ai_global": 57,
-  "construction_japan": 68,
-  "construction_global": 37
+  "ai_global": 60,
+  "construction_japan": 75,
+  "construction_global": 27
  },
  "errors": [
+  {
+   "feed": "deepmind",
+   "error": "ParseError: not well-formed (invalid token): line 1, column 0"
+  },
   {
    "feed": "venturebeat_ai",
    "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
-   "feed": "gnews_kensetsu_dx",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "feed": "constructionnews_uk",
+   "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+   "feed": "ken_it_world",
+   "error": "HTTPError: HTTP Error 500: Internal Server Error"
   }
  ],
  "items": [
@@ -154,21 +162,6 @@
    "ai_related": true
   },
   {
-   "id": "e20b22ea0eba",
-   "source": "Construction News (UK)",
-   "source_id": "constructionnews_uk",
-   "category": "construction_global",
-   "lang": "en",
-   "title": "Devon firm fined over £32,000 after carpenter fell through fragile roof",
-   "url": "https://www.constructionnews.co.uk/health-and-safety/devon-firm-fined-over-32000-after-carpenter-fell-through-fragile-roof-10-12-2026/",
-   "published": "2026-12-10T08:00+00:00",
-   "published_jst": "2026-12-10 17:00",
-   "summary": "A Devon-based construction company has been fined after a worker suffered serious injuries in a fall through a fragile roof, according to the Health and Safety Executive (HSE). The regulator said the unnamed 28-year-old man was employed by Staines Builders Ltd as a carpenter. He… The post Devon firm",
-   "ai_related": false,
-   "title_ja": "屋根から転落事故のデボンの建設会社に罰金",
-   "summary_ja": "作業員がもろい屋根を踏み抜いて重傷を負う事故があり、安全衛生庁（HSE）の発表でデボンの企業に罰金が科された。"
-  },
-  {
    "id": "9577030bdaf7",
    "source": "Simon Willison",
    "source_id": "simonw",
@@ -195,21 +188,6 @@
    "published_jst": "2026-12-10 16:23",
    "summary": "",
    "ai_related": false
-  },
-  {
-   "id": "cd8ef9899020",
-   "source": "Construction News (UK)",
-   "source_id": "constructionnews_uk",
-   "category": "construction_global",
-   "lang": "en",
-   "title": "Willmott Dixon appointed to £49m Leeds school rebuild",
-   "url": "https://www.constructionnews.co.uk/contracts/willmott-dixon-appointed-to-49m-leeds-school-rebuild-10-12-2026/",
-   "published": "2026-12-10T07:00+00:00",
-   "published_jst": "2026-12-10 16:00",
-   "summary": "Willmott Dixon has been appointed by the Department for Education (DfE) to deliver the £49m rebuild of Oulton Academy in Leeds. The project, part of the DfE’s School Rebuilding Programme, involved replacing teaching blocks dating back to the 1950s with a secondary school for 1,350… The post Willmott",
-   "ai_related": true,
-   "title_ja": "リーズの学校再建計画にウィルモット・ディクソン社",
-   "summary_ja": "教育省（DfE）はリーズのオウルトン・アカデミー再建事業に向け、ウィルモット・ディクソンを選定した。校舎の建て替えを実施する。"
   },
   {
    "id": "4b2a4b77fefc",
@@ -338,7 +316,7 @@
    "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
    "published": "2026-12-10T04:24+00:00",
    "published_jst": "2026-12-10 13:24",
-   "summary": "Article URL: https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf Comments URL: https://news.ycombinator.com/item?id=50833479 Points: 335 # Comments: 227",
+   "summary": "Article URL: https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf Comments URL: https://news.ycombinator.com/item?id=50833479 Points: 343 # Comments: 241",
    "ai_related": true,
    "title_ja": "最先端AIの連邦監督に関する法案",
    "summary_ja": "記事のURL: sarajacobs.house.govの安全なAI法案に関するPDFドキュメントおよびHacker Newsのコメントページ。"
@@ -470,7 +448,7 @@
    "url": "https://github.com/facebookresearch/universal-brain",
    "published": "2026-12-10T02:39+00:00",
    "published_jst": "2026-12-10 11:39",
-   "summary": "Article URL: https://github.com/facebookresearch/universal-brain Comments URL: https://news.ycombinator.com/item?id=50832741 Points: 226 # Comments: 129",
+   "summary": "Article URL: https://github.com/facebookresearch/universal-brain Comments URL: https://news.ycombinator.com/item?id=50832741 Points: 237 # Comments: 131",
    "ai_related": true,
    "title_ja": "MetaのUniversal Brain Model：5つの脳デバイスと11.3万時間",
    "summary_ja": "Metaによる脳研究向けの基盤モデル「Universal Brain Model」のGitHubリポジトリおよびディスカッションページ。"
@@ -630,6 +608,19 @@
    "lang": "ja",
    "title": "BRANU、山忠商会と販売代理店契約を締結し、関西圏の建設DXを推進",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9JVVozRlNVOVB5TEd2SjV1cVJfQktXRGxrc3psU0xVb1lVTGgyZHhMX3hJS0Y1dHdLRXd2d0hfTFBFMWhidERTdEFPYVU3ekpsSFBQNW9FdVFVcHdLR2xGUVZVcnJvWFd3ZWc?oc=5",
+   "published": "2026-12-10T01:00+00:00",
+   "published_jst": "2026-12-10 10:00",
+   "summary": "",
+   "ai_related": true
+  },
+  {
+   "id": "69f2ad70a65a",
+   "source": "Dellows News",
+   "source_id": "gnews_kensetsu_dx",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "広島工業大学など、建設DX技術を体験する共同授業を実施へ",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE10by14RF94ZmRrSTdNRkYtTkdmS1VNWTMwOXh2bkRfUkpWdzg2WkZ3ekRFMkQ0TjNtNXdfbzVPbUFDQnRkT2lN?oc=5",
    "published": "2026-12-10T01:00+00:00",
    "published_jst": "2026-12-10 10:00",
    "summary": "",
@@ -1265,7 +1256,7 @@
    "url": "https://twitter.com/i/trending/2130681329087906197",
    "published": "2026-12-09T18:43+00:00",
    "published_jst": "2026-12-10 03:43",
-   "summary": "https://torrentfreak.com/images/concord-anthropic-tac.pdf Comments URL: https://news.ycombinator.com/item?id=50826766 Points: 979 # Comments: 534",
+   "summary": "https://torrentfreak.com/images/concord-anthropic-tac.pdf Comments URL: https://news.ycombinator.com/item?id=50826766 Points: 988 # Comments: 542",
    "ai_related": true,
    "title_ja": "訴訟書類によると、ダリオ・アモデイがLibGenから500万冊の書籍のtorrentダウンロードを承認",
    "summary_ja": "裁判所への提出書類で、AI企業幹部による書籍データの取得に関する詳細が明らかになった。"
@@ -1505,7 +1496,7 @@
    "url": "https://weightspacelabs.ai/theta/",
    "published": "2026-12-09T14:59+00:00",
    "published_jst": "2026-12-09 23:59",
-   "summary": "Article URL: https://weightspacelabs.ai/theta/ Comments URL: https://news.ycombinator.com/item?id=50823377 Points: 554 # Comments: 179",
+   "summary": "Article URL: https://weightspacelabs.ai/theta/ Comments URL: https://news.ycombinator.com/item?id=50823377 Points: 555 # Comments: 180",
    "ai_related": true,
    "title_ja": "Theta：ニューラルネットの重みから直接訓練した基盤モデル",
    "summary_ja": "weightspacelabs.ai/theta/に関する記事とHacker Newsでの議論。"
@@ -1627,111 +1618,6 @@
    "ai_related": false,
    "title_ja": "議事堂修復に向けた30億ポンドの初期工事を議員が支持",
    "summary_ja": "テムズ川の桟橋、トンネル坑道、仮設議場を含む7年間のパッケージ工事。"
-  },
-  {
-   "id": "8a7e2443de53",
-   "source": "Construction News (UK)",
-   "source_id": "constructionnews_uk",
-   "category": "construction_global",
-   "lang": "en",
-   "title": "Tata Steel fined £750,000 after relining contractors exposed to toxic gas",
-   "url": "https://www.constructionnews.co.uk/health-and-safety/tata-steel-fined-750000-after-relining-contractors-exposed-to-toxic-gas-09-12-2026/",
-   "published": "2026-12-09T12:45+00:00",
-   "published_jst": "2026-12-09 21:45",
-   "summary": "Tata Steel UK Ltd has been fined £750,000 after 15 people were exposed to blast furnace gas containing up to 25 per cent carbon monoxide, the Health and Safety Executive (HSE) has announced. Those exposed included employees and contractors working on relining blast furnace stoves… The post Tata Stee",
-   "ai_related": false,
-   "title_ja": "Tata Steel、有毒ガス曝露事故で75万ポンドの罰金処分",
-   "summary_ja": "高炉ガスに曝露した作業員ら15人が一酸化炭素の危険にさらされ、安全衛生庁が罰金を科した。"
-  },
-  {
-   "id": "4ea5fcee59b2",
-   "source": "Construction News (UK)",
-   "source_id": "constructionnews_uk",
-   "category": "construction_global",
-   "lang": "en",
-   "title": "MPs approve £3bn plan to start restoring Parliament",
-   "url": "https://www.constructionnews.co.uk/government/mps-approve-3bn-plan-to-start-restoring-parliament-09-12-2026/",
-   "published": "2026-12-09T12:26+00:00",
-   "published_jst": "2026-12-09 21:26",
-   "summary": "MPs have voted in favour of spending up to £3bn on the initial works to refurbish the Palace of Westminster. A government motion proposing seven years of preparatory and enabling works was passed by 324 votes in favour and 112 against in Parliament on Tuesday… The post MPs approve £3bn plan to start",
-   "ai_related": false,
-   "title_ja": "英議会、議事堂の修復に向け30億ポンドの計画を承認",
-   "summary_ja": "ウェストミンスター宮殿の初期改修工事に最大30億ポンドを投じる政府提案が可決された。"
-  },
-  {
-   "id": "c5b0be53f009",
-   "source": "Construction News (UK)",
-   "source_id": "constructionnews_uk",
-   "category": "construction_global",
-   "lang": "en",
-   "title": "Domis Construction maintains revenues despite ‘general economic climate’",
-   "url": "https://www.constructionnews.co.uk/financial/domis-construction-maintains-revenues-despite-general-economic-climate-09-12-2026/",
-   "published": "2026-12-09T12:25+00:00",
-   "published_jst": "2026-12-09 21:25",
-   "summary": "Domis Construction has seen a slight fall in its turnover, after four straight years of increasing revenues. However, the figures in the company’s latest accounts relate to an 11-month reporting period, because its year end was adjusted to align with other companies in the Domis… The post Domis Cons",
-   "ai_related": false,
-   "title_ja": "Domis Construction、厳しい経済環境の中でも売上高を維持",
-   "summary_ja": "売上高は微減となったが、決算対象期間の変更を考慮すると堅調な業績を維持している。"
-  },
-  {
-   "id": "080668130f77",
-   "source": "Construction News (UK)",
-   "source_id": "constructionnews_uk",
-   "category": "construction_global",
-   "lang": "en",
-   "title": "Balfour Beatty buys Babcock rail business for £27.8m",
-   "url": "https://www.constructionnews.co.uk/contractors/balfour-beatty/balfour-beatty-buys-babcock-rail-business-for-27-8m-09-12-2026/",
-   "published": "2026-12-09T12:19+00:00",
-   "published_jst": "2026-12-09 21:19",
-   "summary": "Balfour Beatty has acquired Babcock’s UK rail business for an initial £27.8m, expanding its operations in Scotland and Ireland. The acquired rail infrastructure business generated average annual revenue of around £120m across the financial years 2024-26, according to Balfour Beatty. The initial purc",
-   "ai_related": false,
-   "title_ja": "Balfour Beatty、Babcockの鉄道部門を2780万ポンドで買収",
-   "summary_ja": "スコットランドやアイルランドでの事業拡大を目指し、英鉄道インフラ事業を取得した。"
-  },
-  {
-   "id": "689a14d1b436",
-   "source": "Construction News (UK)",
-   "source_id": "constructionnews_uk",
-   "category": "construction_global",
-   "lang": "en",
-   "title": "MPs call in JCB boss over claims its diggers reached Russia",
-   "url": "https://www.constructionnews.co.uk/legal/mps-call-in-jcb-boss-over-claims-its-diggers-reached-russia-09-12-2026/",
-   "published": "2026-12-09T12:07+00:00",
-   "published_jst": "2026-12-09 21:07",
-   "summary": "JCB chief executive Graeme Macdonald has been asked to appear before MPs on 12 January 2027 over claims the company’s machinery reached Russia despite UK sanctions. It follows a Channel 4 News investigation that reported JCB machinery had reached Russia via third countries despite UK… The post MPs c",
-   "ai_related": false,
-   "title_ja": "英議員、重機がロシアに渡ったとの疑惑をめぐりJCBのトップを召喚",
-   "summary_ja": "制裁下に機械がロシアへ流出したとの報道を受け、JCBの最高経営責任者が説明を求められた。"
-  },
-  {
-   "id": "99bb60950138",
-   "source": "Construction News (UK)",
-   "source_id": "constructionnews_uk",
-   "category": "construction_global",
-   "lang": "en",
-   "title": "Illegal working: contractors can’t afford supply chain blind spots",
-   "url": "https://www.constructionnews.co.uk/supply-chain/illegal-working-contractors-cant-afford-supply-chain-blind-spots-09-12-2026/",
-   "published": "2026-12-09T12:06+00:00",
-   "published_jst": "2026-12-09 21:06",
-   "summary": "Robert Brent is chief executive of MSite The BBC's latest investigation into illegal working has exposed the lengths some will go to circumvent the UK’s enforcement system. The investigation filmed a solicitor explaining to an undercover reporter how he could make a £45,000 fine for… The post Illega",
-   "ai_related": false,
-   "title_ja": "不法就労：請負業者がサプライチェーンの盲点を放置できない理由",
-   "summary_ja": "BBCの調査により英国内の不法就労の実態が暴かれ、サプライチェーン管理の重要性が増している。"
-  },
-  {
-   "id": "c33ac7b7a2b9",
-   "source": "Construction News (UK)",
-   "source_id": "constructionnews_uk",
-   "category": "construction_global",
-   "lang": "en",
-   "title": "Tech sector slowdown fails to stop Gratte profit surge",
-   "url": "https://www.constructionnews.co.uk/supply-chain/tech-sector-slowdown-fails-to-stop-gratte-profit-surge-09-12-2026/",
-   "published": "2026-12-09T12:01+00:00",
-   "published_jst": "2026-12-09 21:01",
-   "summary": "Building services firm Gratte Brothers Group has more than doubled its pre-tax profit despite a technology-sector slowdown and the deferral of contracts. The family-owned contractor posted a pre-tax profit of £11.7m in the year to 31 March 2026, up from £4.4m the previous year. Turnover… The post Te",
-   "ai_related": false,
-   "title_ja": "ハイテク産業の減速にもかかわらず、Gratteが利益を大幅に伸ばした理由",
-   "summary_ja": "受注の延期やセクターの減速がある中、設備工事会社Gratteの税引き前利益が倍増した。"
   },
   {
    "id": "8040a17154ac",
@@ -2065,19 +1951,6 @@
    "ai_related": true
   },
   {
-   "id": "b6668773c312",
-   "source": "ガジェット通信",
-   "source_id": "gnews_kensetsu_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "AI時代に自然を日常へ。SANU、新建築モデル「SHELL」を発表！ 新たな自然体験の仕組み「Nature Club」も展開",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBKQ2JCR2NHVzhITFFfWG5IZUdkZWk5NWpQWkVBVXR5Nzd3ckttRTF3ZXQ2TVZ5SUpSY2RuWlFnVGVOUVE4V2VMN3o5aw?oc=5",
-   "published": "2026-12-09T05:00+00:00",
-   "published_jst": "2026-12-09 14:00",
-   "summary": "",
-   "ai_related": true
-  },
-  {
    "id": "5af4c6f83df1",
    "source": "Simon Willison",
    "source_id": "simonw",
@@ -2353,19 +2226,17 @@
    "ai_related": false
   },
   {
-   "id": "d2929e080297",
-   "source": "Construction News (UK)",
-   "source_id": "constructionnews_uk",
-   "category": "construction_global",
-   "lang": "en",
-   "title": "Middle East conflict holding back UK construction recovery until 2028",
-   "url": "https://www.constructionnews.co.uk/sections/data/middle-east-conflict-holding-back-uk-construction-recovery-until-2028-09-12-2026/",
-   "published": "2026-12-09T00:01+00:00",
-   "published_jst": "2026-12-09 09:01",
-   "summary": "The conflict in the Middle East has pushed the UK construction sector’s recovery back to 2028, according to a new report from consultancy Currie & Brown. It had previously expected a recovery in 2027, but its latest UK construction market outlook highlighted the continuing impact… The post Middle Ea",
-   "ai_related": false,
-   "title_ja": "中東紛争の影響で、英建設業の回復は2028年までずれ込む見通し",
-   "summary_ja": "コンサルタント会社の最新レポートによると、地政学リスクにより英国の建設業界の回復が遅れる。"
+   "id": "8b9c9924b5c1",
+   "source": "PR TIMES",
+   "source_id": "gnews_kensetsu_dx",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "【防災・建設DX】陸域から水中（河床）までシームレスに3次元計測。株式会社ゆほびか、最先端のUAV搭載用グリーンレーザ測量機器「Terra Lidar Green」の導入を決定",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9SQVM2SmthWjdhR0I2MTdkV3pfSDJyYnUzWjNNX3FYZDlDZUpoSU1sSmt3elpGWkdvN0ZxYW55MVE1ZjBrQ1FQTE5XSnItZUlBb2kyZ083Yk51c0toUVNSdkJZTTVCVFBuUkE?oc=5",
+   "published": "2026-12-09T00:00+00:00",
+   "published_jst": "2026-12-09 09:00",
+   "summary": "",
+   "ai_related": true
   },
   {
    "id": "bbf2210fd873",
@@ -2435,6 +2306,19 @@
    "published_jst": "2026-12-09 08:38",
    "summary": "建設業界で働く人々のリアルな実態を調査する企画「【建設業界リアル大調査】第2弾」の中間集計結果が施工管理求人ナビで発表されました！ 今回の調査テーマは、物価高が続く中での「実質的な手取り収入の変化」や、「職場・業界にまず... The post 【中間発表】建設業界の匿名アンケート。実質手取りは上がった？職場に改善してほしいこと『回答&新テーマも募集中！』 first appeared on 施工の神様 .",
    "ai_related": false
+  },
+  {
+   "id": "79c6f9e555b1",
+   "source": "Dellows News",
+   "source_id": "gnews_kensetsu_dx",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "さつき株式会社、「MIRAI TOUCH Biz」が建設DXアワードでGreat賞",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBJcHRXQzBYZG8xZ3gxQ2lIOFVZeno3TWgweWhjUzl2RE1ZSFlWbFN3QmNBSVUyeWE3OTNyYUJGNnF6QjRmaWVR?oc=5",
+   "published": "2026-12-08T23:20+00:00",
+   "published_jst": "2026-12-09 08:20",
+   "summary": "",
+   "ai_related": true
   },
   {
    "id": "b5fce92550ce",
@@ -2517,6 +2401,19 @@
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1fY1dweVhLNDR4cmtqTjFhQms3aFU4TEpsSmd0NEc1RzBpY20wWWdHWkE5MDRCOC1rLTVoMXBTS1JZZEtQeDIyUHVjZTZNTWlSVFh2d2ZrUVp2dUg1LWN6QXVHTmxZOV9TSldXNk53d05NWXc?oc=5",
    "published": "2026-12-08T22:21+00:00",
    "published_jst": "2026-12-09 07:21",
+   "summary": "",
+   "ai_related": true
+  },
+  {
+   "id": "f27bc5337d86",
+   "source": "LOGISTICS TODAY",
+   "source_id": "gnews_kensetsu_dx",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "清水建設が荷待ち計測DX、150現場に展開",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1pbkZQb3FiSDIzdlVsUDdkMTNXYkNmTWNtUE40a0t1N1VMZllFakcyMk00MXFqa0FIOHVjczQ1TXhSYkxFU0RpVzR3?oc=5",
+   "published": "2026-12-08T22:17+00:00",
+   "published_jst": "2026-12-09 07:17",
    "summary": "",
    "ai_related": true
   },
@@ -2732,7 +2629,7 @@
   {
    "id": "33e16ba86eda",
    "source": "建設通信新聞Digital",
-   "source_id": "gnews_kensetsu_ai",
+   "source_id": "gnews_kensetsu_dx",
    "category": "construction_japan",
    "lang": "ja",
    "title": "現場DX、脱炭素の最新技術/後付け装置やAI活用など披露",
@@ -2741,19 +2638,6 @@
    "published_jst": "2026-12-09 04:55",
    "summary": "",
    "ai_related": true
-  },
-  {
-   "id": "66fd049ab93b",
-   "source": "建設通信新聞",
-   "source_id": "kensetsunews",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "官公需の転嫁率52.7%/価格交渉調査 民間取引より低い水準/中企庁",
-   "url": "https://www.kensetsunews.com/archives/1319864",
-   "published": "2026-12-08T19:55+00:00",
-   "published_jst": "2026-12-09 04:55",
-   "summary": "中小企業庁は８日、９月の価格交渉促進月間の調査結果を公表した。今回調査から新規に、官公需に特化した… The post 官公需の転嫁率52.7%/価格交渉調査 民間取引より低い水準/中企庁 first appeared on 建設通信新聞Digital .",
-   "ai_related": false
   },
   {
    "id": "a6c781d46e13",
@@ -2805,6 +2689,110 @@
    "published": "2026-12-08T19:55+00:00",
    "published_jst": "2026-12-09 04:55",
    "summary": "栃木県栃木市は、ＤＢＯ（設計、建設、運営）方式を採用する「栃木市汚泥再生処理センター建設工事及び運… The post 27年4月上旬に公告/汚泥再生処理センター/栃木市DBO first appeared on 建設通信新聞Digital .",
+   "ai_related": false
+  },
+  {
+   "id": "0c2f4aa97806",
+   "source": "建設通信新聞",
+   "source_id": "kensetsunews",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "27年1月7日まで参加申請/沿道施設街区進出事業者を募集/知立蔵福寺区整組合",
+   "url": "https://www.kensetsunews.com/archives/1319977",
+   "published": "2026-12-08T19:55+00:00",
+   "published_jst": "2026-12-09 04:55",
+   "summary": "愛知県知立市で知立蔵福寺土地区画整理事業を計画する知立蔵福寺土地区画整理組合は８日、施行区域内の沿… The post 27年1月7日まで参加申請/沿道施設街区進出事業者を募集/知立蔵福寺区整組合 first appeared on 建設通信新聞Digital .",
+   "ai_related": false
+  },
+  {
+   "id": "f3b763b972a1",
+   "source": "建設通信新聞",
+   "source_id": "kensetsunews",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "4中学校区で校舎建替検討/第二中校区は27年度に基本構想着手/豊中市",
+   "url": "https://www.kensetsunews.com/archives/1320028",
+   "published": "2026-12-08T19:55+00:00",
+   "published_jst": "2026-12-09 04:55",
+   "summary": "大阪府豊中市が第二、第三、第四、第十二の各中学校区で校舎の建て替えを検討していることが判明した。い… The post 4中学校区で校舎建替検討/第二中校区は27年度に基本構想着手/豊中市 first appeared on 建設通信新聞Digital .",
+   "ai_related": false
+  },
+  {
+   "id": "5b918717db07",
+   "source": "建設通信新聞",
+   "source_id": "kensetsunews",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "北陸整備局/掘削6年、難条件克服/朝日温海道路11号Tが貫通",
+   "url": "https://www.kensetsunews.com/archives/1319992",
+   "published": "2026-12-08T19:55+00:00",
+   "published_jst": "2026-12-09 04:55",
+   "summary": "北陸地方整備局が新潟県村上市で整備を進める国道７号朝日温海道路１１号トンネルが７日に貫通した＝写真… The post 北陸整備局/掘削6年、難条件克服/朝日温海道路11号Tが貫通 first appeared on 建設通信新聞Digital .",
+   "ai_related": false
+  },
+  {
+   "id": "66fd049ab93b",
+   "source": "建設通信新聞",
+   "source_id": "kensetsunews",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "官公需の転嫁率52.7%/価格交渉調査 民間取引より低い水準/中企庁",
+   "url": "https://www.kensetsunews.com/archives/1319864",
+   "published": "2026-12-08T19:55+00:00",
+   "published_jst": "2026-12-09 04:55",
+   "summary": "中小企業庁は８日、９月の価格交渉促進月間の調査結果を公表した。今回調査から新規に、官公需に特化した… The post 官公需の転嫁率52.7%/価格交渉調査 民間取引より低い水準/中企庁 first appeared on 建設通信新聞Digital .",
+   "ai_related": false
+  },
+  {
+   "id": "6e5daaebf4ab",
+   "source": "Ars Technica AI",
+   "source_id": "arstechnica_ai",
+   "category": "ai_global",
+   "lang": "en",
+   "title": "Amazon rolls out delivery robots again for deliveries to Texas customers",
+   "url": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/",
+   "published": "2026-12-08T19:53+00:00",
+   "published_jst": "2026-12-09 04:53",
+   "summary": "Amazon’s new delivery robots are part of a broader push into robotics, drones.",
+   "ai_related": true
+  },
+  {
+   "id": "a128a6e40500",
+   "source": "Ars Technica AI",
+   "source_id": "arstechnica_ai",
+   "category": "ai_global",
+   "lang": "en",
+   "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
+   "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+   "published": "2026-12-08T19:44+00:00",
+   "published_jst": "2026-12-09 04:44",
+   "summary": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\"",
+   "ai_related": true
+  },
+  {
+   "id": "a2c35f269a2e",
+   "source": "The Verge AI",
+   "source_id": "verge_ai",
+   "category": "ai_global",
+   "lang": "en",
+   "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+   "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+   "published": "2026-12-08T19:40+00:00",
+   "published_jst": "2026-12-09 04:40",
+   "summary": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times. The updated indictment, unsealed today, builds on a federal case against other individuals, in",
+   "ai_related": true
+  },
+  {
+   "id": "4cf7d2ba3074",
+   "source": "ダイヤモンド・オンライン",
+   "source_id": "gnews_zenecon_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "ゼネコン「経営耐久度」ワーストランキング【電気通信工事80社】ワースト2位は加藤電気工業所、1位は？通信インフラを担い活況も4割弱の会社は経営体力ダウン",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9oZHAwRDNoQWtFcG5NSGt4bkttUXRWYTJ3YkxrUWVIZ0xycTRZNnJscnRVbmluUUg5Skg2VEhRZTlGMEFvNjJFWGdTZkw?oc=5",
+   "published": "2026-12-08T19:25+00:00",
+   "published_jst": "2026-12-09 04:25",
+   "summary": "",
    "ai_related": false
   }
  ]
