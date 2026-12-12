@@ -1,28 +1,85 @@
 {
- "generated_at": "2026-12-11T23:24+00:00",
- "generated_at_jst": "2026-12-12 08:24",
+ "generated_at": "2026-12-12T04:14+00:00",
+ "generated_at_jst": "2026-12-12 13:14",
  "window_hours": 48,
  "counts": {
-  "ai_global": 62,
-  "construction_global": 30,
-  "construction_japan": 68,
-  "ai_japan": 32
+  "ai_japan": 31,
+  "ai_global": 64,
+  "construction_japan": 63,
+  "construction_global": 40
  },
  "errors": [
   {
-   "feed": "deepmind",
-   "error": "ParseError: not well-formed (invalid token): line 1, column 0"
-  },
-  {
    "feed": "venturebeat_ai",
    "error": "HTTPError: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "feed": "constructionnews_uk",
-   "error": "HTTPError: HTTP Error 403: Forbidden"
   }
  ],
  "items": [
+  {
+   "id": "71ecbf00c5b0",
+   "source": "GIGAZINE",
+   "source_id": "gigazine",
+   "category": "ai_japan",
+   "lang": "ja",
+   "title": "無料で日本語の文章をAIコーディングエージェントに執筆意図と文機能つきで一文ずつ執筆・レビューさせるスキルと閲覧アプリ「tsuzuri」",
+   "url": "https://gigazine.net/news/20261212-tsuzuri/",
+   "published": "2026-12-12T03:00+00:00",
+   "published_jst": "2026-12-12 12:00",
+   "summary": "AIに日本語の文章をまとめて書かせると、細かな違和感があってもどこをどう直すべきか伝えて修正させるのに手間がかかります。そこで一文ごとにAIが何を考えて書いたかを確認できる無料のスキルと閲覧アプリ「tsuzuri」を導入し、AIコーディングエージェントに執筆意図と文機能つきで一文ずつ日本語の文章を執筆・レビューさせ、閲覧アプリでのコメント修正・差分確認・既存文章の解析まで実際に使ってみました。 続きを読む...",
+   "ai_related": true
+  },
+  {
+   "id": "0633553ae5f2",
+   "source": "ITmedia AI+",
+   "source_id": "itmedia_ai",
+   "category": "ai_japan",
+   "lang": "ja",
+   "title": "OpenAI、「GPT-6.3 Astra」リリース 動画・音声を直接理解、同料金で6.2の約3倍使える",
+   "url": "https://www.itmedia.co.jp/news/article/2612/12/2000003979/",
+   "published": "2026-12-12T00:26+00:00",
+   "published_jst": "2026-12-12 09:26",
+   "summary": "OpenAIは、最上位AIモデル「GPT-6.3 Astra」を発表した。新たに動画や音声の直接理解に対応し、1日以上自律稼働できる「Persistent mode」も導入。標準速度ならChatGPTの同料金枠内で前世代比約3倍利用でき、API料金も据え置いた。コーディングや専門業務、デザインの性能も高めた。",
+   "ai_related": true
+  },
+  {
+   "id": "cc07113791c6",
+   "source": "TechCrunch AI",
+   "source_id": "techcrunch_ai",
+   "category": "ai_global",
+   "lang": "en",
+   "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+   "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+   "published": "2026-12-12T00:11+00:00",
+   "published_jst": "2026-12-12 09:11",
+   "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
+   "ai_related": true
+  },
+  {
+   "id": "9d66665f419c",
+   "source": "Simon Willison",
+   "source_id": "simonw",
+   "category": "ai_global",
+   "lang": "en",
+   "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+   "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+   "published": "2026-12-11T23:52+00:00",
+   "published_jst": "2026-12-12 08:52",
+   "summary": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) The datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in SQLite. The latest release of that plugin adds support for Datasette Agent , so you ",
+   "ai_related": true
+  },
+  {
+   "id": "35d687928dc3",
+   "source": "동아일보",
+   "source_id": "gnews_kensetsu_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "有人運転を上回る生産性、建設現場で活躍する無人建設機械",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5VbVY0cHYzWV85alVrYzJaWGp2TUlzRUE0TEdRaXB0UWlTMjNXeU1STUZGbnFDR0tzQTU4Wl9GakdBSVdzY1poaS1kNjlaUnUxdFV2M2pZVTc0cUtNeEc1MmdJVmVvZw?oc=5",
+   "published": "2026-12-11T23:46+00:00",
+   "published_jst": "2026-12-12 08:46",
+   "summary": "",
+   "ai_related": false
+  },
   {
    "id": "1c8aad50fffc",
    "source": "The Verge AI",
@@ -37,6 +94,71 @@
    "ai_related": true,
    "title_ja": "GoogleのSynthID、C2PAメタデータの検出に対応",
    "summary_ja": "GoogleのSynthID検出器がC2PAのコンテンツ認証に対応し、AI生成・編集メディアの検出精度が向上しました。"
+  },
+  {
+   "id": "cdb713280ca9",
+   "source": "Simon Willison",
+   "source_id": "simonw",
+   "category": "ai_global",
+   "lang": "en",
+   "title": "GPT-6.3 Astra",
+   "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+   "published": "2026-12-11T22:30+00:00",
+   "published_jst": "2026-12-12 07:30",
+   "summary": "GPT-6.3 Astra Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one. OpenAI's self-reported benchmarks are strong: On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task. Artificial Analys",
+   "ai_related": true
+  },
+  {
+   "id": "627a615abb18",
+   "source": "TBS NEWS DIG",
+   "source_id": "gnews_kensetsu_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "【異変】マンション地下に突如『データセンター』 水道水が45℃超！？熱された床で園児汗だく…排熱めぐりトラブル多発 熱風で商品破損の酒店は怒り AI需要で各地に建設も追いつかぬ法整備 | MBSニュース | 関西の最新ニュースを分かりやすく。 (1ページ)",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1IdzBraFFIYkpaT0VRSlZSTWE1MUNFNTFpb3NCV2kxcV8yYjdFR2VYY1ZDaXMxWjhIWlhMd0tvNi1ZekpQNHdoVVdJLTFNenpEZTQ5Q1plNzBMb3VYMlBIdEx6SE5BTVk?oc=5",
+   "published": "2026-12-11T22:00+00:00",
+   "published_jst": "2026-12-12 07:00",
+   "summary": "",
+   "ai_related": false
+  },
+  {
+   "id": "6003ca83f00b",
+   "source": "Yahoo!ニュース",
+   "source_id": "gnews_kensetsu_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "【異変】マンション地下に突如『データセンター』 水道水が45℃超!?熱された床で園児汗だく…排熱めぐりトラブル多発 熱風で商品破損の酒店は怒り AI需要で各地に建設も追いつかぬ法整備",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBCbzlVVFNhUkpCbDJ3MnVRd2t4TFZ5TUtROHJDSXB6X3I4WWtjdkozMlFpb0ZfWm1jZU1RVm9TRG5sVjZXeHRXQ3RSMElldnVFc2x6ZWV6MWkxY0NVZ21PVm1XOEZrZ0NJbERNd2YteWJsYmdkYnNUemxiYWg5ajQ?oc=5",
+   "published": "2026-12-11T22:00+00:00",
+   "published_jst": "2026-12-12 07:00",
+   "summary": "",
+   "ai_related": false
+  },
+  {
+   "id": "176d910dd271",
+   "source": "Simon Willison",
+   "source_id": "simonw",
+   "category": "ai_global",
+   "lang": "en",
+   "title": "datasette-graphql 3.2a0",
+   "url": "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
+   "published": "2026-12-11T21:16+00:00",
+   "published_jst": "2026-12-12 06:16",
+   "summary": "Release: datasette-graphql 3.2a0 Optional integration with Datasette Agent . If you install datasette-graphql alongside Datasette Agent, the agent gains tools to help compose and test GraphQL queries. #110 Demonstrated in my latest advent video . Tags: datasette , graphql",
+   "ai_related": true
+  },
+  {
+   "id": "8176e92ea46f",
+   "source": "Hacker News (150pt+)",
+   "source_id": "hn_top",
+   "category": "ai_global",
+   "lang": "en",
+   "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+   "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+   "published": "2026-12-11T21:12+00:00",
+   "published_jst": "2026-12-12 06:12",
+   "summary": "Article URL: https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence Comments URL: https://news.ycombinator.com/item?id=50859326 Points: 293 # Comments: 121",
+   "ai_related": true
   },
   {
    "id": "cee050ece592",
@@ -174,19 +296,17 @@
    "summary_ja": "音声と動画を初めてネイティブに認識できる、より効率的な新しいフラグシップAIモデルの提供を開始しました。"
   },
   {
-   "id": "622c21d527f9",
-   "source": "Hacker News (150pt+)",
-   "source_id": "hn_top",
-   "category": "ai_global",
-   "lang": "en",
-   "title": "GPT-6.3 Astra",
-   "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
-   "published": "2026-12-11T18:57+00:00",
-   "published_jst": "2026-12-12 03:57",
-   "summary": "https://x.com/ArtificialAnlys/status/2131467792155312418 Comments URL: https://news.ycombinator.com/item?id=50857431 Points: 911 # Comments: 517",
-   "ai_related": true,
-   "title_ja": "GPT-6.3 Astraについて",
-   "summary_ja": "XおよびHacker Newsで議論されている「GPT-6.3 Astra」に関する投稿やコメントのリンクです。"
+   "id": "104dc4762dae",
+   "source": "Dellows News",
+   "source_id": "gnews_sekisan_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "アンドパッド、電気工事業向けにANDPAD積算AI-BPOサービスを提供開始",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ZSGVueEtWbHR1ckFGUzVMdFRhWWZXZk9nS083U1VjUDAzSDI3eFEwV1BpajNqSFhabVdldl9JX2N5b0lMcUVrbXhBd2xROHBWczFWbnJISzVSRi12ejF4RQ?oc=5",
+   "published": "2026-12-11T18:24+00:00",
+   "published_jst": "2026-12-12 03:24",
+   "summary": "",
+   "ai_related": false
   },
   {
    "id": "b6eb3b962eac",
@@ -254,7 +374,7 @@
    "url": "https://arxiv.org/abs/2509.24372",
    "published": "2026-12-11T17:12+00:00",
    "published_jst": "2026-12-12 02:12",
-   "summary": "Article URL: https://arxiv.org/abs/2509.24372 Comments URL: https://news.ycombinator.com/item?id=50855968 Points: 156 # Comments: 36",
+   "summary": "Article URL: https://arxiv.org/abs/2509.24372 Comments URL: https://news.ycombinator.com/item?id=50855968 Points: 185 # Comments: 39",
    "ai_related": true,
    "title_ja": "大規模な進化戦略：強化学習を超えるLLMの微調整",
    "summary_ja": "ArXivに投稿された、大規模言語モデルの微調整手法に関する論文および議論のページです。"
@@ -269,7 +389,7 @@
    "url": "https://twitter.com/jcenters/status/2131159012800626885",
    "published": "2026-12-11T16:36+00:00",
    "published_jst": "2026-12-12 01:36",
-   "summary": "Article URL: https://twitter.com/jcenters/status/2131159012800626885 Comments URL: https://news.ycombinator.com/item?id=50855390 Points: 279 # Comments: 225",
+   "summary": "Article URL: https://twitter.com/jcenters/status/2131159012800626885 Comments URL: https://news.ycombinator.com/item?id=50855390 Points: 380 # Comments: 282",
    "ai_related": true,
    "title_ja": "Claude、Kindle本のDRM解除と誤認して自身の動作を停止",
    "summary_ja": "AIアシスタントのClaudeが、所有するKindle本のDRM解除を行っていると誤認し、機能を停止したという話題です。"
@@ -344,7 +464,7 @@
    "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
    "published": "2026-12-11T15:59+00:00",
    "published_jst": "2026-12-12 00:59",
-   "summary": "\"I don't know if it's criminal activity or just incredible neglience,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\"",
+   "summary": "\"I don't know if it's criminal activity or just incredible negligence,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\"",
    "ai_related": true,
    "title_ja": "ジェンスン・フアン氏、再び議会で厳しい追及を受ける",
    "summary_ja": "パット・ファロン議員は記者団に対し、「犯罪行為か、信じがたい過失か分からないが、好ましいものではない」と語りました。"
@@ -378,6 +498,19 @@
    "ai_related": true,
    "title_ja": "ミニマリスト向け携帯電話の模索続く",
    "summary_ja": "Light Phoneチームは長年、特定の機能追加を望むユーザーの声を受け続けてきた。"
+  },
+  {
+   "id": "34019ad79910",
+   "source": "Google DeepMind Blog",
+   "source_id": "deepmind",
+   "category": "ai_global",
+   "lang": "en",
+   "title": "Easing power grid congestion",
+   "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+   "published": "2026-12-11T14:59+00:00",
+   "published_jst": "2026-12-11 23:59",
+   "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+   "ai_related": true
   },
   {
    "id": "3ee1660ef00d",
@@ -447,7 +580,7 @@
    "url": "https://cryptography-letter.ai",
    "published": "2026-12-11T13:13+00:00",
    "published_jst": "2026-12-11 22:13",
-   "summary": "Article URL: https://cryptography-letter.ai Comments URL: https://news.ycombinator.com/item?id=50852427 Points: 306 # Comments: 79",
+   "summary": "Article URL: https://cryptography-letter.ai Comments URL: https://news.ycombinator.com/item?id=50852427 Points: 379 # Comments: 111",
    "ai_related": true,
    "title_ja": "暗号研究者による声明文",
    "summary_ja": "暗号技術の研究者らによる声明に関する記事と、Hacker Newsでの議論へのリンク。"
@@ -483,6 +616,84 @@
    "summary_ja": "上院銀行委員会の次期委員長として、AI産業を厳しく規制し経営者を牽制する姿勢を示している。"
   },
   {
+   "id": "e68090efea35",
+   "source": "Construction News (UK)",
+   "source_id": "constructionnews_uk",
+   "category": "construction_global",
+   "lang": "en",
+   "title": "Milton Keynes plans detail Hospital 2.0 design",
+   "url": "https://www.constructionnews.co.uk/tech/offsite-details-revealed-for-milton-keynes-nhp-hospital-11-12-2026/",
+   "published": "2026-12-11T12:46+00:00",
+   "published_jst": "2026-12-11 21:46",
+   "summary": "Morgan Sindall’s £218m Milton Keynes hospital scheme would combine the New Hospital Programme’s standardised layouts with a prefabricated facade, according to planning documents submitted to Milton Keynes City Council. The proposed maternity and children’s block would provide about 31,900 square met",
+   "ai_related": false
+  },
+  {
+   "id": "23a685762346",
+   "source": "Construction News (UK)",
+   "source_id": "constructionnews_uk",
+   "category": "construction_global",
+   "lang": "en",
+   "title": "Vital Energi construction revenue reaches £242m",
+   "url": "https://www.constructionnews.co.uk/financial/vital-energi-construction-revenue-reaches-242m-11-12-2026/",
+   "published": "2026-12-11T12:45+00:00",
+   "published_jst": "2026-12-11 21:45",
+   "summary": "Heat network contractor Vital Energi has lifted construction revenue by 12.3 per cent to £242.1m as it expands its business as a power plant owner and operator. The company builds energy centres, installs heat pumps and lays district heating pipes. Work on construction contracts accounted… The post ",
+   "ai_related": false
+  },
+  {
+   "id": "a0dc3b8e78cd",
+   "source": "Construction News (UK)",
+   "source_id": "constructionnews_uk",
+   "category": "construction_global",
+   "lang": "en",
+   "title": "Fire protection shortfalls found on former Jerram Falkus school job",
+   "url": "https://www.constructionnews.co.uk/buildings/fire-protection-shortfalls-found-on-former-jerram-falkus-school-job-11-12-2026/",
+   "published": "2026-12-11T12:45+00:00",
+   "published_jst": "2026-12-11 21:45",
+   "summary": "Fire safety consultants have uncovered incomplete fire protection around structural columns in a new school block left unfinished when Jerram Falkus Construction went into administration. Shoreditch-headquartered Jerram Falkus went under in February 2026, leaving a £14m job to deliver both a new thr",
+   "ai_related": false
+  },
+  {
+   "id": "3ee382ee31e1",
+   "source": "Construction News (UK)",
+   "source_id": "constructionnews_uk",
+   "category": "construction_global",
+   "lang": "en",
+   "title": "No payout expected on £34m of claims against Beck-linked firms",
+   "url": "https://www.constructionnews.co.uk/financial/administrations/no-payout-expected-on-34m-of-claims-against-beck-linked-firms-11-12-2026/",
+   "published": "2026-12-11T12:45+00:00",
+   "published_jst": "2026-12-11 21:45",
+   "summary": "Creditors have lodged claims totalling about £34m against three companies linked to collapsed fit-out contractor Beck Interiors, but liquidators expect no payout from them, new filings show. Administrators of Beck Interiors have received £110.8m in unsecured claims and also expect no payout to those",
+   "ai_related": false
+  },
+  {
+   "id": "4aae2b5981fe",
+   "source": "Construction News (UK)",
+   "source_id": "constructionnews_uk",
+   "category": "construction_global",
+   "lang": "en",
+   "title": "Tackling the NEET crisis means connecting training to real jobs",
+   "url": "https://www.constructionnews.co.uk/sections/long-reads/tackling-the-neet-crisis-means-connecting-training-to-real-jobs-11-12-2026/",
+   "published": "2026-12-11T12:40+00:00",
+   "published_jst": "2026-12-11 21:40",
+   "summary": "Tim Balcon is the chief executive of the Construction Industry Training Board (CITB) The stark increase in the number of young people not in employment, education or training (NEET) has risen up the political and economic agenda for some time, reaching fever pitch with the… The post Tackling the NEE",
+   "ai_related": false
+  },
+  {
+   "id": "e1e96bd0dfdb",
+   "source": "Construction News (UK)",
+   "source_id": "constructionnews_uk",
+   "category": "construction_global",
+   "lang": "en",
+   "title": "Visa salary threshold rises for key trades",
+   "url": "https://www.constructionnews.co.uk/skills/visa-salary-threshold-rises-for-key-trades-11-12-2026/",
+   "published": "2026-12-11T12:33+00:00",
+   "published_jst": "2026-12-11 21:33",
+   "summary": "The government has announced a near-25 per cent rise in the standard salary threshold for recruiting bricklayers, roofers and carpenters from overseas. Immigration rules laid before parliament on Thursday (10 December) will remove a salary discount for employers recruiting workers in the three trade",
+   "ai_related": false
+  },
+  {
    "id": "ae1ce54e0aee",
    "source": "The Decoder",
    "source_id": "the_decoder",
@@ -507,10 +718,36 @@
    "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
    "published": "2026-12-11T12:28+00:00",
    "published_jst": "2026-12-11 21:28",
-   "summary": "See also: US govt and frontier AI labs plotting to kill off open-weight AI models? https://news.ycombinator.com/item?id=50847856 Comments URL: https://news.ycombinator.com/item?id=50852005 Points: 1736 # Comments: 853",
+   "summary": "See also: US govt and frontier AI labs plotting to kill off open-weight AI models? https://news.ycombinator.com/item?id=50847856 Comments URL: https://news.ycombinator.com/item?id=50852005 Points: 1866 # Comments: 908",
    "ai_related": true,
    "title_ja": "ダリオ・アモデイはTRACE法でオープンLLMを潰すのか？",
    "summary_ja": "米国政府や最先端AIラボによるオープンモデル排除の動きに関する議論やリンクの紹介。"
+  },
+  {
+   "id": "36e9f50b2e54",
+   "source": "Construction News (UK)",
+   "source_id": "constructionnews_uk",
+   "category": "construction_global",
+   "lang": "en",
+   "title": "Housing decline masks modest growth elsewhere",
+   "url": "https://www.constructionnews.co.uk/buildings/housing-decline-masks-modest-growth-elsewhere-11-12-2026/",
+   "published": "2026-12-11T12:00+00:00",
+   "published_jst": "2026-12-11 21:00",
+   "summary": "Construction output outside housing has edged up over three months, despite a decline across the industry as a whole. Analysis of Office for National Statistics (ONS) data by Construction News showed non-housing output rose approximately 0.2 per cent in August–October compared with May–July. The cal",
+   "ai_related": false
+  },
+  {
+   "id": "c954650f53c7",
+   "source": "Construction News (UK)",
+   "source_id": "constructionnews_uk",
+   "category": "construction_global",
+   "lang": "en",
+   "title": "Construction apprenticeship completions nearly double in four years",
+   "url": "https://www.constructionnews.co.uk/skills/construction-apprenticeship-completions-nearly-double-in-four-years-11-12-2026/",
+   "published": "2026-12-11T12:00+00:00",
+   "published_jst": "2026-12-11 21:00",
+   "summary": "The number of apprenticeships successfully completed in construction, planning and the built environment in England has nearly doubled in four years, government figures show. There were 14,790 successful completions in 2025/26, up 14 per cent from 12,980 the previous year and 96 per cent from… The p",
+   "ai_related": false
   },
   {
    "id": "2eb98e99110d",
@@ -569,6 +806,19 @@
    "ai_related": true
   },
   {
+   "id": "cff1002b177f",
+   "source": "Yahoo!ニュース",
+   "source_id": "gnews_kensetsu_dx",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "コマツ株式会社 社員12人の小企業がめざす「建設業界全体のDX」を、IPA「DX SQUARE」が紹介 (＠Press［PR］)",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcXB4M3dVSzJ2eUtQY21OdzJRM196Rmc0allhcjZxZ19ZU0libnZqdF85TUNEaTMzMEZmZWxOcGdxRllYM3ZJdllGcVFBN0ZpX2xwSzZodnlCSzNVV3BrNGhjdFRpdmU1TzZJRWdnbGd5Vm91Y1U0ZXVCTW42emEwM2lyaHo2YlRiRTZUY2NR?oc=5",
+   "published": "2026-12-11T10:09+00:00",
+   "published_jst": "2026-12-11 19:09",
+   "summary": "",
+   "ai_related": true
+  },
+  {
    "id": "c4f1aaf934ce",
    "source": "ITmedia AI+",
    "source_id": "itmedia_ai",
@@ -608,6 +858,19 @@
    "ai_related": true
   },
   {
+   "id": "27cad8047386",
+   "source": "Construction News (UK)",
+   "source_id": "constructionnews_uk",
+   "category": "construction_global",
+   "lang": "en",
+   "title": "Cemex warns of cement imports ahead of carbon tax",
+   "url": "https://www.constructionnews.co.uk/supply-chain/cemex-warns-of-cement-imports-ahead-of-carbon-tax-11-12-2026/",
+   "published": "2026-12-11T09:08+00:00",
+   "published_jst": "2026-12-11 18:08",
+   "summary": "Three weeks before the UK’s cement import tax takes effect, Cemex has warned that lower charges than in the EU could make Britain a “dumping ground” for overseas cement. From 1 January, the UK’s Carbon Border Adjustment Mechanism (CBAM) will require cement importers to pay… The post Cemex warns of c",
+   "ai_related": false
+  },
+  {
    "id": "c5732a93a8de",
    "source": "The Verge AI",
    "source_id": "verge_ai",
@@ -623,6 +886,19 @@
    "summary_ja": "利用規約でユーザーデータの無制限利用権を主張していた問題を受け、同社の方針撤回が伝えられた。"
   },
   {
+   "id": "a304a5666115",
+   "source": "Construction News (UK)",
+   "source_id": "constructionnews_uk",
+   "category": "construction_global",
+   "lang": "en",
+   "title": "Hard times: the new tax set to send up cement prices",
+   "url": "https://www.constructionnews.co.uk/sections/long-reads/hard-times-the-new-tax-set-to-send-up-cement-prices-11-12-2026/",
+   "published": "2026-12-11T09:01+00:00",
+   "published_jst": "2026-12-11 18:01",
+   "summary": "A new carbon tax on imports promises to ‘level the playing field’ for UK cement producers, but contractors could face higher costs as a result. Keith Cooper investigates The post Hard times: the new tax set to send up cement prices appeared first on Construction News .",
+   "ai_related": false
+  },
+  {
    "id": "4d3a8521b719",
    "source": "ITmedia AI+",
    "source_id": "itmedia_ai",
@@ -634,21 +910,6 @@
    "published_jst": "2026-12-11 18:00",
    "summary": "Google Cloudは、「Geminiエージェント」のグローバル提供を開始した。「Gemini 4 Neon」への最適化や特化型AI「minis」、Microsoft Entra ID連携などのガバナンス機能を強化している。",
    "ai_related": true
-  },
-  {
-   "id": "9a4edaca56c9",
-   "source": "Hacker News (150pt+)",
-   "source_id": "hn_top",
-   "category": "ai_global",
-   "lang": "en",
-   "title": "OpenFace – A permanent archive for open-source AI models",
-   "url": "https://openface.co/",
-   "published": "2026-12-11T08:57+00:00",
-   "published_jst": "2026-12-11 17:57",
-   "summary": "Article URL: https://openface.co/ Comments URL: https://news.ycombinator.com/item?id=50850418 Points: 833 # Comments: 167",
-   "ai_related": true,
-   "title_ja": "OpenFace：オープンソースAIモデルの永久アーカイブ",
-   "summary_ja": "オープンソースAIモデルを保存するためのプラットフォーム「OpenFace」に関する情報。"
   },
   {
    "id": "6e30fdad958f",
@@ -1027,19 +1288,6 @@
    "ai_related": false
   },
   {
-   "id": "935a386639fb",
-   "source": "Excite エキサイト",
-   "source_id": "gnews_kensetsu_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "図面の検図AI Agent「匠の検図」、製造業・建設業の大手企業を中心に検証20社を突破。図面同士・図面と仕様書の食い違いをAIが洗い出し、出図前の手戻りを減らす",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBXWWFrNXpCa0JCN0UxZ09ldTMyc2xzOEt6djNFWWZMSTdUYUwwRW4yd1dVMzZhV2RlLWlUd3dXeC1xc3I2TG81ckdoVUlBSERobzJwdEJwS1B6Q3MtVnNHM191MVYxMmFNcWZPcDFNc19jOUlu?oc=5",
-   "published": "2026-12-11T02:15+00:00",
-   "published_jst": "2026-12-11 11:15",
-   "summary": "",
-   "ai_related": true
-  },
-  {
    "id": "c5e8d75dde21",
    "source": "Infoseek",
    "source_id": "gnews_sekisan_ai",
@@ -1142,6 +1390,19 @@
    "published_jst": "2026-12-11 10:00",
    "summary": "国土交通省は2026年12月10日、建設工事受注動態統計調査報告（令和8年10月分）を政府統計の総合窓口「e-Stat」で公表しました。 1...",
    "ai_related": false
+  },
+  {
+   "id": "bcf1c30a87fb",
+   "source": "PR TIMES",
+   "source_id": "gnews_kensetsu_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "図面の検図AI Agent「匠の検図」、製造業・建設業の大手企業を中心に検証20社を突破。図面同士・図面と仕様書の食い違いをAIが洗い出し、出図前の手戻りを減らす",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE04QnA3R2ZyVk9hRHVTeDNxMWY4Q0E5LWo0eldJdE43R2NIUXQ1UG4xWXdFaDV3ZzJ1eTNTYU1Mbk1FcFhxODhwcDRJTC1SMXpUMXJSMVRzYldXZUM5TUxyZWktdnhoVnFza0E?oc=5",
+   "published": "2026-12-11T01:00+00:00",
+   "published_jst": "2026-12-11 10:00",
+   "summary": "",
+   "ai_related": true
   },
   {
    "id": "55e4423f9010",
@@ -1370,19 +1631,6 @@
    "published": "2026-12-10T22:00+00:00",
    "published_jst": "2026-12-11 07:00",
    "summary": "OpenAIが「ChatGPT」と「Codex」の1回当たりの電力・水消費を自ら算出して公表した。",
-   "ai_related": true
-  },
-  {
-   "id": "78046ed0a59b",
-   "source": "GIGAZINE",
-   "source_id": "gigazine",
-   "category": "ai_japan",
-   "lang": "ja",
-   "title": "スウェーデンが政府機関間のチャットにプロトコルとしてMatrixを公式推奨",
-   "url": "https://gigazine.net/news/20261211-sweden-matrix/",
-   "published": "2026-12-10T22:00+00:00",
-   "published_jst": "2026-12-11 07:00",
-   "summary": "ヨーロッパでは政府機関がチャットなどの連絡ツールにオープン標準通信プロトコルの「Matrix」を採用する事例が増えています。スウェーデンでは、41の政府機関・公的機関からなるデジタル連携プログラム・eSamが加盟機関に対して、Matrixの使用を正式に推奨しています。 続きを読む...",
    "ai_related": true
   },
   {
@@ -1761,13 +2009,13 @@
    "summary_ja": "音声文字起こし用の新しいAIモデル2種を発表。これらは公式のGeminiアプリ内で直接利用できるようになる。"
   },
   {
-   "id": "f6cf23dd6072",
-   "source": "TBS NEWS DIG",
+   "id": "76dd1b3534a4",
+   "source": "ｄメニューニュース",
    "source_id": "gnews_kensetsu_ai",
    "category": "construction_japan",
    "lang": "ja",
-   "title": "キャタピラー株急落、AI投資巡り懸念－顧客がデータセンター建設休止",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBUM0ZUd09zZDlwZ3lyTmMyQkVDdVFOeTVjazNEZngwNnVwZjhMZEVtYnlqVlFScndSaU9KU1lYUWV0VXI5UVl0TWZuNGZNR004SUV5VzBBNWw0ZkhPNC02enRBSi1sU1RsbTJlR2Y2QWZMTUYt?oc=5",
+   "title": "キャタピラー株急落、AI投資巡り懸念−顧客がデータセンター建設休止",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5qcGszWWlZZVI0VHNGQlpOT1F4OUZXMVBzQWNISS1TUllVd0FLM2lBXzBQekNFeXFCcnlrdW14WFZFQlF2OWI1ZG4tUGFnMlBoTG1wRVRmQzF6X3hKU19iUGxXdnVWdm84R1dLTndrSDU5TlJxdnFSaVhkVFhVMk3SAX9BVV95cUxOanBrM1lpWWVSNFRzRkJaTk9ReDlGVzFQc0FjSEktU1JZVXdBSzNpQV8wUHpDRXlxQnJ5a3VteFhWRUJRdjliNWRuLVBhZzJQaExtcEVUZkMxel94SlNfYlBsV3Z1VnZvOEdXS053a0g1OU5ScXZxUmlYZFRYVTJN?oc=5",
    "published": "2026-12-10T19:29+00:00",
    "published_jst": "2026-12-11 04:29",
    "summary": "",
@@ -1845,6 +2093,19 @@
    "ai_related": true,
    "title_ja": "Gemini Notebookが93%のハルシネーション削減へ",
    "summary_ja": "Googleのモデルアップグレードにより、Gemini Notebookでより高速かつ精度の高い回答が期待できる。"
+  },
+  {
+   "id": "1bfd07aab824",
+   "source": "Google DeepMind Blog",
+   "source_id": "deepmind",
+   "category": "ai_global",
+   "lang": "en",
+   "title": "Accurate, robust transcription for real-world audio",
+   "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+   "published": "2026-12-10T17:06+00:00",
+   "published_jst": "2026-12-11 02:06",
+   "summary": "",
+   "ai_related": true
   },
   {
    "id": "d6611e3edd57",
@@ -2068,19 +2329,6 @@
    "summary_ja": "ロータス・ベーカーズは、米国でのさらなる成長に向け、クッキーやスプレッドの生産能力を増強すると発表した。"
   },
   {
-   "id": "af59335c4b20",
-   "source": "日経ビジネス電子版",
-   "source_id": "gnews_kensetsu_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "中国企業がマレーシアで鉄道建設・運行 石油・鉱物扱う港湾結ぶ マラッカ海峡の代替確保",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBQNGVwXzk3ZHZNUWotcklwckR6RHhvUkdZOWNnOURrUlJ0bjdaTVh4eVBRM2FMTTNSNHAxbGM4Y1B4U0NuNldLWFpYaWF2NFI1Y2NwVFladzZHbHdGZzV3dlF6ZzE?oc=5",
-   "published": "2026-12-10T15:00+00:00",
-   "published_jst": "2026-12-11 00:00",
-   "summary": "",
-   "ai_related": false
-  },
-  {
    "id": "e988c2266d7e",
    "source": "TechCrunch AI",
    "source_id": "techcrunch_ai",
@@ -2111,19 +2359,6 @@
    "summary_ja": "人権の日に、OpenAIはAIを活用する人権擁護活動家向けのリソースを公開。アカウントの保護やデータ管理の方法などを学べます。"
   },
   {
-   "id": "9f2f0349b77d",
-   "source": "GIGAZINE",
-   "source_id": "gigazine",
-   "category": "ai_japan",
-   "lang": "ja",
-   "title": "5000時間以上ある膨大なインターネットアーカイブのライブラリをテレビっぽく40チャンネルで24時間再生する「SPELUNKR」",
-   "url": "https://gigazine.net/news/20261210-spelunkr/",
-   "published": "2026-12-10T14:00+00:00",
-   "published_jst": "2026-12-10 23:00",
-   "summary": "動画配信サービスでは膨大な作品の中から見たい番組を自分で選び続ける必要があり、かつてのテレビのようにチャンネルを合わせて偶然の出会いを楽しむ体験は減っています。そこで、非営利デジタル図書館のインターネットアーカイブに眠る過去の映像やVHS録画を集め、40のテーマ別チャンネルで24時間ライブ同期再生する無料サービスが「SPELUNKR」です。 続きを読む...",
-   "ai_related": true
-  },
-  {
    "id": "d335f9f5d849",
    "source": "Construction Enquirer (UK)",
    "source_id": "construction_enquirer",
@@ -2137,6 +2372,19 @@
    "ai_related": false,
    "title_ja": "10億ポンドの改修事業で入札開始",
    "summary_ja": "国立改修・施設変革フレームワーク2027に向けた入札の受付が開始されました。"
+  },
+  {
+   "id": "59e896b56ef6",
+   "source": "Google DeepMind Blog",
+   "source_id": "deepmind",
+   "category": "ai_global",
+   "lang": "en",
+   "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+   "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+   "published": "2026-12-10T13:59+00:00",
+   "published_jst": "2026-12-10 22:59",
+   "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
+   "ai_related": true
   },
   {
    "id": "3a32c57c0a15",
@@ -2197,6 +2445,19 @@
    "ai_related": false,
    "title_ja": "グラスゴー空港のターミナル改修を受注",
    "summary_ja": "グラスゴー空港のターミナル拡張および国際線出発エリアの大規模改修工事が1月に着工します。"
+  },
+  {
+   "id": "0c9157539999",
+   "source": "Infoseek",
+   "source_id": "gnews_kensetsu_dx",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "【広島工業大学】大学キャンパスから、100km先の無人バックホウを遠隔操作 広島工業大学と鴻治組が最先端建設DXの産学官連携授業を12月18日に実施｜Infoseekニュース",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1LTGpSQTdyeUx5UXpXS2JPMUVUcnMzQkpDekIyS0RLWW9DbVhhWk5ZMmZuTS0xMGszcE45NmtHUl9YYjl3M29SSGJ5QW9yamVOa3NJbi1UZThVUFFNRi02bGVyUHlrLVdiWnpkUG9XTHhJZw?oc=5",
+   "published": "2026-12-10T13:10+00:00",
+   "published_jst": "2026-12-10 22:10",
+   "summary": "",
+   "ai_related": true
   },
   {
    "id": "29a981084ba6",
@@ -2499,209 +2760,6 @@
    "published_jst": "2026-12-10 13:18",
    "summary": "",
    "ai_related": true
-  },
-  {
-   "id": "6a6952f54bea",
-   "source": "ITmedia AI+",
-   "source_id": "itmedia_ai",
-   "category": "ai_japan",
-   "lang": "ja",
-   "title": "「AIエージェント」を他社はどう生かしている？ 全国62事例の「用途＆サービス名」Excelリスト",
-   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/10/news039.html",
-   "published": "2026-12-10T04:00+00:00",
-   "published_jst": "2026-12-10 13:00",
-   "summary": "他社はAIエージェントにどのような業務を任せているのか。利用しているサービスは何か。こうした疑問に応えるために、アイスマイリーが全国の導入・実証事例を整理した資料の無料提供を始めた。その内容とは。",
-   "ai_related": true
-  },
-  {
-   "id": "a1a5c4e475e0",
-   "source": "ITmedia",
-   "source_id": "gnews_bim_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "オートデスクと梓設計がMOU2.0締結、BIM全社展開とAI活用へ戦略的提携を強化：BIM",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB5dHQ4cGczNktvVXgtMTNqcEpuNTZLcDRvaEs1dVRrVllIWF9UZGdHc2pYZkxUM2w2VWZsdlJXSWlqNThiNlRlTzk2dWV1SzJEV0RVT1V5S3c1NU1mUFE2MW1rQ3M5YU44Q3RFbg?oc=5",
-   "published": "2026-12-10T03:00+00:00",
-   "published_jst": "2026-12-10 12:00",
-   "summary": "",
-   "ai_related": true
-  },
-  {
-   "id": "d9f0e3327349",
-   "source": "Infoseek",
-   "source_id": "gnews_kensetsu_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "バーティカルAIカオスマップを公開 製造・建設・物流・医療など19業種、156の業務分野からAIサービスを探せる特設サイトを開設 - 株式会社Lister｜Infoseekニュース",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5TNmlXWmotNDJId1duTzZZMldVVUdPNGNyTE1URlRWUmpSa1p4a1JmRUctNkpyYWNMa1NnamZXankxd25ZcV9OYl91U1ZmcVdJSUNQcTJzTnVMTGoxRWNlOFlXWkU1VUc1ZlNKbG1TOHY1dw?oc=5",
-   "published": "2026-12-10T02:45+00:00",
-   "published_jst": "2026-12-10 11:45",
-   "summary": "",
-   "ai_related": false
-  },
-  {
-   "id": "e3d83cb67077",
-   "source": "Howl.Link",
-   "source_id": "gnews_kensetsu_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "ぺらこ｜ AIで描く建設業 (@genbaAI) on X",
-   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE50V2NFVlpVNTRUaUFBOHVzNDhLel9GZGlwdzRic2p2OXlMZGJhNXY5ZzljRGFoN3B0Vk5v?oc=5",
-   "published": "2026-12-10T02:41+00:00",
-   "published_jst": "2026-12-10 11:41",
-   "summary": "",
-   "ai_related": false
-  },
-  {
-   "id": "348c1c40de44",
-   "source": "ニッキンONLINE",
-   "source_id": "gnews_kensetsu_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "建設業AI導入/30年に半数超目指す/工事費300億以上で支援要件化",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE80WmpsT3NlYU1HNlFPLVdKV3JVbkN0eDg4Zi1saDVBNjVFa1N4ak1qUE81TWE4UVkxMWNPaVFDb1dmVTZxNzJFdXMyS05OV3BBeVhDWHNn?oc=5",
-   "published": "2026-12-10T02:20+00:00",
-   "published_jst": "2026-12-10 11:20",
-   "summary": "",
-   "ai_related": false
-  },
-  {
-   "id": "df4c6874f536",
-   "source": "TechCrunch AI",
-   "source_id": "techcrunch_ai",
-   "category": "ai_global",
-   "lang": "en",
-   "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
-   "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
-   "published": "2026-12-10T02:00+00:00",
-   "published_jst": "2026-12-10 11:00",
-   "summary": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.",
-   "ai_related": true,
-   "title_ja": "NothingはAIウェアラブルの挑戦者以上を目指す",
-   "summary_ja": "カール・ペイ氏は、NothingのプロセスはまだAIネイティブではないとし、さらにスピードを上げていきたいと述べた。"
-  },
-  {
-   "id": "bdf1ce0ed94b",
-   "source": "Unite.AI",
-   "source_id": "gnews_kensetsu_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "資金調達の遅れを受け、NscaleがMonarch AIキャンパスの建設を縮小",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYjRjRFlRV183WUQzZHV5LUxJOWRpaENMX01sV1lvODlxMThmR2t6WXpUV2NOLVZlRGZSbFFhMkpqZFpOQ3Y5SEQtam8wQ051VEt6QktIZUJXZ2VCZUZzcS1tSndjZmFacnR5OVNsTTRNbERQOGZvUEJ3QjFITW04cFRIbm5iQ3EyVE9iRGJ0ZTlPNzVuQ2c?oc=5",
-   "published": "2026-12-10T01:53+00:00",
-   "published_jst": "2026-12-10 10:53",
-   "summary": "",
-   "ai_related": false
-  },
-  {
-   "id": "71ed6a6ef600",
-   "source": "Simon Willison",
-   "source_id": "simonw",
-   "category": "ai_global",
-   "lang": "en",
-   "title": "PSF Fundraiser campaign for 2026",
-   "url": "https://simonwillison.net/2026/Dec/10/donate/",
-   "published": "2026-12-10T01:39+00:00",
-   "published_jst": "2026-12-10 10:39",
-   "summary": "PSF Fundraiser campaign for 2026 Our Python Software Foundation annual fundraiser page now has a tool for making your own snake! Here's mine - I decided to recreate myself as a karaoke snake: Great work by Cristián Maureira-Fredes, Georgi Ker, and Marie Nordin. You should head over there , make your",
-   "ai_related": true,
-   "title_ja": "Pythonソフトウェア財団の2026年募金キャンペーン",
-   "summary_ja": "Python Software Foundationの年次募金ページに、自分だけのヘビを作れるツールが登場。カラオケのヘビを再現した例などがある。"
-  },
-  {
-   "id": "abb0ab5eceb3",
-   "source": "BuildApp News",
-   "source_id": "buildapp",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "スペースがANDPADを全社導入、工事写真の整理業務を大幅削減し報告作成を半自動化",
-   "url": "https://news.build-app.jp/article/44376",
-   "published": "2026-12-10T01:00+00:00",
-   "published_jst": "2026-12-10 10:00",
-   "summary": "建設業向けクラウドサービス「ANDPAD」を運営するアンドパッドは、2026年12月9日、商業施設などの空間づくりを手掛けるスペースが同サー...",
-   "ai_related": true
-  },
-  {
-   "id": "f4a17692725a",
-   "source": "BuildApp News",
-   "source_id": "buildapp",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "【現地取材総括】建設DX展［東京］で感じた、建設の仕事が変わる手応え｜JAPAN BUILD TOKYO 建設DX展",
-   "url": "https://news.build-app.jp/article/44318",
-   "published": "2026-12-10T01:00+00:00",
-   "published_jst": "2026-12-10 10:00",
-   "summary": "2026年12月2日（水）～4日（金）に開催された「建設DX展［東京］」は、建設業界のDXをテーマとした専門展示会です。当サイトでは会場を取...",
-   "ai_related": true
-  },
-  {
-   "id": "24568b0b072d",
-   "source": "PR TIMES",
-   "source_id": "gnews_kensetsu_dx",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "BRANU、山忠商会と販売代理店契約を締結し、関西圏の建設DXを推進",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9JVVozRlNVOVB5TEd2SjV1cVJfQktXRGxrc3psU0xVb1lVTGgyZHhMX3hJS0Y1dHdLRXd2d0hfTFBFMWhidERTdEFPYVU3ekpsSFBQNW9FdVFVcHdLR2xGUVZVcnJvWFd3ZWc?oc=5",
-   "published": "2026-12-10T01:00+00:00",
-   "published_jst": "2026-12-10 10:00",
-   "summary": "",
-   "ai_related": true
-  },
-  {
-   "id": "37ec4ab8e1f5",
-   "source": "PR TIMES",
-   "source_id": "gnews_kensetsu_dx",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "【広島工業大学】大学キャンパスから、100km先の無人バックホウを遠隔操作 広島工業大学と鴻治組が最先端建設DXの産学官連携授業を12月18日に実施",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9JQjZTdFRhcnlPNkJ2YklrcVdJYnB5dDFrcU9yQ2dwMnE3OFdkOUE5THZLeVFURDAxZnl0YklFR2lZdmJucDIwdzZTUFdJOE80RENUTEFOU2VIb1NCdFhmMDlUTGI4TVU0a2c?oc=5",
-   "published": "2026-12-10T01:00+00:00",
-   "published_jst": "2026-12-10 10:00",
-   "summary": "",
-   "ai_related": true
-  },
-  {
-   "id": "69f2ad70a65a",
-   "source": "Dellows News",
-   "source_id": "gnews_kensetsu_dx",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "広島工業大学など、建設DX技術を体験する共同授業を実施へ",
-   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE10by14RF94ZmRrSTdNRkYtTkdmS1VNWTMwOXh2bkRfUkpWdzg2WkZ3ekRFMkQ0TjNtNXdfbzVPbUFDQnRkT2lN?oc=5",
-   "published": "2026-12-10T01:00+00:00",
-   "published_jst": "2026-12-10 10:00",
-   "summary": "",
-   "ai_related": true
-  },
-  {
-   "id": "1a0feb354722",
-   "source": "TechCrunch AI",
-   "source_id": "techcrunch_ai",
-   "category": "ai_global",
-   "lang": "en",
-   "title": "Nvidia just issued a slew of new warnings about problems with its business",
-   "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
-   "published": "2026-12-10T00:38+00:00",
-   "published_jst": "2026-12-10 09:38",
-   "summary": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.",
-   "ai_related": true,
-   "title_ja": "Nvidia、自社ビジネスの懸念点めぐり新たな警告を連発",
-   "summary_ja": "Nvidiaの公式報告書に、輸出コンプライアンスや中国での売上、ネオクラウドの問題など、事業上の課題に関する多数の警告が記載された。"
-  },
-  {
-   "id": "117679e4d112",
-   "source": "Simon Willison",
-   "source_id": "simonw",
-   "category": "ai_global",
-   "lang": "en",
-   "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
-   "url": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
-   "published": "2026-12-09T23:56+00:00",
-   "published_jst": "2026-12-10 08:56",
-   "summary": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9) datasette-llama-server is a brand new plugin for Datasette that uses a llama-server subprocess (from llama.cpp ) to serve local models that can then be prompted through Datasette Agent . In this video ",
-   "ai_related": true,
-   "title_ja": "DatasetteでQwenなどのローカルLLMを実行しデータ分析",
-   "summary_ja": "Datasetteの新プラグイン「datasette-llama-server」を活用し、ローカル環境でLLMを実行してデータ分析やカスタムアプリ構築を行う方法を紹介。"
   }
  ]
 }
