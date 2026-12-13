@@ -1,28 +1,195 @@
 {
- "generated_at": "2026-12-13T20:24+00:00",
- "generated_at_jst": "2026-12-14 05:24",
+ "generated_at": "2026-12-13T23:44+00:00",
+ "generated_at_jst": "2026-12-14 08:44",
  "window_hours": 48,
  "counts": {
-  "construction_japan": 16,
-  "ai_global": 29,
-  "ai_japan": 10,
-  "construction_global": 2
+  "construction_japan": 21,
+  "ai_japan": 14,
+  "ai_global": 25
  },
  "errors": [
   {
+   "feed": "deepmind",
+   "error": "ParseError: not well-formed (invalid token): line 1, column 0"
+  },
+  {
    "feed": "venturebeat_ai",
    "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "feed": "hn_top",
+   "error": "URLError: <urlopen error timed out>"
   }
  ],
  "items": [
   {
-   "id": "f82b91667088",
+   "id": "f2e37ab59eeb",
+   "source": "ai.freelance-job.com",
+   "source_id": "gnews_kensetsu_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "AIデータセンター建設ラッシュが静かに失速 — 資金問題から工期遅延へ、循環型バブルに綻びが見え始めた",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9zVEZfdWdZSlptN1Raa0ljOFg2allDYlNMTnRadmNDSU5UVU5JQXdFdGQtTVdCOFRsUUFQaHFfUDV4UU1UUlB3eGw1MGdZcjVVS3QwbTZVeGU5cUF0LUIxU1EybnZVN2hZbzVuV1NR?oc=5",
+   "published": "2026-12-13T23:36+00:00",
+   "published_jst": "2026-12-14 08:36",
+   "summary": "",
+   "ai_related": false
+  },
+  {
+   "id": "3809ea800e06",
+   "source": "ITmedia AI+",
+   "source_id": "itmedia_ai",
+   "category": "ai_japan",
+   "lang": "ja",
+   "title": "Anthropic、Claudeユーザー49万人にAIでインタビュー 最多要望は「より安全なAI」",
+   "url": "https://www.itmedia.co.jp/news/article/2612/14/2000003986/",
+   "published": "2026-12-13T22:52+00:00",
+   "published_jst": "2026-12-14 07:52",
+   "summary": "Anthropicは、180カ国のClaudeユーザー約49万人を対象にした大規模AIインタビュー調査の結果を公開した。Anthropicに望むことでは、北米や欧州、東アジアで「より安全なAI」が最多だった一方、アフリカや中南米では料金引き下げなどアクセスの改善が首位となった。開発速度や労働代替への期待にも地域差が見られた",
+   "ai_related": true
+  },
+  {
+   "id": "f6edcb05742b",
+   "source": "ITmedia AI+",
+   "source_id": "itmedia_ai",
+   "category": "ai_japan",
+   "lang": "ja",
+   "title": "AVEVAが産業用AIビジョンを発表、自動車やデータセンター4分野への参入強化",
+   "url": "https://monoist.itmedia.co.jp/mn/articles/2612/14/news027.html",
+   "published": "2026-12-13T22:30+00:00",
+   "published_jst": "2026-12-14 07:30",
+   "summary": "AVEVAは事業戦略と産業用AIビジョンを発表した。データ基盤CONNECTを軸に、BASFのプラント自律運転などの事例を紹介。日本市場では2027年に向け、食品やデータセンターなど新規4領域への注力を進める。",
+   "ai_related": true
+  },
+  {
+   "id": "95cd6366d02a",
+   "source": "Forbes JAPAN",
+   "source_id": "gnews_kensetsu_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "AI株バブルが「危険な新局面」、エヌビディア出資先は7兆円超の契約でもデータセンターの建設資金が不足",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBZSXNlTU9BZHhpbVBNM0QyNTlUNE5lT1dIaWV2NHMzX2dQNlhVaWQ5ems5LUVLZlVmYldWaFYtd0FfWVBUS3JYdk1aeVZEdklFbXlicU9qWV85dw?oc=5",
+   "published": "2026-12-13T22:30+00:00",
+   "published_jst": "2026-12-14 07:30",
+   "summary": "",
+   "ai_related": false
+  },
+  {
+   "id": "ae819e39d3f5",
+   "source": "Simon Willison",
+   "source_id": "simonw",
+   "category": "ai_global",
+   "lang": "en",
+   "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+   "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+   "published": "2026-12-13T22:16+00:00",
+   "published_jst": "2026-12-14 07:16",
+   "summary": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling. I'll share some of my own experiments and dig into how it achieved these results. 2",
+   "ai_related": true,
+   "title_ja": "GPT-6.3 Astra、動画や3D制作で圧倒的な実力",
+   "summary_ja": "一般公開からわずか48時間で、OpenAIの新モデル「GPT-6.3 Astra」の2D・3Dアニメーションやモデリングにおける優れた才能が急速に明らかになっている。"
+  },
+  {
+   "id": "1625e9914a4d",
+   "source": "ITmedia AI+",
+   "source_id": "itmedia_ai",
+   "category": "ai_japan",
+   "lang": "ja",
+   "title": "経産省「日本の競争力を決める」――5年後、10年後の“差”を生むものとは",
+   "url": "https://www.itmedia.co.jp/business/articles/2612/14/news017.html",
+   "published": "2026-12-13T22:00+00:00",
+   "published_jst": "2026-12-14 07:00",
+   "summary": "AI時代、日本の競争力をどう伸ばせばよいのか。経産省の担当者が「5年、10年後の競争力を決める」「競争力の大きな差になる」と語ったものとは。",
+   "ai_related": true
+  },
+  {
+   "id": "d3065be39e15",
+   "source": "ITmedia AI+",
+   "source_id": "itmedia_ai",
+   "category": "ai_japan",
+   "lang": "ja",
+   "title": "【12月第2週のAIニュース】Gemini agent法人展開など実務直結のAI更新まとめ",
+   "url": "https://kn.itmedia.co.jp/kn/article/2612/14/2000003958/",
+   "published": "2026-12-13T22:00+00:00",
+   "published_jst": "2026-12-14 07:00",
+   "summary": "2026年12月第2週は、複数ツールを横断して業務を代行するGoogle Cloudの「Gemini agent」が展開を開始した他、チームで共同操作できるCursorのクラウドエージェントなどが登場した。日本語対応した「Sheets canvas」や管理コンソールの新仕様を含め、情シスやIT担当者が押さえるべきニュースをピックアップ。重要度順に要点を整理する。",
+   "ai_related": true
+  },
+  {
+   "id": "0ad070aee461",
+   "source": "BuildApp News",
+   "source_id": "buildapp",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "【独自取材】「できない理由」より、まずやってみる。前田建設に学ぶ、eYACHO定着の舞台裏｜前田建設ｘMetaMoJi",
+   "url": "https://news.build-app.jp/article/44125",
+   "published": "2026-12-13T22:00+00:00",
+   "published_jst": "2026-12-14 07:00",
+   "summary": "建設現場でデジタルツールを導入しても、実際の業務に定着させることは容易ではありません。前田建設工業株式会社では、株式会社MetaMoJiが提...",
+   "ai_related": true
+  },
+  {
+   "id": "8f5741f38e62",
+   "source": "TechCrunch AI",
+   "source_id": "techcrunch_ai",
+   "category": "ai_global",
+   "lang": "en",
+   "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+   "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+   "published": "2026-12-13T21:51+00:00",
+   "published_jst": "2026-12-14 06:51",
+   "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
+   "ai_related": true,
+   "title_ja": "アップル、2027年にスマートグラスや新型iPhoneを多数投入か",
+   "summary_ja": "iPhone発売20周年を記念し、アップルは多数の新製品を矢継ぎ早に投入する予定だ。"
+  },
+  {
+   "id": "73a8028b6e34",
+   "source": "施工の神様",
+   "source_id": "sekokan_navi",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "【マンガ】解体屋ゲン #878 第874話 時間との闘い（4）",
+   "url": "https://sekokan-navi.jp/magazine/88725",
+   "published": "2026-12-13T21:00+00:00",
+   "published_jst": "2026-12-14 06:00",
+   "summary": "次のページ The post 【マンガ】解体屋ゲン #878 第874話 時間との闘い（4） first appeared on 施工の神様 .",
+   "ai_related": false
+  },
+  {
+   "id": "b4fcd68d7281",
+   "source": "日刊建設工業新聞",
+   "source_id": "decn",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "竹中工務店／建築物の防火区画貫通処理管理効率化でシステム開発",
+   "url": "https://www.decn.co.jp/?p=191073",
+   "published": "2026-12-13T21:00+00:00",
+   "published_jst": "2026-12-14 06:00",
+   "summary": "竹中工務店は、建築物で壁・床に配管や配線を貫通させる場合に行う耐火対策「防火区画貫通処理」の管理を効率化するシステムを開発した。設備ＢＩＭのソフトウエアと施工管理アプリを連携。貫通処理の管理や施工記録の整理、検査の進捗 […]",
+   "ai_related": false
+  },
+  {
+   "id": "0c4684c3c613",
+   "source": "日刊建設工業新聞",
+   "source_id": "decn",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "大林組ら／水素燃料電池ショベルの充填・運用実証実験実施／例示基準への反映も期待",
+   "url": "https://www.decn.co.jp/?p=191083",
+   "published": "2026-12-13T21:00+00:00",
+   "published_jst": "2026-12-14 06:00",
+   "summary": "大林組とコベルコ建機、愛知県は１０日、水素燃料電池ショベルの運用実証実験見学会を三幸土木（愛知県日進市、木下力哉社長）のヤード「Ｓ－ＢＡＳＥ」で開いた。愛知県のカーボンニュートラル（ＣＮ）実現に向けた「低炭素水素モデル […]",
+   "ai_related": true
+  },
+  {
+   "id": "64f86876af9a",
    "source": "建設通信新聞Digital",
    "source_id": "gnews_kensetsu_dx",
    "category": "construction_japan",
    "lang": "ja",
    "title": "入契制度見直しを/建設DX議連で要望/全建",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5XajFmWk0wZDhBNG5pSDdjMVVPdGlwV2xGTWxFMHNWTnlQSEhDYVgyNGNVY3IzVHppZGFVSFlBYmdFMGltQkVMMEIxSWxwZ1d6?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9nUUZxcG1kRHdQNkZHc3RybGNXUUdMdERjSDdiMWZUZDY4MjMwMkhBTzA0ZHo2NEJWSnkwcjNaRTNDb0x5NjNpZXZ6ZjlCWnFucWE5VXNlaWQ?oc=5",
    "published": "2026-12-13T19:55+00:00",
    "published_jst": "2026-12-14 04:55",
    "summary": "",
@@ -78,7 +245,9 @@
    "published": "2026-12-13T19:33+00:00",
    "published_jst": "2026-12-14 04:33",
    "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
-   "ai_related": true
+   "ai_related": true,
+   "title_ja": "Claudeユーザーの最多の要望は「AIの安全性」",
+   "summary_ja": "Anthropicが49万974人のユーザーを対象に、AIが生活に与えた影響や同社に求めるものについて調査を実施した。"
   },
   {
    "id": "11419c66db89",
@@ -91,7 +260,9 @@
    "published": "2026-12-13T19:15+00:00",
    "published_jst": "2026-12-14 04:15",
    "summary": "Anthropic surveyed nearly 500,000 Claude users in 180 countries. About 215,000 brought up AI dependence unprompted. Of those, 62 percent said they'd already noticed that they or others relied too heavily on AI. For many, the biggest worry is losing the ability to think for themselves. The article Pe",
-   "ai_related": true
+   "ai_related": true,
+   "title_ja": "自ら考える力を失う懸念、Anthropicの調査で判明",
+   "summary_ja": "Anthropicが約50万人のユーザーを調査。自発的にAI依存を挙げた人の62%が、自身や周囲の過度な依存をすでに実感していると回答した。"
   },
   {
    "id": "65caf58f7ca9",
@@ -109,7 +280,7 @@
   {
    "id": "1a900c9ff4eb",
    "source": "Dellows News",
-   "source_id": "gnews_kensetsu_dx",
+   "source_id": "gnews_kensetsu_ai",
    "category": "construction_japan",
    "lang": "ja",
    "title": "株式会社修成建設コンサルタントが近畿地方インフラDX大賞で優秀賞を受賞",
@@ -143,7 +314,9 @@
    "published": "2026-12-13T16:00+00:00",
    "published_jst": "2026-12-14 01:00",
    "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
-   "ai_related": true
+   "ai_related": true,
+   "title_ja": "ネットで拡散するAI製の「バイキング動画」の背景",
+   "summary_ja": "これらの動画には、極右政治運動の周辺で見られるバイキングをテーマにしたimageryが色濃く反映されている。"
   },
   {
    "id": "50a2914aad2f",
@@ -156,7 +329,9 @@
    "published": "2026-12-13T15:08+00:00",
    "published_jst": "2026-12-14 00:08",
    "summary": "Nvidia Research has introduced Nanolize, a method that uses AI agents to rebuild open-source projects with 45 to 59 percent less code on average while retaining full functionality. A firewall keeps the agent writing the code separate from the one designing the tests so the AI can't game them. The co",
-   "ai_related": true
+   "ai_related": true,
+   "title_ja": "NvidiaのNanolize、AIエージェントで肥大化したコードを再構築",
+   "summary_ja": "Nvidia Researchは、AIエージェントを使い機能を維持したままコード量を45〜59%削減してオープンソースを再構築する手法「Nanolize」を発表した。"
   },
   {
    "id": "4d64bf9561c2",
@@ -169,7 +344,9 @@
    "published": "2026-12-13T15:00+00:00",
    "published_jst": "2026-12-14 00:00",
    "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
-   "ai_related": true
+   "ai_related": true,
+   "title_ja": "テトリスなどのゲームがAIサイバー攻撃を阻止する可能性",
+   "summary_ja": "研究者らが、増加するAIによるサイバー攻撃の脅威に対抗するための意外なツールを特定した。"
   },
   {
    "id": "17d5598f5291",
@@ -182,20 +359,9 @@
    "published": "2026-12-13T14:35+00:00",
    "published_jst": "2026-12-13 23:35",
    "summary": "In a test by historian Mark Humphries, OpenAI's GPT-6.3 Astra learned to operate a microfilm scanner on its own using Computer Use, from adjusting focus and zoom to naming files. The system took 3.7 seconds per page and cost about 50 cents per reel. AI agents are starting to take on hands-on work in",
-   "ai_related": true
-  },
-  {
-   "id": "9b5140f983a4",
-   "source": "Hacker News (150pt+)",
-   "source_id": "hn_top",
-   "category": "ai_global",
-   "lang": "en",
-   "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
-   "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
-   "published": "2026-12-13T14:26+00:00",
-   "published_jst": "2026-12-13 23:26",
-   "summary": "Article URL: https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md Comments URL: https://news.ycombinator.com/item?id=50876782 Points: 176 # Comments: 31",
-   "ai_related": true
+   "ai_related": true,
+   "title_ja": "GPT-6.3 Astra、マイクロフィルムスキャナーの操作を20分で習得",
+   "summary_ja": "歴史家のテストで、OpenAIのモデルがComputer Use機能を用いてピント調整やファイル命名まで自律的にスキャナー操作を学習し、1ページ3.7秒で処理した。"
   },
   {
    "id": "82f116f0579b",
@@ -208,7 +374,9 @@
    "published": "2026-12-13T13:22+00:00",
    "published_jst": "2026-12-13 22:22",
    "summary": "AI is improving rapidly even on hard-to-evaluate tasks like philosophical reasoning and legal analysis. The gains just arrive later, Benjamin Todd argues in a wide-ranging analysis. Data from METR shows the length of tasks AI can handle doubles every two to five months, and Todd thinks AI systems co",
-   "ai_related": true
+   "ai_related": true,
+   "title_ja": "複雑で予測困難なタスクもAIの永久的な壁ではない可能性",
+   "summary_ja": "哲学や法的分析などの困難なタスクでもAIは急進歩しており、ベンジャミン・トッド氏はデータに基づきその変化を分析している。"
   },
   {
    "id": "21d9036f1e8d",
@@ -260,7 +428,9 @@
    "published": "2026-12-13T11:22+00:00",
    "published_jst": "2026-12-13 20:22",
    "summary": "OpenAI has released 12 new math manuscripts, including a roughly 150-page proposed proof of the extended Riemann hypothesis. Math professor Abhishek Saha says the proof reads like \"a psychedelic dream conjured up by a superhuman AI, bearing little resemblance to recognisable human mathematics.\" MIT ",
-   "ai_related": true
+   "ai_related": true,
+   "title_ja": "リーマン予想の拡張に関するOpenAIの証明に数学教授が驚愕",
+   "summary_ja": "OpenAIが公開した約150ページの証明について、数学教授のアビシェーク・サハ氏は「超人的AIが描いたサイケデリックな夢のようだ」と評した。"
   },
   {
    "id": "fb9c112c4b00",
@@ -273,7 +443,9 @@
    "published": "2026-12-13T10:41+00:00",
    "published_jst": "2026-12-13 19:41",
    "summary": "Stanford researchers want to apply decades of management research to AI agents. In early tests, an agent system designed around principles from organizational research solved 78 percent of a set of difficult math problems, compared with 35 percent for agents working entirely on their own. But it als",
-   "ai_related": true
+   "ai_related": true,
+   "title_ja": "長年の経営学研究がAIエージェントチームの設計指針に",
+   "summary_ja": "スタンフォード大の研究チームが経営学の知見をAIエージェントに応用。組織論に基づくシステムは難しい数学問題の78%を解決した。"
   },
   {
    "id": "9c3381e8932a",
@@ -401,21 +573,6 @@
    "ai_related": true,
    "title_ja": "OpenAI、GPT-6.3 Astraの永続モードについて解説",
    "summary_ja": "OpenAIのCodexに搭載された永続モードについて解説。繰り返しのプロンプトなしで複数ステップのプロジェクトを自律的に進める。"
-  },
-  {
-   "id": "672f85fba041",
-   "source": "Hacker News (150pt+)",
-   "source_id": "hn_top",
-   "category": "ai_global",
-   "lang": "en",
-   "title": "The abc conjecture [pdf]",
-   "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
-   "published": "2026-12-12T18:11+00:00",
-   "published_jst": "2026-12-13 03:11",
-   "summary": "Article URL: https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf Comments URL: https://news.ycombinator.com/item?id=50867875 Points: 608 # Comments: 568",
-   "ai_related": true,
-   "title_ja": "abc予想に関する論文[pdf]",
-   "summary_ja": "abc予想に関する研究論文のPDFファイルおよび議論へのリンクを掲載している。"
   },
   {
    "id": "2f46df91b6db",
@@ -549,6 +706,19 @@
    "ai_related": true
   },
   {
+   "id": "520918fba993",
+   "source": "山陽新聞",
+   "source_id": "gnews_kensetsu_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "鹿島、ＡＩで生産性高める 建設業人手不足に桐生社長",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1JSlVfRkdJMHBhT0Vob0pVLVJtM1daMGtNNlN6SFdBNnc2d3BWbUdxNlMwa1E3Y0NNN0xsQmVETmRYMlAwTzQ4bEJXaEJSZFU3M0M3UnpGdWw1ekE2UE1WYTA1TWtDTmdxUDcyVGlNVQ?oc=5",
+   "published": "2026-12-12T08:00+00:00",
+   "published_jst": "2026-12-12 17:00",
+   "summary": "",
+   "ai_related": true
+  },
+  {
    "id": "ac8708c07bf3",
    "source": "GIGAZINE",
    "source_id": "gigazine",
@@ -562,9 +732,22 @@
    "ai_related": true
   },
   {
+   "id": "72ad9f39e573",
+   "source": "BigGo ファイナンス",
+   "source_id": "gnews_kensetsu_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "スペースX、ミシシッピ州の発電所に高さ64フィートの防音壁を建設へ 訴訟が相次ぐ中",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBuTzRFQmEwOHBlWnlSeENEQWN5bFk1UWJYdTdhMUN0eGtudHVDMU9CUk9NNTNPMUoxSmtfZXJvalREay16REdqMDFEeUJUVEF3dG5VNTZNNkZCb1N4Umlubl9WSkkydFRYOVBxREZna3Z2VjF6?oc=5",
+   "published": "2026-12-12T04:25+00:00",
+   "published_jst": "2026-12-12 13:25",
+   "summary": "",
+   "ai_related": false
+  },
+  {
    "id": "aaa86e358ac6",
    "source": "au Webポータル",
-   "source_id": "gnews_sekokan_ai",
+   "source_id": "gnews_kensetsu_ai",
    "category": "construction_japan",
    "lang": "ja",
    "title": "現場職へ転職】30代～50代で増加、給料大幅アップも 手に職が魅力…背景にAI時代「技術進んでいけば取って代わられる」 『every.気になる！",
@@ -668,135 +851,6 @@
    "published_jst": "2026-12-12 08:46",
    "summary": "",
    "ai_related": false
-  },
-  {
-   "id": "1c8aad50fffc",
-   "source": "The Verge AI",
-   "source_id": "verge_ai",
-   "category": "ai_global",
-   "lang": "en",
-   "title": "Google’s SynthID Detector is checking for C2PA metadata now",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
-   "published": "2026-12-11T23:13+00:00",
-   "published_jst": "2026-12-12 08:13",
-   "summary": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, but it's only suppor",
-   "ai_related": true,
-   "title_ja": "GoogleのSynthID、C2PAメタデータの検出に対応",
-   "summary_ja": "GoogleのSynthID検出器がC2PAのコンテンツ認証に対応し、AI生成・編集メディアの検出精度が向上しました。"
-  },
-  {
-   "id": "cdb713280ca9",
-   "source": "Simon Willison",
-   "source_id": "simonw",
-   "category": "ai_global",
-   "lang": "en",
-   "title": "GPT-6.3 Astra",
-   "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
-   "published": "2026-12-11T22:30+00:00",
-   "published_jst": "2026-12-12 07:30",
-   "summary": "GPT-6.3 Astra Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one. OpenAI's self-reported benchmarks are strong: On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task. Artificial Analys",
-   "ai_related": true,
-   "title_ja": "新モデル「GPT-6.3 Astra」が登場",
-   "summary_ja": "OpenAIの2026年最後のフラグシップモデルとみられ、Terminal-Bench 4.1などで高いスコアを記録している。"
-  },
-  {
-   "id": "9c68f4ea45d4",
-   "source": "TBS NEWS DIG",
-   "source_id": "gnews_kensetsu_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "【異変】マンション地下に突如『データセンター』 水道水が45℃超！？熱された床で園児汗だく…排熱めぐりトラブル多発 熱風で商品破損の酒店は怒り AI需要で各地に建設も追いつかぬ法整備 | MBSニュース | 関西の最新ニュースを分かりやすく。",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ERUlZV0FnSlBTT00xc3ZpdVdkcXNyZl8wcUxyM2gtZk5qeTZETHl4c2ZsTENCVl9iU2tEMGhwblBPOV9aMzRDWlRKN3gtV2FpYkNZTFVDM2FOdw?oc=5",
-   "published": "2026-12-11T22:00+00:00",
-   "published_jst": "2026-12-12 07:00",
-   "summary": "",
-   "ai_related": false
-  },
-  {
-   "id": "6003ca83f00b",
-   "source": "Yahoo!ニュース",
-   "source_id": "gnews_kensetsu_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "【異変】マンション地下に突如『データセンター』 水道水が45℃超!?熱された床で園児汗だく…排熱めぐりトラブル多発 熱風で商品破損の酒店は怒り AI需要で各地に建設も追いつかぬ法整備",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBCbzlVVFNhUkpCbDJ3MnVRd2t4TFZ5TUtROHJDSXB6X3I4WWtjdkozMlFpb0ZfWm1jZU1RVm9TRG5sVjZXeHRXQ3RSMElldnVFc2x6ZWV6MWkxY0NVZ21PVm1XOEZrZ0NJbERNd2YteWJsYmdkYnNUemxiYWg5ajQ?oc=5",
-   "published": "2026-12-11T22:00+00:00",
-   "published_jst": "2026-12-12 07:00",
-   "summary": "",
-   "ai_related": false
-  },
-  {
-   "id": "176d910dd271",
-   "source": "Simon Willison",
-   "source_id": "simonw",
-   "category": "ai_global",
-   "lang": "en",
-   "title": "datasette-graphql 3.2a0",
-   "url": "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
-   "published": "2026-12-11T21:16+00:00",
-   "published_jst": "2026-12-12 06:16",
-   "summary": "Release: datasette-graphql 3.2a0 Optional integration with Datasette Agent . If you install datasette-graphql alongside Datasette Agent, the agent gains tools to help compose and test GraphQL queries. #110 Demonstrated in my latest advent video . Tags: datasette , graphql",
-   "ai_related": true,
-   "title_ja": "datasette-graphql 3.2a0がリリース",
-   "summary_ja": "Datasette Agentとの任意統合により、GraphQLクエリの作成とテストを支援するツールがエージェントに追加される。"
-  },
-  {
-   "id": "cee050ece592",
-   "source": "Construction Dive",
-   "source_id": "construction_dive",
-   "category": "construction_global",
-   "lang": "en",
-   "title": "Anthropic data center provider Nscale pauses $69B West Virginia project",
-   "url": "https://www.constructiondive.com/news/anthropic-data-center-provider-nscale-pauses-west-virginia-project/877153/",
-   "published": "2026-12-11T21:12+00:00",
-   "published_jst": "2026-12-12 06:12",
-   "summary": "Firms at a June job fair event for the project included Ames Construction, Kiewit, Apex, Rettew and Thrasher.",
-   "ai_related": true,
-   "title_ja": "Anthropicのデータセンター提供企業、西バージニア州の計画を一時停止",
-   "summary_ja": "6月のジョブフェアにはAmes ConstructionやKiewitなどが参加予定でした。"
-  },
-  {
-   "id": "8153a9b37c03",
-   "source": "西日本新聞me",
-   "source_id": "gnews_kensetsu_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "JASM第2工場建設「極めて順調」 新卒採用の57％は九州・沖縄から",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0yU25wQmFOcGdGa0xrZHVlbnAwdTVRV0o1ejl4U3dSLTFVT0wwSkg2WVcwcmxMUWlSNlVmdU9JbDA3MmtUNk84SjliWkVhUlB3NWk4RV9R?oc=5",
-   "published": "2026-12-11T21:00+00:00",
-   "published_jst": "2026-12-12 06:00",
-   "summary": "",
-   "ai_related": false
-  },
-  {
-   "id": "258b5fbced17",
-   "source": "TechCrunch AI",
-   "source_id": "techcrunch_ai",
-   "category": "ai_global",
-   "lang": "en",
-   "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-   "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
-   "published": "2026-12-11T20:57+00:00",
-   "published_jst": "2026-12-12 05:57",
-   "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
-   "ai_related": true,
-   "title_ja": "SpaceX、データセンター周囲に防音壁を建設へ",
-   "summary_ja": "SpaceXのColossusデータセンターは騒音問題で訴訟の標的となっており、防音壁で解決を目指します。"
-  },
-  {
-   "id": "4925f8f4eb21",
-   "source": "Construction Dive",
-   "source_id": "construction_dive",
-   "category": "construction_global",
-   "lang": "en",
-   "title": "Walbridge targets data center construction training with new center",
-   "url": "https://www.constructiondive.com/news/walbridge-data-center-construction-training-center/877146/",
-   "published": "2026-12-11T20:38+00:00",
-   "published_jst": "2026-12-12 05:38",
-   "summary": "The new, 13,000-square-foot Safety & Quality Center in Saline, Michigan, will combine classroom training with hands-on practical education as the industry seeks more workers on data center projects.",
-   "ai_related": false,
-   "title_ja": "Walbridge、データセンター建設の訓練センターを開設",
-   "summary_ja": "ミシガン州サラインに新設された施設で、業界の人材不足に対応するため実践的な教育を提供します。"
   }
  ]
 }
