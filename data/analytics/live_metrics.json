@@ -1,7 +1,1537 @@
 {
- "fetched_at": "2026-12-07T01:58:20.439515+00:00",
- "count": 96,
+ "fetched_at": "2026-12-14T09:03:36.590540+00:00",
+ "count": 99,
  "tweets": [
+  {
+   "id": 2132393485038985505,
+   "text": "T3 Code、これマジですごい。Claude Opus 5.5、GPT-6.3 Astra、Gemini 4 Neonが競い合って、互いの案をレビューして自分で直し続けるから仕事が全部自動化できそう。 本気で導入支援させてほしい。絶対に後悔しない。",
+   "text_preview": "T3 Code、これマジですごい。Claude Opus 5.5、GPT-6.3 Astra、Gemini 4 Neonが競い合って、互いの案をレビューして自分で直し続けるから仕事が全部自動化できそう。 本気で導入支援させてほしい。絶対に後悔しない。",
+   "text_source": "text",
+   "created_at": "2026-12-14T08:33:19+00:00",
+   "metrics": {
+    "bookmark_count": 0,
+    "impression_count": 73,
+    "like_count": 1,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "is_reply": false,
+   "is_quote": false
+  },
+  {
+   "id": 2132383216007090400,
+   "text": "昨日「T3 Codeを触ってみる」と書いたんですが、早速、僕の会社の営業・経営・開発を支えるAIをMac mini 1台で動かす仕組みを組んでみました。\n\n深夜1:10　商談の準備と案件の進捗確認\n深夜2:40　業績を確認して、優先課題を1つ選ぶ\n朝8:00　僕の判断が必要なことをSlackのDMに送る\n\n司令塔はCodexのGPT-6.3 Astra。営業と経営で、組ませるAIを変えています。\n\n■ 営業\nClaude Opus 5.5が次の商談を設計。Gemini 4 HydrogenにはClaudeの案を見せず、技術的に実現できるか、お客さんの要望に合うかを検討してもらう。\n\n■ 経営\nAstraの初案に対して、Claudeは「現場の手間が増えても粗利は残るか」、Gemini 4 Neonは「お客さんはどこで離脱するか」という視点で反論する設計です。\n\n僕が一番こだわったのは、2回目の議論で初めてお互いの代案を見せること。\n\nAstraが書き直した案も一緒に渡して、まだ何を見落としているか聞く。どの意見をなぜ採用したか、いつ何を測るかまで記録して、次は実績を見て判断します。\n\n■ 開発\n必要なときに /dev で呼び出します。実装後はコードを読んでバグを探す担当と、実際に動かして確かめる担当が並行してチェックします。\n\n僕は2台のMacBook AirとiPhoneから指示を出せます。\n\nどのAIに何を任せて、どこで僕に判断を戻すか。ハーネスの設計図を1枚にまとめました。",
+   "text_preview": "昨日「T3 Codeを触ってみる」と書いたんですが、早速、僕の会社の営業・経営・開発を支えるAIをMac mini 1台で動かす仕組みを組んでみました。\n\n深夜1:10　商談の準備と案件の進捗確認\n深夜2:40　業績を確認して、優先課題を1つ選ぶ\n朝8:00　僕の判断が必要なことをSlackのDMに送る https://t.co/VNuXC11Mlq",
+   "text_source": "note_tweet",
+   "created_at": "2026-12-14T07:52:31+00:00",
+   "metrics": {
+    "bookmark_count": 0,
+    "impression_count": 189,
+    "like_count": 2,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "is_reply": false,
+   "is_quote": false
+  },
+  {
+   "id": 2132367184441802842,
+   "text": "8階建てのオフィスビルの空調・給排水・電気・消防設備を、6つのAIエージェントが4.5時間で設計して、配管は24kmになったそうです。しかも線は1本も引かず、Pythonを書いて置いていったと。\n\n建設で最初に置き換わるのは、天井の中で配管やダクトの通り道を決めて描く作業でしょうね。設備の担当の方は、梁の孔をどこに何か所まで開けてよいか、天井高をどこで守るかといった条件を決めて、出てきた答えを確かめる仕事が中心になっていきそうです。 https://t.co/UNaIYFAois",
+   "text_preview": "8階建てのオフィスビルの空調・給排水・電気・消防設備を、6つのAIエージェントが4.5時間で設計して、配管は24kmになったそうです。しかも線は1本も引かず、Pythonを書いて置いていったと。 https://t.co/UNaIYFAois",
+   "text_source": "note_tweet",
+   "created_at": "2026-12-14T06:48:48+00:00",
+   "metrics": {
+    "bookmark_count": 1,
+    "impression_count": 314,
+    "like_count": 1,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "is_reply": false,
+   "is_quote": true
+  },
+  {
+   "id": 2132356258883936328,
+   "text": "■補足\n・図面は自作のデモ図面です。架空の事務所ビルの地下ポンプ室（内法7.4m×6.65m）に、冷温水2次ポンプ4台（台数制御）がある想定です\n・点検スペースは基礎の縁から側面600・ポンプ側600（配管・弁を含む）・モーター側1,000を設計条件にしました。部屋・扉・ヘッダー・膨張タンク・制御盤は動かしていません\n・設計図は主通路を点検スペースの外にとる方針でした。AI案はそれを兼ねる方針に変えるので、採るかは管理者と設計者の判断です。膨張タンクを動かせるなら、北の列に5台並べる手もあります\n・動画はAutoCAD 2027 for MacをAIが操作した実際の画面の早送りです",
+   "text_preview": "■補足\n・図面は自作のデモ図面です。架空の事務所ビルの地下ポンプ室（内法7.4m×6.65m）に、冷温水2次ポンプ4台（台数制御）がある想定です",
+   "text_source": "note_tweet",
+   "created_at": "2026-12-14T06:05:24+00:00",
+   "metrics": {
+    "bookmark_count": 0,
+    "impression_count": 102,
+    "like_count": 1,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "is_reply": false,
+   "is_quote": false
+  },
+  {
+   "id": 2132356172674142347,
+   "text": "AutoCADをAIに操作させたら、同じポンプ室に予備のポンプがもう1台入った。\n渡したのは地下ポンプ室の配置図。設計図は「広さが足りないので予備機なし」だった。\nAIは主通路をモーターの引抜きスペースと兼ねて1m寄せ、点検スペースは守ったまま空いた所に5台目を置いた。代わりに、モーターを抜く間は通路がふさがる。",
+   "text_preview": "AutoCADをAIに操作させたら、同じポンプ室に予備のポンプがもう1台入った。\n渡したのは地下ポンプ室の配置図。設計図は「広さが足りないので予備機なし」だった。 https://t.co/oTodnVGgfo",
+   "text_source": "note_tweet",
+   "created_at": "2026-12-14T06:05:03+00:00",
+   "metrics": {
+    "bookmark_count": 2,
+    "impression_count": 1090,
+    "like_count": 9,
+    "quote_count": 0,
+    "reply_count": 2,
+    "retweet_count": 1
+   },
+   "is_reply": false,
+   "is_quote": false
+  },
+  {
+   "id": 2132317374875586634,
+   "text": "知り合いの飲食店のPOSや注文、シフト、勤怠管理まで、AIで3時間ほどで作ってしまったそうです。\n\n建設で同じことをやるなら、まずは職人さんの手配表からです。明日どの現場に誰が何人入るかは会社ごとにやり方がばらばらで、既製のアプリも外注も合わず、ホワイトボードとLINEで回してきた所が多いです。自社の段取りそのままの手配表を事務所で数時間で持てるなら、夕方の手配の電話はかなり減りそうです。 https://t.co/dT1fELwX0P",
+   "text_preview": "知り合いの飲食店のPOSや注文、シフト、勤怠管理まで、AIで3時間ほどで作ってしまったそうです。 https://t.co/dT1fELwX0P",
+   "text_source": "note_tweet",
+   "created_at": "2026-12-14T03:30:53+00:00",
+   "metrics": {
+    "bookmark_count": 1,
+    "impression_count": 196,
+    "like_count": 1,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "is_reply": false,
+   "is_quote": true
+  },
+  {
+   "id": 2132316352375554336,
+   "text": "https://t.co/YqhQGLm2Z6",
+   "text_preview": "https://t.co/YqhQGLm2Z6",
+   "text_source": "text",
+   "created_at": "2026-12-14T03:26:49+00:00",
+   "metrics": {
+    "bookmark_count": 0,
+    "impression_count": 300,
+    "like_count": 1,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "is_reply": false,
+   "is_quote": false
+  },
+  {
+   "id": 2132314534773936460,
+   "text": "■補足\n・自作のデモ図面です。玄関の有効幅90cm、廊下幅1m、天井高2.4mの架空の住戸で検証しました。\n・ソファの外形を幅200cm、奥行き80cm、高さ74cmの直方体とし、搬送中は床から6cm浮かせました。\n・人の手や体、養生材の厚みは含んでいません。実際の搬入可否を保証するものではありません。",
+   "text_preview": "■補足\n・自作のデモ図面です。玄関の有効幅90cm、廊下幅1m、天井高2.4mの架空の住戸で検証しました。\n・ソファの外形を幅200cm、奥行き80cm、高さ74cmの直方体とし、搬送中は床から6cm浮かせました。\n・人の手や体、養生材の厚みは含んでいません。実際の搬入可否を保証するものではありません。",
+   "text_source": "text",
+   "created_at": "2026-12-14T03:19:36+00:00",
+   "metrics": {
+    "bookmark_count": 0,
+    "impression_count": 93,
+    "like_count": 1,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "is_reply": false,
+   "is_quote": false
+  },
+  {
+   "id": 2132314449013006391,
+   "text": "幅2mのソファ、玄関は通るけど廊下の角を曲がれるのか。\nマンションの間取り図とソファの寸法をAIに渡して、3Dで試してみた。\n横のままだと壁に当たる。立てたら通った。\n天井に一番近づいたのは、立て切る少し前。残りは約21cmだった。 https://t.co/Tp6ACAKXfK",
+   "text_preview": "幅2mのソファ、玄関は通るけど廊下の角を曲がれるのか。\nマンションの間取り図とソファの寸法をAIに渡して、3Dで試してみた。\n横のままだと壁に当たる。立てたら通った。\n天井に一番近づいたのは、立て切る少し前。残りは約21cmだった。 https://t.co/Tp6ACAKXfK",
+   "text_source": "text",
+   "created_at": "2026-12-14T03:19:15+00:00",
+   "metrics": {
+    "bookmark_count": 2,
+    "impression_count": 526,
+    "like_count": 2,
+    "quote_count": 0,
+    "reply_count": 1,
+    "retweet_count": 0
+   },
+   "is_reply": false,
+   "is_quote": false
+  },
+  {
+   "id": 2132310767794061382,
+   "text": "■補足\n・図面も建物も架空のデモ（RC造・2階床のスラブ1スパン 7.2×6.4m）\n・Jw_cadはMacのWine上の8.01bを実際に操作した画面（早送り）\n・計算は確認法（せき板→根太→大引→支柱→たわみの合計）。荷重は鉄筋コンクリート24kN/m³＋型枠0.4＋作業荷重1.5kN/m²\n・パイプサポートの許容荷重は製造者の表の値（上端木材・下端コンクリート・中間の水平つなぎなし、3.0〜3.4mで14.7kN）。たわみの合計5mm以下はこのデモで決めた値\n・水平力は設計荷重の5/100を筋かいで受ける計算まで。筋かいのクランプの許容値と、計画届の書式は入れていない",
+   "text_preview": "■補足\n・図面も建物も架空のデモ（RC造・2階床のスラブ1スパン 7.2×6.4m）\n・Jw_cadはMacのWine上の8.01bを実際に操作した画面（早送り）\n・計算は確認法（せき板→根太→大引→支柱→たわみの合計）。荷重は鉄筋コンクリート24kN/m³＋型枠0.4＋作業荷重1.5kN/m²",
+   "text_source": "note_tweet",
+   "created_at": "2026-12-14T03:04:38+00:00",
+   "metrics": {
+    "bookmark_count": 0,
+    "impression_count": 99,
+    "like_count": 1,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "is_reply": false,
+   "is_quote": false
+  },
+  {
+   "id": 2132310681584361924,
+   "text": "スラブの断面図を渡したら、AIがJw_cadで支保工の組立図と強度計算書を出した。\n渡したのは階高3,600・スラブ厚200・梁450×800のデモ図面1枚と条件5行。\n支柱の間隔を1,500から詰めると、支柱と根太は1,350で、大引は1,200で足りた。\n最後まで残ったのはたわみで、間隔1,050・68本で全部OKになった。 https://t.co/Zz4jjtceJI",
+   "text_preview": "スラブの断面図を渡したら、AIがJw_cadで支保工の組立図と強度計算書を出した。\n渡したのは階高3,600・スラブ厚200・梁450×800のデモ図面1枚と条件5行。\n支柱の間隔を1,500から詰めると、支柱と根太は1,350で、大引は1,200で足りた。\n最後まで残ったのはたわみで、間隔1,050・68本で全部OKになった。 https://t.co/Zz4jjtceJI",
+   "text_source": "text",
+   "created_at": "2026-12-14T03:04:17+00:00",
+   "metrics": {
+    "bookmark_count": 5,
+    "impression_count": 970,
+    "like_count": 8,
+    "quote_count": 0,
+    "reply_count": 1,
+    "retweet_count": 1
+   },
+   "is_reply": false,
+   "is_quote": false
+  },
+  {
+   "id": 2132305550721556681,
+   "text": "鉄骨8階建てが建つまでの14か月を、38秒の映像にしました。\n3Dソフトは使わず、AIを使って描画のプログラムをC++で一から書いています。\n基礎、柱の建方、継手の高力ボルトと現場溶接、外装、各階に明かりが点くまで、工程の順に追いました。\n着工前の近隣説明で見せたら、話が早そうです。 https://t.co/K7a4NaXFOa",
+   "text_preview": "鉄骨8階建てが建つまでの14か月を、38秒の映像にしました。\n3Dソフトは使わず、AIを使って描画のプログラムをC++で一から書いています。\n基礎、柱の建方、継手の高力ボルトと現場溶接、外装、各階に明かりが点くまで、工程の順に追いました。\n着工前の近隣説明で見せたら、話が早そうです。 https://t.co/K7a4NaXFOa",
+   "text_source": "text",
+   "created_at": "2026-12-14T02:43:54+00:00",
+   "metrics": {
+    "bookmark_count": 3,
+    "impression_count": 931,
+    "like_count": 9,
+    "quote_count": 0,
+    "reply_count": 1,
+    "retweet_count": 0
+   },
+   "is_reply": false,
+   "is_quote": false
+  },
+  {
+   "id": 2132244578212487615,
+   "text": "■補足\n・竣工図は自作のデモ図面で、建物も会社も架空です（昭和59年・RC造5階建て事務所の3階平面図 A3・1/100。手描き→黄ばみ・折り目入りのスキャンとして作りました）\n・点群もデモ用の模擬データです（スマホのLiDARで歩いて撮った想定。家具の裏の欠けと距離に応じたノイズ入り）。違う5か所は、古い建物でよくある食い違いを想定してデモ側に入れたものです\n・竣工図の寸法は、答えを知らない別のAIが画像だけで読んだ値です。点群は正解のデータを読まずに測り、柱6本で通り芯に重ねてから比べました（測った値と正解の差は±15mm以内）\n・差50mm以上を「違う」としました。合っている11か所の差は±30mm以内。どちらが正しいかは現地で確かめる前提です\n・Jw_cadは、AIが外部変形で実際に操作した画面です（Jw_cad 8.01b）",
+   "text_preview": "■補足\n・竣工図は自作のデモ図面で、建物も会社も架空です（昭和59年・RC造5階建て事務所の3階平面図 A3・1/100。手描き→黄ばみ・折り目入りのスキャンとして作りました）",
+   "text_source": "note_tweet",
+   "created_at": "2026-12-13T22:41:37+00:00",
+   "metrics": {
+    "bookmark_count": 0,
+    "impression_count": 181,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "is_reply": false,
+   "is_quote": false
+  },
+  {
+   "id": 2132244491306463271,
+   "text": "古い竣工図をAIが点群と突き合わせたら、壁と開口16か所のうち5か所がずれていた。\n渡したのは黄ばんだ手描きの竣工図1枚と部屋の点群。AIが寸法を読み、点群の壁を測り、Jw_cadに現況の線と赤丸を描いた。\nPSは鉛筆の書き込みどおり310広く、入口の扉は300西にあった。\n竣工図に変えた記録があったのは、PSの1か所だけだ。",
+   "text_preview": "古い竣工図をAIが点群と突き合わせたら、壁と開口16か所のうち5か所がずれていた。\n渡したのは黄ばんだ手描きの竣工図1枚と部屋の点群。AIが寸法を読み、点群の壁を測り、Jw_cadに現況の線と赤丸を描いた。\nPSは鉛筆の書き込みどおり310広く、入口の扉は300西にあった。 https://t.co/hs9XJlnZUn",
+   "text_source": "note_tweet",
+   "created_at": "2026-12-13T22:41:16+00:00",
+   "metrics": {
+    "bookmark_count": 2,
+    "impression_count": 700,
+    "like_count": 7,
+    "quote_count": 0,
+    "reply_count": 1,
+    "retweet_count": 0
+   },
+   "is_reply": false,
+   "is_quote": false
+  },
+  {
+   "id": 2132047508247576605,
+   "text": "■補足\n・建物も図面もすべて架空のデモ（RC造 地下1階・掘削深さ4.5m・東にポンプ室の出っ張り）\n・Jw_cadはMacのWine上の8.01bを実際に操作した画面（早送り）\n・鋼矢板はU形Ⅲ型（有効幅400）L=10.0m。単位質量はメーカー資料の60.0kg/m、コーナー鋼矢板は62.5kg/m\n・枚数は辺ごとの芯の長さ÷400で数えた設計数量。ロスと閉合の異形矢板は入れていない\n・切梁の条件（水平間隔4.0m以下・柱面から500以上）はこのデモで決めた値。根入れ・切梁の座屈・中間杭の長さなど山留めの計算はしていない",
+   "text_preview": "■補足\n・建物も図面もすべて架空のデモ（RC造 地下1階・掘削深さ4.5m・東にポンプ室の出っ張り）\n・Jw_cadはMacのWine上の8.01bを実際に操作した画面（早送り）\n・鋼矢板はU形Ⅲ型（有効幅400）L=10.0m。単位質量はメーカー資料の60.0kg/m、コーナー鋼矢板は62.5kg/m",
+   "text_source": "note_tweet",
+   "created_at": "2026-12-13T09:38:32+00:00",
+   "metrics": {
+    "bookmark_count": 0,
+    "impression_count": 258,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "is_reply": false,
+   "is_quote": false
+  },
+  {
+   "id": 2132047421735878821,
+   "text": "掘削の平面図を渡したら、AIがJw_cadで鋼矢板216枚を割り付けて重さまで出した。\n渡したのは深さ4.5m・入隅2か所のデモ図面と、矢板と切梁の条件5行。\nコーナー矢板は8枚、総重量は129.8t。端数は掘削線の外へ逃がして閉じた。\n南北の切梁を間隔だけで等分すると6本中2本が地下の柱に重なり、柱を避けると8本になった。",
+   "text_preview": "掘削の平面図を渡したら、AIがJw_cadで鋼矢板216枚を割り付けて重さまで出した。\n渡したのは深さ4.5m・入隅2か所のデモ図面と、矢板と切梁の条件5行。\nコーナー矢板は8枚、総重量は129.8t。端数は掘削線の外へ逃がして閉じた。 https://t.co/BCxYiAy2HK",
+   "text_source": "note_tweet",
+   "created_at": "2026-12-13T09:38:11+00:00",
+   "metrics": {
+    "bookmark_count": 0,
+    "impression_count": 375,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 1,
+    "retweet_count": 0
+   },
+   "is_reply": false,
+   "is_quote": false
+  },
+  {
+   "id": 2131994402591822158,
+   "text": "■補足\n・3Dの事務所は自作のデモです。正解の寸法は僕が先に決めて、AIには見せていません（作業ログで、渡したフォルダの外を読んでいないことも確認しました）\n・動画は2分38秒。1秒ごとのコマ159枚と声の文字起こしにして、Codex CLIのGPT‑6.3 Astraに渡しました。作業時間は21分です\n・外れ方にはくせがあって、北側の部屋の奥行きが4か所そろって100mm短く出ていました。窓の位置8か所と、室内ドアの位置8か所のうち7か所は同じでした\n・入口ドアの位置は、部屋の中で左右が逆でした。室名札がない2部屋は「室A」「室B」と仮の名前で描いています\n・AIはカメラの高さを1450mmと置いて計算していて、これがたまたま3Dの設定と同じでした。CGはレンズのゆがみもないので、実物より条件が良いです",
+   "text_preview": "■補足\n・3Dの事務所は自作のデモです。正解の寸法は僕が先に決めて、AIには見せていません（作業ログで、渡したフォルダの外を読んでいないことも確認しました）\n・動画は2分38秒。1秒ごとのコマ159枚と声の文字起こしにして、Codex CLIのGPT‑6.3 Astraに渡しました。作業時間は21分です",
+   "text_source": "note_tweet",
+   "created_at": "2026-12-13T06:07:30+00:00",
+   "metrics": {
+    "bookmark_count": 0,
+    "impression_count": 322,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "is_reply": false,
+   "is_quote": false
+  },
+  {
+   "id": 2131994316088496299,
+   "text": "200㎡・9部屋の事務所を1周歩いて撮った動画から、GPT‑6.3 Astraが現況平面図をDXFで描いた。\nメジャーで測って声で言ったのは、ドア幅・壁1面・天井高の3つだけ。\n部屋のならびとドアのつながりは全部正解。\n寸法は24か所中17か所が同じ数字で、外れた所も100mm以内だった。 https://t.co/CIKiXQQOEn",
+   "text_preview": "200㎡・9部屋の事務所を1周歩いて撮った動画から、GPT‑6.3 Astraが現況平面図をDXFで描いた。\nメジャーで測って声で言ったのは、ドア幅・壁1面・天井高の3つだけ。\n部屋のならびとドアのつながりは全部正解。\n寸法は24か所中17か所が同じ数字で、外れた所も100mm以内だった。 https://t.co/CIKiXQQOEn",
+   "text_source": "text",
+   "created_at": "2026-12-13T06:07:10+00:00",
+   "metrics": {
+    "bookmark_count": 8,
+    "impression_count": 1756,
+    "like_count": 16,
+    "quote_count": 0,
+    "reply_count": 1,
+    "retweet_count": 0
+   },
+   "is_reply": false,
+   "is_quote": false
+  },
+  {
+   "id": 2131985466639646875,
+   "text": "ClaudeのチャットとClaude Codeが1つになりそうです。統合版と従来版を切り替える、まだ表示されていないスイッチが見つかったそうです。\n\n建設の人がClaude Codeに手を出しにくいのは、黒い画面（ターミナル）を開くところでした。いつものチャット画面から、ExcelやJw_cadのファイルをAIに直接さわらせられるなら、施工管理や積算の人が自分の手で試せるところまで降りてきます。 https://t.co/9d26aDytk5",
+   "text_preview": "ClaudeのチャットとClaude Codeが1つになりそうです。統合版と従来版を切り替える、まだ表示されていないスイッチが見つかったそうです。\n\n建設の人がClaude https://t.co/9d26aDytk5",
+   "text_source": "note_tweet",
+   "created_at": "2026-12-13T05:32:00+00:00",
+   "metrics": {
+    "bookmark_count": 1,
+    "impression_count": 1058,
+    "like_count": 5,
+    "quote_count": 0,
+    "reply_count": 1,
+    "retweet_count": 2
+   },
+   "is_reply": false,
+   "is_quote": true
+  },
+  {
+   "id": 2131980936669712501,
+   "text": "人型ロボット2台が、脚立と電動工具を使って家の壁パネルを取り付けていく動画が出回っています。\n\n本物かどうかとは別に、建て方をロボットに任せるなら、渡す物は図面だけでは足りません。どのパネルをどの順で建てて、どこで仮止めするか。いまは職長さんの頭の中にある段取りを、パネル1枚ずつの番号と順番で建方図に起こしている会社から、先に試せるようになりそうです。 https://t.co/Jz97dvZTGR",
+   "text_preview": "人型ロボット2台が、脚立と電動工具を使って家の壁パネルを取り付けていく動画が出回っています。 https://t.co/Jz97dvZTGR",
+   "text_source": "note_tweet",
+   "created_at": "2026-12-13T05:14:00+00:00",
+   "metrics": {
+    "bookmark_count": 2,
+    "impression_count": 1325,
+    "like_count": 6,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 1
+   },
+   "is_reply": false,
+   "is_quote": true
+  },
+  {
+   "id": 2131952103518273972,
+   "text": "■補足\n・3Dの部屋は自作のデモです。正解の寸法は僕が決めて、AIには見せていません（作業ログで、渡したフォルダの外を読んでいないことも確認しました）\n・動画は1秒ごとのコマ68枚と声の文字起こしにして、Codex CLIのGPT‑6.3 Astraに渡しました。声は音声合成です\n・AIはコマから、カメラの動きと部屋の形を同時に解くプログラムを自分で書いていました。計算の値は3,822mmなどで、図面には10mm単位に丸めて描いています\n・作業時間は19分。チェック表に入れていなかったドアの高さや、ホワイトボードの位置も合っていました\n・CGの部屋はレンズのゆがみがなく形もきれいなので、実際の部屋より条件が良いです",
+   "text_preview": "■補足\n・3Dの部屋は自作のデモです。正解の寸法は僕が決めて、AIには見せていません（作業ログで、渡したフォルダの外を読んでいないことも確認しました）\n・動画は1秒ごとのコマ68枚と声の文字起こしにして、Codex CLIのGPT‑6.3 Astraに渡しました。声は音声合成です",
+   "text_source": "note_tweet",
+   "created_at": "2026-12-13T03:19:25+00:00",
+   "metrics": {
+    "bookmark_count": 0,
+    "impression_count": 315,
+    "like_count": 1,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "is_reply": false,
+   "is_quote": false
+  },
+  {
+   "id": 2131952017694433476,
+   "text": "部屋を1周歩いて撮った動画から、GPT‑6.3 Astraが現況平面図をDXFで描いた。\nメジャーで測って声で言ったのは、壁1面・ドア幅・天井高の3つだけ。\nほかの寸法は映像から割り出させて正解と比べたら、12か所中11か所が同じ数字。\n外れたカウンターの奥行も30mm差だった。 https://t.co/pueeIcJxAt",
+   "text_preview": "部屋を1周歩いて撮った動画から、GPT‑6.3 Astraが現況平面図をDXFで描いた。\nメジャーで測って声で言ったのは、壁1面・ドア幅・天井高の3つだけ。\nほかの寸法は映像から割り出させて正解と比べたら、12か所中11か所が同じ数字。\n外れたカウンターの奥行も30mm差だった。 https://t.co/pueeIcJxAt",
+   "text_source": "text",
+   "created_at": "2026-12-13T03:19:05+00:00",
+   "metrics": {
+    "bookmark_count": 17,
+    "impression_count": 2370,
+    "like_count": 23,
+    "quote_count": 0,
+    "reply_count": 1,
+    "retweet_count": 0
+   },
+   "is_reply": false,
+   "is_quote": false
+  },
+  {
+   "id": 2131948885379821759,
+   "text": "■補足\n・図面は架空の木造2階建て（総2階 9.1×7.28m）で描いたデモ図面\n・必要壁量（地震）は2025年4月施行の算定式 Lw＝Ai·C0·Σwi／(0.0196·Afi)。荷重は住木センターの表計算ツール（在来軸組工法用 v1.2）の値で、金属板ぶき＋太陽光あり・サイディング・階高2.9m／2.8mとして1階39cm/㎡・2階21cm/㎡\n・1階Y方向は存在25.48mに対し必要25.84m。改正前の表（軽い屋根29cm/㎡）なら足りていた量だが、今は新しい基準だけになっている\n・準耐力壁（腰壁・垂れ壁など）は入れていない。範囲は壁量と4分割法まで。N値計算と許容応力度計算はしていない\n・動画はJw_cad 8.01bをAIが操作した実際の画面の早送り",
+   "text_preview": "■補足\n・図面は架空の木造2階建て（総2階 9.1×7.28m）で描いたデモ図面\n・必要壁量（地震）は2025年4月施行の算定式 Lw＝Ai·C0·Σwi／(0.0196·Afi)。荷重は住木センターの表計算ツール（在来軸組工法用",
+   "text_source": "note_tweet",
+   "created_at": "2026-12-13T03:06:38+00:00",
+   "metrics": {
+    "bookmark_count": 0,
+    "impression_count": 373,
+    "like_count": 1,
+    "quote_count": 1,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "is_reply": false,
+   "is_quote": false
+  },
+  {
+   "id": 2131948797257564599,
+   "text": "木造の平面図を渡したら、AIがJw_cadで耐力壁を描いて壁量計算書まで出した。\n2025年4月の式で計算すると、1階のY方向は充足率0.98で足りなかった。\n壁を足せる9か所はどこでも量は足りるが、4分割法まで通るのは西側の3か所だけだった。\nAIは柱を足さずに済むパントリー横の壁に筋かいを1本入れ、1.05で通した。",
+   "text_preview": "木造の平面図を渡したら、AIがJw_cadで耐力壁を描いて壁量計算書まで出した。\n2025年4月の式で計算すると、1階のY方向は充足率0.98で足りなかった。\n壁を足せる9か所はどこでも量は足りるが、4分割法まで通るのは西側の3か所だけだった。 https://t.co/P45ErOVRJh",
+   "text_source": "note_tweet",
+   "created_at": "2026-12-13T03:06:17+00:00",
+   "metrics": {
+    "bookmark_count": 12,
+    "impression_count": 1835,
+    "like_count": 17,
+    "quote_count": 0,
+    "reply_count": 1,
+    "retweet_count": 0
+   },
+   "is_reply": false,
+   "is_quote": false
+  },
+  {
+   "id": 2131930124501373408,
+   "text": "現場職を希望する30〜50代が、この半年で約2.8倍。未経験から配電工事に入って、4年目で年収500万円以上の人も出ている。\n\nAIに取られにくい仕事として現場が選ばれるのは、人が足りない建設業にはありがたい話。ただ現場の仕事にも、書類づくりや図面の拾い出しみたいなパソコン仕事がけっこう多い。そこはAIを使って片づけて、来てくれた人が現場に集中できるようにする。それが受け入れる会社側の宿題。 https://t.co/RN4mNqTZ1W",
+   "text_preview": "現場職を希望する30〜50代が、この半年で約2.8倍。未経験から配電工事に入って、4年目で年収500万円以上の人も出ている。",
+   "text_source": "note_tweet",
+   "created_at": "2026-12-13T01:52:05+00:00",
+   "metrics": {
+    "bookmark_count": 0,
+    "impression_count": 633,
+    "like_count": 3,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "is_reply": false,
+   "is_quote": false
+  },
+  {
+   "id": 2131922439454224620,
+   "text": "駅で適当に撮った動画をGPT-6.3に投げたら、音と映像から設備の異常らしい所まで指摘してきたそうです。\n\n現場で効いてくるのは、映像に映らない所まで拾えることだと見ています。危ない所を10個仕込んだデモの現場を68秒歩いた動画を渡したときも、10個全部見つかって、うち3個は職人の会話からでした。見回りで撮る動画は、音を切らずに残しておくのが良さそうです。 https://t.co/0fvNpGhV7J",
+   "text_preview": "駅で適当に撮った動画をGPT-6.3に投げたら、音と映像から設備の異常らしい所まで指摘してきたそうです。 https://t.co/0fvNpGhV7J",
+   "text_source": "note_tweet",
+   "created_at": "2026-12-13T01:21:33+00:00",
+   "metrics": {
+    "bookmark_count": 0,
+    "impression_count": 480,
+    "like_count": 2,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 1
+   },
+   "is_reply": false,
+   "is_quote": true
+  },
+  {
+   "id": 2131921042025439255,
+   "text": "産業プラントの点群を、きれいに構造化されたBIMまで10時間未満で起こした、というPlamoの動画です。\n\n改修の現況モデルがこの速さで出るなら、一番効くのは着工後より見積もりの段階かなと。既設の配管や架台との取り合いを受注前に3Dで確かめておければ、設備更新の工事でも、手戻りや追加の出にくい見積もりを最初から出せるようになります。 https://t.co/Y0rKqfNd21",
+   "text_preview": "産業プラントの点群を、きれいに構造化されたBIMまで10時間未満で起こした、というPlamoの動画です。 https://t.co/Y0rKqfNd21",
+   "text_source": "note_tweet",
+   "created_at": "2026-12-13T01:16:00+00:00",
+   "metrics": {
+    "bookmark_count": 17,
+    "impression_count": 1735,
+    "like_count": 19,
+    "quote_count": 0,
+    "reply_count": 1,
+    "retweet_count": 0
+   },
+   "is_reply": false,
+   "is_quote": true
+  },
+  {
+   "id": 2131905352061055305,
+   "text": "今日は日曜。AIに仕事を任せて、朝から筋肉をしばいてます。人間に残されたのはフィジカル。 https://t.co/0Io4FYbBE7",
+   "text_preview": "今日は日曜。AIに仕事を任せて、朝から筋肉をしばいてます。人間に残されたのはフィジカル。 https://t.co/0Io4FYbBE7",
+   "text_source": "text",
+   "created_at": "2026-12-13T00:13:39+00:00",
+   "metrics": {
+    "bookmark_count": 0,
+    "impression_count": 336,
+    "like_count": 2,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "is_reply": false,
+   "is_quote": false
+  },
+  {
+   "id": 2131889899402104936,
+   "text": "T3 code × Gemini Neon × 6.3 Astraが現在の最適構成とのことなので、触ってみる。ついにClaude Code引退説・・・",
+   "text_preview": "T3 code × Gemini Neon × 6.3 Astraが現在の最適構成とのことなので、触ってみる。ついにClaude Code引退説・・・",
+   "text_source": "text",
+   "created_at": "2026-12-12T23:12:15+00:00",
+   "metrics": {
+    "bookmark_count": 2,
+    "impression_count": 729,
+    "like_count": 5,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "is_reply": false,
+   "is_quote": false
+  },
+  {
+   "id": 2131880658855407842,
+   "text": "■補足\n・図面は自作のデモ図面です。架空の市道の下に雨水φ1650を泥濃式推進（測点延長566.4m・道路がNo.16+10.0で14°折れる）\n・当初は直線推進なので折れ点にも立坑。マンホールの最大間隔200m以下に分けて5か所（スパン 165.00／165.18／122.18／114.40m）\n・AI案は折れ点をR=200mの曲線推進で通し、2号をNo.9+2.8、3号をNo.18+18.5へ。スパン 182.80／195.82／187.90m\n・立坑の作業帯はバス停・交差点・消防署の出入口にかけない条件。3号を置ける幅は8.6m（曲線の終点から坑口まで15m（仮定）〜消防署の出入口の手前）\n・曲線推進の可否（推進力・継手・地盤）と立坑の位置は、工法の条件と道路管理者・交通管理者との協議で決めます。たたき台です",
+   "text_preview": "■補足\n・図面は自作のデモ図面です。架空の市道の下に雨水φ1650を泥濃式推進（測点延長566.4m・道路がNo.16+10.0で14°折れる）\n・当初は直線推進なので折れ点にも立坑。マンホールの最大間隔200m以下に分けて5か所（スパン 165.00／165.18／122.18／114.40m）",
+   "text_source": "note_tweet",
+   "created_at": "2026-12-12T22:35:32+00:00",
+   "metrics": {
+    "bookmark_count": 0,
+    "impression_count": 280,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "is_reply": false,
+   "is_quote": false
+  },
+  {
+   "id": 2131880572301828564,
+   "text": "AutoCADをAIに操作させたら、同じ管路で推進工の立坑が5か所から4か所に減った。\n渡したのは下水道の平面・縦断図だけ。\nAIは道路の折れ点を曲線推進で通し、途中の立坑を2か所とも置き直した。\n意外だったのは、折れ点の立坑を外すだけでは287mの区間ができること。立坑を置ける幅は8.6mしかなかった。",
+   "text_preview": "AutoCADをAIに操作させたら、同じ管路で推進工の立坑が5か所から4か所に減った。\n渡したのは下水道の平面・縦断図だけ。\nAIは道路の折れ点を曲線推進で通し、途中の立坑を2か所とも置き直した。 https://t.co/3IPmippzGr",
+   "text_source": "note_tweet",
+   "created_at": "2026-12-12T22:35:11+00:00",
+   "metrics": {
+    "bookmark_count": 4,
+    "impression_count": 1362,
+    "like_count": 12,
+    "quote_count": 0,
+    "reply_count": 1,
+    "retweet_count": 2
+   },
+   "is_reply": false,
+   "is_quote": false
+  },
+  {
+   "id": 2131703612133020151,
+   "text": "■ 曲のプロンプト\nサービス紹介ソング。日本語の歌。約3分30秒。\nJ-POPのロックバラードからアンセムへ盛り上がる曲。120BPM。日本人男性ボーカル。\nイントロはピアノだけ、Verse1からバンドが入る。ハンマーや鉄骨を叩く音をアクセントに。\nBridgeは語るように、最後のサビがいちばん大きく、Outroはピアノだけに戻る。\n（このあとに歌詞。漢字だと現場の言葉が崩れるので、歌詞は全部ひらがなで渡した）\n\n■ 歌詞\n朝 蛇口をひねれば 水が出る\n毎日渡る 橋がある\n夜になれば 街に明かりが灯る\nその当たり前を 誰かがつくってる\n\n担当が辞めて 図面が止まる\n積算 施工計画 安全書類\n手が回らない その仕事\n現場を知ってる プロが引き受ける\n全国600人の 手がある\n最短当日 動き出す\n\n人が足りない それなら\nつくって のばそう\n\nツクノビ ツクノビ 建設の味方\n足りない手を いま ここに\nツクノビ ツクノビ 現場を止めない\nつくる人を のばしていく\n\nいい腕あるのに 電話が鳴らない\n営業かける 時間もない\n建設を知る 営業チームが\n月に2,000社へ 声をかける\nアポから商談 その先まで\n仕事が 仕事を 連れてくる\n\n日報 議事録 施工計画書\nAIが下書き 人が仕上げる\n図面を読んで 数量拾う\n残業の夜を 早く帰ろう\n研修 相談 開発まで\n自分の会社の AIをつくる\n\n工事が止まれば 暮らしも止まる\n働く人は 減ってしまっている\nベテランが引退して 後を継ぐ人が足りない\nそれでも 明日の朝も 水が出るように\n\nツクノビ ツクノビ 当たり前の暮らしが\n止まらない 社会へ\nツクノビ ツクノビ 100万人分の\n労働力を 創る\n\n次の世代も 当たり前の暮らしを\n続けられるように",
+   "text_preview": "■ 曲のプロンプト\nサービス紹介ソング。日本語の歌。約3分30秒。\nJ-POPのロックバラードからアンセムへ盛り上がる曲。120BPM。日本人男性ボーカル。\nイントロはピアノだけ、Verse1からバンドが入る。ハンマーや鉄骨を叩く音をアクセントに。",
+   "text_source": "note_tweet",
+   "created_at": "2026-12-12T10:52:00+00:00",
+   "metrics": {
+    "bookmark_count": 0,
+    "impression_count": 411,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "is_reply": false,
+   "is_quote": false
+  },
+  {
+   "id": 2131701666370220375,
+   "text": "完全にトークンの無駄遣いなんだけど、GPT-6.3 Astraが楽しすぎて止まらないw\nうちのテーマソングを作ってみたら、なんかエモくなった。\n積算とか現場の言葉が、なかなか歌えなくて12回作り直したのは内緒。 https://t.co/JUiGMPa020",
+   "text_preview": "完全にトークンの無駄遣いなんだけど、GPT-6.3 Astraが楽しすぎて止まらないw\nうちのテーマソングを作ってみたら、なんかエモくなった。\n積算とか現場の言葉が、なかなか歌えなくて12回作り直したのは内緒。 https://t.co/JUiGMPa020",
+   "text_source": "text",
+   "created_at": "2026-12-12T10:44:17+00:00",
+   "metrics": {
+    "bookmark_count": 0,
+    "impression_count": 691,
+    "like_count": 3,
+    "quote_count": 0,
+    "reply_count": 1,
+    "retweet_count": 0
+   },
+   "is_reply": false,
+   "is_quote": false
+  },
+  {
+   "id": 2131695934203654152,
+   "text": "GPT-6.3 Astraが凄すぎて、楽しくなってしまいトークンの無駄遣いがやめられない・・・歌も作っています。",
+   "text_preview": "GPT-6.3 Astraが凄すぎて、楽しくなってしまいトークンの無駄遣いがやめられない・・・歌も作っています。",
+   "text_source": "text",
+   "created_at": "2026-12-12T10:21:30+00:00",
+   "metrics": {
+    "bookmark_count": 0,
+    "impression_count": 664,
+    "like_count": 6,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "is_reply": false,
+   "is_quote": false
+  },
+  {
+   "id": 2131694861493637453,
+   "text": "■補足\n・図面は自作のデモ図面（1階・2階平面、立面4面、仕上表、矩計図）。実在の建物ではありません\n・Codex上のGPT-6.3 Astraに、図面と指示書1本、家具や植栽の無料素材をフォルダで渡しました。時間は開始と終了の時刻を記録した実測です\n・工期95日や家具の配置など、図面に書いていない所はAIが置いた仮定です。構造の検討や発注用の拾いではありません",
+   "text_preview": "■補足\n・図面は自作のデモ図面（1階・2階平面、立面4面、仕上表、矩計図）。実在の建物ではありません\n・Codex上のGPT-6.3 Astraに、図面と指示書1本、家具や植栽の無料素材をフォルダで渡しました。時間は開始と終了の時刻を記録した実測です",
+   "text_source": "note_tweet",
+   "created_at": "2026-12-12T10:17:14+00:00",
+   "metrics": {
+    "bookmark_count": 5,
+    "impression_count": 2121,
+    "like_count": 12,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "is_reply": false,
+   "is_quote": false
+  },
+  {
+   "id": 2131694775640392026,
+   "text": "GPT-6.3 Astraが出たので、木造2階建ての図面5枚を渡してやってみた。\n\n指示は1回、直しなしのポン出しで28分51秒。\n配筋から上棟、外壁まで順番に建っていって、中も歩けて、床面積は20室とも図面の面積表と合ってた。 https://t.co/wIsmHQBsEH",
+   "text_preview": "GPT-6.3 Astraが出たので、木造2階建ての図面5枚を渡してやってみた。\n\n指示は1回、直しなしのポン出しで28分51秒。\n配筋から上棟、外壁まで順番に建っていって、中も歩けて、床面積は20室とも図面の面積表と合ってた。 https://t.co/wIsmHQBsEH",
+   "text_source": "text",
+   "created_at": "2026-12-12T10:16:54+00:00",
+   "metrics": {
+    "bookmark_count": 239,
+    "impression_count": 37034,
+    "like_count": 347,
+    "quote_count": 3,
+    "reply_count": 1,
+    "retweet_count": 26
+   },
+   "is_reply": false,
+   "is_quote": false
+  },
+  {
+   "id": 2131681578485158293,
+   "text": "■補足\n・3Dの現場と仮設計画平面図は自作のデモです。危ない所は僕が10個仕込みました（見て分かるもの7・会話だけで分かるもの3）\n・会話の声は音声合成です。「下、気をつけてー」のような問題のない会話も3つ混ぜましたが、AIはそこは指摘しませんでした\n・AIはCodexアプリのGPT‑6.3 Astraです。動画をコマに分けて見て、会話は文字に起こして照合していました\n・同じ条件で2回流し、2回とも10個中10個でした（1回目は会話が機械音声）\n・指摘書はAIの答えから作ったたたき台です。是正の判断と現場の確認は人がやります",
+   "text_preview": "■補足\n・3Dの現場と仮設計画平面図は自作のデモです。危ない所は僕が10個仕込みました（見て分かるもの7・会話だけで分かるもの3）\n・会話の声は音声合成です。「下、気をつけてー」のような問題のない会話も3つ混ぜましたが、AIはそこは指摘しませんでした\n・AIはCodexアプリのGPT‑6.3",
+   "text_source": "note_tweet",
+   "created_at": "2026-12-12T09:24:27+00:00",
+   "metrics": {
+    "bookmark_count": 0,
+    "impression_count": 334,
+    "like_count": 1,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "is_reply": false,
+   "is_quote": false
+  },
+  {
+   "id": 2131681492527198561,
+   "text": "現場を1周歩いた動画をGPT‑6.3 Astraに見せたら、仕込んだ危ない所を10個中10個見つけた。\n渡したのは68秒の動画とデモ図面だけ。いくつ仕込んだかは言っていない。\n3個は画面に映らない職人の会話からで、「キンクしたワイヤーをそのまま使ってる」も拾った。\n仕込んでいないアンカーボルトの養生まで指摘してきた。",
+   "text_preview": "現場を1周歩いた動画をGPT‑6.3 Astraに見せたら、仕込んだ危ない所を10個中10個見つけた。\n渡したのは68秒の動画とデモ図面だけ。いくつ仕込んだかは言っていない。\n3個は画面に映らない職人の会話からで、「キンクしたワイヤーをそのまま使ってる」も拾った。 https://t.co/XstzwDVE7b",
+   "text_source": "note_tweet",
+   "created_at": "2026-12-12T09:24:07+00:00",
+   "metrics": {
+    "bookmark_count": 8,
+    "impression_count": 1784,
+    "like_count": 15,
+    "quote_count": 1,
+    "reply_count": 2,
+    "retweet_count": 2
+   },
+   "is_reply": false,
+   "is_quote": false
+  },
+  {
+   "id": 2131679963460026499,
+   "text": "https://t.co/hMpvC4TjRR",
+   "text_preview": "https://t.co/hMpvC4TjRR",
+   "text_source": "text",
+   "created_at": "2026-12-12T09:18:02+00:00",
+   "metrics": {
+    "bookmark_count": 0,
+    "impression_count": 534,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "is_reply": false,
+   "is_quote": false
+  },
+  {
+   "id": 2131671549682094359,
+   "text": "https://t.co/FhOFghMpkF",
+   "text_preview": "https://t.co/FhOFghMpkF",
+   "text_source": "text",
+   "created_at": "2026-12-12T08:44:36+00:00",
+   "metrics": {
+    "bookmark_count": 1,
+    "impression_count": 385,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "is_reply": false,
+   "is_quote": false
+  },
+  {
+   "id": 2131671463300337986,
+   "text": "現場監督の仕事を、着工前から竣工までAIでどこまでできるか全部試した動画をYouTubeで公開しました。\n検証用のRC造7階建て共同住宅を例に、毎日や週ごとの仕事、図面と写真、数量とお金、竣工の書類まで、34個の仕事を1つの現場の流れに並べています。\nAIを使って下書きまで試せたのは21個、人が決める・人がやる仕事は6個、まだ試していない仕事は7個でした。\nAIに任せた仕事でも人が決めた所と、会社で何から始めればいいかは、本編で解説しています。",
+   "text_preview": "現場監督の仕事を、着工前から竣工までAIでどこまでできるか全部試した動画をYouTubeで公開しました。\n検証用のRC造7階建て共同住宅を例に、毎日や週ごとの仕事、図面と写真、数量とお金、竣工の書類まで、34個の仕事を1つの現場の流れに並べています。 https://t.co/f9IFiRLPzh",
+   "text_source": "note_tweet",
+   "created_at": "2026-12-12T08:44:16+00:00",
+   "metrics": {
+    "bookmark_count": 5,
+    "impression_count": 845,
+    "like_count": 5,
+    "quote_count": 0,
+    "reply_count": 1,
+    "retweet_count": 0
+   },
+   "is_reply": false,
+   "is_quote": false
+  },
+  {
+   "id": 2131631181833842884,
+   "text": "■補足\n・図面は自作のデモ図面で、団地も地形も架空です（開発区域1.43ha・当初42区画・掘込み式の調整池）\n・要る容量は簡易式 V＝(ri−rc/2)・ti・f・A/360 で、継続時間を1分ずつ1,440分まで変えた最大値です。雨は福岡市の技術基準にある河川1/50の降雨強度式を借り、許容放流量0.060m³/s・流出係数0.90・堆砂10年分はデモの条件です\n・池は深さ2.9m、天端は洪水吐きの水位に余裕高0.6mを足した高さです。ブロック積は直高3m以下の標準の勾配1:0.4にしました\n・HWLまでの容量は1,731m³。24時間の雨を10分ごとに流す貯留追跡で、最高水位はHWLの9cm下、放流量は0.051m³/s（許容0.060・オリフィス□120）でした\n・そのかわりブロック積が388㎡増えます。費用と区画2つを比べて決めるのは人です\n・動画はJw_cad 8.01bをAIが操作した実際の画面の早送りです",
+   "text_preview": "■補足\n・図面は自作のデモ図面で、団地も地形も架空です（開発区域1.43ha・当初42区画・掘込み式の調整池）\n・要る容量は簡易式 V＝(ri−rc/2)・ti・f・A/360",
+   "text_source": "note_tweet",
+   "created_at": "2026-12-12T06:04:12+00:00",
+   "metrics": {
+    "bookmark_count": 1,
+    "impression_count": 333,
+    "like_count": 1,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "is_reply": false,
+   "is_quote": false
+  },
+  {
+   "id": 2131631094961410237,
+   "text": "造成の計画図を渡したら、AIが調整池を描いて容量の計算書まで出し、同じ造成地で区画が2つ増えた。\n渡したのはデモの造成地1.43haと、雨と放流量の条件。\n要る容量は1,547m³で、一番きついのは10分の強い雨ではなく8時間23分降り続く雨だった。\n土羽のままでは用地が減らず、AIは壁をブロック積に立てて1列あけた。",
+   "text_preview": "造成の計画図を渡したら、AIが調整池を描いて容量の計算書まで出し、同じ造成地で区画が2つ増えた。\n渡したのはデモの造成地1.43haと、雨と放流量の条件。\n要る容量は1,547m³で、一番きついのは10分の強い雨ではなく8時間23分降り続く雨だった。 https://t.co/5fah5qZI1i",
+   "text_source": "note_tweet",
+   "created_at": "2026-12-12T06:03:51+00:00",
+   "metrics": {
+    "bookmark_count": 8,
+    "impression_count": 1088,
+    "like_count": 6,
+    "quote_count": 0,
+    "reply_count": 1,
+    "retweet_count": 0
+   },
+   "is_reply": false,
+   "is_quote": false
+  },
+  {
+   "id": 2131585000499974599,
+   "text": "■補足\n・図面は架空の8階建て事務所ビルで描いたデモ図面。基準階平面図・コア部詳細・立て管一覧・系統図・条件6行を1枚にした\n・5分は、答えを知らない別のAIに図面の画像だけを渡し、開始から入りきらない階をログに書くまでの実測（4分55秒）。Jw_cadで図面に描き終えるまで含めると11分27秒\n・保温の厚さは公共建築工事標準仕様書（機械設備工事編）令和4年版、冷媒の断熱はメーカーの施工要領の値。外面どうし50mm・2列まで・縦管は全階同じ位置、はこの回で置いた条件\n・広げるなら100mm。連結送水管だけ移すと8階の余りは1.4mm、消火の縦管2本だと51mm、採った案は96mm\n・最初の試しでは、AIが冷媒の向きを逆に読んで「1階・2階が入らない」と答えた。同じ図面と条件でやり直した回の時間\n・継手や支持金物のふくらみ、階段室の有効幅、屋上の貫通の納まりは見ていない",
+   "text_preview": "■補足\n・図面は架空の8階建て事務所ビルで描いたデモ図面。基準階平面図・コア部詳細・立て管一覧・系統図・条件6行を1枚にした\n・5分は、答えを知らない別のAIに図面の画像だけを渡し、開始から入りきらない階をログに書くまでの実測（4分55秒）。Jw_cadで図面に描き終えるまで含めると11分27秒",
+   "text_source": "note_tweet",
+   "created_at": "2026-12-12T03:00:41+00:00",
+   "metrics": {
+    "bookmark_count": 1,
+    "impression_count": 467,
+    "like_count": 1,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "is_reply": false,
+   "is_quote": false
+  },
+  {
+   "id": 2131584914198049001,
+   "text": "8階建ての平面図を渡したら、AIがPSに縦管を並べて、入りきらない階を5分で見つけた。\n管が集まる1階ではなく、7階と8階だった。\n屋上の室外機から下りる冷媒管が上の階ほど増え、8階はどう並べても入らない。\n広げずに入る案は、連結送水管を階段室へ移し、8階の冷媒だけ屋上から直接下ろすことだった。",
+   "text_preview": "8階建ての平面図を渡したら、AIがPSに縦管を並べて、入りきらない階を5分で見つけた。\n管が集まる1階ではなく、7階と8階だった。\n屋上の室外機から下りる冷媒管が上の階ほど増え、8階はどう並べても入らない。 https://t.co/4CFLtW2kti",
+   "text_source": "note_tweet",
+   "created_at": "2026-12-12T03:00:21+00:00",
+   "metrics": {
+    "bookmark_count": 10,
+    "impression_count": 5494,
+    "like_count": 12,
+    "quote_count": 1,
+    "reply_count": 1,
+    "retweet_count": 3
+   },
+   "is_reply": false,
+   "is_quote": false
+  },
+  {
+   "id": 2131564998237585462,
+   "text": "使っている2割だけAIで作って、SaaSを解約する。建設会社でこれが最初に起きるのは、施工管理アプリの中でも、自社の書式に合わせ込んでいる日報や写真台帳の部分だと思う。\n\nただ、抜けるかどうかは工事写真の残し方で決まりそうです。現場名・工種・撮影日で分けて保存してきた会社はそのまま持ち出せるけど、1つのフォルダに何年分も積んできた会社は、作る前にまず仕分けから入ることになる。 https://t.co/bx1ZDLwO1B",
+   "text_preview": "使っている2割だけAIで作って、SaaSを解約する。建設会社でこれが最初に起きるのは、施工管理アプリの中でも、自社の書式に合わせ込んでいる日報や写真台帳の部分だと思う。 https://t.co/bx1ZDLwO1B",
+   "text_source": "note_tweet",
+   "created_at": "2026-12-12T01:41:12+00:00",
+   "metrics": {
+    "bookmark_count": 18,
+    "impression_count": 3447,
+    "like_count": 20,
+    "quote_count": 1,
+    "reply_count": 1,
+    "retweet_count": 1
+   },
+   "is_reply": false,
+   "is_quote": true
+  },
+  {
+   "id": 2131519440491856220,
+   "text": "■補足\n・図面は自作のデモ図面です。架空の共同住宅（RC造7階）の平面駐車場30台のうち、南列の6区画に普通充電器6kW×6台を入れる想定です\n・区画と分電盤の位置は動かさない、管路は既設の集水桝から300以上離す、電圧降下は分岐回路2%以下（設計条件・導体90℃の抵抗）で計算しました。配線の合計は238.8m→167.8m（−30%）です\n・AI案は車路と駐車ますのアスファルトを16m切り、工事中は車路が片側交互通行になります。費用の比較はしていません。受電容量（36kWの増設）は電力会社と協議済みの前提です\n・動画はAutoCAD 2027 for MacをAIが操作した実際の画面の早送りです",
+   "text_preview": "■補足\n・図面は自作のデモ図面です。架空の共同住宅（RC造7階）の平面駐車場30台のうち、南列の6区画に普通充電器6kW×6台を入れる想定です",
+   "text_source": "note_tweet",
+   "created_at": "2026-12-11T22:40:10+00:00",
+   "metrics": {
+    "bookmark_count": 0,
+    "impression_count": 296,
+    "like_count": 1,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "is_reply": false,
+   "is_quote": false
+  },
+  {
+   "id": 2131519353971724359,
+   "text": "AutoCADをAIに操作させたら、同じEV区画で充電器6台の配線が71m短くなった。\n渡したのはマンション駐車場の配線の設計図。舗装を切らないよう、管路は植栽帯の下を大回りしていた。\nAIは既設の集水桝をよけて車路を1回だけ渡るルートに引き直した。その代わり、舗装は16m切ることになる。 https://t.co/FSgWQNr60n",
+   "text_preview": "AutoCADをAIに操作させたら、同じEV区画で充電器6台の配線が71m短くなった。\n渡したのはマンション駐車場の配線の設計図。舗装を切らないよう、管路は植栽帯の下を大回りしていた。\nAIは既設の集水桝をよけて車路を1回だけ渡るルートに引き直した。その代わり、舗装は16m切ることになる。 https://t.co/FSgWQNr60n",
+   "text_source": "text",
+   "created_at": "2026-12-11T22:39:50+00:00",
+   "metrics": {
+    "bookmark_count": 9,
+    "impression_count": 1959,
+    "like_count": 16,
+    "quote_count": 0,
+    "reply_count": 1,
+    "retweet_count": 3
+   },
+   "is_reply": false,
+   "is_quote": false
+  },
+  {
+   "id": 2131270026351292464,
+   "text": "■補足\n・図面は自作のデモ図面で、建物も会社も架空です（RC造7階の事務所ビルの3階・A3・1/100。執務室216㎡・会議室A 43.2㎡・会議室B 20.2㎡）\n・居室の外気量は、建築基準法施行令20条の2（V＝20Af/N）・20条の8（0.3回/h）・1人30m³/h（CO2 0.1%以下）のうち大きい値です。便所・湯沸室は換気回数15回/hで排気しています\n・比べた「床面積で割る」は、部屋ごとの人数がなく、フロアの合計54人分（54×30＝1,620m³/h）だけ分かっている場合です\n・全熱交換器は、必要量の1.1倍以上の定格で選びました（この回の条件）。機種・静圧・運転音は承認図と設計者の確認が前提です\n・動画のJw_cadは、AIが外部変形で実際に操作した画面（Jw_cad 8.01b）です。3Dは同じデータから組んだもので、画像生成ではありません",
+   "text_preview": "■補足\n・図面は自作のデモ図面で、建物も会社も架空です（RC造7階の事務所ビルの3階・A3・1/100。執務室216㎡・会議室A 43.2㎡・会議室B 20.2㎡）\n・居室の外気量は、建築基準法施行令20条の2（V＝20Af/N）・20条の8（0.3回/h）・1人30m³/h（CO2",
+   "text_source": "note_tweet",
+   "created_at": "2026-12-11T06:09:06+00:00",
+   "metrics": {
+    "bookmark_count": 0,
+    "impression_count": 337,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "is_reply": false,
+   "is_quote": false
+  },
+  {
+   "id": 2131269940326109626,
+   "text": "平面図と人数のメモを渡したら、AIがJw_cadで換気ダクトを描き、会議室の機械が2サイズ上がった。\nフロアの外気1,620m³/hを床面積で割ると、16人入る会議室Aには251しか回らない。\n人数で出すと480だ。面積は執務室の5分の1なのに、外気は6割近く要る。\n風量の計算書はExcelで出し、ダクトは計96.7m描いた。",
+   "text_preview": "平面図と人数のメモを渡したら、AIがJw_cadで換気ダクトを描き、会議室の機械が2サイズ上がった。\nフロアの外気1,620m³/hを床面積で割ると、16人入る会議室Aには251しか回らない。\n人数で出すと480だ。面積は執務室の5分の1なのに、外気は6割近く要る。 https://t.co/k67gS9vtKI",
+   "text_source": "note_tweet",
+   "created_at": "2026-12-11T06:08:45+00:00",
+   "metrics": {
+    "bookmark_count": 3,
+    "impression_count": 997,
+    "like_count": 9,
+    "quote_count": 0,
+    "reply_count": 1,
+    "retweet_count": 1
+   },
+   "is_reply": false,
+   "is_quote": false
+  },
+  {
+   "id": 2131224587585384675,
+   "text": "■補足\n・図面は架空の敷地と家で描いたデモ図面\n・桝は管の起点・合流・曲がる所と、管径の120倍（100mmで12m）以内ごとに置く条件にした（下水道排水設備指針の考え方）。勾配2/100、桝の落差20mm（便所が入る桝は50mm）、φ150の桝は深さ0.90mまで\n・当初案は壁から0.6mを壁ぞいに回して7個。一番深い桝は0.892mで、限度まで8mmしかなかった\n・桝の位置（1cmきざみ）と向き・つなぎ方を約293万通り試して、最少は4個。南へ向きを変えられるのが便所の桝だけなので、北東の角の1個は残る\n・浴室・便所の管が桝に高く着く所（段差104mm・224mm）の納め方と、既設の接続ますの深さは決めずに残した\n・動画はJw_cad 8.01bをAIが操作した実際の画面の早送り",
+   "text_preview": "■補足\n・図面は架空の敷地と家で描いたデモ図面\n・桝は管の起点・合流・曲がる所と、管径の120倍（100mmで12m）以内ごとに置く条件にした（下水道排水設備指針の考え方）。勾配2/100、桝の落差20mm（便所が入る桝は50mm）、φ150の桝は深さ0.90mまで",
+   "text_source": "note_tweet",
+   "created_at": "2026-12-11T03:08:32+00:00",
+   "metrics": {
+    "bookmark_count": 0,
+    "impression_count": 345,
+    "like_count": 1,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "is_reply": false,
+   "is_quote": false
+  },
+  {
+   "id": 2131224501593809148,
+   "text": "Jw_cadをAIに操作させたら、同じ家の外まわりで汚水桝が7個から4個に減った。\n渡したのは木造2階のデモ配置図と、勾配2/100など条件6行。\nAIは管より桝の位置を動かし、台所の桝を北へ0.86m、便所の桝を東へ0.5m寄せた。\n消えたのは曲がるためだけの桝3つで、管の長さは21.78mから22.13mとほぼ同じだった。",
+   "text_preview": "Jw_cadをAIに操作させたら、同じ家の外まわりで汚水桝が7個から4個に減った。\n渡したのは木造2階のデモ配置図と、勾配2/100など条件6行。\nAIは管より桝の位置を動かし、台所の桝を北へ0.86m、便所の桝を東へ0.5m寄せた。 https://t.co/Y5UTsT1Lx9",
+   "text_source": "note_tweet",
+   "created_at": "2026-12-11T03:08:12+00:00",
+   "metrics": {
+    "bookmark_count": 12,
+    "impression_count": 3061,
+    "like_count": 15,
+    "quote_count": 0,
+    "reply_count": 1,
+    "retweet_count": 0
+   },
+   "is_reply": false,
+   "is_quote": false
+  },
+  {
+   "id": 2131216009067696238,
+   "text": "Instinct Roboticsが、プログラムもCADファイルも無しで、鋳物を置いてスタートを押すだけで動く工場ロボットを発表しました。\n\n建設から見て面白いのは、図面ではなく目の前の物を3Dスキャンしてから動く、という順番の方です。改修や既存の躯体のように、図面と現物がずれているのが普通の現場ほど、図面から教える機械より、測ってから動く機械の方が噛み合います。工場の鋳物から始まった話ですが、建設の方が待っていたやり方かもしれません。 https://t.co/eqWpsVlZsS",
+   "text_preview": "Instinct Roboticsが、プログラムもCADファイルも無しで、鋳物を置いてスタートを押すだけで動く工場ロボットを発表しました。 https://t.co/eqWpsVlZsS",
+   "text_source": "note_tweet",
+   "created_at": "2026-12-11T02:34:27+00:00",
+   "metrics": {
+    "bookmark_count": 0,
+    "impression_count": 557,
+    "like_count": 1,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "is_reply": false,
+   "is_quote": true
+  },
+  {
+   "id": 2131177808856764799,
+   "text": "GoogleのGemini Transcribe 1とTranscribe Live 1は、通話や長時間の録音向けに作られた文字起こしモデルです。\n\n現場の録音で差が出るのは、モデルより先に渡す言葉の一覧の方かなと。協力会社の名前、職長さんの呼び名、スリーブやアンカーのような材料の略し方を一覧で持たせて、聞き取れなかった所は推測で埋めずに印を付けさせる。そうしておけば録音を全部聞き直さなくても、印の所だけ確かめて記録に残せます。 https://t.co/LR3hzoo2Ak",
+   "text_preview": "GoogleのGemini Transcribe 1とTranscribe Live 1は、通話や長時間の録音向けに作られた文字起こしモデルです。 https://t.co/LR3hzoo2Ak",
+   "text_source": "note_tweet",
+   "created_at": "2026-12-11T00:02:39+00:00",
+   "metrics": {
+    "bookmark_count": 0,
+    "impression_count": 385,
+    "like_count": 2,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "is_reply": false,
+   "is_quote": true
+  },
+  {
+   "id": 2131156438726979995,
+   "text": "■補足\n・図面は自作のデモ図面です。架空の市道の切土法面（1段目 1:0.8・直高7.0m・法長8.964m・延長56.6m）に吹付法枠 F300（設計の枠間隔 2.0m 以下）\n・当初は縦横2.0mを起点と法尻から割付。法長8.964mの上に0.964m（内法0.664m）の細い枠が17枠並んでいました\n・AI案は法長を5等分（1.793m）、延長を29等分（1.952m）。縦枠28本・横枠4段は当初と同じで、枠の延長は+9.2m（+1.7%）\n・効いたのはほぼ法長の5等分です（33→15）。延長の等分で右端の幅0.6mの列がなくなり15→13。残る13枠は法長が変わる両端の斜辺です\n・「半端」は内法が標準の枠より小さい枠で数えています。間隔を変えるので、採否は設計者と監督職員の確認が前提のたたき台です",
+   "text_preview": "■補足\n・図面は自作のデモ図面です。架空の市道の切土法面（1段目 1:0.8・直高7.0m・法長8.964m・延長56.6m）に吹付法枠 F300（設計の枠間隔 2.0m 以下）\n・当初は縦横2.0mを起点と法尻から割付。法長8.964mの上に0.964m（内法0.664m）の細い枠が17枠並んでいました",
+   "text_source": "note_tweet",
+   "created_at": "2026-12-10T22:37:44+00:00",
+   "metrics": {
+    "bookmark_count": 0,
+    "impression_count": 395,
+    "like_count": 1,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "is_reply": false,
+   "is_quote": false
+  },
+  {
+   "id": 2131156352177430748,
+   "text": "AutoCADをAIに操作させたら、同じ法面で法枠の半端な枠が33から13に減った。\n渡したのは切土法面の法枠の割付図だけ。\nAIは2.0mで割っていた枠を、延長と法長でそれぞれ等分して描き直した。\n意外だったのは、半端の半分が法肩の下に一列並んだ細い枠だったこと。法長の端数がそこに溜まっていた。 https://t.co/tPInpQ0T7A",
+   "text_preview": "AutoCADをAIに操作させたら、同じ法面で法枠の半端な枠が33から13に減った。\n渡したのは切土法面の法枠の割付図だけ。\nAIは2.0mで割っていた枠を、延長と法長でそれぞれ等分して描き直した。\n意外だったのは、半端の半分が法肩の下に一列並んだ細い枠だったこと。法長の端数がそこに溜まっていた。 https://t.co/tPInpQ0T7A",
+   "text_source": "text",
+   "created_at": "2026-12-10T22:37:23+00:00",
+   "metrics": {
+    "bookmark_count": 32,
+    "impression_count": 7410,
+    "like_count": 52,
+    "quote_count": 0,
+    "reply_count": 1,
+    "retweet_count": 3
+   },
+   "is_reply": false,
+   "is_quote": false
+  },
+  {
+   "id": 2130955153520136573,
+   "text": "監視カメラの映像を切れ目なく見て、覚えたまま質問に答えるモデル、Span-03が出ました。使い道の例には、制限区域に誰か入っていないか、が挙がっています。\n\n現場の定点カメラに付けるなら、入った・入っていないの答えだけでなく、何時何分のどのカメラの映像かを毎回一緒に返させたいところ。安全担当がその場面を開いて確かめられれば、巡回の記録として残せる道具になると思う。 https://t.co/YfkQ7Uy2xD",
+   "text_preview": "監視カメラの映像を切れ目なく見て、覚えたまま質問に答えるモデル、Span-03が出ました。使い道の例には、制限区域に誰か入っていないか、が挙がっています。 https://t.co/YfkQ7Uy2xD",
+   "text_source": "note_tweet",
+   "created_at": "2026-12-10T09:17:54+00:00",
+   "metrics": {
+    "bookmark_count": 0,
+    "impression_count": 353,
+    "like_count": 1,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "is_reply": false,
+   "is_quote": true
+  },
+  {
+   "id": 2130879155139236030,
+   "text": "鉄骨の組立品にiPad ProでCADモデルを重ねる出荷前検査、Easy Checkは、精度が1mあたり1mmで、1部材2分未満だそうです。\n\n12mの梁なら12mmの幅なので、ボルト穴のピッチを詰める道具ではなさそうです。ピースの付け忘れや向き違いのような、建方の日に気づくと一番痛い間違いを、全部材ぶん見ても回る速さで拾う道具として使うのが合っていると思います。 https://t.co/aD551Gnb2O",
+   "text_preview": "鉄骨の組立品にiPad ProでCADモデルを重ねる出荷前検査、Easy Checkは、精度が1mあたり1mmで、1部材2分未満だそうです。 https://t.co/aD551Gnb2O",
+   "text_source": "note_tweet",
+   "created_at": "2026-12-10T04:15:55+00:00",
+   "metrics": {
+    "bookmark_count": 42,
+    "impression_count": 5590,
+    "like_count": 56,
+    "quote_count": 1,
+    "reply_count": 1,
+    "retweet_count": 5
+   },
+   "is_reply": false,
+   "is_quote": true
+  },
+  {
+   "id": 2130859839719190999,
+   "text": "会社のホームページ、まるごと作り直した。\nキャッチは「当たり前の暮らしが、止まらない社会へ」。\n蛇口をひねれば水が出て、夜になれば明かりがつく。その裏には必ず誰かの工事がある。\n人が足りなくて工事が止まれば、暮らしも止まる。だから建設業界に100万人分の労働力を創る、というのをサイトの真ん中に置いた。\nトップの動画も、暮らしの場面とその工事をする人を交互に見せる作りにしてる。\nサイトも採用資料も、社内のメンバーが仕上げてくれた。ありがとう。\nhttps://t.co/9RbpHBp2ds",
+   "text_preview": "会社のホームページ、まるごと作り直した。\nキャッチは「当たり前の暮らしが、止まらない社会へ」。\n蛇口をひねれば水が出て、夜になれば明かりがつく。その裏には必ず誰かの工事がある。",
+   "text_source": "note_tweet",
+   "created_at": "2026-12-10T02:59:09+00:00",
+   "metrics": {
+    "bookmark_count": 0,
+    "impression_count": 403,
+    "like_count": 1,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "is_reply": false,
+   "is_quote": false
+  },
+  {
+   "id": 2130851899494760809,
+   "text": "Googleが、Workspace上で動くGemini Agentと、仕事ごとに特化したAI同僚minisを発表しました。会社向けはもう使えて、個人向けはもうすぐだそうです。\n\n管理の仕組みごと会社の中に置けるなら、建設会社のAIも、詳しい人が個人で試すものから、工程の連絡係、安全書類の下書き係のように仕事ごとにminisを置いて任せるものになっていきます。最後に誰が見るかまで決めた会社から回り始めそうです。 https://t.co/1cXEEZlGWq",
+   "text_preview": "Googleが、Workspace上で動くGemini Agentと、仕事ごとに特化したAI同僚minisを発表しました。会社向けはもう使えて、個人向けはもうすぐだそうです。 https://t.co/1cXEEZlGWq",
+   "text_source": "note_tweet",
+   "created_at": "2026-12-10T02:27:36+00:00",
+   "metrics": {
+    "bookmark_count": 2,
+    "impression_count": 1057,
+    "like_count": 5,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 1
+   },
+   "is_reply": false,
+   "is_quote": true
+  },
+  {
+   "id": 2130851814132306089,
+   "text": "見た目は完璧で、聞くと何も答えられない施工図が、これから増えると思う。\n\nAIが図面を描けるようになると、たぶんこうなる。\n\n・若手がAIで、天井内の設備と梁の取り合いの施工図を1日で仕上げてくる\n・線も寸法もきれいに入っている\n・職長に、この配管はなんで梁の下なの、と聞かれる\n・AIがそう描いたので、としか言えない\n・結局、担当者が描き直す\n\nでもこれはAIのせいではないと思う。線だけ出させて、理由を出させていないだけだ。\n\nAIには、描いた線を自分で測らせられる。梁下まであと何mmか、勾配はいくつか、どの基準に当てたか。線と一緒に毎回数字で出させれば、職長に聞かれても若手は数字で答えられる。\n\nだから、AIで施工図を描くのが当たり前になるほど、差がつくのは線を引く速さではなく、理由まで一緒に出させているかどうかだと思う。",
+   "text_preview": "見た目は完璧で、聞くと何も答えられない施工図が、これから増えると思う。\n\nAIが図面を描けるようになると、たぶんこうなる。\n\n・若手がAIで、天井内の設備と梁の取り合いの施工図を1日で仕上げてくる\n・線も寸法もきれいに入っている\n・職長に、この配管はなんで梁の下なの、と聞かれる",
+   "text_source": "note_tweet",
+   "created_at": "2026-12-10T02:27:16+00:00",
+   "metrics": {
+    "bookmark_count": 13,
+    "impression_count": 6691,
+    "like_count": 65,
+    "quote_count": 4,
+    "reply_count": 4,
+    "retweet_count": 8
+   },
+   "is_reply": false,
+   "is_quote": false
+  },
+  {
+   "id": 2130816374847258816,
+   "text": "Nano Banana 3が、Gemini APIなどでSVG出力を選ぶと、1枚の画像ではなくレイヤーに分かれたベクターで返すようになりました。\n\n工務店や設計事務所の完成予想図は、看板の文字1つ、植栽の位置1つ直すだけでも描き直しの往復になりがちでした。部品ごとに分かれて出てくるなら、施主との打合せの席で外構や看板をその場で動かして、影の落ち方まで見ながら決められそうです。 https://t.co/t7AFUZZxQz",
+   "text_preview": "Nano Banana 3が、Gemini APIなどでSVG出力を選ぶと、1枚の画像ではなくレイヤーに分かれたベクターで返すようになりました。 https://t.co/t7AFUZZxQz",
+   "text_source": "note_tweet",
+   "created_at": "2026-12-10T00:06:27+00:00",
+   "metrics": {
+    "bookmark_count": 2,
+    "impression_count": 424,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "is_reply": false,
+   "is_quote": true
+  },
+  {
+   "id": 2130793726180217137,
+   "text": "■補足\n・図面は自作のデモ図面です。架空のS造平屋の工場（64×36m）で、工場と製品倉庫の間を防火区画の壁と防火シャッターで区画した想定です\n・盤の位置と負荷は変えず、防火区画の貫通は1か所、柱とシャッターケースから300以上離す条件にしています\n・電圧降下は幹線2%以下（設計条件）、力率0.8、CVTの抵抗とリアクタンスは一般値で計算しました。フォークリフト充電の盤は1.92%（200sq）→1.77%（150sq）です\n・AI案はラックが副通路の上を通る分24.9m長くなり、点検で高所作業車が入れるかは現場で確かめる必要があります\n・動画はAutoCAD 2027 for MacをAIが操作した実際の画面の早送りです",
+   "text_preview": "■補足\n・図面は自作のデモ図面です。架空のS造平屋の工場（64×36m）で、工場と製品倉庫の間を防火区画の壁と防火シャッターで区画した想定です\n・盤の位置と負荷は変えず、防火区画の貫通は1か所、柱とシャッターケースから300以上離す条件にしています",
+   "text_source": "note_tweet",
+   "created_at": "2026-12-09T22:36:27+00:00",
+   "metrics": {
+    "bookmark_count": 1,
+    "impression_count": 865,
+    "like_count": 2,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "is_reply": false,
+   "is_quote": false
+  },
+  {
+   "id": 2130793639651799267,
+   "text": "AutoCADをAIに操作させたら、同じ盤の配置で幹線が38m短くなった。\n渡したのは工場の幹線の設計図。防火区画の壁はシャッターのケースがラックの高さを塞いでいて、設計図はその北へ逃げて抜けていた。\nAIは電気室の出口ごと南へ回し、シャッターの間で抜くルートに引き直した。いちばん遠い盤はケーブルが1サイズ細くなった。",
+   "text_preview": "AutoCADをAIに操作させたら、同じ盤の配置で幹線が38m短くなった。\n渡したのは工場の幹線の設計図。防火区画の壁はシャッターのケースがラックの高さを塞いでいて、設計図はその北へ逃げて抜けていた。 https://t.co/cNvN2A8TxQ",
+   "text_source": "note_tweet",
+   "created_at": "2026-12-09T22:36:06+00:00",
+   "metrics": {
+    "bookmark_count": 91,
+    "impression_count": 13456,
+    "like_count": 159,
+    "quote_count": 4,
+    "reply_count": 2,
+    "retweet_count": 18
+   },
+   "is_reply": false,
+   "is_quote": false
+  },
+  {
+   "id": 2130627443866370275,
+   "text": "https://t.co/LPjuvvw2WX",
+   "text_preview": "https://t.co/LPjuvvw2WX",
+   "text_source": "text",
+   "created_at": "2026-12-09T11:35:42+00:00",
+   "metrics": {
+    "bookmark_count": 0,
+    "impression_count": 646,
+    "like_count": 1,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "is_reply": false,
+   "is_quote": false
+  },
+  {
+   "id": 2130627357610590674,
+   "text": "積算事務所の将来性を、AIを使って図面を拾い出した結果から考えた動画をYouTubeで公開しました。\n内装・木造・設備・電気の4つの図面、合わせて44枚をAIが約57分で拾い出し、正しい数量と答え合わせしています。\n拾い方の決め事を渡さないと正答率は約76%、決め事を渡すと約99%まで上がりました。\n拾い出しの外注先に残る3つの仕事と、頼む側の会社の選び方は本編で解説しています。",
+   "text_preview": "積算事務所の将来性を、AIを使って図面を拾い出した結果から考えた動画をYouTubeで公開しました。\n内装・木造・設備・電気の4つの図面、合わせて44枚をAIが約57分で拾い出し、正しい数量と答え合わせしています。\n拾い方の決め事を渡さないと正答率は約76%、決め事を渡すと約99%まで上がりました。 https://t.co/xqmhFfzoDn",
+   "text_source": "note_tweet",
+   "created_at": "2026-12-09T11:35:21+00:00",
+   "metrics": {
+    "bookmark_count": 16,
+    "impression_count": 1874,
+    "like_count": 11,
+    "quote_count": 0,
+    "reply_count": 1,
+    "retweet_count": 3
+   },
+   "is_reply": false,
+   "is_quote": false
+  },
+  {
+   "id": 2130604698399027639,
+   "text": "■補足\n・図面は自作のデモ図面です。架空の市道（2車線・車道7.0m）で配水管の入替え。南側車線を閉じて片側交互通行（昼間）\n・基準は国交省「道路工事保安施設設置基準（案）」（令和6年2月）のA-2型。入口側はすりつけ15°＋20〜30m、出口側は10〜20mで直角に閉じる形です\n・当初は出口側も「30m＋すりつけ」。AI案は出口側13mで閉じ、西行きが戻る12mと停止線を出入口の手前（先頭の1台＋3m）に収めました\n・規制延長 116.12→86.06m（−30.06m）、停止線から停止線は 122.12→101.06m。誘導員は3→2人（交代1人は別）\n・規制の形は道路使用許可の協議で決まります。たたき台として、照査と採否は技術者がやります",
+   "text_preview": "■補足\n・図面は自作のデモ図面です。架空の市道（2車線・車道7.0m）で配水管の入替え。南側車線を閉じて片側交互通行（昼間）\n・基準は国交省「道路工事保安施設設置基準（案）」（令和6年2月）のA-2型。入口側はすりつけ15°＋20〜30m、出口側は10〜20mで直角に閉じる形です",
+   "text_source": "note_tweet",
+   "created_at": "2026-12-09T10:05:19+00:00",
+   "metrics": {
+    "bookmark_count": 0,
+    "impression_count": 455,
+    "like_count": 2,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "is_reply": false,
+   "is_quote": false
+  },
+  {
+   "id": 2130604612386476103,
+   "text": "AutoCADをAIに操作させたら、同じ工事で片側交互通行の規制が30m短くなった。\n渡したのは当初の交通規制図と道路の図面だけ。\nAIは国交省の保安施設設置基準（案）の標準図に照らして、規制図を描き直した。\n意外だったのは、当初は出口側も入口側と同じ長さにしていて、そのすりつけがコンビニの出入口を塞いでいたこと。",
+   "text_preview": "AutoCADをAIに操作させたら、同じ工事で片側交互通行の規制が30m短くなった。\n渡したのは当初の交通規制図と道路の図面だけ。\nAIは国交省の保安施設設置基準（案）の標準図に照らして、規制図を描き直した。 https://t.co/8JjDGWhlDn",
+   "text_source": "note_tweet",
+   "created_at": "2026-12-09T10:04:58+00:00",
+   "metrics": {
+    "bookmark_count": 9,
+    "impression_count": 3546,
+    "like_count": 28,
+    "quote_count": 1,
+    "reply_count": 1,
+    "retweet_count": 3
+   },
+   "is_reply": false,
+   "is_quote": false
+  },
+  {
+   "id": 2130544072364581257,
+   "text": "■補足\n・建物も図面もすべて架空のデモ（木造2階建て・ベタ基礎・東側は平屋の下屋）\n・Jw_cadはMacのWine上の8.01bを実際に操作した画面（早送り）\n・N値は国交省の確認申請マニュアル（2025年施行対応）の式で計算した。外壁の途中の柱は 4.0×0.5×2.9/2.7＋(4.0×0.8−1.6)×2.8/2.7＝3.81 で（り）25kN\n・2階の筋かいを構造用合板に変えると2.56（15kN）まで下がる。どちらにするかは設計者が決める所なので、AIは確認事項に残した\n・人通口・アンカーの位置は同じマニュアルの例による。配筋の検討と構造計算はしていない",
+   "text_preview": "■補足\n・建物も図面もすべて架空のデモ（木造2階建て・ベタ基礎・東側は平屋の下屋）\n・Jw_cadはMacのWine上の8.01bを実際に操作した画面（早送り）\n・N値は国交省の確認申請マニュアル（2025年施行対応）の式で計算した。外壁の途中の柱は 4.0×0.5×2.9/2.7＋(4.0×0.8−1.6)×2.8/2.7＝3.81",
+   "text_source": "note_tweet",
+   "created_at": "2026-12-09T06:04:25+00:00",
+   "metrics": {
+    "bookmark_count": 1,
+    "impression_count": 434,
+    "like_count": 1,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "is_reply": false,
+   "is_quote": false
+  },
+  {
+   "id": 2130543985743851892,
+   "text": "木造の平面図を渡したら、AIがJw_cadで基礎伏図を描き起こした。\n1階・2階の平面図と基礎の条件5行から、立上り・人通口・アンカー・ホールダウンまで1枚に描いた。\n一番大きいHD25は家の角と、1階では外壁の途中に見える柱の2本。\nその柱の真上は2階の出隅で、2階を重ねないと出てこない。 https://t.co/7eG8KxQ7PI",
+   "text_preview": "木造の平面図を渡したら、AIがJw_cadで基礎伏図を描き起こした。\n1階・2階の平面図と基礎の条件5行から、立上り・人通口・アンカー・ホールダウンまで1枚に描いた。\n一番大きいHD25は家の角と、1階では外壁の途中に見える柱の2本。\nその柱の真上は2階の出隅で、2階を重ねないと出てこない。 https://t.co/7eG8KxQ7PI",
+   "text_source": "text",
+   "created_at": "2026-12-09T06:04:04+00:00",
+   "metrics": {
+    "bookmark_count": 24,
+    "impression_count": 3762,
+    "like_count": 23,
+    "quote_count": 0,
+    "reply_count": 1,
+    "retweet_count": 4
+   },
+   "is_reply": false,
+   "is_quote": false
+  },
+  {
+   "id": 2130496427092848859,
+   "text": "GitHubにあるオープンソースのBIMアプリを、MCPでChatGPTやClaudeにつないで、そのまま作業できるそうです。\n\nBIMはこれまで、ソフトの年額と操作を覚える時間の両方が壁になって、中小の工務店や設計事務所にはなかなか広がりませんでした。どちらもAIと無料のソフトで越えられるなら、手元の平面図を渡してモデルを組ませ、数量や納まりを確かめるところからBIMを始める会社が一気に増えそうです。 https://t.co/OzuVFNBS1C",
+   "text_preview": "GitHubにあるオープンソースのBIMアプリを、MCPでChatGPTやClaudeにつないで、そのまま作業できるそうです。 https://t.co/OzuVFNBS1C",
+   "text_source": "note_tweet",
+   "created_at": "2026-12-09T02:55:05+00:00",
+   "metrics": {
+    "bookmark_count": 27,
+    "impression_count": 3016,
+    "like_count": 25,
+    "quote_count": 1,
+    "reply_count": 2,
+    "retweet_count": 1
+   },
+   "is_reply": false,
+   "is_quote": true
+  },
+  {
+   "id": 2130241573577425185,
+   "text": "■補足\n・図面は自作のデモ図面で、現場は架空です（木造2階・1階74.5㎡/2階59.6㎡・東の隣家まで1.2m・南は幅員4.0mの市道）\n・重機は0.25m3クラスの加藤製作所 HD85V5（後端旋回半径1.4m・最大掘削半径6.83m はカタログ値）。つかんで引ける作業半径 1階5.8m・2階4.5m は作業範囲図から置いた仮定です\n・隣家側（東の外壁から2P）は隣家と反対の真西±20°に引き、作業半径を1.2m短く見る、後端は残る建物・足場から0.5m離す、も仮定の条件です\n・内装・屋根ふき材は先に手作業で外す前提で、比べたのは上屋（外壁・軸組・床）の取り壊し。面積は1階と2階の床面積を足した値です\n・残る7.0㎡は北東の角（重機の後端が北の足場に当たり、真横に据えられない）と、⑥⑦の据え位置の間で真西から引けない所です\n・地盤・隣家との協議・養生・最後の判断は人がやります\n・動画はJw_cad 8.01bをAIが操作した実際の画面の早送りです",
+   "text_preview": "■補足\n・図面は自作のデモ図面で、現場は架空です（木造2階・1階74.5㎡/2階59.6㎡・東の隣家まで1.2m・南は幅員4.0mの市道）\n・重機は0.25m3クラスの加藤製作所 HD85V5（後端旋回半径1.4m・最大掘削半径6.83m はカタログ値）。つかんで引ける作業半径 1階5.8m・2階4.5m",
+   "text_source": "note_tweet",
+   "created_at": "2026-12-08T10:02:23+00:00",
+   "metrics": {
+    "bookmark_count": 0,
+    "impression_count": 348,
+    "like_count": 1,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "is_reply": false,
+   "is_quote": false
+  },
+  {
+   "id": 2130241487283888620,
+   "text": "Jw_cadをAIに操作させたら、同じ解体で隣の家側の手壊しが半分以下になった。\n渡したのはデモの解体計画図と、重機の作業半径や隣家まで1.2mといった条件5行。\n当初案は重機が真ん中を奥へ進むだけで、隣家側の15.9㎡が手壊しだった。\nAIは据え位置を約124万通り判定し、最後に東へ寄せて真横から引く形で7.0㎡にした。",
+   "text_preview": "Jw_cadをAIに操作させたら、同じ解体で隣の家側の手壊しが半分以下になった。\n渡したのはデモの解体計画図と、重機の作業半径や隣家まで1.2mといった条件5行。\n当初案は重機が真ん中を奥へ進むだけで、隣家側の15.9㎡が手壊しだった。 https://t.co/9b5J8Eq5rz",
+   "text_source": "note_tweet",
+   "created_at": "2026-12-08T10:02:03+00:00",
+   "metrics": {
+    "bookmark_count": 3,
+    "impression_count": 1403,
+    "like_count": 11,
+    "quote_count": 0,
+    "reply_count": 1,
+    "retweet_count": 0
+   },
+   "is_reply": false,
+   "is_quote": false
+  },
+  {
+   "id": 2130180917725700481,
+   "text": "■補足\n・図面は自作のデモ図面で、建物も会社も架空です（昭和49年・RC造3階の事務所の2階伏図 A3・1/100。手描き→黄ばみ・折り目入りのスキャンとして作りました）\n・合わない5か所は、古い図面によくある描き違いを想定してデモ図面に入れたものです。照合のプログラムは正解のデータを読まず、画像だけから測っています（別のAIに画像だけで照査させても、同じ3つの食い違いを指摘しました）\n・照合は、寸法の文字と、画像から測った線の長さの比較です。縮尺は寸法ごとの比の中央値で決め、差100mm以上（1/100で紙の上1mm）を合わないとしました。残り14か所の差は±40mm以内でした\n・約1.5倍は、片持ちの根元の曲げが長さの2乗に比例するとして（1,500÷1,210）²で比べた値です。配筋や強度の検討はしていません\n・動画のJw_cadは、AIが外部変形で実際に操作した画面（Jw_cad 8.01b）です",
+   "text_preview": "■補足\n・図面は自作のデモ図面で、建物も会社も架空です（昭和49年・RC造3階の事務所の2階伏図 A3・1/100。手描き→黄ばみ・折り目入りのスキャンとして作りました）",
+   "text_source": "note_tweet",
+   "created_at": "2026-12-08T06:01:22+00:00",
+   "metrics": {
+    "bookmark_count": 1,
+    "impression_count": 586,
+    "like_count": 2,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "is_reply": false,
+   "is_quote": false
+  },
+  {
+   "id": 2130180831100674257,
+   "text": "昭和の手描きの伏図をAIにJw_cadで描き直させたら、寸法19か所のうち5か所が線と合わなかった。\n渡したのは黄ばんだ紙のスキャン1枚。柱15本から線を測り、書いてある数字と照合させた。\n6,000と書いてあるのに線は5,840。庇の出は1,500と1,210で、根元の曲げが約1.5倍違う。\nどちらが正しいかは現地で測るしかない。",
+   "text_preview": "昭和の手描きの伏図をAIにJw_cadで描き直させたら、寸法19か所のうち5か所が線と合わなかった。\n渡したのは黄ばんだ紙のスキャン1枚。柱15本から線を測り、書いてある数字と照合させた。\n6,000と書いてあるのに線は5,840。庇の出は1,500と1,210で、根元の曲げが約1.5倍違う。 https://t.co/OtdYfp22vN",
+   "text_source": "note_tweet",
+   "created_at": "2026-12-08T06:01:01+00:00",
+   "metrics": {
+    "bookmark_count": 19,
+    "impression_count": 6929,
+    "like_count": 32,
+    "quote_count": 2,
+    "reply_count": 1,
+    "retweet_count": 3
+   },
+   "is_reply": false,
+   "is_quote": false
+  },
+  {
+   "id": 2130150605784256649,
+   "text": "年額2,820ドルのSOLIDWORKSの横で、AIがCLIやMCPから直接動かせる、寸法をあとから変えられるCADがオープンソースで出て、GitHubのスターは2万を超えたそうです。\n\nAIに3Dを任せると、1つの納まりを何十通りも組み直させて比べる使い方になります。人の数で年額を払うCADより、何本でも無料で立ち上げられるCADの方がそこに合う。施工図や製作図の担当の方が、AIの並べた案から選ぶ側に回るのが早まりそうです。 https://t.co/pI1TmRWiub",
+   "text_preview": "年額2,820ドルのSOLIDWORKSの横で、AIがCLIやMCPから直接動かせる、寸法をあとから変えられるCADがオープンソースで出て、GitHubのスターは2万を超えたそうです。 https://t.co/pI1TmRWiub",
+   "text_source": "note_tweet",
+   "created_at": "2026-12-08T04:00:55+00:00",
+   "metrics": {
+    "bookmark_count": 4,
+    "impression_count": 1189,
+    "like_count": 8,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 2
+   },
+   "is_reply": false,
+   "is_quote": true
+  },
+  {
+   "id": 2130132101920153612,
+   "text": "https://t.co/bmHadizhKe",
+   "text_preview": "https://t.co/bmHadizhKe",
+   "text_source": "text",
+   "created_at": "2026-12-08T02:47:23+00:00",
+   "metrics": {
+    "bookmark_count": 0,
+    "impression_count": 558,
+    "like_count": 1,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "is_reply": false,
+   "is_quote": false
+  },
+  {
+   "id": 2130070032881455105,
+   "text": "■補足\n・図面は自作のデモ図面です。架空の道路改良 L＝380m、横断20断面（20mピッチ）、砂質土（L＝1.20・C＝0.90）\n・当初は「起点から順に、切土は近い盛土から埋め、余りは近い仮置場へ」の手順。運搬量×距離 391,249→231,904 m³·m（−41%）\n・効いたのは残土の置き場。残土を全部起点側に置いても −39%。AIの最小との差は3%ほど\n・計画高は変えていません。ダンプの台数は3台のまま。50m前後の運搬はブルドーザでもできます",
+   "text_preview": "■補足\n・図面は自作のデモ図面です。架空の道路改良 L＝380m、横断20断面（20mピッチ）、砂質土（L＝1.20・C＝0.90）\n・当初は「起点から順に、切土は近い盛土から埋め、余りは近い仮置場へ」の手順。運搬量×距離 391,249→231,904 m³·m（−41%）",
+   "text_source": "note_tweet",
+   "created_at": "2026-12-07T22:40:45+00:00",
+   "metrics": {
+    "bookmark_count": 0,
+    "impression_count": 387,
+    "like_count": 2,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "is_reply": false,
+   "is_quote": false
+  },
+  {
+   "id": 2130069946051027046,
+   "text": "AutoCADをAIに操作させたら、同じ道路工事で土を運ぶ距離が4割減った。\n渡したのは平面・縦断図と横断図20断面だけ。\nAIは土量計算書と土積図を描き、平衡線を100m³ずつ動かして比べた。\n最小は、谷を埋めきれる起点の山から830m³を仮置場に逃がし、谷の奥は2つ目の山から戻す配り方。 https://t.co/s1KTBb6GMe",
+   "text_preview": "AutoCADをAIに操作させたら、同じ道路工事で土を運ぶ距離が4割減った。\n渡したのは平面・縦断図と横断図20断面だけ。\nAIは土量計算書と土積図を描き、平衡線を100m³ずつ動かして比べた。\n最小は、谷を埋めきれる起点の山から830m³を仮置場に逃がし、谷の奥は2つ目の山から戻す配り方。 https://t.co/s1KTBb6GMe",
+   "text_source": "text",
+   "created_at": "2026-12-07T22:40:24+00:00",
+   "metrics": {
+    "bookmark_count": 22,
+    "impression_count": 4078,
+    "like_count": 32,
+    "quote_count": 0,
+    "reply_count": 1,
+    "retweet_count": 5
+   },
+   "is_reply": false,
+   "is_quote": false
+  },
+  {
+   "id": 2129903677699915924,
+   "text": "https://t.co/KDqAez37Yq",
+   "text_preview": "https://t.co/KDqAez37Yq",
+   "text_source": "text",
+   "created_at": "2026-12-07T11:39:43+00:00",
+   "metrics": {
+    "bookmark_count": 1,
+    "impression_count": 444,
+    "like_count": 1,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "is_reply": false,
+   "is_quote": false
+  },
+  {
+   "id": 2129903591104331803,
+   "text": "設備と電気の仕事を、AIを使ってどこまでできるか試した動画をYouTubeで公開しました。\n数量拾いは拾い方の決め事を渡すと、設備は89項目中88項目、電気は33項目中32項目が正解と一致しました。\n空調の施工要領書はAIが約12分で16章の下書きを書き、先に決めた24項目中23項目が合っていて、ドレン管が天井内に収まらない可能性も指摘しています。\n施工図や施工計画書でAIが今どこまでできるか、どこを人が決めるべきかは本編で解説しています。",
+   "text_preview": "設備と電気の仕事を、AIを使ってどこまでできるか試した動画をYouTubeで公開しました。\n数量拾いは拾い方の決め事を渡すと、設備は89項目中88項目、電気は33項目中32項目が正解と一致しました。 https://t.co/Yvs1JaSHe0",
+   "text_source": "note_tweet",
+   "created_at": "2026-12-07T11:39:22+00:00",
+   "metrics": {
+    "bookmark_count": 1,
+    "impression_count": 465,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 1,
+    "retweet_count": 0
+   },
+   "is_reply": false,
+   "is_quote": false
+  },
+  {
+   "id": 2129884068615717090,
+   "text": "■補足\n・図面は自作のデモ図面（地域交流センターの外部スロープ・A2）で、建物も会社も架空です\n・踊り場はバリアフリー法施行令18条の「高低差75cmを超える傾斜路は75cm以内ごとに踏幅150cm以上の踊り場」に合わせ、斜路は高低差を等分して1/12で組んでいます。750ちょうどは「超える」に当たらないので踊り場なしです\n・照合は、図面に書いた寸法・数量と、3Dの形から測った値の突き合わせです。側壁の構造と、条例の上乗せ基準は見ていません",
+   "text_preview": "■補足\n・図面は自作のデモ図面（地域交流センターの外部スロープ・A2）で、建物も会社も架空です",
+   "text_source": "note_tweet",
+   "created_at": "2026-12-07T10:21:47+00:00",
+   "metrics": {
+    "bookmark_count": 0,
+    "impression_count": 237,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "is_reply": false,
+   "is_quote": false
+  },
+  {
+   "id": 2129884050047582298,
+   "text": "■補足\n・図面は自作のデモ図面で、店も厨房も架空です（2階テナントのドライキッチン・排水のある器具7台。スラブは抜かず、床上げの中を通して既存ピットのグリーストラップへ）\n・勾配1/50、グリーストラップの流入口で管の下端SL+30、管の上端から仕上げ面まで60、床上げ50mm刻みは、この回で置いた条件です。管の外径は50A 60・75A 89（JIS K 6741）\n・当初案の450を決めていたのは製氷機の管でした。グリーストラップまで直線5.8mなのに、主管で厨房を1周して13.2mになっていました\n・2回目も300に入りましたが、スチコンの管がウォークイン冷蔵庫の下を通るのでNGにしています\n・一番遠いソイルドシンクは45°の折れ線でも最短7.01mあり、300より浅くはできません（必要290.3）\n・余裕は9.7mmです。継手の受口は管より太く、器具のトラップの高さや通気も見ていないので、施工図での確認が要ります\n・動画はJw_cad 8.01bをAIが操作した実際の画面の早送りです",
+   "text_preview": "■補足\n・図面は自作のデモ図面で、店も厨房も架空です（2階テナントのドライキッチン・排水のある器具7台。スラブは抜かず、床上げの中を通して既存ピットのグリーストラップへ）",
+   "text_source": "note_tweet",
+   "created_at": "2026-12-07T10:21:43+00:00",
+   "metrics": {
+    "bookmark_count": 1,
+    "impression_count": 492,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "is_reply": false,
+   "is_quote": false
+  },
+  {
+   "id": 2129883963942645957,
+   "text": "Jw_cadをAIに操作させたら、同じ厨房で排水の床上げが15cm浅くなった。\n渡したのはデモの厨房平面図と、勾配1/50やグリーストラップの位置など条件6行。\n当初案だと主管1本で壁ぞいを1周し、製氷機の管が13.2mあって床上げ450。\nAIはルートを3回引き直し、一番長い管を7.0mまで縮めて300にした。 https://t.co/r0OHB5797t",
+   "text_preview": "Jw_cadをAIに操作させたら、同じ厨房で排水の床上げが15cm浅くなった。\n渡したのはデモの厨房平面図と、勾配1/50やグリーストラップの位置など条件6行。\n当初案だと主管1本で壁ぞいを1周し、製氷機の管が13.2mあって床上げ450。\nAIはルートを3回引き直し、一番長い管を7.0mまで縮めて300にした。 https://t.co/r0OHB5797t",
+   "text_source": "text",
+   "created_at": "2026-12-07T10:21:22+00:00",
+   "metrics": {
+    "bookmark_count": 12,
+    "impression_count": 5496,
+    "like_count": 22,
+    "quote_count": 0,
+    "reply_count": 2,
+    "retweet_count": 2
+   },
+   "is_reply": false,
+   "is_quote": false
+  },
+  {
+   "id": 2129867500708151340,
+   "text": "古い紙図面を、AIが一瞬でJw_cadのデータにしてしまう。悲報とありますが、改修のたびに紙図面をなぞっていた設計や施工図の人には朗報だと思います。\n\n僕も12/02に青焼きの竣工図をAIでDXFにしてJw_cadで開きましたが、壁の芯が±50mmに収まったのは33区間中22区間、柱は1本も出ませんでした。元の画像と重ねてずれをAIに赤で描かせておけば、改修の下図にするとき、どこを測り直すかの当たりが先に付けられます。 https://t.co/qZxNQErqC8",
+   "text_preview": "古い紙図面を、AIが一瞬でJw_cadのデータにしてしまう。悲報とありますが、改修のたびに紙図面をなぞっていた設計や施工図の人には朗報だと思います。 https://t.co/qZxNQErqC8",
+   "text_source": "note_tweet",
+   "created_at": "2026-12-07T09:15:57+00:00",
+   "metrics": {
+    "bookmark_count": 4,
+    "impression_count": 641,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "is_reply": false,
+   "is_quote": true
+  },
+  {
+   "id": 2129857444532666811,
+   "text": "AIエージェントに動かしてもらう前提で、BlenderをRustで書き直して数MBに収めたヘッドレス版（画面を持たない版）が出て、4日でスターが11,000を超えたそうです。\n\n僕も先日、6mの鋼管が階段室を曲がりきれるかを、AIにBlenderで13万通り試させました。画面を開かずに軽く回せるなら、搬入経路や部材の納まりのように、人が手で動かして確かめるしかなかった検討を、AIに何通りでも試させる使い方が一気に広がりそうです。 https://t.co/cBT5t3lbZX",
+   "text_preview": "AIエージェントに動かしてもらう前提で、BlenderをRustで書き直して数MBに収めたヘッドレス版（画面を持たない版）が出て、4日でスターが11,000を超えたそうです。 https://t.co/cBT5t3lbZX",
+   "text_source": "note_tweet",
+   "created_at": "2026-12-07T08:36:00+00:00",
+   "metrics": {
+    "bookmark_count": 2,
+    "impression_count": 382,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "is_reply": false,
+   "is_quote": true
+  },
+  {
+   "id": 2129820392143663332,
+   "text": "FreeCADのスロープ3D、高低差を150上げたら踊り場が1つ増え、手すりは18.9m延びた。\n渡したのはデモの図面1枚と、勾配1/12・75cmを超えたら踊り場などの条件6行。\n高低差750のままだと9.0mの1本で、900だと5.4m×2本に分かれて折り返した。\n平面図と数量も組み直り、間口は逆に3.45m縮んだ。 https://t.co/Pc8vdcp8Dq",
+   "text_preview": "FreeCADのスロープ3D、高低差を150上げたら踊り場が1つ増え、手すりは18.9m延びた。\n渡したのはデモの図面1枚と、勾配1/12・75cmを超えたら踊り場などの条件6行。\n高低差750のままだと9.0mの1本で、900だと5.4m×2本に分かれて折り返した。\n平面図と数量も組み直り、間口は逆に3.45m縮んだ。 https://t.co/Pc8vdcp8Dq",
+   "text_source": "text",
+   "created_at": "2026-12-07T06:08:46+00:00",
+   "metrics": {
+    "bookmark_count": 3,
+    "impression_count": 1126,
+    "like_count": 8,
+    "quote_count": 0,
+    "reply_count": 1,
+    "retweet_count": 0
+   },
+   "is_reply": false,
+   "is_quote": false
+  },
+  {
+   "id": 2129776965842526275,
+   "text": "政府のAX計画案、建設は2030年に関係書類の半分をAIで作る目標で、国が支援する大規模事業ではAI活用を要件にする方針。\n目標より、要件になるほうが大きい。使うかどうか迷う段階が終わって、どう使うかの話になる。\n僕も施工計画書をAIで作ってきたけど、型が決まっている書類ほど置き換えは早い。先に動いた会社から、書類に取られていた時間が現場に戻っていく。 https://t.co/dOBzFrnqEB",
+   "text_preview": "政府のAX計画案、建設は2030年に関係書類の半分をAIで作る目標で、国が支援する大規模事業ではAI活用を要件にする方針。\n目標より、要件になるほうが大きい。使うかどうか迷う段階が終わって、どう使うかの話になる。 https://t.co/dOBzFrnqEB",
+   "text_source": "note_tweet",
+   "created_at": "2026-12-07T03:16:12+00:00",
+   "metrics": {
+    "bookmark_count": 7,
+    "impression_count": 1484,
+    "like_count": 17,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 2
+   },
+   "is_reply": false,
+   "is_quote": true
+  },
+  {
+   "id": 2129763072541700523,
+   "text": "Rhinoの3Dモデルの上にスケッチやコメントを置いて、そのままChatGPTやClaudeへの設計の指示にできるプラグイン、Crayonが出ています。\n\n僕がJw_cadやAutoCADをAIに動かしてもらうときは、図面に、頭上2,000以上のような条件を数行足せば通じます。文章で伝えにくいのは、外壁の曲面の張り具合のような、数字にならない指示の方。Rhinoで形を詰めている意匠設計の方から、AIへの頼み方が描いて渡す形に変わっていきそうです。 https://t.co/CMQEwaTDu6",
+   "text_preview": "Rhinoの3Dモデルの上にスケッチやコメントを置いて、そのままChatGPTやClaudeへの設計の指示にできるプラグイン、Crayonが出ています。 https://t.co/CMQEwaTDu6",
+   "text_source": "note_tweet",
+   "created_at": "2026-12-07T02:21:00+00:00",
+   "metrics": {
+    "bookmark_count": 64,
+    "impression_count": 5492,
+    "like_count": 60,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 5
+   },
+   "is_reply": false,
+   "is_quote": true
+  },
+  {
+   "id": 2129760213129695525,
+   "text": "中小企業60社が入れている、日報づくりや商談を指南するAI社長。DeNA出身の方が開発したそうです。\n\n建設会社に置くなら、効くのは日報を書く手間よりその先です。職長や施工管理の方が書いた日報から、明日の搬入や手配の抜けをAIが拾って返してくれれば、社長が現場を回らなくても段取りの穴に気づけます。日報が、出して終わりの書類から、翌朝の段取りの材料に変わります。 https://t.co/W2vxbVw1Sm",
+   "text_preview": "中小企業60社が入れている、日報づくりや商談を指南するAI社長。DeNA出身の方が開発したそうです。 https://t.co/W2vxbVw1Sm",
+   "text_source": "note_tweet",
+   "created_at": "2026-12-07T02:09:38+00:00",
+   "metrics": {
+    "bookmark_count": 0,
+    "impression_count": 326,
+    "like_count": 1,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "is_reply": false,
+   "is_quote": true
+  },
   {
    "id": 2129747874347127295,
    "text": "図面には160mm、形を測ると158mm。AI CADのこのずれは、描いた線をAI自身に測らせて、基準まであと何mmかを毎回数字で出させれば見落とさずに済みます。\n\n僕がJw_cadで階段を描き直させたときも、回り段の踏面は300の位置で155、法令の150まで5mmと出てきました。測り直しの手間はAIに渡して、人は余裕の少ない所だけ見る。図面をAIに任せるときの分け方は、これがいちばん現実的です。 https://t.co/dAxVXblH17",
@@ -9,9 +1539,9 @@
    "text_source": "note_tweet",
    "created_at": "2026-12-07T01:20:36+00:00",
    "metrics": {
-    "bookmark_count": 0,
-    "impression_count": 43,
-    "like_count": 0,
+    "bookmark_count": 16,
+    "impression_count": 2060,
+    "like_count": 11,
     "quote_count": 0,
     "reply_count": 0,
     "retweet_count": 0
@@ -27,7 +1557,7 @@
    "created_at": "2026-12-06T22:30:31+00:00",
    "metrics": {
     "bookmark_count": 0,
-    "impression_count": 289,
+    "impression_count": 773,
     "like_count": 0,
     "quote_count": 0,
     "reply_count": 0,
@@ -43,12 +1573,12 @@
    "text_source": "text",
    "created_at": "2026-12-06T22:30:11+00:00",
    "metrics": {
-    "bookmark_count": 0,
-    "impression_count": 692,
-    "like_count": 8,
+    "bookmark_count": 9,
+    "impression_count": 3772,
+    "like_count": 20,
     "quote_count": 0,
     "reply_count": 1,
-    "retweet_count": 0
+    "retweet_count": 2
    },
    "is_reply": false,
    "is_quote": false
@@ -61,7 +1591,7 @@
    "created_at": "2026-12-06T11:39:51+00:00",
    "metrics": {
     "bookmark_count": 1,
-    "impression_count": 195,
+    "impression_count": 379,
     "like_count": 0,
     "quote_count": 0,
     "reply_count": 0,
@@ -77,12 +1607,12 @@
    "text_source": "note_tweet",
    "created_at": "2026-12-06T11:39:31+00:00",
    "metrics": {
-    "bookmark_count": 5,
-    "impression_count": 675,
-    "like_count": 4,
+    "bookmark_count": 6,
+    "impression_count": 1050,
+    "like_count": 6,
     "quote_count": 0,
     "reply_count": 1,
-    "retweet_count": 0
+    "retweet_count": 1
    },
    "is_reply": false,
    "is_quote": false
@@ -95,7 +1625,7 @@
    "created_at": "2026-12-06T10:09:28+00:00",
    "metrics": {
     "bookmark_count": 1,
-    "impression_count": 312,
+    "impression_count": 497,
     "like_count": 1,
     "quote_count": 0,
     "reply_count": 0,
@@ -111,12 +1641,12 @@
    "text_source": "note_tweet",
    "created_at": "2026-12-06T10:09:07+00:00",
    "metrics": {
-    "bookmark_count": 1,
-    "impression_count": 1365,
-    "like_count": 12,
+    "bookmark_count": 2,
+    "impression_count": 1983,
+    "like_count": 13,
     "quote_count": 0,
     "reply_count": 2,
-    "retweet_count": 1
+    "retweet_count": 2
    },
    "is_reply": false,
    "is_quote": false
@@ -129,7 +1659,7 @@
    "created_at": "2026-12-06T06:08:17+00:00",
    "metrics": {
     "bookmark_count": 0,
-    "impression_count": 387,
+    "impression_count": 498,
     "like_count": 0,
     "quote_count": 0,
     "reply_count": 0,
@@ -146,1489 +1676,10 @@
    "created_at": "2026-12-06T06:07:56+00:00",
    "metrics": {
     "bookmark_count": 2,
-    "impression_count": 1785,
+    "impression_count": 2009,
     "like_count": 8,
     "quote_count": 0,
-    "reply_count": 1,
-    "retweet_count": 0
-   },
-   "is_reply": false,
-   "is_quote": false
-  },
-  {
-   "id": 2129410422713549265,
-   "text": "Google Maps Platformが、3億件を超える場所のデータを、MCPやREST経由でどのAIにも渡せる地図ツールを正式に出しました。\n\n建設でまず効くのは、施工計画書や安全書類の緊急連絡先と周辺の欄です。最寄りの救急病院、近くの学校や保育園、資材を買える店を、担当の方が地図を開いて1件ずつ写していた所を、AIが現場の住所から下書きできる。新しい現場に入るたびの調べ物が、確かめるだけの作業になります。 https://t.co/et1lpAfwhT",
-   "text_preview": "Google Maps Platformが、3億件を超える場所のデータを、MCPやREST経由でどのAIにも渡せる地図ツールを正式に出しました。 https://t.co/et1lpAfwhT",
-   "text_source": "note_tweet",
-   "created_at": "2026-12-06T02:59:41+00:00",
-   "metrics": {
-    "bookmark_count": 2,
-    "impression_count": 324,
-    "like_count": 1,
-    "quote_count": 0,
-    "reply_count": 1,
-    "retweet_count": 0
-   },
-   "is_reply": false,
-   "is_quote": true
-  },
-  {
-   "id": 2129344425642148015,
-   "text": "■補足\n・図面は自作のデモ図面です。架空の市道（L＝480m・車道7.0m・交通量区分N5）\n・当初は6地点を1区間にして設計CBR 3。切盛境で2区間に分けると、切土区間は区間のCBR 7.15で設計CBR 6、必要TA 26→21\n・区間のCBRは平均−標準偏差、TA＝3.84N^0.16／CBR^0.3。国交省の舗装の構造に関する技術基準と舗装設計便覧に沿った簡易な検討です\n・切土区間は路床面が20cm上がるので、新しい路床面から1mで出し直しても設計CBR 6でした（上の層の土が続く仮定）\n・設計CBR 6の採用は道路管理者との協議が前提です。照査と採否は技術者がやります",
-   "text_preview": "■補足\n・図面は自作のデモ図面です。架空の市道（L＝480m・車道7.0m・交通量区分N5）\n・当初は6地点を1区間にして設計CBR 3。切盛境で2区間に分けると、切土区間は区間のCBR 7.15で設計CBR 6、必要TA 26→21",
-   "text_source": "note_tweet",
-   "created_at": "2026-12-05T22:37:27+00:00",
-   "metrics": {
-    "bookmark_count": 1,
-    "impression_count": 284,
-    "like_count": 1,
-    "quote_count": 0,
-    "reply_count": 1,
-    "retweet_count": 1
-   },
-   "is_reply": false,
-   "is_quote": false
-  },
-  {
-   "id": 2129344337142313053,
-   "text": "AutoCADをAIに操作させたら、同じ道路で下層路盤が20cm薄くなった。\n渡したのは一般図とCBR試験6地点の結果だけ。\nAIは切土と盛土で区間を分け、TA法で舗装構成を出し直して区間別の構成図まで描いた。\n意外だったのは、強い切土の3地点を足すと、区間のCBRが盛土だけより下がっていたこと。 https://t.co/f7PQKSIfif",
-   "text_preview": "AutoCADをAIに操作させたら、同じ道路で下層路盤が20cm薄くなった。\n渡したのは一般図とCBR試験6地点の結果だけ。\nAIは切土と盛土で区間を分け、TA法で舗装構成を出し直して区間別の構成図まで描いた。\n意外だったのは、強い切土の3地点を足すと、区間のCBRが盛土だけより下がっていたこと。 https://t.co/f7PQKSIfif",
-   "text_source": "text",
-   "created_at": "2026-12-05T22:37:05+00:00",
-   "metrics": {
-    "bookmark_count": 25,
-    "impression_count": 4536,
-    "like_count": 34,
-    "quote_count": 0,
-    "reply_count": 2,
-    "retweet_count": 6
-   },
-   "is_reply": false,
-   "is_quote": false
-  },
-  {
-   "id": 2129178015364194785,
-   "text": "https://t.co/CkeWO3LQz9",
-   "text_preview": "https://t.co/CkeWO3LQz9",
-   "text_source": "text",
-   "created_at": "2026-12-05T11:36:11+00:00",
-   "metrics": {
-    "bookmark_count": 0,
-    "impression_count": 267,
-    "like_count": 1,
-    "quote_count": 0,
-    "reply_count": 0,
-    "retweet_count": 0
-   },
-   "is_reply": false,
-   "is_quote": false
-  },
-  {
-   "id": 2129177928835686600,
-   "text": "型枠支保工の強度計算を、AIを使ってやってみた動画をYouTubeで公開しました。\n検証用に描いたRC造5階建ての事務所ビルで、2階の床と梁のコンクリートを打つときの計画を、構造の図面など4枚と会社の標準の組み方だけを渡して計算しています。\n支柱719本の計画は、支柱にかかる力は足りていた一方、たわみが床の3区画と大梁の22区間で上限を超え、AIは間隔を詰めた797本の直し案を出しました。\n私たちの正解と比べてAIの計算がどこまで合っていたかと、人が必ず見るべき所は本編で解説しています。",
-   "text_preview": "型枠支保工の強度計算を、AIを使ってやってみた動画をYouTubeで公開しました。\n検証用に描いたRC造5階建ての事務所ビルで、2階の床と梁のコンクリートを打つときの計画を、構造の図面など4枚と会社の標準の組み方だけを渡して計算しています。 https://t.co/vS153ne05H",
-   "text_source": "note_tweet",
-   "created_at": "2026-12-05T11:35:51+00:00",
-   "metrics": {
-    "bookmark_count": 3,
-    "impression_count": 822,
-    "like_count": 10,
-    "quote_count": 0,
-    "reply_count": 1,
-    "retweet_count": 0
-   },
-   "is_reply": false,
-   "is_quote": false
-  },
-  {
-   "id": 2129155267946541336,
-   "text": "■補足\n・図面は自作のデモ図面（逆T式橋台の一般図・構造図・A1）で、橋も工事も架空\n・コンクリートは翼壁を含めた1基分。国交省の土木工事数量算出要領の構造物単位（構造物高さ7m以上9m未満）の打設量区分に当てた\n・型枠は構造物単位の積算では計上しないので、手配・実行予算用の参考数量。天端・底面・部位どうしの取り合いは除き、翼壁の張出し下面は入れた\n・床掘りは勾配1:0.5・余裕幅0.5m。埋戻しは現況地盤までで、翼壁の内側はフーチング天端から裏込め（別途）とした。鉄筋・単価は範囲外",
-   "text_preview": "■補足\n・図面は自作のデモ図面（逆T式橋台の一般図・構造図・A1）で、橋も工事も架空\n・コンクリートは翼壁を含めた1基分。国交省の土木工事数量算出要領の構造物単位（構造物高さ7m以上9m未満）の打設量区分に当てた",
-   "text_source": "note_tweet",
-   "created_at": "2026-12-05T10:05:48+00:00",
-   "metrics": {
-    "bookmark_count": 0,
-    "impression_count": 234,
-    "like_count": 1,
-    "quote_count": 0,
-    "reply_count": 0,
-    "retweet_count": 0
-   },
-   "is_reply": false,
-   "is_quote": false
-  },
-  {
-   "id": 2129155181317402751,
-   "text": "橋台の構造図をAIに渡したら、FreeCADで3Dを組んで数量計算書まで出した。\n渡したのは逆T式橋台のデモ図面と寸法表。コンクリート220.6m³、型枠321.5m²、床掘り335.8m³。\nコンクリートでは13%の翼壁が、型枠では36%でいちばん多かった。\n翼壁を抜いて拾うと192.6m³で、打設量の区分が1つ下にずれる。 https://t.co/t7wsWZAjzU",
-   "text_preview": "橋台の構造図をAIに渡したら、FreeCADで3Dを組んで数量計算書まで出した。\n渡したのは逆T式橋台のデモ図面と寸法表。コンクリート220.6m³、型枠321.5m²、床掘り335.8m³。\nコンクリートでは13%の翼壁が、型枠では36%でいちばん多かった。\n翼壁を抜いて拾うと192.6m³で、打設量の区分が1つ下にずれる。 https://t.co/t7wsWZAjzU",
-   "text_source": "text",
-   "created_at": "2026-12-05T10:05:27+00:00",
-   "metrics": {
-    "bookmark_count": 16,
-    "impression_count": 2112,
-    "like_count": 24,
-    "quote_count": 1,
-    "reply_count": 1,
-    "retweet_count": 6
-   },
-   "is_reply": false,
-   "is_quote": false
-  },
-  {
-   "id": 2129071993320513819,
-   "text": "現場終わりの夜にやっていた工務店の見積作業が、AIで体感10分の1の時間になった、という声が出ています。\n\n施主さんの検討は、見積が早く届いた会社から始まります。夜に持ち越していた見積が翌朝に出せるなら、ラクになるだけでなく、相見積もりで先に土俵に上がれる。AIの差がいちばん早く受注に出てくるのは、こういう工務店の見積からになりそうです。 https://t.co/CFe1ApbB4C",
-   "text_preview": "現場終わりの夜にやっていた工務店の見積作業が、AIで体感10分の1の時間になった、という声が出ています。 https://t.co/CFe1ApbB4C",
-   "text_source": "note_tweet",
-   "created_at": "2026-12-05T04:34:54+00:00",
-   "metrics": {
-    "bookmark_count": 6,
-    "impression_count": 1370,
-    "like_count": 6,
-    "quote_count": 0,
-    "reply_count": 0,
-    "retweet_count": 1
-   },
-   "is_reply": false,
-   "is_quote": true
-  },
-  {
-   "id": 2128981458069094635,
-   "text": "■補足\n・図面は自作のデモ図面です（架空の共同住宅・PHC杭φ600×40本・6.3mスパン）\n・杭打ち機の寸法（足回り5.5×4.4m・作業半径4.4m・後端旋回4.2m）は仮定値。横・後ろ向きにも旋回して打てる前提で、前しか打てない機種なら成り立ちません\n・条件は、打った杭の芯から1.5m以内にクローラを載せない／敷鉄板の上だけ走る（手持ち40枚）\n・距離は旋回中心の軌跡。据付は40回→20回、敷鉄板の敷き替えは171枚→150枚。その代わり向きを変える回数は20回→36回に増えます",
-   "text_preview": "■補足\n・図面は自作のデモ図面です（架空の共同住宅・PHC杭φ600×40本・6.3mスパン）\n・杭打ち機の寸法（足回り5.5×4.4m・作業半径4.4m・後端旋回4.2m）は仮定値。横・後ろ向きにも旋回して打てる前提で、前しか打てない機種なら成り立ちません",
-   "text_source": "note_tweet",
-   "created_at": "2026-12-04T22:35:08+00:00",
-   "metrics": {
-    "bookmark_count": 0,
-    "impression_count": 340,
-    "like_count": 0,
-    "quote_count": 0,
-    "reply_count": 0,
-    "retweet_count": 0
-   },
-   "is_reply": false,
-   "is_quote": false
-  },
-  {
-   "id": 2128981371775578471,
-   "text": "AutoCADをAIに操作させたら、同じ杭工事で杭打ち機の移動が3割以上短くなった。\n杭伏図と機械の寸法、条件3行を渡して、打設順と走行ルートを描かせた。\n・端から順に1本ずつ：287m\n・スパンの真ん中に斜めに据える：187m\n4本届く所でも、3本で止める。4本目を打つと、打った杭に囲まれて出られなくなる。",
-   "text_preview": "AutoCADをAIに操作させたら、同じ杭工事で杭打ち機の移動が3割以上短くなった。\n杭伏図と機械の寸法、条件3行を渡して、打設順と走行ルートを描かせた。\n・端から順に1本ずつ：287m\n・スパンの真ん中に斜めに据える：187m https://t.co/7WLblzDu6D",
-   "text_source": "note_tweet",
-   "created_at": "2026-12-04T22:34:48+00:00",
-   "metrics": {
-    "bookmark_count": 32,
-    "impression_count": 4433,
-    "like_count": 50,
-    "quote_count": 1,
-    "reply_count": 4,
-    "retweet_count": 6
-   },
-   "is_reply": false,
-   "is_quote": false
-  },
-  {
-   "id": 2128792464165396823,
-   "text": "■補足\n・図面は自作のデモ図面で、建物は架空です（既存RC造5階・折返し階段 幅1,200・階高4,000・目150）\n・鋼管はφ114.3×6,000（100A相当・約73kg・仮定）。壁・手すり・天井・梁とのすき間30mm以上を条件にし、すき間は鋼管の表面から3次元で測りました\n・2人で担ぐ条件（持つ点は足もとから1.7m以下、2点は1.5m以上離す、手のまわり150mm以上）を全コマで確かめています。いちばん狭い所では2人とも1本目の段に立ち、鋼管の下の半分を持ちます\n・いちばん狭い所では、2本目の手すりの上46.5mm、上の階の階段の裏49.1mmと50.4mmがほぼ同時に詰まります\n・仕上げ・照明・配管の出っ張りは入っていません。実測と、上の踊り場からロープで補助するかどうかは人が決めます\n・動画のBlenderとJw_cadは、AIが操作した実際の画面の早送りです",
-   "text_preview": "■補足\n・図面は自作のデモ図面で、建物は架空です（既存RC造5階・折返し階段 幅1,200・階高4,000・目150）\n・鋼管はφ114.3×6,000（100A相当・約73kg・仮定）。壁・手すり・天井・梁とのすき間30mm以上を条件にし、すき間は鋼管の表面から3次元で測りました",
-   "text_source": "note_tweet",
-   "created_at": "2026-12-04T10:04:09+00:00",
-   "metrics": {
-    "bookmark_count": 0,
-    "impression_count": 296,
-    "like_count": 1,
-    "quote_count": 0,
-    "reply_count": 0,
-    "retweet_count": 0
-   },
-   "is_reply": false,
-   "is_quote": false
-  },
-  {
-   "id": 2128792377326551509,
-   "text": "BlenderをAIに操作させたら、同じ階段室を6mの鋼管が曲がりきった。\n渡したのはデモの階段室の平面図・断面図と、鋼管の寸法や手すりの高さなど条件5行。\n傾けずに押し上げると踊り場の壁に当たる。AIは動かし方を13万通り試し、鋼管を71°まで立てて回した。\nいちばん狭いのは踊り場ではなく手すりの上で、すき間は46.5mmだった。",
-   "text_preview": "BlenderをAIに操作させたら、同じ階段室を6mの鋼管が曲がりきった。\n渡したのはデモの階段室の平面図・断面図と、鋼管の寸法や手すりの高さなど条件5行。\n傾けずに押し上げると踊り場の壁に当たる。AIは動かし方を13万通り試し、鋼管を71°まで立てて回した。 https://t.co/s3RPmvZP51",
-   "text_source": "note_tweet",
-   "created_at": "2026-12-04T10:03:48+00:00",
-   "metrics": {
-    "bookmark_count": 2,
-    "impression_count": 1295,
-    "like_count": 6,
-    "quote_count": 0,
-    "reply_count": 1,
-    "retweet_count": 0
-   },
-   "is_reply": false,
-   "is_quote": false
-  },
-  {
-   "id": 2128709327284498649,
-   "text": "3D CADのデータを渡すと2Dの図面を起こすHappyCADが、人型ロボット1台分の図面100枚（部品95枚・組立5枚）を全部出した、という発表が出ています。いまはコメントで招待コードをもらう形で、題材は機械の部品です。\n\n僕は先日、鉄骨階段の製作図1枚からAIにFreeCADで3Dを組ませて、階高を300上げると柱が250外へ出るところまで見せました。図面から3Dを起こして、その3Dを直すところまでは、もうAIでできます。残っていたのは、直した3Dからもう一度図面に戻す所でした。\n\n建築の製作図でもここがつながると、設計変更が来たときの仕事は、関係する図面を探して1枚ずつ描き直すことではなくなります。担当の方が見るのは、変更で何が動いたかと、その納まりが工場と現場で通るか、になっていきます。 https://t.co/WlCO8evvK4",
-   "text_preview": "3D CADのデータを渡すと2Dの図面を起こすHappyCADが、人型ロボット1台分の図面100枚（部品95枚・組立5枚）を全部出した、という発表が出ています。いまはコメントで招待コードをもらう形で、題材は機械の部品です。 https://t.co/WlCO8evvK4",
-   "text_source": "note_tweet",
-   "created_at": "2026-12-04T04:33:47+00:00",
-   "metrics": {
-    "bookmark_count": 11,
-    "impression_count": 1404,
-    "like_count": 15,
-    "quote_count": 0,
-    "reply_count": 0,
-    "retweet_count": 2
-   },
-   "is_reply": false,
-   "is_quote": true
-  },
-  {
-   "id": 2128639743999230026,
-   "text": "中小企業がAIを使っていない理由の1位は、予算ではなく、活用する業務がイメージできない（63.4%）。中小企業庁の資料に載っている数字です。\n\n僕がAutoCADやJw_cadをAIに操作させた動画を毎日出しているのも、ここが一番の壁だと感じているからです。梁の孔の位置や鉄筋の割付のように、自分の図面で毎日やっている作業が描き直されると、うちならあの業務、と思い浮かべやすくなるのでは。 https://t.co/0VqVy7KsZ4",
-   "text_preview": "中小企業がAIを使っていない理由の1位は、予算ではなく、活用する業務がイメージできない（63.4%）。中小企業庁の資料に載っている数字です。 https://t.co/0VqVy7KsZ4",
-   "text_source": "note_tweet",
-   "created_at": "2026-12-03T23:57:17+00:00",
-   "metrics": {
-    "bookmark_count": 1,
-    "impression_count": 702,
-    "like_count": 6,
-    "quote_count": 0,
-    "reply_count": 1,
-    "retweet_count": 0
-   },
-   "is_reply": false,
-   "is_quote": true
-  },
-  {
-   "id": 2128618639175930142,
-   "text": "■補足\n・図面は自作のデモ図面で、架空の事務所ビル（RC造）の2階 21.6m×14.0m、全熱交換器2台・給気口と還気口24か所です\n・判定は国交省「建築構造設計基準の資料」6.2.2（柱面から1.5Dは開けない・孔径は梁せいの1/3以下・孔の間隔は両孔径の平均の3倍以上）。柱面からは孔の縁で測りました\n・孔径はダクト径＋保温（25×2）＋差し込みの余裕50で計算しています（φ150→250）\n・実際の位置・径・補強は構造図と構造設計者の確認が前提です\n・動画はAutoCAD 2027 for MacをAIが操作した実際の画面の早送りです",
-   "text_preview": "■補足\n・図面は自作のデモ図面で、架空の事務所ビル（RC造）の2階 21.6m×14.0m、全熱交換器2台・給気口と還気口24か所です\n・判定は国交省「建築構造設計基準の資料」6.2.2（柱面から1.5Dは開けない・孔径は梁せいの1/3以下・孔の間隔は両孔径の平均の3倍以上）。柱面からは孔の縁で測りました",
-   "text_source": "note_tweet",
-   "created_at": "2026-12-03T22:33:26+00:00",
-   "metrics": {
-    "bookmark_count": 0,
-    "impression_count": 446,
-    "like_count": 1,
-    "quote_count": 0,
-    "reply_count": 0,
-    "retweet_count": 0
-   },
-   "is_reply": false,
-   "is_quote": false
-  },
-  {
-   "id": 2128618552269914575,
-   "text": "AutoCADをAIに操作させたら、同じ天井で梁の孔が20か所から12か所に減った。\n渡したのは換気の設計図と梁リスト。梁の下は150しか空かないので、孔の位置と間隔を基準で測らせた。\n設計図どおりだと孔どうしが600で、16か所が間隔不足。梁を越えてから2つに分けたら、12か所とも基準に収まった。 https://t.co/08gYLhCKGj",
-   "text_preview": "AutoCADをAIに操作させたら、同じ天井で梁の孔が20か所から12か所に減った。\n渡したのは換気の設計図と梁リスト。梁の下は150しか空かないので、孔の位置と間隔を基準で測らせた。\n設計図どおりだと孔どうしが600で、16か所が間隔不足。梁を越えてから2つに分けたら、12か所とも基準に収まった。 https://t.co/08gYLhCKGj",
-   "text_source": "text",
-   "created_at": "2026-12-03T22:33:05+00:00",
-   "metrics": {
-    "bookmark_count": 27,
-    "impression_count": 6557,
-    "like_count": 48,
-    "quote_count": 1,
-    "reply_count": 2,
-    "retweet_count": 4
-   },
-   "is_reply": false,
-   "is_quote": false
-  },
-  {
-   "id": 2128429702306279749,
-   "text": "■補足\n・図面は自作のデモ図面で、川も測量値も架空です（延長1,100m・100mおきに12断面、計画流量300m³/s、河床勾配1/800）\n・計算は一次元の不等流（標準逐次計算法・分割断面法、出発水位は下流端の等流水位）です。粗度係数（低水路0.030・高水敷0.040）と断面変化の損失係数（急縮0.1・急拡0.3）は仮定値です\n・余裕高0.8m・天端幅3m・のり勾配1:2は河川管理施設等構造令（第20〜22条、計画高水流量200〜500m³/s）の値です\n・広げたのは No.3〜No.5 の右岸で、すり付けは上下流に各100m。そのかわり掘削が3,690m³増えます（かさ上げの盛土は6,052m³→310m³）\n・残る11cm（No.6・No.7）の処理、護岸、用地、粗度係数の確認（過去の洪水の痕跡水位）は人が決めます\n・動画のJw_cadは、AIが操作した実際の画面（Jw_cad 8.01b）です",
-   "text_preview": "■補足\n・図面は自作のデモ図面で、川も測量値も架空です（延長1,100m・100mおきに12断面、計画流量300m³/s、河床勾配1/800）",
-   "text_source": "note_tweet",
-   "created_at": "2026-12-03T10:02:39+00:00",
-   "metrics": {
-    "bookmark_count": 0,
-    "impression_count": 300,
-    "like_count": 1,
-    "quote_count": 0,
-    "reply_count": 0,
-    "retweet_count": 0
-   },
-   "is_reply": false,
-   "is_quote": false
-  },
-  {
-   "id": 2128429616432025696,
-   "text": "Jw_cadをAIに操作させたら、同じ川で堤防のかさ上げが11cmで済んだ。\n渡したのは、デモの横断図12断面と縦断図に、計画流量や粗度係数など条件6行。\n堤防を上げるだけだと最大58cm・7断面。AIは不等流計算をして、狭い200mの低水路を6m広げる案で水位線を描き直した。\n水位は、広げていない上流の端でも32cm下がった。",
-   "text_preview": "Jw_cadをAIに操作させたら、同じ川で堤防のかさ上げが11cmで済んだ。\n渡したのは、デモの横断図12断面と縦断図に、計画流量や粗度係数など条件6行。\n堤防を上げるだけだと最大58cm・7断面。AIは不等流計算をして、狭い200mの低水路を6m広げる案で水位線を描き直した。 https://t.co/qnPevCkX7T",
-   "text_source": "note_tweet",
-   "created_at": "2026-12-03T10:02:19+00:00",
-   "metrics": {
-    "bookmark_count": 3,
-    "impression_count": 1266,
-    "like_count": 4,
-    "quote_count": 0,
-    "reply_count": 1,
-    "retweet_count": 1
-   },
-   "is_reply": false,
-   "is_quote": false
-  },
-  {
-   "id": 2128421921352232967,
-   "text": "政府が支援する投資案件の建設で、AI活用が要件になるらしい。これまでAIは余裕がある会社が試すものだったけど、要件になると仕事を取るための条件になる。\n\n4.8万人分の省力化って大きな数字だけど、実際に効くのは本社より現場事務所の書類・数量・図面のほうだと思う。何をやれば要件を満たしたことになるのか、来週出る原案で確かめたい。 https://t.co/MSBD4cQqQE",
-   "text_preview": "政府が支援する投資案件の建設で、AI活用が要件になるらしい。これまでAIは余裕がある会社が試すものだったけど、要件になると仕事を取るための条件になる。 https://t.co/MSBD4cQqQE",
-   "text_source": "note_tweet",
-   "created_at": "2026-12-03T09:31:44+00:00",
-   "metrics": {
-    "bookmark_count": 5,
-    "impression_count": 1285,
-    "like_count": 8,
-    "quote_count": 0,
-    "reply_count": 0,
-    "retweet_count": 0
-   },
-   "is_reply": false,
-   "is_quote": true
-  },
-  {
-   "id": 2128420806552379479,
-   "text": "寸法をあとから変えられるパラメトリックなCADモデルを、AIが作る品質と速さは、もう人を超えた。設計ソフトを開発している側から、そう言い切る投稿が出ました。\n\nいちばん難しいのは、機械設計の人が求める、毎回確実に同じ結果が出るという水準に応えることだった、とも書かれています。\n\n建設でこれが効くのは設計変更のときです。階高や梁せいが変わるたびに製作図や3Dを描き直すのではなく、寸法を1つ変えれば、どの部材がどれだけ動くかがその場で見えます。僕も鉄骨階段の製作図1枚からAIにFreeCADで3Dを組ませましたが、階高を300上げただけで段が1枚増え、踊り場ごと押し出されて柱が250外へ出ました。\n\n変更の影響を、描き直しに入る前に施主や現場へ返せるようになります。 https://t.co/9cCLR2W5dI",
-   "text_preview": "寸法をあとから変えられるパラメトリックなCADモデルを、AIが作る品質と速さは、もう人を超えた。設計ソフトを開発している側から、そう言い切る投稿が出ました。\n\nいちばん難しいのは、機械設計の人が求める、毎回確実に同じ結果が出るという水準に応えることだった、とも書かれています。 https://t.co/9cCLR2W5dI",
-   "text_source": "note_tweet",
-   "created_at": "2026-12-03T09:27:19+00:00",
-   "metrics": {
-    "bookmark_count": 34,
-    "impression_count": 2843,
-    "like_count": 34,
-    "quote_count": 0,
-    "reply_count": 0,
-    "retweet_count": 2
-   },
-   "is_reply": false,
-   "is_quote": true
-  },
-  {
-   "id": 2128408131642556737,
-   "text": "ETH Zurich（スイスの工科大学）の自律ショベルHEAPが、石と解体コンクリートの塊938個で、長さ65m・高さ6mの擁壁を組んだという動画が回っています。\n\n投稿によると、\n・1個あたり平均1トンを超える塊を、ショベルが1つずつスキャン\n・どこに収まるかを自分で計算して、自分で据える\n・モルタルは使わず、形と重さだけで積んでいる\n\n石積みは、形のそろわない石を見て、どれをどこに置くかを決める目が要る仕事でした。そこを1個ずつ測って決める形にできるなら、解体で出たガラを産廃に出さず、同じ現場の擁壁や土留めの材料に使い直す計画が立てやすくなります。\n\n材料を買って運んでくる前提の計画から、現場にある物を測って組む計画へ。建設会社にとっては、そこが変わる話だと見ています。 https://t.co/SAuvPMP12t",
-   "text_preview": "ETH Zurich（スイスの工科大学）の自律ショベルHEAPが、石と解体コンクリートの塊938個で、長さ65m・高さ6mの擁壁を組んだという動画が回っています。\n\n投稿によると、\n・1個あたり平均1トンを超える塊を、ショベルが1つずつスキャン\n・どこに収まるかを自分で計算して、自分で据える https://t.co/SAuvPMP12t",
-   "text_source": "note_tweet",
-   "created_at": "2026-12-03T08:36:57+00:00",
-   "metrics": {
-    "bookmark_count": 0,
-    "impression_count": 782,
-    "like_count": 9,
-    "quote_count": 0,
-    "reply_count": 0,
-    "retweet_count": 0
-   },
-   "is_reply": false,
-   "is_quote": true
-  },
-  {
-   "id": 2128369151320428717,
-   "text": "■補足\n・図面は自作のデモ図面（S造2階事務所の外部折返し階段・A2）で、建物も会社も架空です\n・段数は図面の特記「蹴上185以下で等分・踊り場までは半分（端数は下の段）」を式にしてシートに入れ、2階の上り終わりの位置を固定して組んでいます\n・照合は、図面に書いた寸法・材の長さと、3Dの形から測った値の突き合わせです。強度と接合部の検討はしていません",
-   "text_preview": "■補足\n・図面は自作のデモ図面（S造2階事務所の外部折返し階段・A2）で、建物も会社も架空です\n・段数は図面の特記「蹴上185以下で等分・踊り場までは半分（端数は下の段）」を式にしてシートに入れ、2階の上り終わりの位置を固定して組んでいます",
-   "text_source": "note_tweet",
-   "created_at": "2026-12-03T06:02:03+00:00",
-   "metrics": {
-    "bookmark_count": 1,
-    "impression_count": 342,
-    "like_count": 2,
-    "quote_count": 0,
-    "reply_count": 0,
-    "retweet_count": 0
-   },
-   "is_reply": false,
-   "is_quote": false
-  },
-  {
-   "id": 2128369064569659499,
-   "text": "鉄骨階段の製作図からAIがFreeCADで組んだ3D、階高を300上げたら柱が250外へ出た。\n渡したのはデモの製作図1枚。寸法15項目が図面と一致し、STEPで書き出した。\n3,000だと17段、3,300だと18段で、増えたのは上の段の1枚だけ。\n2階側の上り終わりは動かせないので、踊り場ごと押し出された。 https://t.co/qQer5wkOCW",
-   "text_preview": "鉄骨階段の製作図からAIがFreeCADで組んだ3D、階高を300上げたら柱が250外へ出た。\n渡したのはデモの製作図1枚。寸法15項目が図面と一致し、STEPで書き出した。\n3,000だと17段、3,300だと18段で、増えたのは上の段の1枚だけ。\n2階側の上り終わりは動かせないので、踊り場ごと押し出された。 https://t.co/qQer5wkOCW",
-   "text_source": "text",
-   "created_at": "2026-12-03T06:01:42+00:00",
-   "metrics": {
-    "bookmark_count": 74,
-    "impression_count": 4930,
-    "like_count": 116,
-    "quote_count": 0,
-    "reply_count": 2,
-    "retweet_count": 8
-   },
-   "is_reply": false,
-   "is_quote": false
-  },
-  {
-   "id": 2128300745565098060,
-   "text": "ラジオに出演しました！初めてのラジオ出演で少し緊張して早口になっています笑\n\nhttps://t.co/Ot2yzF31Wa",
-   "text_preview": "ラジオに出演しました！初めてのラジオ出演で少し緊張して早口になっています笑\n\nhttps://t.co/Ot2yzF31Wa",
-   "text_source": "text",
-   "created_at": "2026-12-03T01:30:14+00:00",
-   "metrics": {
-    "bookmark_count": 0,
-    "impression_count": 325,
-    "like_count": 1,
-    "quote_count": 0,
-    "reply_count": 0,
-    "retweet_count": 0
-   },
-   "is_reply": false,
-   "is_quote": false
-  },
-  {
-   "id": 2128297527602798851,
-   "text": "LiDARで測った現場の点群を、1:1の実寸・センチ単位の3Dに組み直すRacine-Lidarが発表されました。\n\n送電線をLiDARで撮ったデータの公開ベンチマーク（GridNet-HD）で1位、スコアは82.35%（mIoU）。点群の1点ずつが電線なのか、鉄塔なのか、木なのかを見分ける正確さを競うものです。特定のAIモデルに縛られない作りだそうです。\n\n点群は撮ったあと、電線・鉄塔・木を人がより分けて、離れ具合を測れる形に整えるまでがいちばん重い作業でした。ここをAIが先に済ませてくれるなら、電力や土木の点検の担当の方の仕事は、点群の整理から、木が線に近づきすぎている所や傾いた鉄塔をどう直すかを決める方に寄っていきそうです。 https://t.co/jTmmtMNrmh",
-   "text_preview": "LiDARで測った現場の点群を、1:1の実寸・センチ単位の3Dに組み直すRacine-Lidarが発表されました。 https://t.co/jTmmtMNrmh",
-   "text_source": "note_tweet",
-   "created_at": "2026-12-03T01:17:27+00:00",
-   "metrics": {
-    "bookmark_count": 46,
-    "impression_count": 4218,
-    "like_count": 59,
-    "quote_count": 0,
-    "reply_count": 0,
-    "retweet_count": 4
-   },
-   "is_reply": false,
-   "is_quote": true
-  },
-  {
-   "id": 2128288041047609431,
-   "text": "https://t.co/JsrHANBngr",
-   "text_preview": "https://t.co/JsrHANBngr",
-   "text_source": "text",
-   "created_at": "2026-12-03T00:39:45+00:00",
-   "metrics": {
-    "bookmark_count": 1,
-    "impression_count": 711,
-    "like_count": 2,
-    "quote_count": 0,
-    "reply_count": 0,
-    "retweet_count": 0
-   },
-   "is_reply": false,
-   "is_quote": false
-  },
-  {
-   "id": 2128281544389497109,
-   "text": "元SpaceXの2人が立ち上げて2年のTerraFirmaが、約454億円を調達しました。ロボット建機を売るのではなく、自分たちで工事を請け負って、売上は約141億円を超え、黒字だそうです。\n\n建設は、いい道具を買っても、それを現場で回す人や段取りが社内に無くて止まりがちです。この会社はそこまで丸ごと引き受けて伸びている。日本でも、図面や施工計画のAIは、ソフトを売るより仕事ごと受けて納める形の方が先に広がっていきそうです。 https://t.co/jUpHCD6zcf",
-   "text_preview": "元SpaceXの2人が立ち上げて2年のTerraFirmaが、約454億円を調達しました。ロボット建機を売るのではなく、自分たちで工事を請け負って、売上は約141億円を超え、黒字だそうです。 https://t.co/jUpHCD6zcf",
-   "text_source": "note_tweet",
-   "created_at": "2026-12-03T00:13:56+00:00",
-   "metrics": {
-    "bookmark_count": 7,
-    "impression_count": 1260,
-    "like_count": 9,
-    "quote_count": 0,
-    "reply_count": 1,
-    "retweet_count": 0
-   },
-   "is_reply": false,
-   "is_quote": true
-  },
-  {
-   "id": 2128255732013478157,
-   "text": "■補足\n・図面は自作のデモ図面です。架空の水路ボックス（内空2.5×2.0m・延長36m・12m×3ブロック）です\n・荷重と照査は、道路土工 カルバート工指針（H22）を引いた宮城県の函渠工の基準と北陸地整の設計要領に沿った許容応力度法の簡易計算です。T-25の後輪は支間中央、緑地・公園は載荷重10kN/㎡（仮定）\n・比べたのは「いちばん深い3.6mの断面を全長に使う」と「ブロックごとに決める」の2つ。どちらも指針で認められた決め方で、部材厚は3ブロックでそろえています\n・せん断は割り増しを使わず安全側で照査したので、部材は厚め・鉄筋は43〜53kg/㎥です\n・動画はAutoCAD 2027 for MacをAIが操作した実際の画面の早送りです。数値の照査と採否は技術者がやります",
-   "text_preview": "■補足\n・図面は自作のデモ図面です。架空の水路ボックス（内空2.5×2.0m・延長36m・12m×3ブロック）です\n・荷重と照査は、道路土工",
-   "text_source": "note_tweet",
-   "created_at": "2026-12-02T22:31:22+00:00",
-   "metrics": {
-    "bookmark_count": 0,
-    "impression_count": 367,
-    "like_count": 0,
-    "quote_count": 0,
-    "reply_count": 0,
-    "retweet_count": 1
-   },
-   "is_reply": false,
-   "is_quote": false
-  },
-  {
-   "id": 2128255644478386593,
-   "text": "AutoCADをAIに操作させたら、同じボックスカルバートで鉄筋が963kg減った。\n渡したのは一般図だけ。土かぶりは市道の下0.6m〜公園の下3.6m。\nAIは12mの3ブロックごとにラーメンを解き、断面図と配筋図を描き分けた。\n意外だったのは市道の下。浅いのに、頂版の曲げはのり面の途中2.6mの所と同じだった。",
-   "text_preview": "AutoCADをAIに操作させたら、同じボックスカルバートで鉄筋が963kg減った。\n渡したのは一般図だけ。土かぶりは市道の下0.6m〜公園の下3.6m。\nAIは12mの3ブロックごとにラーメンを解き、断面図と配筋図を描き分けた。 https://t.co/WSotZ2FCNM",
-   "text_source": "note_tweet",
-   "created_at": "2026-12-02T22:31:01+00:00",
-   "metrics": {
-    "bookmark_count": 14,
-    "impression_count": 3604,
-    "like_count": 36,
-    "quote_count": 1,
     "reply_count": 3,
-    "retweet_count": 3
-   },
-   "is_reply": false,
-   "is_quote": false
-  },
-  {
-   "id": 2128069136882552887,
-   "text": "■補足\n・図面は自作のデモ図面で、市道も測量値も架空です（延長180m・舗装幅7.0m・20mおき10断面×15点）\n・条件は、新しい合材は厚さ40mm以上（密粒度13mmの2.5倍＝32.5mmを丸めた値）、横断勾配1.5〜2.0%（道路構造令）、舗装の端の嵩上げは最大50mm、町道の接続部と出入口の前は今の高さ、始点と終点の10mは擦り付け、切削は幅1.0m・延長5m単位です\n・当初案も同じ勾配の条件で、路面を上げずに全面を削る案にしています。切削量は55.0m³→8.8m³\n・そのかわり合材は148.1t→164.4t（+16.3t、締固め後2.35t/m³で換算）。端を50mm上げる分と、わだちを埋める分です。厚さが70mmを超える107m²は2層になります\n・削らない所のひび割れ・はく離、土の路肩の擦り付け、町道と出入口の前の高さは、人が現地で決めます。単価は入れていません\n・動画のJw_cadは、AIが操作した実際の画面（Jw_cad 8.01b）です",
-   "text_preview": "■補足\n・図面は自作のデモ図面で、市道も測量値も架空です（延長180m・舗装幅7.0m・20mおき10断面×15点）",
-   "text_source": "note_tweet",
-   "created_at": "2026-12-02T10:09:54+00:00",
-   "metrics": {
-    "bookmark_count": 0,
-    "impression_count": 284,
-    "like_count": 1,
-    "quote_count": 0,
-    "reply_count": 0,
-    "retweet_count": 0
-   },
-   "is_reply": false,
-   "is_quote": false
-  },
-  {
-   "id": 2128069050127491416,
-   "text": "Jw_cadをAIに操作させたら、同じ道路の舗装補修で、切削する面積が6割減った。\n渡したのは、20mおきに測った路面高150点と、嵩上げは端で50mmまでなど条件5行。\n当初案の全面切削は1,260m²。AIは計画高との差を色分けし、削る所を長方形17か所・465m²にまとめた。\n削らずに済んだのは、わだちが一番深い区間だった。",
-   "text_preview": "Jw_cadをAIに操作させたら、同じ道路の舗装補修で、切削する面積が6割減った。\n渡したのは、20mおきに測った路面高150点と、嵩上げは端で50mmまでなど条件5行。\n当初案の全面切削は1,260m²。AIは計画高との差を色分けし、削る所を長方形17か所・465m²にまとめた。 https://t.co/5leGNRCqIZ",
-   "text_source": "note_tweet",
-   "created_at": "2026-12-02T10:09:33+00:00",
-   "metrics": {
-    "bookmark_count": 4,
-    "impression_count": 943,
-    "like_count": 7,
-    "quote_count": 0,
-    "reply_count": 3,
-    "retweet_count": 0
-   },
-   "is_reply": false,
-   "is_quote": false
-  },
-  {
-   "id": 2128051855687295187,
-   "text": "2Dの図面をPDFやDXF、スマホの写真で渡すと、寸法をあとから変えられる3D CAD（STEP形式）を組み立てて、図面の寸法と1つずつ照合までするZUMEN SHIFTが公開されています。\n\n投稿は英語ですが、作ったのは日本の方で、サンプルは登録なし・無料で触れるそうです。点や面の寄せ集めではなく、寸法の1つ1つが数値として入っていて、変えればそのまま形も変わるCADデータです。\n\n僕がいちばん効くと見ているのは、3Dにするところより照合のところです。今日、青焼きの竣工図をAIにDXFへ起こさせたときも、壁の芯が±50mmに入ったのは33区間中22区間で、ずれは元の画像と重ねて赤で描き込ませて確かめました。\n\n設備の機器や金物は、メーカーから外形図のPDFしか来ないことが多く、BIMに入れる3Dは担当の方が描き起こしています。合っているかの確認までまとめて任せられるなら、この描き起こしはかなり軽くなります。 https://t.co/11Ums41NJy",
-   "text_preview": "2Dの図面をPDFやDXF、スマホの写真で渡すと、寸法をあとから変えられる3D CAD（STEP形式）を組み立てて、図面の寸法と1つずつ照合までするZUMEN SHIFTが公開されています。 https://t.co/11Ums41NJy",
-   "text_source": "note_tweet",
-   "created_at": "2026-12-02T09:01:14+00:00",
-   "metrics": {
-    "bookmark_count": 35,
-    "impression_count": 3208,
-    "like_count": 34,
-    "quote_count": 0,
-    "reply_count": 1,
-    "retweet_count": 2
-   },
-   "is_reply": false,
-   "is_quote": true
-  },
-  {
-   "id": 2128051449628340333,
-   "text": "深圳に5日行った方のまとめで、ロボットを貸し出して、必要なときだけ作業してもらうサービスがもう始まっていると書かれています。\n\n建設でこれが来たとき、頼む側に要るのは、どの階のどこで何を何時間やってほしいか、という作業の切り出しです。工程表と施工図からその頼み方をAIで書き出せる現場ほど、借りたロボットを遊ばせずに回せそうです。 https://t.co/9xmF9EFEOw",
-   "text_preview": "深圳に5日行った方のまとめで、ロボットを貸し出して、必要なときだけ作業してもらうサービスがもう始まっていると書かれています。 https://t.co/9xmF9EFEOw",
-   "text_source": "note_tweet",
-   "created_at": "2026-12-02T08:59:37+00:00",
-   "metrics": {
-    "bookmark_count": 0,
-    "impression_count": 467,
-    "like_count": 1,
-    "quote_count": 0,
-    "reply_count": 1,
-    "retweet_count": 0
-   },
-   "is_reply": false,
-   "is_quote": true
-  },
-  {
-   "id": 2128046200343634079,
-   "text": "https://t.co/4UQHbfeMG8",
-   "text_preview": "https://t.co/4UQHbfeMG8",
-   "text_source": "text",
-   "created_at": "2026-12-02T08:38:46+00:00",
-   "metrics": {
-    "bookmark_count": 0,
-    "impression_count": 318,
-    "like_count": 0,
-    "quote_count": 0,
-    "reply_count": 0,
-    "retweet_count": 0
-   },
-   "is_reply": false,
-   "is_quote": false
-  },
-  {
-   "id": 2128046113890689457,
-   "text": "希望を書いた紙1枚から、AIを使って平屋の住宅を1軒設計した動画をYouTubeで公開しました。\n敷地の条件の図面と11項目の希望を書いた1枚を渡すと、AIが間取りの案を3つ出して1つに絞り、配置図から屋根伏図までの図面10枚と3D、軽量鉄骨の一覧まで約29分で作りました。\n法規の数字、部屋の面積、高さと斜線、採光、鉄骨の長さと重さを僕たちの式で出し直すと86項目すべて合いましたが、合ったのは計算で、構造や地盤、ドアの位置のような暮らしの細かいところは人が見て直す必要がありました。\nAIの図面で確認申請が出せるのか、建築士がどこを確かめるのかは本編で解説しています。",
-   "text_preview": "希望を書いた紙1枚から、AIを使って平屋の住宅を1軒設計した動画をYouTubeで公開しました。\n敷地の条件の図面と11項目の希望を書いた1枚を渡すと、AIが間取りの案を3つ出して1つに絞り、配置図から屋根伏図までの図面10枚と3D、軽量鉄骨の一覧まで約29分で作りました。 https://t.co/MFK8jtAidL",
-   "text_source": "note_tweet",
-   "created_at": "2026-12-02T08:38:25+00:00",
-   "metrics": {
-    "bookmark_count": 8,
-    "impression_count": 1011,
-    "like_count": 11,
-    "quote_count": 0,
-    "reply_count": 2,
-    "retweet_count": 1
-   },
-   "is_reply": false,
-   "is_quote": false
-  },
-  {
-   "id": 2128008349165944899,
-   "text": "■補足\n・図面は自作のデモ図面で、建物は架空です（昭和52年竣工・RC造3階の事務所の2階平面図 A3・1/100。手描き→青焼き→黄ばみ・水じみ・折り目入りのスキャンとして作りました）\n・SVG化はBaiduのUnlimited-SVG（MIT・Hugging Faceで公開の重み）をこのMacのCPUで動かしました。47分・345行。1回目は扉の所で同じ行をくり返し続けたので、くり返し防止の設定を入れて回し直し、表題欄の表に入った所で止めています\n・SVGからDXFへの変換と照合は別のAIです。通り芯の交点15点と寸法で縮尺と傾きを合わせ、壁厚は特記事項の値（外壁180・廊下150・間仕切120）にそろえました\n・区間は、柱と壁の交わる所で区切った壁1本分（33区間）。正解の壁芯から±50mm以内を合格にしています\n・扉は13か所中8か所が正しい位置でしたが、弧は28個描かれていました（窓の所や同じ扉に2重）。柱15本はSVGに無く、スキャンを見てAIが赤で描き足しました\n・赤の6項目は、AIが元の画像と重ねて見つけたものです。正解を使ったのは最後の答え合わせだけです\n・動画のJw_cadは、AIが操作した実際の画面（Jw_cad 8.01b）です",
-   "text_preview": "■補足\n・図面は自作のデモ図面で、建物は架空です（昭和52年竣工・RC造3階の事務所の2階平面図 A3・1/100。手描き→青焼き→黄ばみ・水じみ・折り目入りのスキャンとして作りました）\n・SVG化はBaiduのUnlimited-SVG（MIT・Hugging",
-   "text_source": "note_tweet",
-   "created_at": "2026-12-02T06:08:21+00:00",
-   "metrics": {
-    "bookmark_count": 2,
-    "impression_count": 472,
-    "like_count": 1,
-    "quote_count": 0,
-    "reply_count": 0,
-    "retweet_count": 0
-   },
-   "is_reply": false,
-   "is_quote": false
-  },
-  {
-   "id": 2128008262629183818,
-   "text": "Baiduが無料公開したAIで、青焼きの竣工図がJw_cadで開ける図面になった。\n渡したのは、黄ばみと水じみのある手描きの青焼きのスキャン1枚だけ。\nSVGに描き直させて壁・柱・建具だけをDXFにし、元の画像と重ねたずれをAIが赤で描き込んだ。\n壁の芯が±50mmに入ったのは33区間中22区間。柱は1本も出てこなかった。",
-   "text_preview": "Baiduが無料公開したAIで、青焼きの竣工図がJw_cadで開ける図面になった。\n渡したのは、黄ばみと水じみのある手描きの青焼きのスキャン1枚だけ。\nSVGに描き直させて壁・柱・建具だけをDXFにし、元の画像と重ねたずれをAIが赤で描き込んだ。 https://t.co/EXHAnAs7bY",
-   "text_source": "note_tweet",
-   "created_at": "2026-12-02T06:08:00+00:00",
-   "metrics": {
-    "bookmark_count": 47,
-    "impression_count": 3867,
-    "like_count": 49,
-    "quote_count": 1,
-    "reply_count": 5,
-    "retweet_count": 4
-   },
-   "is_reply": false,
-   "is_quote": false
-  },
-  {
-   "id": 2127898460917752023,
-   "text": "スマホで撮った家や倉庫を、実寸の3Dデータにして、OBJやFBXで書き出せるEcho-3 Meshが今日公開されました。アプリとAPIで使えます。\n\n改修の現況調査は、古い図面が当てにならず、メジャーで測って既存図を描き直すところから始まります。撮った部屋がそのままCADやBlenderで開ける形で出てくるなら、その3DからAIに平面や展開を描かせられて、調査に行く人は撮影と大事な寸法の確認だけで戻ってこられそうです。 https://t.co/PY3VQgfxE3",
-   "text_preview": "スマホで撮った家や倉庫を、実寸の3Dデータにして、OBJやFBXで書き出せるEcho-3 Meshが今日公開されました。アプリとAPIで使えます。 https://t.co/PY3VQgfxE3",
-   "text_source": "note_tweet",
-   "created_at": "2026-12-01T22:51:42+00:00",
-   "metrics": {
-    "bookmark_count": 15,
-    "impression_count": 2028,
-    "like_count": 26,
-    "quote_count": 0,
-    "reply_count": 2,
-    "retweet_count": 2
-   },
-   "is_reply": false,
-   "is_quote": true
-  },
-  {
-   "id": 2127894932077912124,
-   "text": "■補足\n・図面は自作のデモ図面で、架空の3区画の宅地造成（L型擁壁・見え高2.5m・延長36m）です\n・土の重さ・土圧係数・摩擦係数は大阪府「宅地造成等に関する設計指針」の表の値、地盤の許容応力度150kN/㎡は仮定です\n・検討は常時だけです（同指針では地上高さ5m以下は地震時の検討なし。基準は自治体ごとに違います）\n・合力の位置は B/3 に対して 6mm の余裕しかありません。実際の幅は施工誤差も見て人が決めます\n・動画は AutoCAD 2027 for Mac を AI が操作した実際の画面の早送りです。数値の照査と許可申請の判断は人がやります",
-   "text_preview": "■補足\n・図面は自作のデモ図面で、架空の3区画の宅地造成（L型擁壁・見え高2.5m・延長36m）です\n・土の重さ・土圧係数・摩擦係数は大阪府「宅地造成等に関する設計指針」の表の値、地盤の許容応力度150kN/㎡は仮定です",
-   "text_source": "note_tweet",
-   "created_at": "2026-12-01T22:37:40+00:00",
-   "metrics": {
-    "bookmark_count": 0,
-    "impression_count": 635,
-    "like_count": 2,
-    "quote_count": 0,
-    "reply_count": 0,
-    "retweet_count": 0
-   },
-   "is_reply": false,
-   "is_quote": false
-  },
-  {
-   "id": 2127894845629014149,
-   "text": "AutoCADをAIに操作させたら、擁壁の図面と安定計算書が一緒に出てきた。\n渡したのは造成の断面図と、土質・載荷重などの条件8行。\n底版1.5mで描くとNGが3つ。AIが0.1mずつ広げて8回描き直し、2.2mで転倒・滑動・支持力の4項目がOK。\n最後まで残ったのは転倒ではなく、合力の位置だった。 https://t.co/RFdKS0wj1G",
-   "text_preview": "AutoCADをAIに操作させたら、擁壁の図面と安定計算書が一緒に出てきた。\n渡したのは造成の断面図と、土質・載荷重などの条件8行。\n底版1.5mで描くとNGが3つ。AIが0.1mずつ広げて8回描き直し、2.2mで転倒・滑動・支持力の4項目がOK。\n最後まで残ったのは転倒ではなく、合力の位置だった。 https://t.co/RFdKS0wj1G",
-   "text_source": "text",
-   "created_at": "2026-12-01T22:37:20+00:00",
-   "metrics": {
-    "bookmark_count": 52,
-    "impression_count": 10576,
-    "like_count": 97,
-    "quote_count": 1,
-    "reply_count": 3,
-    "retweet_count": 7
-   },
-   "is_reply": false,
-   "is_quote": false
-  },
-  {
-   "id": 2127728648925155671,
-   "text": "https://t.co/nMBThOpoMp",
-   "text_preview": "https://t.co/nMBThOpoMp",
-   "text_source": "text",
-   "created_at": "2026-12-01T11:36:55+00:00",
-   "metrics": {
-    "bookmark_count": 0,
-    "impression_count": 351,
-    "like_count": 0,
-    "quote_count": 0,
-    "reply_count": 0,
-    "retweet_count": 0
-   },
-   "is_reply": false,
-   "is_quote": false
-  },
-  {
-   "id": 2127728562811912410,
-   "text": "協力会社の出来高の請求を、AIを使って査定してみた動画をYouTubeで公開しました。\nRC7階建ての共同住宅を想定したデモの現場で、3社の4月の請求（ExcelとFAX）と注文書、前の月の査定表、日報や検査の記録など12のファイルを渡すと、約7分で根拠つきの査定の表と通知文の下書きができました。\n前の月の査定表と1行ずつ照らすと、3月に計上済みの鉄筋の分約98万円が4月の請求にもう一度入っていて、請求書の中の計算は合っているので請求書だけでは気づけない二重でした。\n書面の無い追加の請求の扱い方と、実務でどこまで使えるかは本編で解説しています。",
-   "text_preview": "協力会社の出来高の請求を、AIを使って査定してみた動画をYouTubeで公開しました。\nRC7階建ての共同住宅を想定したデモの現場で、3社の4月の請求（ExcelとFAX）と注文書、前の月の査定表、日報や検査の記録など12のファイルを渡すと、約7分で根拠つきの査定の表と通知文の下書きができました。 https://t.co/cHWCT2Gp8j",
-   "text_source": "note_tweet",
-   "created_at": "2026-12-01T11:36:35+00:00",
-   "metrics": {
-    "bookmark_count": 1,
-    "impression_count": 600,
-    "like_count": 2,
-    "quote_count": 0,
-    "reply_count": 3,
-    "retweet_count": 0
-   },
-   "is_reply": false,
-   "is_quote": false
-  },
-  {
-   "id": 2127705901025145328,
-   "text": "■補足\n・図面は自作のデモ図面で、家は架空です（木造2階・階高2,900・かね折れ階段 幅780）\n・頭上のすき間は、段鼻を結んだ線から2階床の受け梁（梁成300）の下の天井まで鉛直に測っています（梁下 1FL+2,551.5）\n・蹴上200以下・踏面240以上（全段そろえる）・頭上2,000以上はこの回の条件です。法令（令23条）は住宅で蹴上23cm以下・踏面15cm以上、回り段は狭い方の端から30cmの位置で測ります\n・段数15/16、回る所（踊り場・45°×2・30°×3）、上の直進の段数を組み合わせた36通りを判定し、通ったのは2通りでした\n・回り段を3段にすると、上り口が276mm奥に入ります。間取りへの影響と、大工・プレカットとの割付の確認は別に要ります\n・動画はJw_cad 8.01bをAIが操作した実際の画面の早送りです",
-   "text_preview": "■補足\n・図面は自作のデモ図面で、家は架空です（木造2階・階高2,900・かね折れ階段 幅780）\n・頭上のすき間は、段鼻を結んだ線から2階床の受け梁（梁成300）の下の天井まで鉛直に測っています（梁下 1FL+2,551.5）",
-   "text_source": "note_tweet",
-   "created_at": "2026-12-01T10:06:32+00:00",
-   "metrics": {
-    "bookmark_count": 0,
-    "impression_count": 310,
-    "like_count": 1,
-    "quote_count": 0,
-    "reply_count": 1,
-    "retweet_count": 0
-   },
-   "is_reply": false,
-   "is_quote": false
-  },
-  {
-   "id": 2127705814840557940,
-   "text": "断面図を渡したら、AIがJw_cadで階段を描き直し、同じ梁に頭が当たらなくなった。\n渡したのはデモの木造2階の平面図・断面図と、頭上2,000以上など条件5行。\n設計図の回り段2段だと梁の下は1,971。AIは回り段を3段にして下の段を1段減らし、2,164にした。\nただ回り段の踏面は300の位置で155、法令の150まで5mm。",
-   "text_preview": "断面図を渡したら、AIがJw_cadで階段を描き直し、同じ梁に頭が当たらなくなった。\n渡したのはデモの木造2階の平面図・断面図と、頭上2,000以上など条件5行。\n設計図の回り段2段だと梁の下は1,971。AIは回り段を3段にして下の段を1段減らし、2,164にした。 https://t.co/H0UA5rKAFz",
-   "text_source": "note_tweet",
-   "created_at": "2026-12-01T10:06:11+00:00",
-   "metrics": {
-    "bookmark_count": 11,
-    "impression_count": 1839,
-    "like_count": 16,
-    "quote_count": 0,
-    "reply_count": 3,
-    "retweet_count": 1
-   },
-   "is_reply": false,
-   "is_quote": false
-  },
-  {
-   "id": 2127603979349839881,
-   "text": "Baidu（中国の検索大手）が、どんな画像でも、線や図形を1本ずつ直せるSVGというデータに変換するAI、Unlimited-SVGを無料で公開しました。\n\n・ライセンスはMITで、仕事にも自由に使える\n・モデルが小さく、ネットに上げずに手元のPCで動く\n・2048×2048の画像を分割せず、1枚のまま読み込む\n\n建設で効きそうなのは、紙でしか残っていない既存の図面です。改修のたびにスキャン画像を下に敷いて、線を1本ずつなぞり直している設計や施工図の方は多いと思います。\n\n画像を線のデータに起こす最初の一手をAIが受け持てば、人の仕事はなぞることから、寸法が今の建物と合っているかを確かめることに移っていきます。図面を社外のサービスに上げずに手元で変換できるのも、建設会社には入れやすいポイントです、、！ https://t.co/4Ox6AbHDcV",
-   "text_preview": "Baidu（中国の検索大手）が、どんな画像でも、線や図形を1本ずつ直せるSVGというデータに変換するAI、Unlimited-SVGを無料で公開しました。\n\n・ライセンスはMITで、仕事にも自由に使える\n・モデルが小さく、ネットに上げずに手元のPCで動く\n・2048×2048の画像を分割せず、1枚のまま読み込む https://t.co/4Ox6AbHDcV",
-   "text_source": "note_tweet",
-   "created_at": "2026-12-01T03:21:32+00:00",
-   "metrics": {
-    "bookmark_count": 32,
-    "impression_count": 2783,
-    "like_count": 43,
-    "quote_count": 0,
-    "reply_count": 1,
-    "retweet_count": 1
-   },
-   "is_reply": false,
-   "is_quote": true
-  },
-  {
-   "id": 2127532088865993205,
-   "text": "■補足\n・図面は自作のデモ図面で、架空の倉庫（RC造3階建て・耐火構造）の2階 保管庫 36m×22.5m です\n・判定は消防法施行規則23条4項3号（差動式スポット型。取付け面から0.4m以上突き出したはり等で区画された感知区域ごとに、2種・取付け面の高さ4m以上8m未満・耐火構造は35㎡に1個以上）。条文はe-Govで確認しました\n・突き出しは梁せい−スラブ厚（G1 700・B1 350・B2 500）、面積は大梁の内法で計算しています\n・当初の36個も規則違反ではなく、B1の区画で1個ずつ多かった形です。煙感知器や分布型は0.6mで判定が変わります。採用する前に所轄消防署と協議する前提です\n・動画はAutoCAD 2027 for MacをAIが操作した実際の画面の早送りです",
-   "text_preview": "■補足\n・図面は自作のデモ図面で、架空の倉庫（RC造3階建て・耐火構造）の2階 保管庫 36m×22.5m です",
-   "text_source": "note_tweet",
-   "created_at": "2026-11-30T22:35:52+00:00",
-   "metrics": {
-    "bookmark_count": 0,
-    "impression_count": 360,
-    "like_count": 0,
-    "quote_count": 0,
-    "reply_count": 0,
-    "retweet_count": 0
-   },
-   "is_reply": false,
-   "is_quote": false
-  },
-  {
-   "id": 2127532002371121270,
-   "text": "AutoCADをAIに操作させたら、同じ倉庫で自火報の感知器が36個から27個に減った。\n渡したのは平面図と梁リスト。梁ごとにスラブ下への突き出しを測らせて、0.4m以上の梁だけで感知区域を引き直させた。\n小梁B1は350で区切らない、B2は500で区切る。小梁をまとめて外すと24個で、足りない区域が出る。 https://t.co/DzcW89AiGF",
-   "text_preview": "AutoCADをAIに操作させたら、同じ倉庫で自火報の感知器が36個から27個に減った。\n渡したのは平面図と梁リスト。梁ごとにスラブ下への突き出しを測らせて、0.4m以上の梁だけで感知区域を引き直させた。\n小梁B1は350で区切らない、B2は500で区切る。小梁をまとめて外すと24個で、足りない区域が出る。 https://t.co/DzcW89AiGF",
-   "text_source": "text",
-   "created_at": "2026-11-30T22:35:31+00:00",
-   "metrics": {
-    "bookmark_count": 12,
-    "impression_count": 2360,
-    "like_count": 32,
-    "quote_count": 0,
-    "reply_count": 4,
-    "retweet_count": 3
-   },
-   "is_reply": false,
-   "is_quote": false
-  },
-  {
-   "id": 2127343172779135170,
-   "text": "■補足\n・図面は自作のデモ図面で、建物も器具の配置も架空です（RC造の事務所ビル。3階の便所・給湯室の排水が、2階トイレの天井内を通って PS の立て管へ）\n・勾配は公共建築工事標準仕様書（機械設備工事編）の最小値（50A 1/50・100A 1/100）、スリーブ径は管の外径＋40としています\n・孔径を梁せいの1/3以下はRC規準の目安で、孔の中心を柱面から梁せい以上・孔の上下を梁せいの1/4以上あける、はこの回で置いた構造特記の仮定です\n・管の外径（遮音材込み 100A 134）、器具の下の管の高さ（スラブ下−150）、天井下地100も仮定値です\n・大梁の位置で、管の下端は穴の下限まで6mmしか余裕がありません。施工の勾配誤差で消える幅なので、スリーブは構造設計者の承認と施工図での確認が要ります\n・小梁（せい650）は穴の範囲が高くて届かず下をくぐるので、天井は2,600が上限でした\n・動画はJw_cad 8.01bをAIが操作した実際の画面の早送りです",
-   "text_preview": "■補足\n・図面は自作のデモ図面で、建物も器具の配置も架空です（RC造の事務所ビル。3階の便所・給湯室の排水が、2階トイレの天井内を通って PS の立て管へ）\n・勾配は公共建築工事標準仕様書（機械設備工事編）の最小値（50A 1/50・100A 1/100）、スリーブ径は管の外径＋40としています",
-   "text_source": "note_tweet",
-   "created_at": "2026-11-30T10:05:11+00:00",
-   "metrics": {
-    "bookmark_count": 0,
-    "impression_count": 536,
-    "like_count": 0,
-    "quote_count": 0,
-    "reply_count": 0,
-    "retweet_count": 0
-   },
-   "is_reply": false,
-   "is_quote": false
-  },
-  {
-   "id": 2127343086242300273,
-   "text": "Jw_cadをAIに操作させたら、同じトイレの天井が20cm上がった。\n渡したのはデモの平面図・梁伏図と、勾配1/50や梁貫通は梁せいの1/3までなど条件6行。\n当初は排水管が大梁の下をくぐり天井2,400。AIは流しの合流を3回動かし、大梁を貫通させて2,600にした。\nただ給湯室に寄せすぎると、今度は便器の管が穴に届かない。",
-   "text_preview": "Jw_cadをAIに操作させたら、同じトイレの天井が20cm上がった。\n渡したのはデモの平面図・梁伏図と、勾配1/50や梁貫通は梁せいの1/3までなど条件6行。\n当初は排水管が大梁の下をくぐり天井2,400。AIは流しの合流を3回動かし、大梁を貫通させて2,600にした。 https://t.co/nShVCOH4f7",
-   "text_source": "note_tweet",
-   "created_at": "2026-11-30T10:04:50+00:00",
-   "metrics": {
-    "bookmark_count": 17,
-    "impression_count": 3290,
-    "like_count": 26,
-    "quote_count": 0,
-    "reply_count": 3,
-    "retweet_count": 2
-   },
-   "is_reply": false,
-   "is_quote": false
-  },
-  {
-   "id": 2127282618853188023,
-   "text": "■補足\n・図面は自作のデモ図面で、町道も被災も架空です（幅員4.0m・被災延長20m・測量3断面を10m間隔、土質はレキ質土）\n・床掘りは勾配1:0.5・余裕幅0.5m（国交省の土木工事数量算出要領）、土量は平均断面法です\n・ブロック積の勾配・控長・裏込めは県の道路擁壁の標準図に合わせました。補強土壁の補強材長（壁高の0.7倍）と大型土のうの積み方（1列・1:0.5）は仮定です\n・耐候性大型土のうは耐久1年または3年の仮設材なので、本復旧の候補から外しています\n・掘る横に車を通すので、土留めの要否・支持地盤・単価は人が決めます。災害査定の資料のたたき台という位置づけです",
-   "text_preview": "■補足\n・図面は自作のデモ図面で、町道も被災も架空です（幅員4.0m・被災延長20m・測量3断面を10m間隔、土質はレキ質土）\n・床掘りは勾配1:0.5・余裕幅0.5m（国交省の土木工事数量算出要領）、土量は平均断面法です",
-   "text_source": "note_tweet",
-   "created_at": "2026-11-30T06:04:33+00:00",
-   "metrics": {
-    "bookmark_count": 0,
-    "impression_count": 470,
-    "like_count": 0,
-    "quote_count": 0,
-    "reply_count": 0,
-    "retweet_count": 0
-   },
-   "is_reply": false,
-   "is_quote": false
-  },
-  {
-   "id": 2127282532614050004,
-   "text": "Jw_cadをAIに操作させたら、同じ崩れた路肩で、復旧の床掘りが4分の1になった。\n渡したのはデモの被災横断3断面と、幅員4m・通行止め不可など条件6行。\n補強土壁だと305m³掘って道路も側溝も消える。AIは3工法を描き比べ、ブロック積で78m³・山側2.67mを残した。\n道路を全部掘るのは、壁がいちばん薄い補強土壁だった。",
-   "text_preview": "Jw_cadをAIに操作させたら、同じ崩れた路肩で、復旧の床掘りが4分の1になった。\n渡したのはデモの被災横断3断面と、幅員4m・通行止め不可など条件6行。\n補強土壁だと305m³掘って道路も側溝も消える。AIは3工法を描き比べ、ブロック積で78m³・山側2.67mを残した。 https://t.co/E14Dd8Fvew",
-   "text_source": "note_tweet",
-   "created_at": "2026-11-30T06:04:13+00:00",
-   "metrics": {
-    "bookmark_count": 7,
-    "impression_count": 1853,
-    "like_count": 16,
-    "quote_count": 0,
-    "reply_count": 3,
-    "retweet_count": 4
-   },
-   "is_reply": false,
-   "is_quote": false
-  },
-  {
-   "id": 2127169157980733453,
-   "text": "■補足\n・図面は自作のデモ図面です。架空の雨水貯留槽（掘削21.0×7.5m・深さ7.0m）を親杭横矢板（H-300@1.5m）で囲う想定です\n・計算は道路土工 仮設構造物工指針の慣用法（中部地方整備局 設計便覧の要約に沿った簡易計算）。断面決定用土圧・下方分担法・つり合い深さ×1.2で照査し、腹起しの垂直間隔は3m程度・1段目は杭頭から1m以内としました\n・真ん中の段を抜くだけ（GL−1.0・−5.0）だと、1段目の腹起しが315N/mm²（許容210）で持ちません。GL−3.25は上下2本の腹起しの荷重がほぼ同じになる位置です\n・そのかわり杭は10.0→10.5mに延ばしています。腹起しの余裕は小さい（200/210）ので、変位の計算（弾塑性法）と切梁の軸力の計測をセットで検討する前提です\n・動画はAutoCAD 2027 for MacをAIが操作した実際の画面の早送りです",
-   "text_preview": "■補足\n・図面は自作のデモ図面です。架空の雨水貯留槽（掘削21.0×7.5m・深さ7.0m）を親杭横矢板（H-300@1.5m）で囲う想定です\n・計算は道路土工 仮設構造物工指針の慣用法（中部地方整備局",
-   "text_source": "note_tweet",
-   "created_at": "2026-11-29T22:33:42+00:00",
-   "metrics": {
-    "bookmark_count": 0,
-    "impression_count": 436,
-    "like_count": 1,
-    "quote_count": 0,
-    "reply_count": 0,
-    "retweet_count": 0
-   },
-   "is_reply": false,
-   "is_quote": false
-  },
-  {
-   "id": 2127169070961434923,
-   "text": "AutoCADをAIに操作させたら、同じ掘削で切梁が1段減った。\n渡したのは深さ7mの土留め（親杭横矢板）の設計図。切梁は2mおきに3段。\nAIは段の位置と部材の太さを972通り計算し、2段目をGL−3.25に下げれば、部材はH-300のまま2段で収まると描き直した。杭は0.5m延長。切梁9→6本。 https://t.co/1ISwmPCyK9",
-   "text_preview": "AutoCADをAIに操作させたら、同じ掘削で切梁が1段減った。\n渡したのは深さ7mの土留め（親杭横矢板）の設計図。切梁は2mおきに3段。\nAIは段の位置と部材の太さを972通り計算し、2段目をGL−3.25に下げれば、部材はH-300のまま2段で収まると描き直した。杭は0.5m延長。切梁9→6本。 https://t.co/1ISwmPCyK9",
-   "text_source": "text",
-   "created_at": "2026-11-29T22:33:22+00:00",
-   "metrics": {
-    "bookmark_count": 19,
-    "impression_count": 3437,
-    "like_count": 33,
-    "quote_count": 0,
-    "reply_count": 4,
-    "retweet_count": 4
-   },
-   "is_reply": false,
-   "is_quote": false
-  },
-  {
-   "id": 2126980146750263662,
-   "text": "■補足\n・図面は自作のデモ図面で、家も地盤も架空です（木造2階・ベタ基礎 8,190×7,280、SWS 5か所とも基礎底から2m以内に自沈層）\n・改良体はφ600・設計基準強度600kN/㎡・基本の改良長4.0m、接地圧13.2kN/㎡は荷重を積み上げた仮定です\n・支持力は2018年版の改良地盤の指針の式で、SWSからの換算は稲田式を0.8倍しています\n・1本の負担（接地圧×受け持つ面積）を支持力の9割まで、出隅と交点に必ず置く、立上りに沿って間隔2.0m以下、はこの回で決めた条件です\n・間隔だけで詰めると30本ですが、照合するとLDKのまわりの4本が9割を超えたので2本戻しています\n・北東の隅は自沈層が深く、本数ではなく7本の改良長を延ばしました（最大4.75m）\n・動画はJw_cad 8.01bをAIが操作した実際の画面の早送りです。実際の設計は荷重と地盤を確かめた人が決めます",
-   "text_preview": "■補足\n・図面は自作のデモ図面で、家も地盤も架空です（木造2階・ベタ基礎 8,190×7,280、SWS 5か所とも基礎底から2m以内に自沈層）\n・改良体はφ600・設計基準強度600kN/㎡・基本の改良長4.0m、接地圧13.2kN/㎡は荷重を積み上げた仮定です",
-   "text_source": "note_tweet",
-   "created_at": "2026-11-29T10:02:39+00:00",
-   "metrics": {
-    "bookmark_count": 0,
-    "impression_count": 383,
-    "like_count": 0,
-    "quote_count": 0,
-    "reply_count": 0,
-    "retweet_count": 0
-   },
-   "is_reply": false,
-   "is_quote": false
-  },
-  {
-   "id": 2126980060494352839,
-   "text": "Jw_cadをAIに操作させたら、同じ家で地盤改良の柱が48本から32本に減った。\n渡したのはデモの基礎伏図とSWS5か所の結果、改良径600や接地圧などの条件7行。\n等間隔だと支持力は最大38%しか使わない。AIは立上りの下へ寄せ、1本ずつ照合して詰めた。\n減らせなかったのは地盤の弱い北東の隅ではなく、広いLDKのまわりだった。",
-   "text_preview": "Jw_cadをAIに操作させたら、同じ家で地盤改良の柱が48本から32本に減った。\n渡したのはデモの基礎伏図とSWS5か所の結果、改良径600や接地圧などの条件7行。\n等間隔だと支持力は最大38%しか使わない。AIは立上りの下へ寄せ、1本ずつ照合して詰めた。 https://t.co/NI8To934I5",
-   "text_source": "note_tweet",
-   "created_at": "2026-11-29T10:02:18+00:00",
-   "metrics": {
-    "bookmark_count": 13,
-    "impression_count": 2338,
-    "like_count": 20,
-    "quote_count": 0,
-    "reply_count": 2,
-    "retweet_count": 3
-   },
-   "is_reply": false,
-   "is_quote": false
-  },
-  {
-   "id": 2126874208135495995,
-   "text": "https://t.co/vJIkXtUzAo",
-   "text_preview": "https://t.co/vJIkXtUzAo",
-   "text_source": "text",
-   "created_at": "2026-11-29T03:01:41+00:00",
-   "metrics": {
-    "bookmark_count": 1,
-    "impression_count": 505,
-    "like_count": 1,
-    "quote_count": 0,
-    "reply_count": 0,
-    "retweet_count": 0
-   },
-   "is_reply": false,
-   "is_quote": false
-  },
-  {
-   "id": 2126874121636352099,
-   "text": "木造住宅の木拾いを、AIを使ってどこまでできるか試した動画をYouTubeで公開しました。\n木造2階建ての図面12枚と、拾い方の決め事を書いた条件1枚を渡すと、AIは約17分で土台・柱・梁から間柱・垂木・合板までの木拾い表を作り、正解と比べて70項目が全部一致しました。\n拾い方の決め事を渡さずに回した2回目は70項目のうち38項目しか合わず、ずれは全部、拾い方の決め事の違いでした。\nAIが見つけた図面の間違いと、実務で使うときに人が確かめる所は本編で解説しています。",
-   "text_preview": "木造住宅の木拾いを、AIを使ってどこまでできるか試した動画をYouTubeで公開しました。\n木造2階建ての図面12枚と、拾い方の決め事を書いた条件1枚を渡すと、AIは約17分で土台・柱・梁から間柱・垂木・合板までの木拾い表を作り、正解と比べて70項目が全部一致しました。 https://t.co/AUPUUxSHmX",
-   "text_source": "note_tweet",
-   "created_at": "2026-11-29T03:01:20+00:00",
-   "metrics": {
-    "bookmark_count": 6,
-    "impression_count": 1363,
-    "like_count": 21,
-    "quote_count": 0,
-    "reply_count": 2,
-    "retweet_count": 2
-   },
-   "is_reply": false,
-   "is_quote": false
-  },
-  {
-   "id": 2126869185473237286,
-   "text": "Perplexity ComputerというAIへの依頼のうち、3D・CAD・ゲーム作りなどがこの3か月でおよそ2倍に増え、その中でいちばん大きい分類がCADとデジタルものづくりだったそうです。\n\nAIにCADを頼む人がここまで増えてくると、建設で差が出るのは、図面を1枚きれいに描かせることではなく、条件を変えた案を何通りも描かせて比べる使い方の方です。継手の位置、仮設の配置、照明の並べ方のように、人の手では2〜3案で止めていた所がちょうど当てはまります。\n\n僕もAutoCADでべた基礎の継手の位置を1万5千通り数えさせたら、同じ基礎で鉄筋の切れ端が645kgから70kgまで減りました。描く手間が減るだけでなく、比べられる案の数そのものが増えていきます。 https://t.co/RrX08biifz",
-   "text_preview": "Perplexity ComputerというAIへの依頼のうち、3D・CAD・ゲーム作りなどがこの3か月でおよそ2倍に増え、その中でいちばん大きい分類がCADとデジタルものづくりだったそうです。 https://t.co/RrX08biifz",
-   "text_source": "note_tweet",
-   "created_at": "2026-11-29T02:41:43+00:00",
-   "metrics": {
-    "bookmark_count": 7,
-    "impression_count": 1327,
-    "like_count": 13,
-    "quote_count": 1,
-    "reply_count": 1,
-    "retweet_count": 1
-   },
-   "is_reply": false,
-   "is_quote": true
-  },
-  {
-   "id": 2126808670684189132,
-   "text": "■補足\n・図面は自作のデモ図面で、架空のRC造3階建てのべた基礎です（24.75m×12.75m、耐圧版 上端D16・下端D19 @200 縦横）\n・条件（重ね継手40d・継手の範囲・隣の継手と1.5L以上ずらす・定尺5.5〜12m）は仮定です。継手の数と重ね長さは人の割付と同じにしています\n・切れ端＝定尺の長さ−切り出した材の長さ。両案とも、残りはほかの主筋と補強筋に回す同じ数え方で切り出しています\n・人の割付は「12mの届くいちばん遠い継手範囲の中央で継ぐ」で作りました\n・動画はAutoCAD 2027 for MacをAIが操作した実際の画面の早送りです。継手位置は構造設計者の指定、切断は加工場の計画で確かめます",
-   "text_preview": "■補足\n・図面は自作のデモ図面で、架空のRC造3階建てのべた基礎です（24.75m×12.75m、耐圧版 上端D16・下端D19 @200 縦横）\n・条件（重ね継手40d・継手の範囲・隣の継手と1.5L以上ずらす・定尺5.5〜12m）は仮定です。継手の数と重ね長さは人の割付と同じにしています",
-   "text_source": "note_tweet",
-   "created_at": "2026-11-28T22:41:15+00:00",
-   "metrics": {
-    "bookmark_count": 2,
-    "impression_count": 445,
-    "like_count": 2,
-    "quote_count": 0,
-    "reply_count": 0,
-    "retweet_count": 0
-   },
-   "is_reply": false,
-   "is_quote": false
-  },
-  {
-   "id": 2126808582796792241,
-   "text": "AutoCADをAIに操作させたら、同じ基礎で鉄筋の切れ端が9分の1になった。\n渡したのは、べた基礎の配筋図と継手の条件、定尺の長さ。\n人の割付（継手は範囲の中央）だと切れ端645kg。AIは継手の位置を動かして1万5千通り数え、70kg。\n効いたのは、継手を隣のスパンへ移して、長い方を10mや12mちょうどにしたこと。",
-   "text_preview": "AutoCADをAIに操作させたら、同じ基礎で鉄筋の切れ端が9分の1になった。\n渡したのは、べた基礎の配筋図と継手の条件、定尺の長さ。\n人の割付（継手は範囲の中央）だと切れ端645kg。AIは継手の位置を動かして1万5千通り数え、70kg。 https://t.co/VRfKI5zX9h",
-   "text_source": "note_tweet",
-   "created_at": "2026-11-28T22:40:54+00:00",
-   "metrics": {
-    "bookmark_count": 7,
-    "impression_count": 2313,
-    "like_count": 13,
-    "quote_count": 1,
-    "reply_count": 3,
-    "retweet_count": 0
-   },
-   "is_reply": false,
-   "is_quote": false
-  },
-  {
-   "id": 2126642190067834998,
-   "text": "https://t.co/f5AD0cDfVI",
-   "text_preview": "https://t.co/f5AD0cDfVI",
-   "text_source": "text",
-   "created_at": "2026-11-28T11:39:43+00:00",
-   "metrics": {
-    "bookmark_count": 0,
-    "impression_count": 529,
-    "like_count": 2,
-    "quote_count": 0,
-    "reply_count": 0,
-    "retweet_count": 0
-   },
-   "is_reply": false,
-   "is_quote": false
-  },
-  {
-   "id": 2126642104000790629,
-   "text": "設備の数量拾いを、AIを使ってやってみた動画をYouTubeで公開しました。\n事務所ビル（S造3階建て）の給排水・空調の図面12枚と拾い方の決め事を渡すと、AIは約14分で配管・継手・保温・弁・器具の拾い表を作り、正解と比べて89項目中88項目が一致しました。\n拾い方の決め事を渡さずに回すと一致は81項目に下がり、ずれはすべて継手の拾い方の違いでした。\nAIが拾いながら見つけた図面の間違いと、実務で使うときに人が確かめる所は本編で解説しています。",
-   "text_preview": "設備の数量拾いを、AIを使ってやってみた動画をYouTubeで公開しました。\n事務所ビル（S造3階建て）の給排水・空調の図面12枚と拾い方の決め事を渡すと、AIは約14分で配管・継手・保温・弁・器具の拾い表を作り、正解と比べて89項目中88項目が一致しました。 https://t.co/95peTFfNVN",
-   "text_source": "note_tweet",
-   "created_at": "2026-11-28T11:39:23+00:00",
-   "metrics": {
-    "bookmark_count": 6,
-    "impression_count": 1269,
-    "like_count": 15,
-    "quote_count": 0,
-    "reply_count": 4,
-    "retweet_count": 0
-   },
-   "is_reply": false,
-   "is_quote": false
-  },
-  {
-   "id": 2126619444277637127,
-   "text": "■補足\n・図面は自作のデモ図面です。架空の道路（直線400m・2車線）、横断はNo.0〜No.20の20mごと21断面、土量は平均断面法\n・土は砂質土の仮定でC=0.90（盛土÷0.90で地山に）、L=1.20、ダンプ1台＝ほぐし5.5m³。合計の差は−23m³です\n・橋台は施工済み、桁は土工の途中で架かる前提。迂回運搬や仮設の渡河ができるなら仮置きは要りません\n・表土（田の耕作土）のはぎ取りは別途で、この土量には入れていません",
-   "text_preview": "■補足\n・図面は自作のデモ図面です。架空の道路（直線400m・2車線）、横断はNo.0〜No.20の20mごと21断面、土量は平均断面法\n・土は砂質土の仮定でC=0.90（盛土÷0.90で地山に）、L=1.20、ダンプ1台＝ほぐし5.5m³。合計の差は−23m³です",
-   "text_source": "note_tweet",
-   "created_at": "2026-11-28T10:09:20+00:00",
-   "metrics": {
-    "bookmark_count": 0,
-    "impression_count": 331,
-    "like_count": 0,
-    "quote_count": 0,
-    "reply_count": 0,
-    "retweet_count": 0
-   },
-   "is_reply": false,
-   "is_quote": false
-  },
-  {
-   "id": 2126619357593981292,
-   "text": "横断図21断面をAIに渡したら、合計ではほぼ釣り合う土が、川の手前で1,121m³余り、向こうで1,144m³足りなかった。\nExcelで土量計算書、Jw_cadでマスカーブを描かせた。\n桁が架かるまで川は渡れないので、余りは仮置きして待つ。しないとダンプ495台。\n釣り合わないのはNo.12〜15の切土だけだった。 https://t.co/SRvPmlWlUY",
-   "text_preview": "横断図21断面をAIに渡したら、合計ではほぼ釣り合う土が、川の手前で1,121m³余り、向こうで1,144m³足りなかった。\nExcelで土量計算書、Jw_cadでマスカーブを描かせた。\n桁が架かるまで川は渡れないので、余りは仮置きして待つ。しないとダンプ495台。\n釣り合わないのはNo.12〜15の切土だけだった。 https://t.co/SRvPmlWlUY",
-   "text_source": "text",
-   "created_at": "2026-11-28T10:09:00+00:00",
-   "metrics": {
-    "bookmark_count": 6,
-    "impression_count": 1396,
-    "like_count": 11,
-    "quote_count": 0,
-    "reply_count": 2,
-    "retweet_count": 0
-   },
-   "is_reply": false,
-   "is_quote": false
-  },
-  {
-   "id": 2126574505820897300,
-   "text": "5〜9月の大雨と台風の被害が、まとめて激甚災害に指定されました。公共土木の復旧は、国の補助率が過去5年の平均で71%から84%に上がります。\n\nお金の目処が立つと、次に足りなくなるのは被災した1か所ずつの図面と数量を作る人手。ここはAIでたたき台を先に出して、技術者は現地の確認に回す形が合っていると思う。 https://t.co/DtoGUuksMv",
-   "text_preview": "5〜9月の大雨と台風の被害が、まとめて激甚災害に指定されました。公共土木の復旧は、国の補助率が過去5年の平均で71%から84%に上がります。 https://t.co/DtoGUuksMv",
-   "text_source": "note_tweet",
-   "created_at": "2026-11-28T07:10:46+00:00",
-   "metrics": {
-    "bookmark_count": 0,
-    "impression_count": 2177,
-    "like_count": 8,
-    "quote_count": 1,
-    "reply_count": 1,
-    "retweet_count": 0
-   },
-   "is_reply": false,
-   "is_quote": true
-  },
-  {
-   "id": 2126573983533580633,
-   "text": "■補足\n・図面は自作のデモ図面で、架空の事務所ビル2階の執務室（14.0m×12.0m・天井高2.7m）です\n・器具の光束9,000lm・照明率・保守率0.80は仮定です。台数は光束法で出し（19.06台→20台）、照度の分布は1m間隔の評価点で計算しました\n・判定は評価点の平均750lx以上（JIS Z 9110:2010の事務室）と、均斉度0.7以上（同じ規格の「キーボード操作、計算」の値を準用）です\n・空調の吹出口・吸込口・点検口・柱から300mm以上離す条件で、並べ方1,920通りを計算しました。一番少なくて通ったのが20台です\n・配光は近似です。実際に採用する前に、メーカーの配光データで計算し直す前提です\n・動画はAutoCAD 2027 for MacをAIが操作した実際の画面の早送りです",
-   "text_preview": "■補足\n・図面は自作のデモ図面で、架空の事務所ビル2階の執務室（14.0m×12.0m・天井高2.7m）です\n・器具の光束9,000lm・照明率・保守率0.80は仮定です。台数は光束法で出し（19.06台→20台）、照度の分布は1m間隔の評価点で計算しました\n・判定は評価点の平均750lx以上（JIS Z",
-   "text_source": "note_tweet",
-   "created_at": "2026-11-28T07:08:42+00:00",
-   "metrics": {
-    "bookmark_count": 0,
-    "impression_count": 599,
-    "like_count": 1,
-    "quote_count": 0,
-    "reply_count": 0,
-    "retweet_count": 0
-   },
-   "is_reply": false,
-   "is_quote": false
-  },
-  {
-   "id": 2126573897541923122,
-   "text": "AutoCADをAIに操作させたら、同じ事務所で照明が4台減った。\n渡したのは電灯の平面図と、器具の光束・照明率表。\n当初の24台から4台抜くだけだと、抜いた下が暗くなる。AIは器具を縦向きにして並べ直し、1,920通りの照度を計算した。\n20台で、一番暗い所は548→597lxに上がった。 https://t.co/AVz0C8XwtH",
-   "text_preview": "AutoCADをAIに操作させたら、同じ事務所で照明が4台減った。\n渡したのは電灯の平面図と、器具の光束・照明率表。\n当初の24台から4台抜くだけだと、抜いた下が暗くなる。AIは器具を縦向きにして並べ直し、1,920通りの照度を計算した。\n20台で、一番暗い所は548→597lxに上がった。 https://t.co/AVz0C8XwtH",
-   "text_source": "text",
-   "created_at": "2026-11-28T07:08:21+00:00",
-   "metrics": {
-    "bookmark_count": 65,
-    "impression_count": 7981,
-    "like_count": 113,
-    "quote_count": 1,
-    "reply_count": 3,
-    "retweet_count": 17
-   },
-   "is_reply": false,
-   "is_quote": false
-  },
-  {
-   "id": 2126572074902950362,
-   "text": "5〜9月の大雨と台風の被害が、まとめて激甚災害に指定されました。公共土木の復旧は、国の補助率が過去5年の平均で71%から84%に上がります。\n\nお金の目処が立つと、次に足りなくなるのは被災した1か所ずつの図面と数量を作る人手。ここはAIでたたき台を先に出して、技術者は現地の確認に回す形が合っていると思う。 https://t.co/DtoGUuksMv",
-   "text_preview": "5〜9月の大雨と台風の被害が、まとめて激甚災害に指定されました。公共土木の復旧は、国の補助率が過去5年の平均で71%から84%に上がります。 https://t.co/DtoGUuksMv",
-   "text_source": "note_tweet",
-   "created_at": "2026-11-28T07:01:07+00:00",
-   "metrics": {
-    "bookmark_count": 0,
-    "impression_count": 372,
-    "like_count": 0,
-    "quote_count": 0,
-    "reply_count": 0,
-    "retweet_count": 0
-   },
-   "is_reply": false,
-   "is_quote": true
-  },
-  {
-   "id": 2126257169624662254,
-   "text": "■補足\n・図面は自作のデモ図面で、現場は架空です（前面道路4.0m・間口10m・奥行き約24m、木造3階のべた基礎を打設）\n・車両の寸法は仮定です（ポンプ車 全長7.6m・アウトリガー張出し幅4.2m・ブーム水平到達13.4m、生コン車は3t級 全長5.4m・最小回転半径5.4m）。すき間300mmもこの回の基準です\n・アウトリガーは両側とも最大張出し、埋め戻しの上に置かない、は厚労省「コンクリート圧送施工業務 安全衛生のポイント」に合わせました\n・道路に縦付けだと、ブームの届く13.4mに対して基礎まで17.3mあり、配管も要ります\n・ポンプ車の角度・奥行き・左右と、生コン車の付け方・抜け方を組み合わせて全部判定しています\n・架空線との離隔、道路使用許可、実際の車両の諸元と試走は別に確認が要ります\n・動画はJw_cad 8.01bをAIが操作した実際の画面の早送りです",
-   "text_preview": "■補足\n・図面は自作のデモ図面で、現場は架空です（前面道路4.0m・間口10m・奥行き約24m、木造3階のべた基礎を打設）\n・車両の寸法は仮定です（ポンプ車 全長7.6m・アウトリガー張出し幅4.2m・ブーム水平到達13.4m、生コン車は3t級 全長5.4m・最小回転半径5.4m）。すき間300mmもこの回の基準です",
-   "text_source": "note_tweet",
-   "created_at": "2026-11-27T10:09:47+00:00",
-   "metrics": {
-    "bookmark_count": 0,
-    "impression_count": 365,
-    "like_count": 1,
-    "quote_count": 0,
-    "reply_count": 0,
-    "retweet_count": 0
-   },
-   "is_reply": false,
-   "is_quote": false
-  },
-  {
-   "id": 2126257083331039546,
-   "text": "Jw_cadをAIに操作させたら、同じ狭い現場にポンプ車と生コン車2台が並んだ。\n渡したのは前面道路4mの配置図と、条件6行。\n道路に縦付けだと残る幅300mmで生コン車は1台ずつ。AIはポンプ車を敷地の奥へ入れ直し、次の1台がゲート前で待てる配置を描いた。\n通ったのは10万4,652通りのうち316通りだけだった。",
-   "text_preview": "Jw_cadをAIに操作させたら、同じ狭い現場にポンプ車と生コン車2台が並んだ。\n渡したのは前面道路4mの配置図と、条件6行。\n道路に縦付けだと残る幅300mmで生コン車は1台ずつ。AIはポンプ車を敷地の奥へ入れ直し、次の1台がゲート前で待てる配置を描いた。 https://t.co/g569dpNjIh",
-   "text_source": "note_tweet",
-   "created_at": "2026-11-27T10:09:27+00:00",
-   "metrics": {
-    "bookmark_count": 3,
-    "impression_count": 1473,
-    "like_count": 9,
-    "quote_count": 0,
-    "reply_count": 2,
-    "retweet_count": 1
-   },
-   "is_reply": false,
-   "is_quote": false
-  },
-  {
-   "id": 2126081243058250097,
-   "text": "■補足\n・図面は自作のデモ図面です。架空の坂道（延長300m・地表の勾配30〜55‰）の市道に汚水管VU200を新設し、県道の既設人孔へつなぐ想定です\n・基準の数値は、公開されている町田市下水道設計指針の値を借りました（最小土被り1.2m・最小勾配3.5‰・満管流速0.6〜3.0m/s・人孔の間隔75m以下・段差70cm以上で副管）。同じ指針に「階段のような急な場所に限り、流速3.0m/sを超えない範囲で地表勾配に合わせた縦断ができる」とあります\n・設計図の2.0m/sは保守的な目安として置いたもので、誤りではありません。減った分はほぼこの目安の違いです。AI案は満管2.97m/sのスパンがあるので、管の摩耗と人孔での飛散を確かめ、市と協議して決める前提です\n・掘削量は掘削幅0.80mで全長を積分した値です。交差点の人孔は残しています。3Dの断面は深さを2.5倍で表示しています\n・動画はAutoCAD 2027 for MacをAIが操作した実際の画面の早送りです",
-   "text_preview": "■補足\n・図面は自作のデモ図面です。架空の坂道（延長300m・地表の勾配30〜55‰）の市道に汚水管VU200を新設し、県道の既設人孔へつなぐ想定です",
-   "text_source": "note_tweet",
-   "created_at": "2026-11-26T22:30:43+00:00",
-   "metrics": {
-    "bookmark_count": 0,
-    "impression_count": 490,
-    "like_count": 1,
-    "quote_count": 0,
-    "reply_count": 0,
-    "retweet_count": 0
-   },
-   "is_reply": false,
-   "is_quote": false
-  },
-  {
-   "id": 2126081156458373554,
-   "text": "AutoCADをAIに操作させたら、同じ坂道で下水道管が浅くなり、掘削が2割近く減った。\n渡したのは汚水管の平面・縦断図。設計図は流速を2.0m/sに抑えるため、人孔ごとに段差で落としていた。\nAIは指針の上限3.0m/sまで勾配を上げ、地表に沿わせる縦断に描き直した。掘削は478→389㎥、副管は4→1。 https://t.co/KQdJyxx2vZ",
-   "text_preview": "AutoCADをAIに操作させたら、同じ坂道で下水道管が浅くなり、掘削が2割近く減った。\n渡したのは汚水管の平面・縦断図。設計図は流速を2.0m/sに抑えるため、人孔ごとに段差で落としていた。\nAIは指針の上限3.0m/sまで勾配を上げ、地表に沿わせる縦断に描き直した。掘削は478→389㎥、副管は4→1。 https://t.co/KQdJyxx2vZ",
-   "text_source": "text",
-   "created_at": "2026-11-26T22:30:23+00:00",
-   "metrics": {
-    "bookmark_count": 7,
-    "impression_count": 2851,
-    "like_count": 13,
-    "quote_count": 1,
-    "reply_count": 2,
-    "retweet_count": 2
-   },
-   "is_reply": false,
-   "is_quote": false
-  },
-  {
-   "id": 2125917583128039604,
-   "text": "テスラのロゴを付けた人型ロボットが、片手で釘を押さえて、もう片方の手で金づちを振って、木の枠を組んでいく動画が190万回見られてる。\n\n本物かどうかは置いておいて、国内でも清水建設が人型ロボットに現場を巡回させたり、安藤ハザマが人型ロボットでショベルを動かす研究を進めたりと、手の仕事にロボットが入ってくる話はもう実証の段階に来てる。\n\nただ現場で本当に詰まるのは、釘を打つ腕より、今日どこから手を付けてどの順で組むかの段取りのほう。職人さんはそれを図面と工程表から頭の中で組み立ててる。手がロボットに替わる現場ほど、その段取りを図面と施工計画から起こして渡せる人の値打ちが上がっていくはず。 https://t.co/xGZSaHYtkm",
-   "text_preview": "テスラのロゴを付けた人型ロボットが、片手で釘を押さえて、もう片方の手で金づちを振って、木の枠を組んでいく動画が190万回見られてる。 https://t.co/xGZSaHYtkm",
-   "text_source": "note_tweet",
-   "created_at": "2026-11-26T11:40:24+00:00",
-   "metrics": {
-    "bookmark_count": 0,
-    "impression_count": 1057,
-    "like_count": 1,
-    "quote_count": 0,
-    "reply_count": 0,
-    "retweet_count": 0
-   },
-   "is_reply": false,
-   "is_quote": true
-  },
-  {
-   "id": 2125917457177342313,
-   "text": "https://t.co/6UL1k4H0VR",
-   "text_preview": "https://t.co/6UL1k4H0VR",
-   "text_source": "text",
-   "created_at": "2026-11-26T11:39:54+00:00",
-   "metrics": {
-    "bookmark_count": 0,
-    "impression_count": 341,
-    "like_count": 0,
-    "quote_count": 0,
-    "reply_count": 0,
-    "retweet_count": 0
-   },
-   "is_reply": false,
-   "is_quote": false
-  },
-  {
-   "id": 2125917370829168805,
-   "text": "実行予算を組んで協力会社に発注する準備まで、AIを使って試した動画をYouTubeで公開しました。\nRC造7階の共同住宅の見積内訳書や工程表と、協力会社の見積9枚（Excel・PDF・FAXが3枚ずつ）を渡すと、AIは約14分で見積比較表・実行予算・22工種の発注の一覧・注文書の下書きを作りました。\n仕込んだ見積落ちや重複など16か所は全部見つかり、比べる金額も9件とも正解と1円まで一致し、項目をそろえて計算し直すと、鉄筋と型枠で一番安い会社が入れ替わりました。\n実務でどこまで任せられて、どこを人が確かめて決めるべきかは、本編で解説しています。",
-   "text_preview": "実行予算を組んで協力会社に発注する準備まで、AIを使って試した動画をYouTubeで公開しました。\nRC造7階の共同住宅の見積内訳書や工程表と、協力会社の見積9枚（Excel・PDF・FAXが3枚ずつ）を渡すと、AIは約14分で見積比較表・実行予算・22工種の発注の一覧・注文書の下書きを作りました。 https://t.co/0kWBr0mtOG",
-   "text_source": "note_tweet",
-   "created_at": "2026-11-26T11:39:33+00:00",
-   "metrics": {
-    "bookmark_count": 3,
-    "impression_count": 699,
-    "like_count": 2,
-    "quote_count": 0,
-    "reply_count": 2,
-    "retweet_count": 0
-   },
-   "is_reply": false,
-   "is_quote": false
-  },
-  {
-   "id": 2125894709214327295,
-   "text": "■補足\n・図面は自作のデモ図面で、架空の物流倉庫です（ドックの長さ29.4m・前面道路9.0m）\n・10t車の寸法（全長11.95m・前2軸と後2軸・最小回転半径10.0m）と、すき間の基準300mmは仮定です\n・バースごとに後退の走らせ方6,500通りを試し、両隣に車が止まっている状態で判定しました。出庫も同じ基準です\n・バース前の奥行きが20.9m→21.1mで、要るバースの幅は4.40m→4.15m。台数を決めていたのは、ドックの長さより奥行きでした\n・余裕を見るなら通路3.4m（すき間492mm）の案もあります。WB7.3mの大きめの車では当初の6台も変更案も基準を下回るので、来る車種での試走が前提です\n・動画はAutoCAD 2027 for MacをAIが操作した実際の画面の早送りです",
-   "text_preview": "■補足\n・図面は自作のデモ図面で、架空の物流倉庫です（ドックの長さ29.4m・前面道路9.0m）\n・10t車の寸法（全長11.95m・前2軸と後2軸・最小回転半径10.0m）と、すき間の基準300mmは仮定です",
-   "text_source": "note_tweet",
-   "created_at": "2026-11-26T10:09:30+00:00",
-   "metrics": {
-    "bookmark_count": 0,
-    "impression_count": 289,
-    "like_count": 1,
-    "quote_count": 0,
-    "reply_count": 0,
-    "retweet_count": 0
-   },
-   "is_reply": false,
-   "is_quote": false
-  },
-  {
-   "id": 2125894623088546078,
-   "text": "AutoCADをAIに操作させたら、同じ倉庫にトラックがもう1台着けられた。\n渡したのは倉庫の配置図と、10tウイング車の寸法、構内の通路の条件。\nAIは後退で入る軌跡を1台ずつ確かめて、小型車の通路を20cm細くし、バースを6台から7台に描き直した。\nただ、すき間は基準300mmに対して347mm。 https://t.co/wGCiEielQG",
-   "text_preview": "AutoCADをAIに操作させたら、同じ倉庫にトラックがもう1台着けられた。\n渡したのは倉庫の配置図と、10tウイング車の寸法、構内の通路の条件。\nAIは後退で入る軌跡を1台ずつ確かめて、小型車の通路を20cm細くし、バースを6台から7台に描き直した。\nただ、すき間は基準300mmに対して347mm。 https://t.co/wGCiEielQG",
-   "text_source": "text",
-   "created_at": "2026-11-26T10:09:10+00:00",
-   "metrics": {
-    "bookmark_count": 4,
-    "impression_count": 1437,
-    "like_count": 5,
-    "quote_count": 0,
-    "reply_count": 2,
-    "retweet_count": 2
-   },
-   "is_reply": false,
-   "is_quote": false
-  },
-  {
-   "id": 2125832301422776333,
-   "text": "■補足\n・図面は自作のデモ図面で、建物は架空です（RC造3階建て事務所の2階床、18.0×12.6m、スラブ厚180、階高3,500）\n・使ったのは無料のオープンソースの text-to-cad（MIT）。AIがモデルの台本を書いてCADを組み、当たりはCADの干渉チェックで部品どうしの重なりを数えています（1組＝2つの部品の重なり）\n・支保工の条件は仮定です（合板t12、根太□-50×50@300、大引□-50×100@900、パイプサポート@900、梁下の大引は梁から250張り出す）\n・支柱の高さは3,320で3.5m未満。設計荷重による強度の照査と根がらみの割付は別に必要で、組立図（安衛則240条）のたたき台という位置づけです",
-   "text_preview": "@900 ■補足\n・図面は自作のデモ図面で、建物は架空です（RC造3階建て事務所の2階床、18.0×12.6m、スラブ厚180、階高3,500）\n・使ったのは無料のオープンソースの",
-   "text_source": "note_tweet",
-   "created_at": "2026-11-26T06:01:31+00:00",
-   "metrics": {
-    "bookmark_count": 0,
-    "impression_count": 349,
-    "like_count": 3,
-    "quote_count": 0,
-    "reply_count": 0,
-    "retweet_count": 0
-   },
-   "is_reply": false,
-   "is_quote": false
-  },
-  {
-   "id": 2125832215062049177,
-   "text": "梁伏図を渡したら、AIが無料のCADで型枠支保工を組んで、当たり166組を0にした。\n渡したのは自作の梁伏図1枚と、支保工の条件4行。\n@900で並べた1回目は166組が当たり、AIが梁際を梁の面から400に組み直して0組・サポート450本。動画でなく開けるCADデータ。\n8割は梁際のサポート。梁下の大引が250張り出していた。",
-   "text_preview": "梁伏図を渡したら、AIが無料のCADで型枠支保工を組んで、当たり166組を0にした。\n渡したのは自作の梁伏図1枚と、支保工の条件4行。\n@900で並べた1回目は166組が当たり、AIが梁際を梁の面から400に組み直して0組・サポート450本。動画でなく開けるCADデータ。 https://t.co/5VdR0eC73r",
-   "text_source": "note_tweet",
-   "created_at": "2026-11-26T06:01:10+00:00",
-   "metrics": {
-    "bookmark_count": 9,
-    "impression_count": 2647,
-    "like_count": 28,
-    "quote_count": 0,
-    "reply_count": 2,
-    "retweet_count": 2
-   },
-   "is_reply": false,
-   "is_quote": false
-  },
-  {
-   "id": 2125797447633109168,
-   "text": "Mac mini買った。\n\nこれまではMacBookにAIを夜通し回してもらっていたけど、PC熱くなるし、消耗するし、持ち出すと止まるしで地味にストレスだった。\nこれからはMac miniを事務所に置いて、24時間稼働で仕事をお願いしていきます。\n\n小さいのに、社員が一人増えた気分。 https://t.co/cMFJiUxPfE",
-   "text_preview": "Mac mini買った。\n\nこれまではMacBookにAIを夜通し回してもらっていたけど、PC熱くなるし、消耗するし、持ち出すと止まるしで地味にストレスだった。\nこれからはMac miniを事務所に置いて、24時間稼働で仕事をお願いしていきます。\n\n小さいのに、社員が一人増えた気分。 https://t.co/cMFJiUxPfE",
-   "text_source": "text",
-   "created_at": "2026-11-26T03:43:01+00:00",
-   "metrics": {
-    "bookmark_count": 0,
-    "impression_count": 514,
-    "like_count": 2,
-    "quote_count": 0,
-    "reply_count": 0,
-    "retweet_count": 0
-   },
-   "is_reply": false,
-   "is_quote": false
-  },
-  {
-   "id": 2125744664372511190,
-   "text": "下地に手をかける職人も、かけない職人も、平米単価は同じだ。\n\nクロスでも左官でも塗装でも、手間請けは面積で払われる。パテを2回しごいて継ぎ目を消した壁も、1回で済ませて照明を当てると段が見える壁も、同じ1平米として数えられる。\n\n単価が同じなら、稼ぐ方法は1つしか残らない。\n\n面積をこなすことだ。工期も詰まっていて、丁寧にやる職人ほど1日の手取りが減る。腕の差が表に出るのは、次も声がかかるかどうかくらいで、それも職長や監督の目と記憶に頼っている。紙にも単価にも残らない。\n\n丁寧さが値段にならないのは、職人のせいでも元請けのせいでもないと思う。仕上がりの差を、誰が見ても同じ数字で測る手段がなかっただけだ。\n\nここがAIで変わり始めている。配筋の写真からかぶりを読んで、足りない所に実測値を書き込むところまでは、僕もAIにやらせて試している。壁の不陸や継ぎ目の段も、同じやり方で写真から数字にできるようになると思う。\n\n仕上がりが数字で残れば、平米単価の横に品質の項目を立てられる。面積をこなした人ではなく、手をかけた人に払う値付けは、AIが検査を引き受けるところから始まると思う。",
-   "text_preview": "下地に手をかける職人も、かけない職人も、平米単価は同じだ。\n\nクロスでも左官でも塗装でも、手間請けは面積で払われる。パテを2回しごいて継ぎ目を消した壁も、1回で済ませて照明を当てると段が見える壁も、同じ1平米として数えられる。\n\n単価が同じなら、稼ぐ方法は1つしか残らない。",
-   "text_source": "note_tweet",
-   "created_at": "2026-11-26T00:13:17+00:00",
-   "metrics": {
-    "bookmark_count": 0,
-    "impression_count": 633,
-    "like_count": 2,
-    "quote_count": 0,
-    "reply_count": 1,
-    "retweet_count": 0
-   },
-   "is_reply": false,
-   "is_quote": false
-  },
-  {
-   "id": 2125721056732414315,
-   "text": "■補足\n・配筋図も写真もデモ用に作ったものです（基礎梁を3DCGで組み、スマホで撮った想定で描きました）。建物は実在しません\n・読み取りは、答えを知らない別のAIに図面1枚と写真4枚だけを渡して行いました。3Dの実寸は南32・北68で、AIの読みは34・68。あばら筋の位置は16本で差が最大8mmでした\n・判定はかぶりが最小40（公共建築工事標準仕様書の土に接する梁）、ピッチは@200±20（この回の取り決め）です\n・Jw_cadはMacのWine上の8.01bを実際に操作した画面です（早送り）",
-   "text_preview": "■補足\n・配筋図も写真もデモ用に作ったものです（基礎梁を3DCGで組み、スマホで撮った想定で描きました）。建物は実在しません\n・読み取りは、答えを知らない別のAIに図面1枚と写真4枚だけを渡して行いました。3Dの実寸は南32・北68で、AIの読みは34・68。あばら筋の位置は16本で差が最大8mmでした",
-   "text_source": "note_tweet",
-   "created_at": "2026-11-25T22:39:28+00:00",
-   "metrics": {
-    "bookmark_count": 1,
-    "impression_count": 311,
-    "like_count": 1,
-    "quote_count": 0,
-    "reply_count": 0,
-    "retweet_count": 0
-   },
-   "is_reply": false,
-   "is_quote": false
-  },
-  {
-   "id": 2125720970157863127,
-   "text": "配筋図と配筋写真を渡したら、AIがJw_cadにかぶり不足の所を描き込んだ。\n渡したのは基礎梁1本の配筋図と、スケールを当てた写真4枚だけ。AIが目盛りを読み、ずれた所と実測値を赤で入れた。\n直尺の上では44でOKに見えた南面のかぶりも、斜めから撮った分を補正して34と読み直している。\n配筋検査のたたき台にはなる。",
-   "text_preview": "配筋図と配筋写真を渡したら、AIがJw_cadにかぶり不足の所を描き込んだ。\n渡したのは基礎梁1本の配筋図と、スケールを当てた写真4枚だけ。AIが目盛りを読み、ずれた所と実測値を赤で入れた。\n直尺の上では44でOKに見えた南面のかぶりも、斜めから撮った分を補正して34と読み直している。 https://t.co/aORTgX0viL",
-   "text_source": "note_tweet",
-   "created_at": "2026-11-25T22:39:07+00:00",
-   "metrics": {
-    "bookmark_count": 7,
-    "impression_count": 2495,
-    "like_count": 21,
-    "quote_count": 0,
-    "reply_count": 2,
-    "retweet_count": 2
-   },
-   "is_reply": false,
-   "is_quote": false
-  },
-  {
-   "id": 2125548655805600009,
-   "text": "AIが最初から組み込まれた無料のBlender、Angelo 2.1に、スキャンした3Dをきれいな四角い面に組み直すリトポロジーという機能が入りました。\n\n元は英語の投稿です。AngeloはBlenderをもとにしたオープンソースのソフトで、作りたい物を文章で伝えると、AIが画面の中で一緒に1手ずつ組んでいきます。今回の2.1は、ざっくり作った形を仕上げまで持っていくための更新だそうです。\n\n現場や既存の建物をスキャンした3Dは、そのままだと細かい面がびっしり並んでいて、部材を足したり動かしたりするのに向きません。ここが整えば、改修や増築の現況3Dを、施工の段取りを確かめる土台として使いやすくなります。\n\n僕も工程表と仮設計画図をAIに渡してBlenderで1日ずつ動かしたら、クレーンと打設が重なる日が4日見つかりました。これを図面からではなく、今ある現場のスキャンから始められるのが次の段階だと思います。 https://t.co/3AVLIaSxGm",
-   "text_preview": "AIが最初から組み込まれた無料のBlender、Angelo 2.1に、スキャンした3Dをきれいな四角い面に組み直すリトポロジーという機能が入りました。 https://t.co/3AVLIaSxGm",
-   "text_source": "note_tweet",
-   "created_at": "2026-11-25T11:14:24+00:00",
-   "metrics": {
-    "bookmark_count": 0,
-    "impression_count": 658,
-    "like_count": 1,
-    "quote_count": 0,
-    "reply_count": 2,
-    "retweet_count": 0
-   },
-   "is_reply": false,
-   "is_quote": true
-  },
-  {
-   "id": 2125532118151553087,
-   "text": "■補足\n・図面は自作のデモ図面で、川も護岸も架空です（曲がりの内岸の護岸L=50m、鋼矢板Ⅲ型の一重・自立式、非出水期）\n・当初の線は「受働崩壊面が床掘りの法にかからない離れ（8.08m）」を、いちばん厳しい断面で決めて一律の幅（基礎工の前面から12.5m）にしたものです\n・AI案は設計便覧の「矢板から法肩まで根入れ長以上」に施工誤差0.5mを足して寄せ、掘られる分は地盤を下げたとみなして根入れを取り直しています。一部の矢板は0.5m長くなります\n・発注図の特記を変える案なので、実際は発注者・河川管理者との協議と照査が要ります。水位・土質・透水係数は仮定です\n・動画はAutoCAD 2027 for MacをAIが操作した実際の画面の早送りです",
-   "text_preview": "■補足\n・図面は自作のデモ図面で、川も護岸も架空です（曲がりの内岸の護岸L=50m、鋼矢板Ⅲ型の一重・自立式、非出水期）\n・当初の線は「受働崩壊面が床掘りの法にかからない離れ（8.08m）」を、いちばん厳しい断面で決めて一律の幅（基礎工の前面から12.5m）にしたものです",
-   "text_source": "note_tweet",
-   "created_at": "2026-11-25T10:08:42+00:00",
-   "metrics": {
-    "bookmark_count": 0,
-    "impression_count": 452,
-    "like_count": 0,
-    "quote_count": 0,
-    "reply_count": 0,
-    "retweet_count": 0
-   },
-   "is_reply": false,
-   "is_quote": false
-  },
-  {
-   "id": 2125532031358734801,
-   "text": "AutoCADをAIに操作させたら、同じ川の仮締切で鋼矢板が2割減った。\n渡したのは護岸の平面図・横断図と、施工時期の水位、河床の土質、矢板の型式。\n法肩に沿って線を内側へ寄せ、289枚が224枚に。ポンプも1台減った。\nただし法肩から根入れ長＋0.5mは残す。これ以上寄せると根入れが効かない。 https://t.co/X0k3oh3VI3",
-   "text_preview": "AutoCADをAIに操作させたら、同じ川の仮締切で鋼矢板が2割減った。\n渡したのは護岸の平面図・横断図と、施工時期の水位、河床の土質、矢板の型式。\n法肩に沿って線を内側へ寄せ、289枚が224枚に。ポンプも1台減った。\nただし法肩から根入れ長＋0.5mは残す。これ以上寄せると根入れが効かない。 https://t.co/X0k3oh3VI3",
-   "text_source": "text",
-   "created_at": "2026-11-25T10:08:21+00:00",
-   "metrics": {
-    "bookmark_count": 14,
-    "impression_count": 3916,
-    "like_count": 34,
-    "quote_count": 0,
-    "reply_count": 3,
-    "retweet_count": 3
-   },
-   "is_reply": false,
-   "is_quote": false
-  },
-  {
-   "id": 2125382860890841184,
-   "text": "目視、常駐・専任、定期検査。人がいる前提のルールを、国がAI前提で点検し直す方向で動き出した。\n\nデジタル庁のAI・デジタル改革推進専門調査会、11/24の第1回の資料を読んだ。年末までにまとめるアクションプランの対象に、医療・介護・運輸と並んで建設が入ってる。\n\n建設に関係しそうなところは3つ。\n・人が目で見る、現地にいる、決まった間隔で検査する、とやり方まで決めているルールを、府省庁をまたいで点検する。AIやカメラで同じ安全性・品質が出せるなら置き換えられるようにする方向\n\n・改革原則の案に、AIで人と同等以上の精度・安全性が確認できたら原則としてその技術を使う、と書いてある\n\n・技術者の専任が一定の要件で2現場まで兼任できるようになった件も、見直しの事例として載ってた。全建加盟企業の約2割で兼任の実績があるそう\n\n配筋検査や巡回をAIで見る話が、試しの段階から制度の話に移ってきた。\nルールが変わってから準備しても遅いので、今のうちに自社の検査や書類をAIでやってみて、人と比べた数字を残しておく会社が強いと思う。\nhttps://t.co/ddLmVucTdI",
-   "text_preview": "目視、常駐・専任、定期検査。人がいる前提のルールを、国がAI前提で点検し直す方向で動き出した。\n\nデジタル庁のAI・デジタル改革推進専門調査会、11/24の第1回の資料を読んだ。年末までにまとめるアクションプランの対象に、医療・介護・運輸と並んで建設が入ってる。",
-   "text_source": "note_tweet",
-   "created_at": "2026-11-25T00:15:36+00:00",
-   "metrics": {
-    "bookmark_count": 3,
-    "impression_count": 753,
-    "like_count": 2,
-    "quote_count": 0,
-    "reply_count": 0,
     "retweet_count": 0
    },
    "is_reply": false,
@@ -1637,104 +1688,224 @@
  ],
  "account": {
   "username": "akionionio",
-  "followers": 2930,
-  "following": 516,
-  "tweet_count": 3252
+  "followers": 3186,
+  "following": 518,
+  "tweet_count": 3365
  },
  "engage_7d": {
-  "replies": 1,
-  "quotes": 14,
-  "total": 15,
+  "replies": 20,
+  "quotes": 15,
+  "total": 35,
   "items": [
    {
-    "kind": "quote",
-    "id": 2129747874347127295,
-    "text": "図面には160mm、形を測ると158mm。AI CADのこのずれは、描いた線をAI自身に測らせて、基準まであと何mmかを毎回数字で出させれば見落とさずに済みます",
-    "created_at": "2026-12-07T01:20:36+00:00"
+    "kind": "reply",
+    "id": 2132383235443503610,
+    "text": "@oji_ai_hire ありがとうございます。何を手放したかを最後に書く決まり、いいですね。案を見る人が判断しやすくなりそうです。",
+    "created_at": "2026-12-14T07:52:35+00:00"
    },
    {
     "kind": "quote",
-    "id": 2129410422713549265,
-    "text": "Google Maps Platformが、3億件を超える場所のデータを、MCPやREST経由でどのAIにも渡せる地図ツールを正式に出しました。\n\n建設でまず効",
-    "created_at": "2026-12-06T02:59:41+00:00"
-   },
-   {
-    "kind": "quote",
-    "id": 2129071993320513819,
-    "text": "現場終わりの夜にやっていた工務店の見積作業が、AIで体感10分の1の時間になった、という声が出ています。\n\n施主さんの検討は、見積が早く届いた会社から始まります",
-    "created_at": "2026-12-05T04:34:54+00:00"
+    "id": 2132367184441802842,
+    "text": "8階建てのオフィスビルの空調・給排水・電気・消防設備を、6つのAIエージェントが4.5時間で設計して、配管は24kmになったそうです。しかも線は1本も引かず、P",
+    "created_at": "2026-12-14T06:48:48+00:00"
    },
    {
     "kind": "reply",
-    "id": 2129071875242492102,
-    "text": "@takigen200ban ご質問ありがとうございます。設計図では梁の手前でダクトが分かれていて孔が多かったので、1本のまま梁を越えて、越えてから2つに分けた",
-    "created_at": "2026-12-05T04:34:25+00:00"
+    "id": 2132356577697177643,
+    "text": "@matsukunima ありがとうございます！関係者みんなが同じ映像を見ながら話せると、工程の説明もぐっと楽になりそうですよね。",
+    "created_at": "2026-12-14T06:06:40+00:00"
    },
    {
     "kind": "quote",
-    "id": 2128709327284498649,
-    "text": "3D CADのデータを渡すと2Dの図面を起こすHappyCADが、人型ロボット1台分の図面100枚（部品95枚・組立5枚）を全部出した、という発表が出ています。",
-    "created_at": "2026-12-04T04:33:47+00:00"
+    "id": 2132317374875586634,
+    "text": "知り合いの飲食店のPOSや注文、シフト、勤怠管理まで、AIで3時間ほどで作ってしまったそうです。\n\n建設で同じことをやるなら、まずは職人さんの手配表からです。明",
+    "created_at": "2026-12-14T03:30:53+00:00"
+   },
+   {
+    "kind": "reply",
+    "id": 2132264954636161430,
+    "text": "@m_sagami 引用ありがとうございます。設計でできることが増えているのは、図面を渡してみて僕も感じました。文章も深くなったとのこと、試してみます。",
+    "created_at": "2026-12-14T00:02:35+00:00"
+   },
+   {
+    "kind": "reply",
+    "id": 2132074610862768140,
+    "text": "@HakutoPeach1 ありがとうございます。設計が確認寄りになる流れはありそうですね。今回は架空のデモ図面で試しましたが、実際の図面をどこまで渡すかは大事",
+    "created_at": "2026-12-13T11:26:13+00:00"
+   },
+   {
+    "kind": "reply",
+    "id": 2132074591145382017,
+    "text": "@Yasnuk 海田さん、引用ありがとうございます！画面に映らない職人の会話から危ないワイヤーを拾ってきたのは、僕も驚きました。",
+    "created_at": "2026-12-13T11:26:09+00:00"
    },
    {
     "kind": "quote",
-    "id": 2128639743999230026,
-    "text": "中小企業がAIを使っていない理由の1位は、予算ではなく、活用する業務がイメージできない（63.4%）。中小企業庁の資料に載っている数字です。\n\n僕がAutoCA",
-    "created_at": "2026-12-03T23:57:17+00:00"
+    "id": 2131985466639646875,
+    "text": "ClaudeのチャットとClaude Codeが1つになりそうです。統合版と従来版を切り替える、まだ表示されていないスイッチが見つかったそうです。\n\n建設の人が",
+    "created_at": "2026-12-13T05:32:00+00:00"
    },
    {
     "kind": "quote",
-    "id": 2128421921352232967,
-    "text": "政府が支援する投資案件の建設で、AI活用が要件になるらしい。これまでAIは余裕がある会社が試すものだったけど、要件になると仕事を取るための条件になる。\n\n4.8",
-    "created_at": "2026-12-03T09:31:44+00:00"
+    "id": 2131980936669712501,
+    "text": "人型ロボット2台が、脚立と電動工具を使って家の壁パネルを取り付けていく動画が出回っています。\n\n本物かどうかとは別に、建て方をロボットに任せるなら、渡す物は図面",
+    "created_at": "2026-12-13T05:14:00+00:00"
    },
    {
     "kind": "quote",
-    "id": 2128420806552379479,
-    "text": "寸法をあとから変えられるパラメトリックなCADモデルを、AIが作る品質と速さは、もう人を超えた。設計ソフトを開発している側から、そう言い切る投稿が出ました。\n\n",
-    "created_at": "2026-12-03T09:27:19+00:00"
+    "id": 2131922439454224620,
+    "text": "駅で適当に撮った動画をGPT-6.3に投げたら、音と映像から設備の異常らしい所まで指摘してきたそうです。\n\n現場で効いてくるのは、映像に映らない所まで拾えること",
+    "created_at": "2026-12-13T01:21:33+00:00"
    },
    {
     "kind": "quote",
-    "id": 2128408131642556737,
-    "text": "ETH Zurich（スイスの工科大学）の自律ショベルHEAPが、石と解体コンクリートの塊938個で、長さ65m・高さ6mの擁壁を組んだという動画が回っています",
-    "created_at": "2026-12-03T08:36:57+00:00"
+    "id": 2131921042025439255,
+    "text": "産業プラントの点群を、きれいに構造化されたBIMまで10時間未満で起こした、というPlamoの動画です。\n\n改修の現況モデルがこの速さで出るなら、一番効くのは着",
+    "created_at": "2026-12-13T01:16:00+00:00"
+   },
+   {
+    "kind": "reply",
+    "id": 2131890813017989607,
+    "text": "@mepbim_gsan 引用ありがとうございます。AIに細かく指示できていない部分に人が気づく必要がある、という点は本当にその通りだと思います。規模が大きくな",
+    "created_at": "2026-12-12T23:15:53+00:00"
+   },
+   {
+    "kind": "reply",
+    "id": 2131715807793287217,
+    "text": "@ukihiro41 ありがとうございます。動画からCAD化、できたら本当に助かりますよね。僕も気になっているので、どこまでいけるかデモでやってみます！",
+    "created_at": "2026-12-12T11:40:28+00:00"
+   },
+   {
+    "kind": "reply",
+    "id": 2131613265327534172,
+    "text": "@33339999g ありがとうございます。現場ごとの書式のクセ、本当にそうなんです。アプリに書式を合わせるより、自社の書式にAIを合わせるほうが早いと思ってい",
+    "created_at": "2026-12-12T04:53:00+00:00"
    },
    {
     "kind": "quote",
-    "id": 2128297527602798851,
-    "text": "LiDARで測った現場の点群を、1:1の実寸・センチ単位の3Dに組み直すRacine-Lidarが発表されました。\n\n送電線をLiDARで撮ったデータの公開ベン",
-    "created_at": "2026-12-03T01:17:27+00:00"
+    "id": 2131564998237585462,
+    "text": "使っている2割だけAIで作って、SaaSを解約する。建設会社でこれが最初に起きるのは、施工管理アプリの中でも、自社の書式に合わせ込んでいる日報や写真台帳の部分だ",
+    "created_at": "2026-12-12T01:41:12+00:00"
    },
    {
     "kind": "quote",
-    "id": 2128281544389497109,
-    "text": "元SpaceXの2人が立ち上げて2年のTerraFirmaが、約454億円を調達しました。ロボット建機を売るのではなく、自分たちで工事を請け負って、売上は約14",
-    "created_at": "2026-12-03T00:13:56+00:00"
+    "id": 2131216009067696238,
+    "text": "Instinct Roboticsが、プログラムもCADファイルも無しで、鋳物を置いてスタートを押すだけで動く工場ロボットを発表しました。\n\n建設から見て面白い",
+    "created_at": "2026-12-11T02:34:27+00:00"
+   },
+   {
+    "kind": "reply",
+    "id": 2131215965732110535,
+    "text": "@d2ojp ありがとうございます。業界より先に、会社ごとに規格化が進んでいるんですね。メタ設計ができるかどうかで売上に差が出るというのは、とても納得です。",
+    "created_at": "2026-12-11T02:34:16+00:00"
+   },
+   {
+    "kind": "reply",
+    "id": 2131215932664287658,
+    "text": "@hage_ossan ありがとうございます。まさにその違いだと思います。AIできれいに描けても、実物を見たことがあるかどうかで、聞かれたときに答えられるかが変",
+    "created_at": "2026-12-11T02:34:09+00:00"
+   },
+   {
+    "kind": "reply",
+    "id": 2131181810872959225,
+    "text": "@shima3a ありがとうございます。聞かれたことをAIで答えて次に活かす流れで、早く当たり前になりそうですね。僕は、そのとき若手が理由を自分の言葉で話せるか",
+    "created_at": "2026-12-11T00:18:33+00:00"
+   },
+   {
+    "kind": "reply",
+    "id": 2131177863433068547,
+    "text": "@KatsuhiroKU 引用ありがとうございます。検証してるの？と聞かれて答えられないのが、まさに心配しているところです。なぜそう描いたかを自分で話せるかが大",
+    "created_at": "2026-12-11T00:02:52+00:00"
+   },
+   {
+    "kind": "reply",
+    "id": 2131177838170755507,
+    "text": "@d2ojp ありがとうございます。ドアのハンドルですらメーカーごとに違うのは、本当にそうですね。建材の規格がそろえば、設計図から施工図までつなげやすくなりそう",
+    "created_at": "2026-12-11T00:02:46+00:00"
    },
    {
     "kind": "quote",
-    "id": 2128051855687295187,
-    "text": "2Dの図面をPDFやDXF、スマホの写真で渡すと、寸法をあとから変えられる3D CAD（STEP形式）を組み立てて、図面の寸法と1つずつ照合までするZUMEN ",
-    "created_at": "2026-12-02T09:01:14+00:00"
+    "id": 2131177808856764799,
+    "text": "GoogleのGemini Transcribe 1とTranscribe Live 1は、通話や長時間の録音向けに作られた文字起こしモデルです。\n\n現場の録音",
+    "created_at": "2026-12-11T00:02:39+00:00"
+   },
+   {
+    "kind": "reply",
+    "id": 2130996661929537892,
+    "text": "@d2ojp コメントありがとうございます。なぜこうなるかを計算の過程ごと残しておくのは大事ですね。開戸だけで設定が200ヶ所を超えるとは、作り込みがすごいです",
+    "created_at": "2026-12-10T12:02:50+00:00"
+   },
+   {
+    "kind": "reply",
+    "id": 2130967890769940828,
+    "text": "@tasoya87 引用ありがとうございます。住宅の現場で展開図と重ねて照合できたら、確認がかなり楽になりそうですね。",
+    "created_at": "2026-12-10T10:08:31+00:00"
    },
    {
     "kind": "quote",
-    "id": 2128051449628340333,
-    "text": "深圳に5日行った方のまとめで、ロボットを貸し出して、必要なときだけ作業してもらうサービスがもう始まっていると書かれています。\n\n建設でこれが来たとき、頼む側に要",
-    "created_at": "2026-12-02T08:59:37+00:00"
+    "id": 2130955153520136573,
+    "text": "監視カメラの映像を切れ目なく見て、覚えたまま質問に答えるモデル、Span-03が出ました。使い道の例には、制限区域に誰か入っていないか、が挙がっています。\n\n現",
+    "created_at": "2026-12-10T09:17:54+00:00"
+   },
+   {
+    "kind": "reply",
+    "id": 2130941375764177227,
+    "text": "@HakutoPeach1 引用ありがとうございます。梁下のクリアや断熱材の扱いみたいに、決めごとを言葉にして渡せると、若手もなぜそう描いたか答えやすくなりそう",
+    "created_at": "2026-12-10T08:23:09+00:00"
+   },
+   {
+    "kind": "reply",
+    "id": 2130903867269550107,
+    "text": "@hage_ossan おっしゃる通り、交通規制は間違えると周りへの影響が大きいので丸投げはできないですね。AIの案を人が確かめて直す使い方を考えています。",
+    "created_at": "2026-12-10T05:54:06+00:00"
+   },
+   {
+    "kind": "reply",
+    "id": 2130903833010470999,
+    "text": "@KomGoat ありがとうございます。デモの範囲ですが、シャッターのケースを避けて北へ抜けるところまで読めたのは僕も驚きました。",
+    "created_at": "2026-12-10T05:53:58+00:00"
    },
    {
     "kind": "quote",
-    "id": 2127898460917752023,
-    "text": "スマホで撮った家や倉庫を、実寸の3Dデータにして、OBJやFBXで書き出せるEcho-3 Meshが今日公開されました。アプリとAPIで使えます。\n\n改修の現況",
-    "created_at": "2026-12-01T22:51:42+00:00"
+    "id": 2130879155139236030,
+    "text": "鉄骨の組立品にiPad ProでCADモデルを重ねる出荷前検査、Easy Checkは、精度が1mあたり1mmで、1部材2分未満だそうです。\n\n12mの梁なら1",
+    "created_at": "2026-12-10T04:15:55+00:00"
    },
    {
     "kind": "quote",
-    "id": 2127603979349839881,
-    "text": "Baidu（中国の検索大手）が、どんな画像でも、線や図形を1本ずつ直せるSVGというデータに変換するAI、Unlimited-SVGを無料で公開しました。\n\n・",
-    "created_at": "2026-12-01T03:21:32+00:00"
+    "id": 2130851899494760809,
+    "text": "Googleが、Workspace上で動くGemini Agentと、仕事ごとに特化したAI同僚minisを発表しました。会社向けはもう使えて、個人向けはもうす",
+    "created_at": "2026-12-10T02:27:36+00:00"
+   },
+   {
+    "kind": "reply",
+    "id": 2130851651519234381,
+    "text": "@ggjbovb6 ご質問ありがとうございます。住宅の間取りはまだ投稿していませんが、条件を渡して案を出してもらう流れは今回と近いので、試してみたいテーマです。",
+    "created_at": "2026-12-10T02:26:37+00:00"
+   },
+   {
+    "kind": "reply",
+    "id": 2130851627951423540,
+    "text": "@HakutoPeach1 引用ありがとうございます。おっしゃる通り、何を短くしたいか、何を優先するかの決め方しだいで、出てくるルートも変わってきそうですね。",
+    "created_at": "2026-12-10T02:26:32+00:00"
+   },
+   {
+    "kind": "quote",
+    "id": 2130816374847258816,
+    "text": "Nano Banana 3が、Gemini APIなどでSVG出力を選ぶと、1枚の画像ではなくレイヤーに分かれたベクターで返すようになりました。\n\n工務店や設計",
+    "created_at": "2026-12-10T00:06:27+00:00"
+   },
+   {
+    "kind": "quote",
+    "id": 2130496427092848859,
+    "text": "GitHubにあるオープンソースのBIMアプリを、MCPでChatGPTやClaudeにつないで、そのまま作業できるそうです。\n\nBIMはこれまで、ソフトの年額",
+    "created_at": "2026-12-09T02:55:05+00:00"
+   },
+   {
+    "kind": "quote",
+    "id": 2130150605784256649,
+    "text": "年額2,820ドルのSOLIDWORKSの横で、AIがCLIやMCPから直接動かせる、寸法をあとから変えられるCADがオープンソースで出て、GitHubのスター",
+    "created_at": "2026-12-08T04:00:55+00:00"
    }
   ]
  }
