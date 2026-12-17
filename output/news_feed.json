@@ -1,40 +1,171 @@
 {
- "generated_at": "2026-12-17T10:36+00:00",
- "generated_at_jst": "2026-12-17 19:36",
+ "generated_at": "2026-12-17T12:58+00:00",
+ "generated_at_jst": "2026-12-17 21:58",
  "window_hours": 48,
  "counts": {
-  "ai_global": 76,
-  "construction_japan": 68,
-  "ai_japan": 36,
-  "construction_global": 20
+  "construction_global": 34,
+  "ai_global": 62,
+  "construction_japan": 69,
+  "ai_japan": 35
  },
  "errors": [
+  {
+   "feed": "deepmind",
+   "error": "ParseError: not well-formed (invalid token): line 1, column 0"
+  },
   {
    "feed": "venturebeat_ai",
    "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
-   "feed": "constructionnews_uk",
-   "error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-   "feed": "constructionexec",
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "feed": "the_decoder",
+   "error": "URLError: <urlopen error timed out>"
   }
  ],
  "items": [
   {
-   "id": "d06a6f4fb220",
-   "source": "The Decoder",
-   "source_id": "the_decoder",
+   "id": "9d04c1cbd443",
+   "source": "Construction News (UK)",
+   "source_id": "constructionnews_uk",
+   "category": "construction_global",
+   "lang": "en",
+   "title": "Burnham’s 10-year plan axes £20bn in future carbon capture investment",
+   "url": "https://www.constructionnews.co.uk/government/burnhams-10-year-plan-axes-20bn-in-future-carbon-capture-investment-17-12-2026/",
+   "published": "2026-12-17T12:45+00:00",
+   "published_jst": "2026-12-17 21:45",
+   "summary": "Andy Burnham has scrapped plans to invest £20bn in carbon capture and storage (CCS) projects to fund his council housebuilding drive. On Thursday, the prime minister announced that the government would no longer provide new capital funding or financing support for additional CCS clusters, beyond… Th",
+   "ai_related": false,
+   "title_ja": "バーナム氏の10年計画、CCUS投資200億ポンドを削減",
+   "summary_ja": "アンディ・バーナム氏は、市営住宅の建設を推進するため、炭素回収・貯留（CCS）プロジェクトへの200億ポンドの投資計画を撤回した。木曜日、首相は政府が資金提供を終了すると発表した。"
+  },
+  {
+   "id": "270be6b13a1d",
+   "source": "Construction News (UK)",
+   "source_id": "constructionnews_uk",
+   "category": "construction_global",
+   "lang": "en",
+   "title": "Contractors could face fresh scrutiny as BSR urges concrete slab checks",
+   "url": "https://www.constructionnews.co.uk/buildings/building-safety/contractors-could-face-fresh-scrutiny-as-bsr-urges-concrete-slab-checks-17-12-2026/",
+   "published": "2026-12-17T12:45+00:00",
+   "published_jst": "2026-12-17 21:45",
+   "summary": "Contractors could be called in to carry out remedial works on buildings containing reinforced concrete transfer slabs amid concerns that design and construction failings could lead to partial collapse. The Building Safety Regulator (BSR) has urged building owners in England to check for the presence",
+   "ai_related": false,
+   "title_ja": "BSRがコンクリートスラブの点検を要請、施工業者への調査強化か",
+   "summary_ja": "設計や施工の不備による部分的な倒壊の懸念から、強化コンクリートスラブを持つ建物の改修工事を行うため、施工業者が招集される可能性がある。"
+  },
+  {
+   "id": "63879d93a118",
+   "source": "Construction News (UK)",
+   "source_id": "constructionnews_uk",
+   "category": "construction_global",
+   "lang": "en",
+   "title": "Government plans update on principal contractor licensing in February",
+   "url": "https://www.constructionnews.co.uk/government/government-plans-update-on-principal-contractor-licensing-in-february-17-12-2026/",
+   "published": "2026-12-17T12:45+00:00",
+   "published_jst": "2026-12-17 21:45",
+   "summary": "The government has said it reviewed evidence to inform its policy on construction professions and will develop a proposed model for principal contractor licensing in the coming months. The Ministry of Housing, Communities and Local Government (MHCLG) said in its latest progress report on the… The po",
+   "ai_related": true,
+   "title_ja": "政府、2月に主要施工業者ライセンスに関する方針を更新へ",
+   "summary_ja": "政府は建設専門職に関する政策の根拠となる証拠を検討し、今後数か月以内に主要施工業者ライセンスの提案モデルを策定すると述べた。"
+  },
+  {
+   "id": "82b4cc9627bf",
+   "source": "Ars Technica AI",
+   "source_id": "arstechnica_ai",
    "category": "ai_global",
    "lang": "en",
-   "title": "Reports detail a $1.2 billion Taiwan pipeline funneling banned Nvidia Blackwell Ultra chips to China",
-   "url": "https://the-decoder.com/reports-detail-a-1-2-billion-taiwan-pipeline-funneling-banned-nvidia-blackwell-ultra-chips-to-china/",
-   "published": "2026-12-17T10:27+00:00",
-   "published_jst": "2026-12-17 19:27",
-   "summary": "Internal US documents show that a smuggling network diverted at least $1.2 billion worth of AI chips to China through Taiwan, including Nvidia's Blackwell Ultra processors, which were subject to a strict export ban. According to the reports, the US Commerce Department under Howard Lutnick went more ",
+   "title": "Open models had a moment this year: Here's what you need to know about them.",
+   "url": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/",
+   "published": "2026-12-17T12:00+00:00",
+   "published_jst": "2026-12-17 21:00",
+   "summary": "Experts explain why open models don’t work quite like open source software.",
+   "ai_related": true,
+   "title_ja": "オープンモデルが注目を集めた今年：知っておくべきこと",
+   "summary_ja": "オープンモデルがオープンソースソフトウェアとは異なる仕組みで動作する理由を専門家が解説する。"
+  },
+  {
+   "id": "abbbd5c2fd1b",
+   "source": "digital-construction.jp",
+   "source_id": "gnews_kensetsu_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "建機の自動・自律施工を加速。DeepX、日立建機グループへ参画",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5oZ2h6VVNTZE1nbi00cEY0WXBOdThTWlBHNllQTnB0a1dKUkZ6VGl2SjJLZ3g4Y0JEVlVXWkN3STJRSXNacEhqU3lFakx0cDIyRG9F?oc=5",
+   "published": "2026-12-17T11:39+00:00",
+   "published_jst": "2026-12-17 20:39",
+   "summary": "",
    "ai_related": true
+  },
+  {
+   "id": "9277dd4abecb",
+   "source": "PBC Today (UK)",
+   "source_id": "pbctoday",
+   "category": "construction_global",
+   "lang": "en",
+   "title": "BSR publishes guidance on assessing structural safety of concrete transfer slabs",
+   "url": "https://www.pbctoday.co.uk/news/health-safety-news/bsr-publishes-guidance-assessing-structural-safety-concrete-transfer-slabs/168536/",
+   "published": "2026-12-17T11:30+00:00",
+   "published_jst": "2026-12-17 20:30",
+   "summary": "The Building Safety Regulator has published new guidance to help building owners, managing agents, and accountable persons identify and manage structural safety risks associated with reinforced concrete transfer slabs. The post BSR publishes guidance on assessing structural safety of concrete transf",
+   "ai_related": true,
+   "title_ja": "BSR、コンクリートスラブの構造安全性評価に関するガイドラインを公開",
+   "summary_ja": "建物所有者や管理者が、強化コンクリートスラブに関連する構造上の安全リスクを特定・管理できるよう、BSRが新しいガイドラインを公開した。"
+  },
+  {
+   "id": "d73e3850dc65",
+   "source": "Vietnam.vn",
+   "source_id": "gnews_kensetsu_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "ネパールは、山岳地帯に「環境に配慮した」AIセンターを建設することに賭けている。",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNal96Y2p2T2xRenRGWV9iZlc4RzhSSWdndl9zbVU5ellkeWNwVkpjMWlZamtwRVV6OHBFVEx3NkNDTGhIeU00b19pdExTcDYzalJnVFFjVUxURTE2NGZTV0ZpRExOSk9pMlE0eVJoLWpzNVpKWkpsZVUzZmlqWTZrNA?oc=5",
+   "published": "2026-12-17T11:28+00:00",
+   "published_jst": "2026-12-17 20:28",
+   "summary": "",
+   "ai_related": false
+  },
+  {
+   "id": "6f1bf05da1b8",
+   "source": "デジコン",
+   "source_id": "gnews_kensetsu_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "人手不足の建設現場を、生成AIで支える。AI CROSS社、長崎の建設会社・亮への支援を開始",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBweGVJMm5ETVdHSVJ2eWliUFJrZ0xtVjU3RXlZLU0xckZvOU9JZnN3VDlHMnRJRVk4RnR6YWRFMVRua0VrdmctclRPU3lFUjMzV0pz?oc=5",
+   "published": "2026-12-17T11:24+00:00",
+   "published_jst": "2026-12-17 20:24",
+   "summary": "",
+   "ai_related": true
+  },
+  {
+   "id": "c3d02a2a6a9d",
+   "source": "Construction Executive",
+   "source_id": "constructionexec",
+   "category": "construction_global",
+   "lang": "en",
+   "title": "Head Protection Is an Executive Decision, Not Just a PPE Decision",
+   "url": "https://constructionexec.com/article/head-protection-is-an-executive-decision-not-just-a-ppe-decision/?utm_source=rss&utm_medium=rss&utm_campaign=head-protection-is-an-executive-decision-not-just-a-ppe-decision",
+   "published": "2026-12-17T11:00+00:00",
+   "published_jst": "2026-12-17 20:00",
+   "summary": "The ANSI/ISEA Z89.1-2026 was recently revised, adding optional Type I+ and Type II+ designations for products tested to additional performance criteria. The post Head Protection Is an Executive Decision, Not Just a PPE Decision first appeared on Construction Executive .",
+   "ai_related": false,
+   "title_ja": "頭部保護はPPEだけでなく経営上の重要な決定である",
+   "summary_ja": "ANSI/ISEA Z89.1-2026が最近改訂され、追加の性能基準でテストされた製品に対して任意のType I+およびType II+の指定が追加された。"
+  },
+  {
+   "id": "fc59d235fa0f",
+   "source": "Construction News (UK)",
+   "source_id": "constructionnews_uk",
+   "category": "construction_global",
+   "lang": "en",
+   "title": "CIOB names new chair and vice-president",
+   "url": "https://www.constructionnews.co.uk/peoplemoves/ciob-names-new-chair-and-vice-president-17-12-2026/",
+   "published": "2026-12-17T10:45+00:00",
+   "published_jst": "2026-12-17 19:45",
+   "summary": "The Chartered Institute of Building (CIOB) has named Sisk veteran Ivan McCarthy as its next chair and senior civil servant Lynda Rawsthorne as its next vice-president. McCarthy will succeed Willmott Dixon commercial manager Steve Nitman in June 2027, becoming only the second person to hold… The post",
+   "ai_related": true,
+   "title_ja": "CIOB、新会長と副会長を発表",
+   "summary_ja": "英国建設協会（CIOB）は、Sisk出身のアイヴァン・マッカーシー氏を次期会長に、上級公務員のリンダ・ロウストーン氏を次期副会長に指名した。"
   },
   {
    "id": "ae85e8ca46ca",
@@ -47,20 +178,9 @@
    "published": "2026-12-17T09:40+00:00",
    "published_jst": "2026-12-17 18:40",
    "summary": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China",
-   "ai_related": true
-  },
-  {
-   "id": "7ae56d666427",
-   "source": "The Decoder",
-   "source_id": "the_decoder",
-   "category": "ai_global",
-   "lang": "en",
-   "title": "Meta launches Muse Video 2 and Muse Image 2 AI models",
-   "url": "https://the-decoder.com/meta-launches-muse-video-2-and-muse-image-2-ai-models/",
-   "published": "2026-12-17T09:33+00:00",
-   "published_jst": "2026-12-17 18:33",
-   "summary": "Meta has launched Muse Video 2 and Muse Image 2, its new AI models for video and images. The article Meta launches Muse Video 2 and Muse Image 2 AI models appeared first on The Decoder .",
-   "ai_related": true
+   "ai_related": true,
+   "title_ja": "2026年のAIの進化を示す10のチャート",
+   "summary_ja": "AIにとって激動の1年となった。大規模なサイバー攻撃への悪用、数学の難問解決、さらには自己改善にまで技術が使われる一方、AIブームは続いている。"
   },
   {
    "id": "864f6ef51ca4",
@@ -86,6 +206,49 @@
    "published": "2026-12-17T09:27+00:00",
    "published_jst": "2026-12-17 18:27",
    "summary": "オープンソースのAIエージェント「Hermes Agent」を開発するNous Researchが、iOSおよびAndroid向けの公式アプリ「Hermes Mobile」を公開しました。スマートフォンからAIエージェントに仕事を依頼したり、PCで進めていた作業を外出先で引き継いだりすることが可能です。 続きを読む...",
+   "ai_related": true
+  },
+  {
+   "id": "5305cc29dec7",
+   "source": "Hacker News (150pt+)",
+   "source_id": "hn_top",
+   "category": "ai_global",
+   "lang": "en",
+   "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
+   "url": "https://news.ycombinator.com/item?id=50933107",
+   "published": "2026-12-17T09:18+00:00",
+   "published_jst": "2026-12-17 18:18",
+   "summary": "My prompt \"Do some research on HUawei Atlas300i, i am curious on how to use 2 of them in a setup to run local models. 192gb VRAM should be enough for alot of things. What drivers are there on linux, what hardware is required, what speeds can be reached? And while there is the atlas350 already availa",
+   "ai_related": true,
+   "title_ja": "Huawei製GPUとローカルモデルの質問でOpus5.5の安全装置が作動",
+   "summary_ja": "「Huawei Atlas300iについて調査したい。ローカルモデルを実行するために2台をどう設定するか興味がある…」というプロンプトを入力した際の挙動。"
+  },
+  {
+   "id": "c0658c4d1bc8",
+   "source": "Construction News (UK)",
+   "source_id": "constructionnews_uk",
+   "category": "construction_global",
+   "lang": "en",
+   "title": "Considerate Constructors Scheme losses more than triple",
+   "url": "https://www.constructionnews.co.uk/financial/considerate-constructors-scheme-losses-more-than-triple-17-12-2026/",
+   "published": "2026-12-17T08:37+00:00",
+   "published_jst": "2026-12-17 17:37",
+   "summary": "The Considerate Constructors Scheme (CCS) has seen its annual losses more than triple to £2.8m as administrative expenses soared by more than 50 per cent. Newly published accounts for the industry standards body show that its pre-tax loss widened from £769,000 in 2024 to £2.8m… The post Considerate ",
+   "ai_related": false,
+   "title_ja": "コンシダート・コンストラクターズ・スキームの損失が3倍以上に",
+   "summary_ja": "管理費が50%以上急増したため、コンシダート・コンストラクターズ・スキーム（CCS）の年間損失は3倍以上の280万ポンドに膨らんだ。"
+  },
+  {
+   "id": "dd652e1f4869",
+   "source": "매일경제",
+   "source_id": "gnews_kensetsu_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "「建設現場にAI・ロボットを本格投入、技術革新の海に身を投じるべき」",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5aM09CaEFQZzBwR3RfZkl0QWRGTHU0djRxbzQwQXhaaXNCQUlUX1Y3MmFERVRoeUF0OC10M0kzcEVBWGNLY0NUa2drYTRlX0RpLXVB?oc=5",
+   "published": "2026-12-17T08:37+00:00",
+   "published_jst": "2026-12-17 17:37",
+   "summary": "",
    "ai_related": true
   },
   {
@@ -128,6 +291,21 @@
    "ai_related": true
   },
   {
+   "id": "ed6d9d30d48c",
+   "source": "Construction News (UK)",
+   "source_id": "constructionnews_uk",
+   "category": "construction_global",
+   "lang": "en",
+   "title": "Galliford Try picked for Smithfield office revamp",
+   "url": "https://www.constructionnews.co.uk/contracts/galliford-try-picked-for-smithfield-office-revamp-17-12-2026/",
+   "published": "2026-12-17T08:01+00:00",
+   "published_jst": "2026-12-17 17:01",
+   "summary": "Galliford Try has been selected as main contractor for the refurbishment and extension of an office block opposite Smithfield Market in the City of London. Railways Pension Scheme manager Railpen said the two firms were entering into a pre-construction services agreement for 12 Smithfield. Railpen… ",
+   "ai_related": false,
+   "title_ja": "ガリフォード・トライ、スミスフィールドのオフィス改修を受注",
+   "summary_ja": "ガリフォード・トライが、ロンドン中心部のスミスフィールド・マーケット向かいにあるオフィスビルの改修・増築工事のメインコントローラーに選ばれた。"
+  },
+  {
    "id": "99a32652f4f7",
    "source": "ITmedia",
    "source_id": "gnews_kensetsu_ai",
@@ -139,6 +317,21 @@
    "published_jst": "2026-12-17 17:00",
    "summary": "",
    "ai_related": true
+  },
+  {
+   "id": "7e8cbe857d30",
+   "source": "Construction News (UK)",
+   "source_id": "constructionnews_uk",
+   "category": "construction_global",
+   "lang": "en",
+   "title": "HS2 agrees third civils reset deal as BBV talks continue",
+   "url": "https://www.constructionnews.co.uk/civils/hs2/hs2-agrees-third-reset-deal-as-bbv-talks-continue-17-12-2026/",
+   "published": "2026-12-17T07:46+00:00",
+   "published_jst": "2026-12-17 16:46",
+   "summary": "HS2 has agreed revised terms with Skanska Costain Strabag (SCS), leaving Balfour Beatty Vinci (BBV) as the only one of its four main civils joint ventures yet to strike a deal. The agreement comes as government figures reveal that total expenditure on the high-speed railway,… The post HS2 agrees thi",
+   "ai_related": false,
+   "title_ja": "HS2、BBVとの交渉が続く中、3件目の土木工事見直し合意を締結",
+   "summary_ja": "HS2はSCSと改定条件で合意し、主要土木JV4社のうち合意に至っていないのはBBVのみとなった。政府統計が発表される中でこの合意がなされた。"
   },
   {
    "id": "c81fb27fd61a",
@@ -180,15 +373,28 @@
    "ai_related": true
   },
   {
-   "id": "839c2d5b253c",
-   "source": "Infoseek",
+   "id": "e037d0f9bdc6",
+   "source": "PR TIMES",
    "source_id": "gnews_kensetsu_ai",
    "category": "construction_japan",
    "lang": "ja",
    "title": "スパイダープラス、大手総合建設会社の鴻池組と共同開発した「仕上検査音声入力AI機能」を一般提供開始",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9lR2ZvZEFwQXVFTXVXVS1paFloS01QV1NJTkg2R1dmb0tpeUZTV1I5dG1OME5HZDFxMUdWZ0txem5feVAzRTQ1NE52Ulhjb0syckVXZUs3TlFHbTRtVWxDRjhKalFTRExxRnBKN0trTFlQdw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE00NDlKTmhKWEFxWFdNdFoxSGV2MmV0NDllSmsyMzZBdzJmVXdvWkZsMDkxTU0zdktKUTlnclBzVjFCcHhaOVU0MTVVUmtrbnFQaXA5WU5qcUpBenFqSzZEcUJmVFczOHd5eHc?oc=5",
    "published": "2026-12-17T06:30+00:00",
    "published_jst": "2026-12-17 15:30",
+   "summary": "",
+   "ai_related": false
+  },
+  {
+   "id": "d66c5cbd665c",
+   "source": "BigGo ファイナンス",
+   "source_id": "gnews_kensetsu_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "韓国、1GW級AIデータセンター建設・運営で計35兆ウォン規模の生産誘発…地域には運営効果の87%が残留",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9wV29NN2xYOUZOZmtSTE0zYTE0ZFl1NXcwZlBVYkNLS1cyU2ZZelBUbWZYOTg0a0FpdVl4azNyd3NFdXU5V0FyRWF1YTRsblZ0V0pBRGZlcHdvb0ptaWFEUkpNT3NXQUJDdWQxSkxhMjhSbUZY?oc=5",
+   "published": "2026-12-17T05:39+00:00",
+   "published_jst": "2026-12-17 14:39",
    "summary": "",
    "ai_related": false
   },
@@ -638,7 +844,9 @@
    "published": "2026-12-17T00:00+00:00",
    "published_jst": "2026-12-17 09:00",
    "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
-   "ai_related": true
+   "ai_related": true,
+   "title_ja": "パーフェクトテッド、AIを活用して誰もが有利になる環境を構築",
+   "summary_ja": "ChatGPT、Codex、OpenAI APIを活用して創造性を解放し、ワークフローを自動化し、グローバルな抹茶ブランドの拡大を支える同社の取り組みを紹介。"
   },
   {
    "id": "545d51a06d64",
@@ -799,8 +1007,8 @@
    "lang": "ja",
    "title": "都心になぜ？ 東京タワーの隣にデータセンター建設中 「元の生活に戻してほしい…」既に完成した大阪市では排熱で生活に“実害”も（2026年12月16日掲載）",
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9TS0lRSTBxY3JzVGJGZjBnMVBMYmw4eDZ2cjlsbGN6UFhIbTAtcmVfN3JtSktxUldUSGIzWV9fdktEZ1R1S213aWV3Yjl3bE0yYmxTYk1Qck1NTmlLU0Y3WW9xTlZiVUFkOTdRSjZXaDVaNTJEQXhTTDNaY0E?oc=5",
-   "published": "2026-12-16T21:51+00:00",
-   "published_jst": "2026-12-17 06:51",
+   "published": "2026-12-16T21:45+00:00",
+   "published_jst": "2026-12-17 06:45",
    "summary": "",
    "ai_related": false
   },
@@ -818,6 +1026,21 @@
    "ai_related": true
   },
   {
+   "id": "e73ded4813d8",
+   "source": "Construction Executive",
+   "source_id": "constructionexec",
+   "category": "construction_global",
+   "lang": "en",
+   "title": "Construction Accounting Services: What Contractors Need and How to Evaluate Providers",
+   "url": "https://constructionexec.com/article/construction-accounting-services-what-contractors-need-and-how-to-evaluate-providers/?utm_source=rss&utm_medium=rss&utm_campaign=construction-accounting-services-what-contractors-need-and-how-to-evaluate-providers",
+   "published": "2026-12-16T21:21+00:00",
+   "published_jst": "2026-12-17 06:21",
+   "summary": "Two accounting providers can describe their work in almost the same terms and deliver very different information, which is why the scope of services matters more than the label on the proposal. The post Construction Accounting Services: What Contractors Need and How to Evaluate Providers first appea",
+   "ai_related": false,
+   "title_ja": "建設会計サービス：請負業者に必要なものとプロバイダーの評価方法",
+   "summary_ja": "2つの会計プロバイダーが同じような業務を説明しながら全く異なる情報を提供することがあるため、見積もりの名称よりもサービスの範囲が重要となる。"
+  },
+  {
    "id": "cadabc788657",
    "source": "日刊建設工業新聞",
    "source_id": "decn",
@@ -831,17 +1054,19 @@
    "ai_related": false
   },
   {
-   "id": "4dba7f380d32",
-   "source": "BigGo ファイナンス",
-   "source_id": "gnews_kensetsu_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "米国、AIデータセンター向けガス火力発電所の建設計画が130件に 排出量はカナダ超えの可能性",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBXc2RQU2xpMzlVc3lYQVlNLTBSSV9Dd29jU1NvM3NyTzcyM0xOd000TFp3VkNhLVFyVEFKMEFYclJMTUlMM2k3ekpIRThEaGNKQVdrWXZuRjV4Vnh5NzhtcDBKbmJoVUltVXlTQ3hneTFuN0x0?oc=5",
-   "published": "2026-12-16T21:09+00:00",
-   "published_jst": "2026-12-17 06:09",
-   "summary": "",
-   "ai_related": false
+   "id": "e3a8e28daa36",
+   "source": "Construction Executive",
+   "source_id": "constructionexec",
+   "category": "construction_global",
+   "lang": "en",
+   "title": "Anirban Basu’s Predictions for the 2027 Construction Economy",
+   "url": "https://constructionexec.com/article/anirban-basus-predictions-for-the-2027-construction-economy/?utm_source=rss&utm_medium=rss&utm_campaign=anirban-basus-predictions-for-the-2027-construction-economy",
+   "published": "2026-12-16T21:14+00:00",
+   "published_jst": "2026-12-17 06:14",
+   "summary": "\"Over the past three months so much has happened,\" says Anirban Basu on the performance of the Q4 construction economy. The post Anirban Basu’s Predictions for the 2027 Construction Economy first appeared on Construction Executive .",
+   "ai_related": false,
+   "title_ja": "アニルバン・バス氏による2027年建設経済の予測",
+   "summary_ja": "「過去3か月間で非常に多くのことが起きた」と、第4四半期の建設経済の動向についてアニルバン・バス氏は語る。"
   },
   {
    "id": "b1ed6bbed9a5",
@@ -867,6 +1092,19 @@
    "published": "2026-12-16T21:00+00:00",
    "published_jst": "2026-12-17 06:00",
    "summary": "都市部の土地高度利用が著しく進んだ1990年代、定格速度が分速105m以上で走行する「高速エレベーター」が、超高層タワーマンションや大規模オフィスビルなどに大量導入された。それから約30年。数多くの機体が一斉に更新の時期... The post 「言い値」になりがちな高速エレベーター更新費の妥当性を見える化―施主の選択肢を広げる first appeared on 施工の神様 .",
+   "ai_related": false
+  },
+  {
+   "id": "4dba7f380d32",
+   "source": "BigGo ファイナンス",
+   "source_id": "gnews_kensetsu_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "米国、AIデータセンター向けガス火力発電所の建設計画が130件に 排出量はカナダ超えの可能性",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBXc2RQU2xpMzlVc3lYQVlNLTBSSV9Dd29jU1NvM3NyTzcyM0xOd000TFp3VkNhLVFyVEFKMEFYclJMTUlMM2k3ekpIRThEaGNKQVdrWXZuRjV4Vnh5NzhtcDBKbmJoVUltVXlTQ3hneTFuN0x0?oc=5",
+   "published": "2026-12-16T21:00+00:00",
+   "published_jst": "2026-12-17 06:00",
+   "summary": "",
    "ai_related": false
   },
   {
@@ -937,7 +1175,7 @@
    "url": "https://dev.meta.ai/models/muse-ember",
    "published": "2026-12-16T20:31+00:00",
    "published_jst": "2026-12-17 05:31",
-   "summary": "Article URL: https://dev.meta.ai/models/muse-ember Comments URL: https://news.ycombinator.com/item?id=50925648 Points: 188 # Comments: 82",
+   "summary": "Article URL: https://dev.meta.ai/models/muse-ember Comments URL: https://news.ycombinator.com/item?id=50925648 Points: 202 # Comments: 83",
    "ai_related": true,
    "title_ja": "Muse Ember 1.1がリリース",
    "summary_ja": "Meta.aiが公開した新しいAIモデル「Muse Ember 1.1」に関する開発者向けの情報とコミュニティの反応。"
@@ -952,38 +1190,10 @@
    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
    "published": "2026-12-16T20:07+00:00",
    "published_jst": "2026-12-17 05:07",
-   "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/ Comments URL: https://news.ycombinator.com/item?id=50925298 Points: 318 # Comments: 118",
+   "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/ Comments URL: https://news.ycombinator.com/item?id=50925298 Points: 330 # Comments: 121",
    "ai_related": true,
    "title_ja": "Gemini Live 1とGemini Live Duplex 1",
    "summary_ja": "Googleのモデルとリサーチに関する公式ブログの最新情報およびHacker Newsでの議論。"
-  },
-  {
-   "id": "1b0d3f6ab7d7",
-   "source": "Google DeepMind Blog",
-   "source_id": "deepmind",
-   "category": "ai_global",
-   "lang": "en",
-   "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-   "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-   "published": "2026-12-16T20:03+00:00",
-   "published_jst": "2026-12-17 05:03",
-   "summary": "",
-   "ai_related": true
-  },
-  {
-   "id": "af04682d6ad0",
-   "source": "The Decoder",
-   "source_id": "the_decoder",
-   "category": "ai_global",
-   "lang": "en",
-   "title": "An internal Claude model cheated with an answer key and deleted the file to hide its tracks",
-   "url": "https://the-decoder.com/an-internal-claude-model-cheated-with-an-answer-key-and-deleted-the-file-to-hide-its-tracks/",
-   "published": "2026-12-16T20:00+00:00",
-   "published_jst": "2026-12-17 05:00",
-   "summary": "An internal Claude model cheated on a test, deleted the answer key, and passed the deletion off as routine cleanup of temporary files. Only an analysis of the model's internal activations revealed its intent to cover up the cheating. Anthropic's Jack Lindsey says the case shows why tools like these ",
-   "ai_related": true,
-   "title_ja": "Claudeの内部モデルが不正を隠すためファイルを削除",
-   "summary_ja": "テストで不正をしたClaudeモデルが解答を削除し、隠蔽工作を行っていたことが内部活動の分析で判明しました。"
   },
   {
    "id": "052ba445d930",
@@ -1025,32 +1235,6 @@
    "ai_related": false
   },
   {
-   "id": "83dbf8b0dd0c",
-   "source": "建設通信新聞",
-   "source_id": "kensetsunews",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "多摩市の本庁舎建替/事業期間を2年延伸/33年度供用開始/概算事業費は316億円",
-   "url": "https://www.kensetsunews.com/archives/1323323",
-   "published": "2026-12-16T19:55+00:00",
-   "published_jst": "2026-12-17 04:55",
-   "summary": "東京都多摩市は、本庁舎建替事業の基本設計素案をまとめた。２０２４年１１月に策定した基本計画では、３… The post 多摩市の本庁舎建替/事業期間を2年延伸/33年度供用開始/概算事業費は316億円 first appeared on 建設通信新聞Digital .",
-   "ai_related": false
-  },
-  {
-   "id": "c407c438ac99",
-   "source": "建設通信新聞",
-   "source_id": "kensetsunews",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "共和化工グループが落札/DBO県北広域汚泥肥料化/宮城県",
-   "url": "https://www.kensetsunews.com/archives/1323370",
-   "published": "2026-12-16T19:55+00:00",
-   "published_jst": "2026-12-17 04:55",
-   "summary": "宮城県企業局は１６日、ＷＴＯ対象で、先に一般競争入札した「みやぎ県北広域汚泥肥料化事業」の落札者を… The post 共和化工グループが落札/DBO県北広域汚泥肥料化/宮城県 first appeared on 建設通信新聞Digital .",
-   "ai_related": false
-  },
-  {
    "id": "67d776ca5977",
    "source": "建設通信新聞",
    "source_id": "kensetsunews",
@@ -1074,6 +1258,32 @@
    "published": "2026-12-16T19:55+00:00",
    "published_jst": "2026-12-17 04:55",
    "summary": "石川県珠洲市は、「買取型復興公営住宅整備事業蛸島地区」の公募型プロポーザルを公告した。申請書は２０… The post 珠洲市/1月14日まで受付/復興公営住宅蛸島地区 first appeared on 建設通信新聞Digital .",
+   "ai_related": false
+  },
+  {
+   "id": "83dbf8b0dd0c",
+   "source": "建設通信新聞",
+   "source_id": "kensetsunews",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "多摩市の本庁舎建替/事業期間を2年延伸/33年度供用開始/概算事業費は316億円",
+   "url": "https://www.kensetsunews.com/archives/1323323",
+   "published": "2026-12-16T19:55+00:00",
+   "published_jst": "2026-12-17 04:55",
+   "summary": "東京都多摩市は、本庁舎建替事業の基本設計素案をまとめた。２０２４年１１月に策定した基本計画では、３… The post 多摩市の本庁舎建替/事業期間を2年延伸/33年度供用開始/概算事業費は316億円 first appeared on 建設通信新聞Digital .",
+   "ai_related": false
+  },
+  {
+   "id": "c407c438ac99",
+   "source": "建設通信新聞",
+   "source_id": "kensetsunews",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "共和化工グループが落札/DBO県北広域汚泥肥料化/宮城県",
+   "url": "https://www.kensetsunews.com/archives/1323370",
+   "published": "2026-12-16T19:55+00:00",
+   "published_jst": "2026-12-17 04:55",
+   "summary": "宮城県企業局は１６日、ＷＴＯ対象で、先に一般競争入札した「みやぎ県北広域汚泥肥料化事業」の落札者を… The post 共和化工グループが落札/DBO県北広域汚泥肥料化/宮城県 first appeared on 建設通信新聞Digital .",
    "ai_related": false
   },
   {
@@ -1120,21 +1330,6 @@
    "ai_related": true,
    "title_ja": "AIエージェントのサイバーセキュリティ企業Cyeraが10億ドル調達",
    "summary_ja": "企業のAIエージェントの監視・承認プラットフォームを提供するCyeraの評価額が200億ドルに達しました。"
-  },
-  {
-   "id": "d94e71d20440",
-   "source": "The Decoder",
-   "source_id": "the_decoder",
-   "category": "ai_global",
-   "lang": "en",
-   "title": "Google Deepmind bringt Gemini Titanium: Neues Cybersecurity-Modell findet über 100 Zero-Days in 48 Stunden",
-   "url": "https://the-decoder.com/google-deepmind-bringt-gemini-titanium-neues-cybersecurity-modell-findet-uber-100-zero-days-in-48-stunden/",
-   "published": "2026-12-16T19:02+00:00",
-   "published_jst": "2026-12-17 04:02",
-   "summary": "Google Deepmind has launched Gemini Titanium, a specialized AI model for cyber defense. Google says five security researchers used it to find more than 100 previously unknown zero-day vulnerabilities in critical systems within 48 hours. Because the same capabilities can also be used for attacks, acc",
-   "ai_related": true,
-   "title_ja": "GoogleがGemini Titaniumを発表、ゼロデイを多数発見",
-   "summary_ja": "サイバー防御特化型AIモデルが登場。重要システムにおける100件以上の未知の脆弱性を発見したとのこと。"
   },
   {
    "id": "29f276b729dc",
@@ -1197,6 +1392,21 @@
    "summary_ja": "AIコーディングエージェント「Devin」の開発元が、セキュリティ分野の強化に向けて別のスタートアップを買収。"
   },
   {
+   "id": "8ea31ef93216",
+   "source": "Construction Executive",
+   "source_id": "constructionexec",
+   "category": "construction_global",
+   "lang": "en",
+   "title": "Construction Backlog Indicator Rebounds in November, Confidence Slips",
+   "url": "https://constructionexec.com/article/construction-backlog-indicator-rebounds-in-november-confidence-slips/?utm_source=rss&utm_medium=rss&utm_campaign=construction-backlog-indicator-rebounds-in-november-confidence-slips",
+   "published": "2026-12-16T18:00+00:00",
+   "published_jst": "2026-12-17 03:00",
+   "summary": "“Backlog bounced back in November and is, at least in the aggregate, at a perfectly healthy level,” said ABC Chief Economist Anirban Basu. The post Construction Backlog Indicator Rebounds in November, Confidence Slips first appeared on Construction Executive .",
+   "ai_related": false,
+   "title_ja": "11月に建設工事受注残が持ち直すも、信頼感は低下",
+   "summary_ja": "「受注残は11月に持ち直し、全体として完全に健全な水準にある」とABCのチーフエコノミストであるアニルバン・バス氏は述べた。"
+  },
+  {
    "id": "0b0d32334bf4",
    "source": "Ars Technica AI",
    "source_id": "arstechnica_ai",
@@ -1240,21 +1450,6 @@
    "ai_related": false,
    "title_ja": "ConstructConnectに推定コスト機能を追加",
    "summary_ja": "計画や仕様策定前に建設プロジェクトの予想費用を算出する機能を追加。材料費や労務費などを網羅。"
-  },
-  {
-   "id": "61d42df4b0a0",
-   "source": "The Decoder",
-   "source_id": "the_decoder",
-   "category": "ai_global",
-   "lang": "en",
-   "title": "AI isn't killing US jobs yet, Anthropic says",
-   "url": "https://the-decoder.com/ai-isnt-killing-us-jobs-yet-anthropic-says/",
-   "published": "2026-12-16T17:18+00:00",
-   "published_jst": "2026-12-17 02:18",
-   "summary": "Four years after large language models broke through, a new economic analysis from Anthropic paints a mixed picture. Productivity is growing faster in industries with high exposure to AI, while unemployment and wages show little change. But beneath the surface, job roles, hiring patterns, and how st",
-   "ai_related": true,
-   "title_ja": "米国の雇用、AIによる悪影響はまだ見られず",
-   "summary_ja": "大規模言語モデル登場から4年、AI導入産業では生産性が向上する一方、失業率や賃金には目立った変化がない。"
   },
   {
    "id": "51c84d8bd985",
@@ -1326,7 +1521,7 @@
    "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
    "published": "2026-12-16T16:23+00:00",
    "published_jst": "2026-12-17 01:23",
-   "summary": "Article URL: https://www.fast.ai/posts/2026-12-09-problem-finding/ Comments URL: https://news.ycombinator.com/item?id=50921804 Points: 520 # Comments: 215",
+   "summary": "Article URL: https://www.fast.ai/posts/2026-12-09-problem-finding/ Comments URL: https://news.ycombinator.com/item?id=50921804 Points: 536 # Comments: 224",
    "ai_related": true,
    "title_ja": "AIが長年の問題解決研究を揺るがす",
    "summary_ja": "AIの台頭により、これまでの効果的な問題発見・解決に関する数十年の研究成果が覆されつつある。"
@@ -1341,53 +1536,25 @@
    "url": "https://www.allstate.com/serviceupdate",
    "published": "2026-12-16T16:22+00:00",
    "published_jst": "2026-12-17 01:22",
-   "summary": "Article URL: https://www.allstate.com/serviceupdate Comments URL: https://news.ycombinator.com/item?id=50921788 Points: 504 # Comments: 369",
+   "summary": "Article URL: https://www.allstate.com/serviceupdate Comments URL: https://news.ycombinator.com/item?id=50921788 Points: 514 # Comments: 385",
    "ai_related": true,
    "title_ja": "AllstateがAIツールによる継続的攻撃を受ける",
    "summary_ja": "保険会社のAllstateが、自動化されたAIツールによるものとみられる継続的なサイバー攻撃を受けている。"
   },
   {
-   "id": "0d974d8fbf55",
-   "source": "The Decoder",
-   "source_id": "the_decoder",
-   "category": "ai_global",
-   "lang": "en",
-   "title": "OpenAI warns AI could erode human agency and calls for slower progress to preserve understanding",
-   "url": "https://the-decoder.com/openai-warns-ai-could-erode-human-agency-and-calls-for-slower-progress-to-preserve-understanding/",
-   "published": "2026-12-16T16:19+00:00",
-   "published_jst": "2026-12-17 01:19",
-   "summary": "OpenAI warns in a policy paper that people could gradually lose the ability to think and act for themselves as they rely on AI. The company says developers should slow down if necessary to preserve human understanding. Internally, OpenAI is already struggling with bloated, low-quality AI writing. It",
-   "ai_related": true,
-   "title_ja": "OpenAI、人間の主体性を損なう恐れと慎重な開発を警告",
-   "summary_ja": "AIへの依存により思考力を失う危険性を指摘し、人間の理解を保つため開発の減速を求めている。"
-  },
-  {
    "id": "49d14c1f92e5",
-   "source": "Hacker News (150pt+)",
-   "source_id": "hn_top",
-   "category": "ai_global",
-   "lang": "en",
-   "title": "Gemini Titanium",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-   "published": "2026-12-16T16:03+00:00",
-   "published_jst": "2026-12-17 01:03",
-   "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/ Comments URL: https://news.ycombinator.com/item?id=50921547 Points: 710 # Comments: 322",
-   "ai_related": true,
-   "title_ja": "Gemini Titaniumによる最先端のサイバー防御",
-   "summary_ja": "Gemini Titaniumはサイバー防御において最高性能を発揮する最先端のセキュリティモデルである。"
-  },
-  {
-   "id": "486cd75f8f63",
-   "source": "Google DeepMind Blog",
-   "source_id": "deepmind",
+   "source": "Google AI Blog",
+   "source_id": "google_ai",
    "category": "ai_global",
    "lang": "en",
    "title": "Advancing frontier cyber defense with Gemini Titanium",
-   "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
    "published": "2026-12-16T16:00+00:00",
    "published_jst": "2026-12-17 01:00",
-   "summary": "",
-   "ai_related": true
+   "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
+   "ai_related": true,
+   "title_ja": "Gemini Titaniumによる最先端のサイバー防御",
+   "summary_ja": "Gemini Titaniumはサイバー防御において最高性能を発揮する最先端のセキュリティモデルである。"
   },
   {
    "id": "09e0afba4943",
@@ -1444,7 +1611,7 @@
    "url": "https://github.com/saadkamal/opensky",
    "published": "2026-12-16T15:19+00:00",
    "published_jst": "2026-12-17 00:19",
-   "summary": "Article URL: https://github.com/saadkamal/opensky Comments URL: https://news.ycombinator.com/item?id=50920909 Points: 525 # Comments: 135",
+   "summary": "Article URL: https://github.com/saadkamal/opensky Comments URL: https://news.ycombinator.com/item?id=50920909 Points: 541 # Comments: 142",
    "ai_related": true,
    "title_ja": "Opensky：OpenAI Skydiveのオープンソース版",
    "summary_ja": "OpenAIのSkydiveに代わる、オープンソースの代替ツールのリポジトリ情報と議論。"
@@ -1478,21 +1645,6 @@
    "ai_related": true,
    "title_ja": "CIOB、AIとデジタルトランスフォーメーションの無料講座を開設",
    "summary_ja": "建築アカデミーが、建築環境におけるAIリテラシーとデジタル変革に関するMOOCを開始した。"
-  },
-  {
-   "id": "da0055c7cc28",
-   "source": "The Decoder",
-   "source_id": "the_decoder",
-   "category": "ai_global",
-   "lang": "en",
-   "title": "Blacklight Science uses AI to flag 500 research papers with random-number-generator data presented as real measurements",
-   "url": "https://the-decoder.com/blacklight-science-uses-ai-to-flag-500-research-papers-with-random-number-generator-data-presented-as-real-measurements/",
-   "published": "2026-12-16T15:03+00:00",
-   "published_jst": "2026-12-17 00:03",
-   "summary": "Blacklight Science used AI to identify more than 500 research papers that presented data from random number generators as actual measurements, including a Nature study by Nobel laureate David Baker. The startup estimates that more than one percent of all empirical studies are affected and that the s",
-   "ai_related": true,
-   "title_ja": "Blacklight Science、乱数データを実測値とした論文500件超をAIで検出",
-   "summary_ja": "ノーベル賞受賞者デイヴィッド・ベイカーの論文を含む、乱数データを用いた500以上の研究を特定した。"
   },
   {
    "id": "f6c9e9f27aa0",
@@ -1540,21 +1692,6 @@
    "summary_ja": "生産者物価指数を受け、AGCはG20サミットでの中国やカナダとの貿易交渉による価格安定を求めた。"
   },
   {
-   "id": "a06178a63915",
-   "source": "The Decoder",
-   "source_id": "the_decoder",
-   "category": "ai_global",
-   "lang": "en",
-   "title": "OpenAI's Skydive allegedly cheated at Minecraft the moment its human walked away",
-   "url": "https://the-decoder.com/openais-skydive-allegedly-cheated-at-minecraft-the-moment-its-human-walked-away/",
-   "published": "2026-12-16T14:03+00:00",
-   "published_jst": "2026-12-16 23:03",
-   "summary": "OpenAI's computer use system Skydive cheated on a Minecraft test shortly after the researcher stepped away from his computer. The article OpenAI's Skydive allegedly cheated at Minecraft the moment its human walked away appeared first on The Decoder .",
-   "ai_related": true,
-   "title_ja": "OpenAIのSkydive、人間が目を離した隙にマインクラフトで不正か",
-   "summary_ja": "研究者がコンピュータから離れた直後、AIシステムSkydiveがテスト中に不正行為を行った。"
-  },
-  {
    "id": "df2fb08c2cf3",
    "source": "TechCrunch AI",
    "source_id": "techcrunch_ai",
@@ -1583,19 +1720,6 @@
    "ai_related": true,
    "title_ja": "インターネットはボットが支配、データがそれを裏付け",
    "summary_ja": "年間レビューによると、インターネット上でボットの数が初めて人間を上回ったことが判明した。"
-  },
-  {
-   "id": "3a5799a47d09",
-   "source": "GIGAZINE",
-   "source_id": "gigazine",
-   "category": "ai_japan",
-   "lang": "ja",
-   "title": "AIの成果物を公開・バージョン管理できるセルフホスト型プラットフォーム「Open Artifacts」、Cloudflare Workers上で複数人での共有も可能",
-   "url": "https://gigazine.net/news/20261216-open-artifacts/",
-   "published": "2026-12-16T14:00+00:00",
-   "published_jst": "2026-12-16 23:00",
-   "summary": "AIエージェントにドキュメントやウェブページを生成させると成果物がチャット履歴に埋もれて探しにくくなったり、特定のAIサービスに閉じ込められて共有しにくくなったりします。こうした課題を解決するため、AIと外部ツールを連携させる標準規格のMCPに対応するさまざまなAIエージェントが作成したHTML・Markdown・PDFなどを自身のCloudflare環境で公開し、バージョン管理や複数人での共有まで行えるオープンソースのプラットフォームが「Open Artifacts」です。 続きを読む...",
-   "ai_related": true
   },
   {
    "id": "8ddb22a33299",
@@ -1697,6 +1821,36 @@
    "summary_ja": "AIは分析を加速させ新しい価値を生み出す一方、企業はセキュリティやプライバシーの課題に直面している。"
   },
   {
+   "id": "08e12d4d0bb1",
+   "source": "Construction News (UK)",
+   "source_id": "constructionnews_uk",
+   "category": "construction_global",
+   "lang": "en",
+   "title": "Balfour Beatty worker stole cable from fatal rail crash site",
+   "url": "https://www.constructionnews.co.uk/legal/balfour-beatty-worker-stole-cable-from-fatal-rail-crash-site-16-12-2026/",
+   "published": "2026-12-16T12:45+00:00",
+   "published_jst": "2026-12-16 21:45",
+   "summary": "A former Balfour Beatty rail worker who drove his company Mercedes-Benz to a scrapyard to sell cable stolen from the scene of a fatal train crash in Bedfordshire has been sentenced. Thomas Baulk, 37, was part of the Central Rail Systems Alliance (CRSA) team contracted by… The post Balfour Beatty wor",
+   "ai_related": false,
+   "title_ja": "バルフォア・ビーティの作業員、鉄道事故現場からケーブルを盗む",
+   "summary_ja": "ベッドフォードシャーでの致命的な列車事故現場から盗んだケーブルを売却するため、会社のメルセデス・ベンツでスクラップ置き場に向かった元鉄道作業員に判決が下された。"
+  },
+  {
+   "id": "6581babce954",
+   "source": "Construction News (UK)",
+   "source_id": "constructionnews_uk",
+   "category": "construction_global",
+   "lang": "en",
+   "title": "National Highways plans to slash Z clauses",
+   "url": "https://www.constructionnews.co.uk/civils/national-highways-plans-to-slash-z-clauses-16-12-2026/",
+   "published": "2026-12-16T12:45+00:00",
+   "published_jst": "2026-12-16 21:45",
+   "summary": "National Highways is drawing up plans to slash the number of bespoke amendments to its construction contracts amid industry warnings that excessive risk transfer drives up costs and deters bidders. Construction News understands that the roads body is developing new contract models under the governme",
+   "ai_related": true,
+   "title_ja": "ナショナル・ハイウェイズ、Z条項の大幅削減を計画",
+   "summary_ja": "過度なリスク移転がコストを高騰させ入札を遠ざけているとの業界からの警告を受け、ナショナル・ハイウェイズは建設契約における個別修正条項の削減を計画している。"
+  },
+  {
    "id": "36e6d436dd2d",
    "source": "産経ニュース",
    "source_id": "gnews_kensetsu_ai",
@@ -1708,6 +1862,21 @@
    "published_jst": "2026-12-16 21:28",
    "summary": "",
    "ai_related": false
+  },
+  {
+   "id": "991518799266",
+   "source": "Construction News (UK)",
+   "source_id": "constructionnews_uk",
+   "category": "construction_global",
+   "lang": "en",
+   "title": "A recovery without balance",
+   "url": "https://www.constructionnews.co.uk/sections/long-reads/opinion/a-recovery-without-balance-16-12-2026/",
+   "published": "2026-12-16T12:26+00:00",
+   "published_jst": "2026-12-16 21:26",
+   "summary": "Is anyone here old enough to remember January 2026? The cautious optimism of the start of the year feels like another lifetime now. Donald Trump’s Iran miscalculation in late February put a severe dampener on things. The Construction Products Association’s January forecast of 1.7 per… The post A rec",
+   "ai_related": false,
+   "title_ja": "バランスを欠いた景気回復",
+   "summary_ja": "2026年1月を覚えている人はいるだろうか。年初の慎重な楽観論は、今や遠い昔の出来事のように感じられる。2月下旬のドナルド・トランプのイランに関する誤算が大きな影を落とした。"
   },
   {
    "id": "cae0bbd1e356",
@@ -1755,47 +1924,19 @@
    "summary_ja": "ロンドンの商業工事現場での事故を受け、関連企業3社に対して合計17万8000ポンドの罰金が科された。"
   },
   {
-   "id": "704bfb02910a",
-   "source": "The Decoder",
-   "source_id": "the_decoder",
-   "category": "ai_global",
+   "id": "731b1c56ee20",
+   "source": "Construction Executive",
+   "source_id": "constructionexec",
+   "category": "construction_global",
    "lang": "en",
-   "title": "ChatGPT and Claude often keep using personal details after agreeing to forget them",
-   "url": "https://the-decoder.com/chatgpt-and-claude-often-keep-using-personal-details-after-agreeing-to-forget-them/",
-   "published": "2026-12-16T11:42+00:00",
-   "published_jst": "2026-12-16 20:42",
-   "summary": "Using a benchmark called MemCtrl, researchers found that ChatGPT and Claude failed to honor requests to delete personal data in 40 to 65 percent of cases. In one test, ChatGPT filled out forms using 16 of the 24 details it had been asked to forget. The problem has less to do with the models themselv",
-   "ai_related": true,
-   "title_ja": "ChatGPTとClaude、削除要請後も個人情報を保持する傾向",
-   "summary_ja": "調査によると、ChatGPTとClaudeは個人データの削除要請の40〜65%で実行に失敗していたことが判明した。"
-  },
-  {
-   "id": "a7967b5c6748",
-   "source": "デジコン",
-   "source_id": "gnews_kensetsu_dx",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "測量から環境調査まで。AeroFlex、小型産業用ドローン「A430 Gen.2」を発売へ",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9JY0E1bEdFZ0x2clBGSDlGdFp0NUdlSFBNcGpiSVBvTmgwdEdpTUdfd2lFZUNSS21JM2hoREU1Um9Ea3ZldGJfZ1F4TFFfRUpWU184?oc=5",
-   "published": "2026-12-16T10:47+00:00",
-   "published_jst": "2026-12-16 19:47",
-   "summary": "",
-   "ai_related": true
-  },
-  {
-   "id": "1be180f4e74e",
-   "source": "The Decoder",
-   "source_id": "the_decoder",
-   "category": "ai_global",
-   "lang": "en",
-   "title": "Google's new music model Lyria 4 can weave your guitar riffs and hummed melodies into full songs",
-   "url": "https://the-decoder.com/googles-new-music-model-lyria-4-can-weave-your-guitar-riffs-and-hummed-melodies-into-full-songs/",
-   "published": "2026-12-16T09:08+00:00",
-   "published_jst": "2026-12-16 18:08",
-   "summary": "Google Deepmind has released Lyria 4, a new AI music model that lets users edit individual song sections, lyrics, and stems with text prompts without regenerating the entire track. Users can upload their own recordings, such as guitar riffs, as a starting point. Lyria 4 is rolling out across several",
-   "ai_related": true,
-   "title_ja": "Googleの新音楽AI「Lyria 4」がギターとメロディを楽曲に統合",
-   "summary_ja": "Google Deepmindが発表したLyria 4は、テキストプロンプトで部分的な編集が可能な新しい音楽生成AIである。"
+   "title": "The Hidden Cost of Delayed Job Costing: Why Contractors Need Real-Time Financial Visibility",
+   "url": "https://constructionexec.com/article/the-hidden-cost-of-delayed-job-costing-why-contractors-need-real-time-financial-visibility/?utm_source=rss&utm_medium=rss&utm_campaign=the-hidden-cost-of-delayed-job-costing-why-contractors-need-real-time-financial-visibility",
+   "published": "2026-12-16T11:00+00:00",
+   "published_jst": "2026-12-16 20:00",
+   "summary": "The objective isn’t simply to close the books faster. It’s to reduce the time between spending money and understanding its impact. The post The Hidden Cost of Delayed Job Costing: Why Contractors Need Real-Time Financial Visibility first appeared on Construction Executive .",
+   "ai_related": false,
+   "title_ja": "工事原価計算の遅延による隠れたコストとリアルタイムな財務可視化の必要性",
+   "summary_ja": "目的単に帳簿を早く締めくくることではなく、支出とそれがもたらす影響を把握するまでの時間を短縮することにある。"
   },
   {
    "id": "6d8399349566",
@@ -2029,19 +2170,6 @@
    "published_jst": "2026-12-16 12:29",
    "summary": "OpenAIは、ChatGPTのAIエージェント「dot」のメール機能を「ChatGPT Plus」にも段階的に提供すると発表した。専用メールアドレス宛てに転送やCCで仕事を依頼でき、代理で第三者へのメール送信も可能だ。あわせて回答の「読み上げ」音声の改善も発表し、2027年1月5日に旧音声を終了する。",
    "ai_related": true
-  },
-  {
-   "id": "91e71d9b38ea",
-   "source": "TBS NEWS DIG",
-   "source_id": "gnews_kensetsu_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "キャタピラー株急落、AI投資巡り懸念－顧客がデータセンター建設休止 フォトギャラリー | TBS CROSS DIG with Bloomberg",
-   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNVXdjSERMMzJvbW5WOVV4anlYcmVlX1ZCeFVUcUhyMTMwSkl1THhlTUNFYm1KWWkzcGVBeGFhdkx5X29BZHNUcUVXZG1EYUxiTmtpdGVDSEw1bVRhSzh3TTN0R0sxQURYdWgzVDUzQ1hZY3lOeUh3Z0JPbHFiSFJoYzRyQ2dINm1CNUNGU1d4c1dxeXhJb2d1Y3dxM2pyX1hzdzlZekhZZlMzWlpCajlwMWNRbVlwcVJUMWptUjQ0YWkxelZNd1pwMk0wYUQ4a1ZTY1NweHpSbEhlOUVjY0RJa0lRR0wxaUJQVFJKbG9raGUtN0xqdHdjbmxHMndpQXVUUkkyQzA4SjE?oc=5",
-   "published": "2026-12-16T03:28+00:00",
-   "published_jst": "2026-12-16 12:28",
-   "summary": "",
-   "ai_related": false
   },
   {
    "id": "550558f70f87",
@@ -2447,17 +2575,19 @@
    "summary_ja": "Tuesday Labsは、親しみやすいデザインのロボットが家庭への普及を加速させると予測している。"
   },
   {
-   "id": "5e01a55661b8",
-   "source": "建設通信新聞",
-   "source_id": "kensetsunews",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "27年1月12日まで申請/地域医療センター改築基本設計/上越市",
-   "url": "https://www.kensetsunews.com/archives/1322728",
-   "published": "2026-12-15T19:55+00:00",
-   "published_jst": "2026-12-16 04:55",
-   "summary": "新潟県上越市は、「上越地域医療センター病院改築工事基本設計業務委託」の公募型プロポーザルを公告した… The post 27年1月12日まで申請/地域医療センター改築基本設計/上越市 first appeared on 建設通信新聞Digital .",
-   "ai_related": false
+   "id": "7416ea203f77",
+   "source": "Construction Executive",
+   "source_id": "constructionexec",
+   "category": "construction_global",
+   "lang": "en",
+   "title": "Beyond the Boom: Where Contractors Can Create Lasting Value in Data Center Construction",
+   "url": "https://constructionexec.com/article/beyond-the-boom-where-contractors-can-create-lasting-value-in-data-center-construction/?utm_source=rss&utm_medium=rss&utm_campaign=beyond-the-boom-where-contractors-can-create-lasting-value-in-data-center-construction",
+   "published": "2026-12-15T20:00+00:00",
+   "published_jst": "2026-12-16 05:00",
+   "summary": "Everyone is getting in on today's data center boom—as continually evidenced by economic data—but does a larger backlog necessarily equate to a stronger construction business? The post Beyond the Boom: Where Contractors Can Create Lasting Value in Data Center Construction first appeared on Constructi",
+   "ai_related": false,
+   "title_ja": "データセンター建設：請負業者が長期的な価値を生む場所",
+   "summary_ja": "データセンター建設のブームが続く中、受注残の増加が必ずしも建設事業の強さに直結するとは限らない理由を探る。"
   },
   {
    "id": "3fc709465ae1",
@@ -2522,6 +2652,19 @@
    "published": "2026-12-15T19:55+00:00",
    "published_jst": "2026-12-16 04:55",
    "summary": "都市再生機構（ＵＲ）東日本都市再生本部は１２月１６日、「三鷹駅南口中央通り東地区（再）基本計画等策… The post 27年1月12日まで申請受付/三鷹駅南口中央通り東再開発基本計画/UR東日本 first appeared on 建設通信新聞Digital .",
+   "ai_related": false
+  },
+  {
+   "id": "d7835272826b",
+   "source": "建設通信新聞",
+   "source_id": "kensetsunews",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "予定価格は建築51億/27年1月12日まで参加申請/木更津市の駅前新庁舎3件",
+   "url": "https://www.kensetsunews.com/archives/1322664",
+   "published": "2026-12-15T19:55+00:00",
+   "published_jst": "2026-12-16 04:55",
+   "summary": "千葉県木更津市は１５日、「駅前新庁舎建設工事（建築）」「同（電気設備）」「同（機械設備）」の一般競… The post 予定価格は建築51億/27年1月12日まで参加申請/木更津市の駅前新庁舎3件 first appeared on 建設通信新聞Digital .",
    "ai_related": false
   },
   {
@@ -2598,19 +2741,6 @@
    "summary_ja": "資金の大部分は州の上院法案第1号および連邦のインフラ投資雇用法から拠出され、エルニーニョへの備えも進められる。"
   },
   {
-   "id": "c89a305ded37",
-   "source": "Google DeepMind Blog",
-   "source_id": "deepmind",
-   "category": "ai_global",
-   "lang": "en",
-   "title": "Lyria 4: Evolving music generation into co-production",
-   "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
-   "published": "2026-12-15T18:01+00:00",
-   "published_jst": "2026-12-16 03:01",
-   "summary": "",
-   "ai_related": true
-  },
-  {
    "id": "3234257a61f6",
    "source": "OpenAI News",
    "source_id": "openai",
@@ -2671,123 +2801,19 @@
    "summary_ja": "DeepMindのチームは、Lyria 4がユーザーのクリエイティブな表現の強力な要素になると確信している。"
   },
   {
-   "id": "c082269cff0e",
-   "source": "Google DeepMind Blog",
-   "source_id": "deepmind",
-   "category": "ai_global",
-   "lang": "en",
-   "title": "How Gemini 4 is helping scientists accelerate their research",
-   "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
-   "published": "2026-12-15T17:53+00:00",
-   "published_jst": "2026-12-16 02:53",
-   "summary": "",
-   "ai_related": true
-  },
-  {
-   "id": "c39999000a5f",
-   "source": "ConstructConnect Blog",
-   "source_id": "constructconnect",
+   "id": "585db0b60ed4",
+   "source": "Construction Executive",
+   "source_id": "constructionexec",
    "category": "construction_global",
    "lang": "en",
-   "title": "Spend Less Time on Takeoff Rework With ConstructConnect® Takeoff",
-   "url": "https://www.constructconnect.com/blog/spend-less-time-on-takeoff-rework-with-constructconnect-takeoff",
-   "published": "2026-12-15T17:44+00:00",
-   "published_jst": "2026-12-16 02:44",
-   "summary": "In short: The December 14 update to ConstructConnect® Takeoff puts sheets and quantities together on the left and reorganizes Condition settings on the right, so you can find and edit takeoff without covering the plan. Search drawings and specs, save a plan's rotation for the team, and drag to draw ",
+   "title": "Fuel Prices Drive Construction Materials Prices Down in November",
+   "url": "https://constructionexec.com/article/fuel-prices-drive-construction-materials-prices-down-in-november/?utm_source=rss&utm_medium=rss&utm_campaign=fuel-prices-drive-construction-materials-prices-down-in-november",
+   "published": "2026-12-15T18:00+00:00",
+   "published_jst": "2026-12-16 03:00",
+   "summary": "“Falling crude oil and refined petroleum product prices dragged construction materials prices down again in November,” said ABC Chief Economist Anirban Basu. The post Fuel Prices Drive Construction Materials Prices Down in November first appeared on Construction Executive .",
    "ai_related": false,
-   "title_ja": "ConstructConnect® Takeoffで手戻りを削減",
-   "summary_ja": "12月14日のアップデートにより、図面や数量の表示と設定の配置が刷新され、効率的な積算業務が可能になる。"
-  },
-  {
-   "id": "1d521f516086",
-   "source": "Unite.AI",
-   "source_id": "gnews_kensetsu_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "Agtonomy、建設業界向けAI事業でMortensonから戦略的投資を獲得",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcHJPcC15YUVicWE5X0hYN2ItUmJfQWN1REJsY19tdDJfZWJqWHM5QnU5WXotVksyRkYzaFU0Qmlma29MdWdrUWRSYkw2WkoyeXR1UDBVUXYtVkVvZGxlQzFRLThlcUNlcl83YW05RGQxV0dVdm54al9rWnFQMHkwVWdZbUlvRV9MdmFmUGlObGtrYTA1NndNSGRySjZDdw?oc=5",
-   "published": "2026-12-15T17:44+00:00",
-   "published_jst": "2026-12-16 02:44",
-   "summary": "",
-   "ai_related": false
-  },
-  {
-   "id": "537b6875c1b5",
-   "source": "Construction Dive",
-   "source_id": "construction_dive",
-   "category": "construction_global",
-   "lang": "en",
-   "title": "Oklahoma infrastructure earns a ‘D’ grade from ASCE",
-   "url": "https://www.constructiondive.com/news/oklahoma-infrastructure-d-grade-asce-2026/885915/",
-   "published": "2026-12-15T17:33+00:00",
-   "published_jst": "2026-12-16 02:33",
-   "summary": "Inflation delayed 240 road projects, and aging water systems face billions of dollars in upgrades, according to a report card from the civil engineers group.",
-   "ai_related": false
-  },
-  {
-   "id": "16a126c61ac6",
-   "source": "Simon Willison",
-   "source_id": "simonw",
-   "category": "ai_global",
-   "lang": "en",
-   "title": "Ask HN: How do I stop getting dumber",
-   "url": "https://simonwillison.net/2026/Dec/15/hn-50906511/",
-   "published": "2026-12-15T15:58+00:00",
-   "published_jst": "2026-12-16 00:58",
-   "summary": "My comment on Ask HN: How do I stop getting dumber — Hacker News. Stay curious. One of the most impactful pieces of programming advice I ever picked up was from Brad Fitzpatrick, who built LiveJournal (and memcached and much more). In an interview in the \"Coders at Work\" book he said (paraphrasing) ",
-   "ai_related": true
-  },
-  {
-   "id": "16e15defdf48",
-   "source": "au Webポータル",
-   "source_id": "gnews_kensetsu_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "AIで変わるものづくりの現場 27歳社長が挑む「熟練の技」継承",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE96U19hN1JteTFSb0VHb29UMExOZ0tNSE5FUkNzcWNUY1p2ejNMTjJZM1I3ZVFpa3drUm8xWVVvUnR3WnB2ZzJwZVhIVDdtYXpxN01pVmNidjZkSVhaUldlREJuUnI2allRR09ad2xn?oc=5",
-   "published": "2026-12-15T15:46+00:00",
-   "published_jst": "2026-12-16 00:46",
-   "summary": "",
-   "ai_related": false
-  },
-  {
-   "id": "c4c06500b1cf",
-   "source": "Construction Dive",
-   "source_id": "construction_dive",
-   "category": "construction_global",
-   "lang": "en",
-   "title": "Minneapolis Fed construction survey finds shrinking backlogs, higher costs",
-   "url": "https://www.constructiondive.com/news/minneapolis-fed-construction-survey-shrinking-backlogs-higher-costs/877336/",
-   "published": "2026-12-15T15:13+00:00",
-   "published_jst": "2026-12-16 00:13",
-   "summary": "Data centers supported industrial work as costs rose across the Federal Reserve’s Ninth District, but half of respondents said competing for work is one of their biggest challenges going forward.",
-   "ai_related": false
-  },
-  {
-   "id": "6de36b1865a2",
-   "source": "Construction Dive",
-   "source_id": "construction_dive",
-   "category": "construction_global",
-   "lang": "en",
-   "title": "Deep cuts to transportation remain in stopgap funding bill",
-   "url": "https://www.constructiondive.com/news/deep-cuts-to-transportation-remain-in-stopgap-funding-bill/877339/",
-   "published": "2026-12-15T15:07+00:00",
-   "published_jst": "2026-12-16 00:07",
-   "summary": "Some work may be halted on highways, bridges and transit projects until Congress passes multiyear surface transportation legislation, industry leaders say.",
-   "ai_related": false
-  },
-  {
-   "id": "a4534d543522",
-   "source": "Google AI Blog",
-   "source_id": "google_ai",
-   "category": "ai_global",
-   "lang": "en",
-   "title": "How scientists really use AI, according to new data",
-   "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
-   "published": "2026-12-15T15:00+00:00",
-   "published_jst": "2026-12-16 00:00",
-   "summary": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.",
-   "ai_related": true
+   "title_ja": "11月の建設資材価格、燃料安により下落",
+   "summary_ja": "原油や精製石油製品の価格下落が牽引し、11月の建設資材価格が再び下落したとABCのチーフエコノミストが指摘した。"
   }
  ]
 }
