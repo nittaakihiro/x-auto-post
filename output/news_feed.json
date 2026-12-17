@@ -1,24 +1,41 @@
 {
- "generated_at": "2026-12-17T21:20+00:00",
- "generated_at_jst": "2026-12-18 06:20",
+ "generated_at": "2026-12-17T21:31+00:00",
+ "generated_at_jst": "2026-12-18 06:31",
  "window_hours": 48,
  "counts": {
-  "construction_japan": 70,
-  "ai_global": 65,
-  "construction_global": 32,
-  "ai_japan": 33
+  "ai_global": 67,
+  "construction_japan": 64,
+  "construction_global": 39,
+  "ai_japan": 30
  },
  "errors": [
+  {
+   "feed": "deepmind",
+   "error": "ParseError: not well-formed (invalid token): line 1, column 0"
+  },
   {
    "feed": "venturebeat_ai",
    "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
-   "feed": "constructionexec",
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "feed": "gnews_bim_ai",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   }
  ],
  "items": [
+  {
+   "id": "a7b018377618",
+   "source": "Simon Willison",
+   "source_id": "simonw",
+   "category": "ai_global",
+   "lang": "en",
+   "title": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
+   "url": "https://simonwillison.net/2026/Dec/17/datasette-paper/",
+   "published": "2026-12-17T21:14+00:00",
+   "published_jst": "2026-12-18 06:14",
+   "summary": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17) Today's Datasette Advent video is the first by a guest presenter: frequent collaborator Alex Garcia demonstrates his collaborative document editing plugin for Datasette, Datasette Paper . This is a really",
+   "ai_related": true
+  },
   {
    "id": "b197ab9f8d9e",
    "source": "施工の神様",
@@ -124,6 +141,19 @@
    "ai_related": true
   },
   {
+   "id": "97dade70f107",
+   "source": "建設通信新聞",
+   "source_id": "kensetsunews",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "27年度に設計着手/こども家庭C建替えに44億/兵庫県が移転計画",
+   "url": "https://www.kensetsunews.com/archives/1323925",
+   "published": "2026-12-17T19:55+00:00",
+   "published_jst": "2026-12-18 04:55",
+   "summary": "兵庫県は、明石市からの移転を計画している「中央こども家庭センター」整備事業の具体化に向け、移転後の… The post 27年度に設計着手/こども家庭C建替えに44億/兵庫県が移転計画 first appeared on 建設通信新聞Digital .",
+   "ai_related": false
+  },
+  {
    "id": "20a358faea0c",
    "source": "建設通信新聞",
    "source_id": "kensetsunews",
@@ -186,19 +216,6 @@
    "published": "2026-12-17T19:55+00:00",
    "published_jst": "2026-12-18 04:55",
    "summary": "津市は１５日、水の官民連携（ウオーターＰＰＰ）の導入検討に向けた第２回マーケットサウンディング（対… The post 津市/1月20日まで回答受付/水の官民連携導入調査 first appeared on 建設通信新聞Digital .",
-   "ai_related": false
-  },
-  {
-   "id": "97dade70f107",
-   "source": "建設通信新聞",
-   "source_id": "kensetsunews",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "27年度に設計着手/こども家庭C建替えに44億/兵庫県が移転計画",
-   "url": "https://www.kensetsunews.com/archives/1323925",
-   "published": "2026-12-17T19:55+00:00",
-   "published_jst": "2026-12-18 04:55",
-   "summary": "兵庫県は、明石市からの移転を計画している「中央こども家庭センター」整備事業の具体化に向け、移転後の… The post 27年度に設計着手/こども家庭C建替えに44億/兵庫県が移転計画 first appeared on 建設通信新聞Digital .",
    "ai_related": false
   },
   {
@@ -370,6 +387,19 @@
    "summary_ja": "Claudeは、他者との会話のリアルタイム翻訳も行えるようになった。"
   },
   {
+   "id": "419eee5b4d93",
+   "source": "Construction Executive",
+   "source_id": "constructionexec",
+   "category": "construction_global",
+   "lang": "en",
+   "title": "Weird Times for Construction: Rising Rates, Cost and Labor Pressures Converge",
+   "url": "https://constructionexec.com/article/weird-times-for-construction-rising-rates-cost-and-labor-pressures-converge/?utm_source=rss&utm_medium=rss&utm_campaign=weird-times-for-construction-rising-rates-cost-and-labor-pressures-converge",
+   "published": "2026-12-17T18:00+00:00",
+   "published_jst": "2026-12-18 03:00",
+   "summary": "Projects that \"worked on paper\" at 4% interest may no longer make financial sense at 7%. As a result, some projects may be delayed, scaled back, or even canceled. The post Weird Times for Construction: Rising Rates, Cost and Labor Pressures Converge first appeared on Construction Executive .",
+   "ai_related": false
+  },
+  {
    "id": "20d7738e2d90",
    "source": "TechCrunch AI",
    "source_id": "techcrunch_ai",
@@ -518,6 +548,19 @@
    "ai_related": true,
    "title_ja": "OpenAIのAIスピーカー、発売が春頃へ延期か",
    "summary_ja": "サプライチェーンの問題により、OpenAIのドーナツ型AIスピーカーの発売は3月から4月にずれ込む見通し。"
+  },
+  {
+   "id": "12a140d27f09",
+   "source": "Construction Executive",
+   "source_id": "constructionexec",
+   "category": "construction_global",
+   "lang": "en",
+   "title": "Court Rules OSHA 2024 Worker Walkaround Rule Is Unlawful",
+   "url": "https://constructionexec.com/article/court-rules-osha-2024-worker-walkaround-rule-is-unlawful/?utm_source=rss&utm_medium=rss&utm_campaign=court-rules-osha-2024-worker-walkaround-rule-is-unlawful",
+   "published": "2026-12-17T16:38+00:00",
+   "published_jst": "2026-12-18 01:38",
+   "summary": "“Unfortunately, the 2024 final rule offered no explanation as to how it would increase workplace health and safety.\" The post Court Rules OSHA 2024 Worker Walkaround Rule Is Unlawful first appeared on Construction Executive .",
+   "ai_related": false
   },
   {
    "id": "98dddcd6d8aa",
@@ -924,6 +967,19 @@
    "ai_related": false,
    "title_ja": "Legacie社が社会的住宅セクターへ事業拡大",
    "summary_ja": "リバプールを拠点とするデベロッパーが3つの新しい開発計画を推進している。"
+  },
+  {
+   "id": "c3d02a2a6a9d",
+   "source": "Construction Executive",
+   "source_id": "constructionexec",
+   "category": "construction_global",
+   "lang": "en",
+   "title": "Head Protection Is an Executive Decision, Not Just a PPE Decision",
+   "url": "https://constructionexec.com/article/head-protection-is-an-executive-decision-not-just-a-ppe-decision/?utm_source=rss&utm_medium=rss&utm_campaign=head-protection-is-an-executive-decision-not-just-a-ppe-decision",
+   "published": "2026-12-17T11:00+00:00",
+   "published_jst": "2026-12-17 20:00",
+   "summary": "The ANSI/ISEA Z89.1-2026 was recently revised, adding optional Type I+ and Type II+ designations for products tested to additional performance criteria. The post Head Protection Is an Executive Decision, Not Just a PPE Decision first appeared on Construction Executive .",
+   "ai_related": false
   },
   {
    "id": "fc59d235fa0f",
@@ -1561,6 +1617,19 @@
    "summary_ja": "MetaのMuseエージェントで画像と動画の生成が可能になり、同社の各種アプリで共有できるようになる。"
   },
   {
+   "id": "79d5b69d558f",
+   "source": "Simon Willison",
+   "source_id": "simonw",
+   "category": "ai_global",
+   "lang": "en",
+   "title": "datasette-enrichments-re2 0.2a0",
+   "url": "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/",
+   "published": "2026-12-17T01:02+00:00",
+   "published_jst": "2026-12-17 10:02",
+   "summary": "Release: datasette-enrichments-re2 0.2a0 Enrichment plugin for running regular expression transformations against data stored in SQLite, using Google's re2 library. This version adds hints for Datasette Agent (see recent video ), a preview of the expected edits, and uses my new re2-pyodide library w",
+   "ai_related": true
+  },
+  {
    "id": "fc3cfabae843",
    "source": "BuildApp News",
    "source_id": "buildapp",
@@ -1613,22 +1682,9 @@
    "ai_related": false
   },
   {
-   "id": "cd13c28ae2c3",
-   "source": "Infoseek",
-   "source_id": "gnews_bim_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "フィジカルAI × BIM/CIMの連携をテーマとした特設サイトを開設",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1LVDN5YU1oTENXRE9iS0VFZDNqdnh4TXAySXpaMmd0S3RUSWJxdWNBSXhaN1pJbWFyeFRFLUtvVl9JeFdfbURXb2FtTS1BYlRobDlRaUZZSm5QdnhITkNQSndhM0lFR3Etam5wV2ZJVHlsUQ?oc=5",
-   "published": "2026-12-17T01:00+00:00",
-   "published_jst": "2026-12-17 10:00",
-   "summary": "",
-   "ai_related": true
-  },
-  {
    "id": "b63c8b25f3af",
    "source": "PR TIMES",
-   "source_id": "gnews_bim_ai",
+   "source_id": "gnews_kensetsu_dx",
    "category": "construction_japan",
    "lang": "ja",
    "title": "株式会社キャパ、共同カイテック株式会社のRevit向けバスダクト設計支援ソフトウェア「BUS DRAFT BIM」の開発実績記事を公開",
@@ -1639,16 +1695,16 @@
    "ai_related": true
   },
   {
-   "id": "1efbc763b216",
-   "source": "Dellows News",
-   "source_id": "gnews_bim_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "イクシス、フィジカルAIとBIM/CIMの特設サイトを開設",
-   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE11R2R3ZFlFLVJzM0gxZFZKU3RnekZNVFhNV1hzZXVWWUxTalFwSlo0bjBTQ1lWWFlvN3I4XzkyRS0tVmJMTkNN?oc=5",
-   "published": "2026-12-17T01:00+00:00",
-   "published_jst": "2026-12-17 10:00",
-   "summary": "",
+   "id": "3ac0533e6de7",
+   "source": "Simon Willison",
+   "source_id": "simonw",
+   "category": "ai_global",
+   "lang": "en",
+   "title": "re2-pyodide v1.1.20261208",
+   "url": "https://simonwillison.net/2026/Dec/17/re2-pyodide/",
+   "published": "2026-12-17T00:42+00:00",
+   "published_jst": "2026-12-17 09:42",
+   "summary": "Release: re2-pyodide v1.1.20261208 Google's re2 library provides a fast and safe regular expression implementation, designed to handle regular expressions from untrusted sources (user-provided expressions, for example) without risk of catastrophic performance edge-cases. It's published as wheels on ",
    "ai_related": true
   },
   {
@@ -1857,6 +1913,32 @@
    "ai_related": true
   },
   {
+   "id": "e73ded4813d8",
+   "source": "Construction Executive",
+   "source_id": "constructionexec",
+   "category": "construction_global",
+   "lang": "en",
+   "title": "Construction Accounting Services: What Contractors Need and How to Evaluate Providers",
+   "url": "https://constructionexec.com/article/construction-accounting-services-what-contractors-need-and-how-to-evaluate-providers/?utm_source=rss&utm_medium=rss&utm_campaign=construction-accounting-services-what-contractors-need-and-how-to-evaluate-providers",
+   "published": "2026-12-16T21:21+00:00",
+   "published_jst": "2026-12-17 06:21",
+   "summary": "Two accounting providers can describe their work in almost the same terms and deliver very different information, which is why the scope of services matters more than the label on the proposal. The post Construction Accounting Services: What Contractors Need and How to Evaluate Providers first appea",
+   "ai_related": false
+  },
+  {
+   "id": "e3a8e28daa36",
+   "source": "Construction Executive",
+   "source_id": "constructionexec",
+   "category": "construction_global",
+   "lang": "en",
+   "title": "Anirban Basu’s Predictions for the 2027 Construction Economy",
+   "url": "https://constructionexec.com/article/anirban-basus-predictions-for-the-2027-construction-economy/?utm_source=rss&utm_medium=rss&utm_campaign=anirban-basus-predictions-for-the-2027-construction-economy",
+   "published": "2026-12-16T21:14+00:00",
+   "published_jst": "2026-12-17 06:14",
+   "summary": "\"Over the past three months so much has happened,\" says Anirban Basu on the performance of the Q4 construction economy. The post Anirban Basu’s Predictions for the 2027 Construction Economy first appeared on Construction Executive .",
+   "ai_related": false
+  },
+  {
    "id": "f5e3eb282739",
    "source": "施工の神様",
    "source_id": "sekokan_navi",
@@ -2006,21 +2088,6 @@
    "summary_ja": "専用アプリやサービスへのアクセス、マルチデバイスでの会話継続、カスタムウェイクワードが利用可能になります。"
   },
   {
-   "id": "1b0d3f6ab7d7",
-   "source": "Google DeepMind Blog",
-   "source_id": "deepmind",
-   "category": "ai_global",
-   "lang": "en",
-   "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-   "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-   "published": "2026-12-16T20:03+00:00",
-   "published_jst": "2026-12-17 05:03",
-   "summary": "",
-   "ai_related": true,
-   "title_ja": "Gemini Live 1とGemini Live Duplex 1による自然な対話の限界への挑戦",
-   "summary_ja": ""
-  },
-  {
    "id": "052ba445d930",
    "source": "中部経済新聞",
    "source_id": "gnews_kensetsu_ai",
@@ -2044,6 +2111,19 @@
    "published": "2026-12-16T19:55+00:00",
    "published_jst": "2026-12-17 04:55",
    "summary": "",
+   "ai_related": false
+  },
+  {
+   "id": "83dbf8b0dd0c",
+   "source": "建設通信新聞",
+   "source_id": "kensetsunews",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "多摩市の本庁舎建替/事業期間を2年延伸/33年度供用開始/概算事業費は316億円",
+   "url": "https://www.kensetsunews.com/archives/1323323",
+   "published": "2026-12-16T19:55+00:00",
+   "published_jst": "2026-12-17 04:55",
+   "summary": "東京都多摩市は、本庁舎建替事業の基本設計素案をまとめた。２０２４年１１月に策定した基本計画では、３… The post 多摩市の本庁舎建替/事業期間を2年延伸/33年度供用開始/概算事業費は316億円 first appeared on 建設通信新聞Digital .",
    "ai_related": false
   },
   {
@@ -2083,19 +2163,6 @@
    "published": "2026-12-16T19:55+00:00",
    "published_jst": "2026-12-17 04:55",
    "summary": "石川県珠洲市は、「買取型復興公営住宅整備事業蛸島地区」の公募型プロポーザルを公告した。申請書は２０… The post 珠洲市/1月14日まで受付/復興公営住宅蛸島地区 first appeared on 建設通信新聞Digital .",
-   "ai_related": false
-  },
-  {
-   "id": "83dbf8b0dd0c",
-   "source": "建設通信新聞",
-   "source_id": "kensetsunews",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "多摩市の本庁舎建替/事業期間を2年延伸/33年度供用開始/概算事業費は316億円",
-   "url": "https://www.kensetsunews.com/archives/1323323",
-   "published": "2026-12-16T19:55+00:00",
-   "published_jst": "2026-12-17 04:55",
-   "summary": "東京都多摩市は、本庁舎建替事業の基本設計素案をまとめた。２０２４年１１月に策定した基本計画では、３… The post 多摩市の本庁舎建替/事業期間を2年延伸/33年度供用開始/概算事業費は316億円 first appeared on 建設通信新聞Digital .",
    "ai_related": false
   },
   {
@@ -2187,6 +2254,19 @@
    "ai_related": true,
    "title_ja": "Google、学校向けAI検索の強制方針を撤回",
    "summary_ja": "FTCとの和解に伴い、教育向け製品におけるAI概要などの必須化ポリシーを取り下げました。"
+  },
+  {
+   "id": "8ea31ef93216",
+   "source": "Construction Executive",
+   "source_id": "constructionexec",
+   "category": "construction_global",
+   "lang": "en",
+   "title": "Construction Backlog Indicator Rebounds in November, Confidence Slips",
+   "url": "https://constructionexec.com/article/construction-backlog-indicator-rebounds-in-november-confidence-slips/?utm_source=rss&utm_medium=rss&utm_campaign=construction-backlog-indicator-rebounds-in-november-confidence-slips",
+   "published": "2026-12-16T18:00+00:00",
+   "published_jst": "2026-12-17 03:00",
+   "summary": "“Backlog bounced back in November and is, at least in the aggregate, at a perfectly healthy level,” said ABC Chief Economist Anirban Basu. The post Construction Backlog Indicator Rebounds in November, Confidence Slips first appeared on Construction Executive .",
+   "ai_related": false
   },
   {
    "id": "0b0d32334bf4",
@@ -2294,19 +2374,17 @@
    "summary_ja": "米国グリーンビルディング協会（USGBC）が既存建物の排出削減や実践に関する2つの報告書を公開した。"
   },
   {
-   "id": "486cd75f8f63",
-   "source": "Google DeepMind Blog",
-   "source_id": "deepmind",
+   "id": "49d14c1f92e5",
+   "source": "Google AI Blog",
+   "source_id": "google_ai",
    "category": "ai_global",
    "lang": "en",
    "title": "Advancing frontier cyber defense with Gemini Titanium",
-   "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
    "published": "2026-12-16T16:00+00:00",
    "published_jst": "2026-12-17 01:00",
-   "summary": "",
-   "ai_related": true,
-   "title_ja": "Gemini Titaniumによる最先端のサイバー防御の推進",
-   "summary_ja": ""
+   "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
+   "ai_related": true
   },
   {
    "id": "abd11cb3bd40",
@@ -2571,6 +2649,19 @@
    "summary_ja": "ロンドンの商業工事現場での事故を受け、関連企業3社に対して合計17万8000ポンドの罰金が科された。"
   },
   {
+   "id": "731b1c56ee20",
+   "source": "Construction Executive",
+   "source_id": "constructionexec",
+   "category": "construction_global",
+   "lang": "en",
+   "title": "The Hidden Cost of Delayed Job Costing: Why Contractors Need Real-Time Financial Visibility",
+   "url": "https://constructionexec.com/article/the-hidden-cost-of-delayed-job-costing-why-contractors-need-real-time-financial-visibility/?utm_source=rss&utm_medium=rss&utm_campaign=the-hidden-cost-of-delayed-job-costing-why-contractors-need-real-time-financial-visibility",
+   "published": "2026-12-16T11:00+00:00",
+   "published_jst": "2026-12-16 20:00",
+   "summary": "The objective isn’t simply to close the books faster. It’s to reduce the time between spending money and understanding its impact. The post The Hidden Cost of Delayed Job Costing: Why Contractors Need Real-Time Financial Visibility first appeared on Construction Executive .",
+   "ai_related": false
+  },
+  {
    "id": "6d8399349566",
    "source": "ライブドアニュース",
    "source_id": "gnews_kensetsu_ai",
@@ -2700,97 +2791,6 @@
    "published": "2026-12-16T04:30+00:00",
    "published_jst": "2026-12-16 13:30",
    "summary": "",
-   "ai_related": true
-  },
-  {
-   "id": "84c16213483e",
-   "source": "DRONE.jp",
-   "source_id": "gnews_kensetsu_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "FLIGHTS、シリーズAで約12億円調達。3D計測「ラクソク」を起点とする建設AI開発を加速",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NcTlCalVPRFpVaUZlaHRFbnA1VEx1bWUtX21FWllVekVMS3R5Z3B6SFRhUXlSZ0JfTkhLN0FrVXRtUjZCckFzQ29NWHNXYldPNzZwc0Rxb1ExRUE?oc=5",
-   "published": "2026-12-16T04:22+00:00",
-   "published_jst": "2026-12-16 13:22",
-   "summary": "",
-   "ai_related": false
-  },
-  {
-   "id": "e12ef272101d",
-   "source": "ITmedia AI+",
-   "source_id": "itmedia_ai",
-   "category": "ai_japan",
-   "lang": "ja",
-   "title": "ChatGPT Plus、AIエージェント「dot」へのメールでの仕事依頼が可能に 読み上げ音声も改善",
-   "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004074/",
-   "published": "2026-12-16T03:29+00:00",
-   "published_jst": "2026-12-16 12:29",
-   "summary": "OpenAIは、ChatGPTのAIエージェント「dot」のメール機能を「ChatGPT Plus」にも段階的に提供すると発表した。専用メールアドレス宛てに転送やCCで仕事を依頼でき、代理で第三者へのメール送信も可能だ。あわせて回答の「読み上げ」音声の改善も発表し、2027年1月5日に旧音声を終了する。",
-   "ai_related": true
-  },
-  {
-   "id": "550558f70f87",
-   "source": "ITmedia AI+",
-   "source_id": "itmedia_ai",
-   "category": "ai_japan",
-   "lang": "ja",
-   "title": "AIに実際に“起業”させてみた??7体のAIエージェントが実社会で会社経営 支出は1社平均80万円弱、利益は？",
-   "url": "https://www.itmedia.co.jp/news/article/2612/16/2000003915/",
-   "published": "2026-12-16T03:00+00:00",
-   "published_jst": "2026-12-16 12:00",
-   "summary": "米国ニューヨークを拠点とするAIスタートアップ・The General Intelligence Company of New Yorkに所属する研究者らが発表した論文「Make no mistakes: Autonomous companies in the wild」は、AIエージェントが現実の市場で自律的に会社を立ち上げ運営し、利益を出せるのかを検証した研究報告だ。",
-   "ai_related": true
-  },
-  {
-   "id": "9db40452efe2",
-   "source": "BuildApp News",
-   "source_id": "buildapp",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "鹿島建設、BizStackのAI活用で熱中症対策や安全管理を効率化、MODEが事例公開",
-   "url": "https://news.build-app.jp/article/44537",
-   "published": "2026-12-16T03:00+00:00",
-   "published_jst": "2026-12-16 12:00",
-   "summary": "現場データの活用を支援するシリコンバレー発のスタートアップ、MODE, Inc.（本社：米国カリフォルニア州、日本支店：東京都千代田区、CE...",
-   "ai_related": false
-  },
-  {
-   "id": "a9788b9e3881",
-   "source": "日刊建設工業新聞",
-   "source_id": "gnews_sekokan_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "建設ＣＩフォーラムが幹事会／３月にも共同開発・利用開始、候補技術を募集へ",
-   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFB0ZHNET1VfRzk1Q0s5Y1hBRnZOcUp0YkdKazdaXzIxYUJ1bWZPYmRjbXMxcGNhZzlBTGVGUzdMTTRXbjNsem4w?oc=5",
-   "published": "2026-12-16T02:51+00:00",
-   "published_jst": "2026-12-16 11:51",
-   "summary": "",
-   "ai_related": false
-  },
-  {
-   "id": "9116ae0a2ff2",
-   "source": "Infoseek",
-   "source_id": "gnews_sekisan_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "AI検図の実証実験に参加する都内製造業の設計部門を2027年1月末まで二次募集",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5Jd0RXaF9IcTBQenFSeWZRS1hhVnFmLUdBT0hEM05sRmxWcENGWXdSbFRYNllYbG5UalZ0bno0X2NOV2tqYVFzUTBhTTB5MG0tWE9tVG5iOV9rMS05NnI5ZEs3S3RNWVJnRzFOSUpMWHZEQQ?oc=5",
-   "published": "2026-12-16T02:45+00:00",
-   "published_jst": "2026-12-16 11:45",
-   "summary": "",
-   "ai_related": false
-  },
-  {
-   "id": "a44de9803abd",
-   "source": "ITmedia AI+",
-   "source_id": "itmedia_ai",
-   "category": "ai_japan",
-   "lang": "ja",
-   "title": "Google、Mac版「Gemini」のPC操作自動化機能「computer use」を日本でも無料提供開始",
-   "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004070/",
-   "published": "2026-12-16T02:22+00:00",
-   "published_jst": "2026-12-16 11:22",
-   "summary": "Googleは、デスクトップ版「Gemini」アプリの複数の新機能を発表した。Mac版ではPC操作自動化機能「computer use」を日本の無料ユーザーにも英語で開放するほか、米国向けにApple純正アプリ連携を追加。Windows版には「Alt＋G」で呼び出せるミニチャットやウィンドウ共有などを導入する。",
    "ai_related": true
   }
  ]
