@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-18T19:18+00:00",
- "generated_at_jst": "2026-12-19 04:18",
+ "generated_at": "2026-12-18T21:09+00:00",
+ "generated_at_jst": "2026-12-19 06:09",
  "window_hours": 48,
  "counts": {
-  "ai_global": 61,
-  "construction_global": 36,
-  "ai_japan": 37,
-  "construction_japan": 66
+  "ai_global": 64,
+  "construction_global": 27,
+  "ai_japan": 36,
+  "construction_japan": 73
  },
  "errors": [
   {
@@ -16,9 +16,30 @@
   {
    "feed": "venturebeat_ai",
    "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "feed": "constructionnews_uk",
+   "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+   "feed": "ken_it_world",
+   "error": "HTTPError: HTTP Error 500: Internal Server Error"
   }
  ],
  "items": [
+  {
+   "id": "d62a01499d2c",
+   "source": "TechCrunch AI",
+   "source_id": "techcrunch_ai",
+   "category": "ai_global",
+   "lang": "en",
+   "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+   "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+   "published": "2026-12-18T20:48+00:00",
+   "published_jst": "2026-12-19 05:48",
+   "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+   "ai_related": true
+  },
   {
    "id": "5dff4c69c91a",
    "source": "The Decoder",
@@ -31,6 +52,19 @@
    "published_jst": "2026-12-19 04:14",
    "summary": "Microsoft has moved up its deadline for switching critical products and services to quantum-safe encryption from 2029 to the end of 2027, citing recent findings that AI can find new ways to attack today's encryption. The company is also joining the Post-Quantum Cryptography Alliance. The article Mic",
    "ai_related": true
+  },
+  {
+   "id": "b7cbb42aff2d",
+   "source": "Construction Dive",
+   "source_id": "construction_dive",
+   "category": "construction_global",
+   "lang": "en",
+   "title": "Texas judge rules OSHA walkaround rule unlawful",
+   "url": "https://www.constructiondive.com/news/texas-judge-rules-osha-walkaround-rule-unlawful/886334/",
+   "published": "2026-12-18T18:40+00:00",
+   "published_jst": "2026-12-19 03:40",
+   "summary": "A U.S. district judge handed the Chamber of Commerce and employer groups a win by eliminating the rule that allowed third party representatives to join in on jobsite inspections.",
+   "ai_related": false
   },
   {
    "id": "a377a07b8ee6",
@@ -132,7 +166,7 @@
    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
    "published": "2026-12-18T16:33+00:00",
    "published_jst": "2026-12-19 01:33",
-   "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/ Comments URL: https://news.ycombinator.com/item?id=50953587 Points: 335 # Comments: 291",
+   "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/ Comments URL: https://news.ycombinator.com/item?id=50953587 Points: 450 # Comments: 388",
    "ai_related": true,
    "title_ja": "Gemini Heliumの発表について",
    "summary_ja": "Googleの公式ブログによるGemini Heliumモデルの発表記事と、Hacker Newsでの議論ページ。"
@@ -147,7 +181,7 @@
    "url": "https://github.com/anthropics/rattle",
    "published": "2026-12-18T16:15+00:00",
    "published_jst": "2026-12-19 01:15",
-   "summary": "Article URL: https://github.com/anthropics/rattle Comments URL: https://news.ycombinator.com/item?id=50953345 Points: 304 # Comments: 225",
+   "summary": "Article URL: https://github.com/anthropics/rattle Comments URL: https://news.ycombinator.com/item?id=50953345 Points: 417 # Comments: 299",
    "ai_related": true,
    "title_ja": "Anthropicの「Rattle Language」",
    "summary_ja": "Anthropic社が公開したRattle言語に関するGitHubリポジトリとHacker Newsでの議論。"
@@ -162,10 +196,23 @@
    "url": "https://openai.com/index/introducing-gpt-live-1-2/",
    "published": "2026-12-18T16:04+00:00",
    "published_jst": "2026-12-19 01:04",
-   "summary": "Article URL: https://openai.com/index/introducing-gpt-live-1-2/ Comments URL: https://news.ycombinator.com/item?id=50953208 Points: 255 # Comments: 102",
+   "summary": "Article URL: https://openai.com/index/introducing-gpt-live-1-2/ Comments URL: https://news.ycombinator.com/item?id=50953208 Points: 320 # Comments: 145",
    "ai_related": true,
    "title_ja": "全二重ビデオ対応の「GPT-Live-1.2」",
    "summary_ja": "OpenAIによる「GPT-Live-1.2」の発表記事と、それに関するHacker Newsの議論ページ。"
+  },
+  {
+   "id": "2311d667b147",
+   "source": "Google AI Blog",
+   "source_id": "google_ai",
+   "category": "ai_global",
+   "lang": "en",
+   "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+   "published": "2026-12-18T16:00+00:00",
+   "published_jst": "2026-12-19 01:00",
+   "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
+   "ai_related": true
   },
   {
    "id": "2eef5e54d0f9",
@@ -271,81 +318,6 @@
    "ai_related": true
   },
   {
-   "id": "5891bfc2f5c2",
-   "source": "Construction News (UK)",
-   "source_id": "constructionnews_uk",
-   "category": "construction_global",
-   "lang": "en",
-   "title": "CMA provisionally finds 13 firms rigged bids ‘on a massive scale’",
-   "url": "https://www.constructionnews.co.uk/legal/cma-provisionally-finds-13-firms-rigged-bids-on-a-massive-scale-18-12-2026/",
-   "published": "2026-12-18T12:49+00:00",
-   "published_jst": "2026-12-18 21:49",
-   "summary": "A group of 13 companies, including contractors and building surveyors, have provisionally been found to have formed an illegal cartel to rig construction bids “on a massive scale”, the Competition and Markets Authority (CMA) has said. The watchdog said it estimates more than 1,100 tenders… The post ",
-   "ai_related": false,
-   "title_ja": "英CMA、13社が「大規模な」入札不正を行ったと暫定認定",
-   "summary_ja": "建設業者や調査会社を含む13社が、建設工事の入札で違法なカルテルを結んで大規模な不正を行っていたと競争市場庁が暫定発表。"
-  },
-  {
-   "id": "b207ee020b9e",
-   "source": "Construction News (UK)",
-   "source_id": "constructionnews_uk",
-   "category": "construction_global",
-   "lang": "en",
-   "title": "Orkney power link could disturb radioactive nuclear fuel",
-   "url": "https://www.constructionnews.co.uk/civils/orkney-power-link-could-disturb-radioactive-nuclear-fuel-18-12-2026/",
-   "published": "2026-12-18T12:45+00:00",
-   "published_jst": "2026-12-18 21:45",
-   "summary": "Construction work on a £900m Scottish electricity transmission project could disturb radioactive nuclear fuel fragments, causing them to wash ashore, the government has warned. Ministers have issued a formal direction granting the Nuclear Decommissioning Authority (NDA) powers to deal with any radio",
-   "ai_related": false,
-   "title_ja": "オークニー諸島の送電線事業、放射性核燃料の流出懸念",
-   "summary_ja": "スコットランドの9億ポンドの送電事業の工事により放射性核燃料の破片が海岸に打ち上げられる恐れがあると政府が警告。"
-  },
-  {
-   "id": "f84363f86246",
-   "source": "Construction News (UK)",
-   "source_id": "constructionnews_uk",
-   "category": "construction_global",
-   "lang": "en",
-   "title": "Willmott Dixon health job on red alert over fears contractor may quit",
-   "url": "https://www.constructionnews.co.uk/contracts/willmott-dixon-health-job-on-red-alert-over-fears-contractor-may-quit-18-12-2026/",
-   "published": "2026-12-18T12:45+00:00",
-   "published_jst": "2026-12-18 21:45",
-   "summary": "An NHS health board has warned that Willmott Dixon could walk away from a £53m health hub in Wales after the contractor sought to renegotiate commercial terms. The contractor has insisted it remains committed to delivering the Cross Hands Health and Wellbeing Centre, despite warning… The post Willmo",
-   "ai_related": true,
-   "title_ja": "ウィルモット・ディクソンの医療施設工事、撤退の懸念で警戒態勢",
-   "summary_ja": "ウェールズでの53百万ポンドの医療ハブ建設について、条件再交渉を求めた同社が撤退する可能性があるとNHS保健委員会が警告。"
-  },
-  {
-   "id": "4e2709157f53",
-   "source": "Construction News (UK)",
-   "source_id": "constructionnews_uk",
-   "category": "construction_global",
-   "lang": "en",
-   "title": "Luton Town FC changes stadium design to boost ‘construction efficiency’",
-   "url": "https://www.constructionnews.co.uk/buildings/luton-town-fc-changes-stadium-design-to-boost-construction-efficiency-18-12-2026/",
-   "published": "2026-12-18T12:45+00:00",
-   "published_jst": "2026-12-18 21:45",
-   "summary": "League One football club Luton Town is to redesign elements of its under-construction stadium in a bid to prevent further time and cost escalations. The Bedfordshire outfit said the changes to its 25,000-capacity Power Court project would “improve construction efficiency”. Luton Town's management re",
-   "ai_related": false,
-   "title_ja": "ルートン・タウンFC、建設効率化のためスタジアムのデザインを変更",
-   "summary_ja": "工期とコストのさらなる膨張を防ぐため、建設中のスタジアムの一部設計を見直すと発表。"
-  },
-  {
-   "id": "07235613aa70",
-   "source": "Construction News (UK)",
-   "source_id": "constructionnews_uk",
-   "category": "construction_global",
-   "lang": "en",
-   "title": "Apex issues delay notice on £15m council headquarters refurbishment",
-   "url": "https://www.constructionnews.co.uk/buildings/apex-issues-delay-notice-on-15m-council-headquarters-refurbishment-18-12-2026/",
-   "published": "2026-12-18T12:45+00:00",
-   "published_jst": "2026-12-18 21:45",
-   "summary": "A major refurbishment of Medway Council’s headquarters in Chatham faces delays and budget pressures after contractor Apex raised concerns over late design information and additional works. The Kent-based contractor raised “a number” of early warning notices relating to mechanical, engineering and pl",
-   "ai_related": false,
-   "title_ja": "エイペックス、評議会本庁舎の改修工事遅延を通知",
-   "summary_ja": "設計情報の遅れや追加工事を理由に、ケント州の請負業者が本庁舎の大規模改修工事における遅延と予算の圧迫を報告。"
-  },
-  {
    "id": "d225c941f473",
    "source": "GIGAZINE",
    "source_id": "gigazine",
@@ -372,6 +344,19 @@
    "ai_related": true,
    "title_ja": "Mistral 5 Flashが中国外のオープンモデルで最高位に",
    "summary_ja": "Mistralが新モデル「Mistral 5 Flash」などを発表。Flashは指標で40点を記録し、優れた性能を見せている。"
+  },
+  {
+   "id": "7937d54a3be5",
+   "source": "OpenAI News",
+   "source_id": "openai",
+   "category": "ai_global",
+   "lang": "en",
+   "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+   "url": "https://openai.com/index/human-oversight-of-ai-research",
+   "published": "2026-12-18T11:30+00:00",
+   "published_jst": "2026-12-18 20:30",
+   "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+   "ai_related": true
   },
   {
    "id": "faf38a9edd2e",
@@ -503,21 +488,6 @@
    "ai_related": true
   },
   {
-   "id": "518f18aa9baa",
-   "source": "Construction News (UK)",
-   "source_id": "constructionnews_uk",
-   "category": "construction_global",
-   "lang": "en",
-   "title": "MPs cast doubt on £2bn HS2 contract savings",
-   "url": "https://www.constructionnews.co.uk/civils/hs2/mps-cast-doubt-on-2bn-hs2-contract-savings-18-12-2026/",
-   "published": "2026-12-18T09:53+00:00",
-   "published_jst": "2026-12-18 18:53",
-   "summary": "MPs have cast doubt on whether HS2 can deliver around £2bn in savings through the renegotiation of its major contracts, warning that earlier commercial decisions have left it in a weak bargaining position. The Public Accounts Committee (PAC) has called on HS2 and the Department… The post MPs cast do",
-   "ai_related": false,
-   "title_ja": "議員、HS2の20億ポンドの契約削減額に疑念",
-   "summary_ja": "HS2が大型契約の再交渉で約20億ポンドを削減できるかについて、議員らが疑問視している。過去の商取引の決定により交渉力が低下していると警告している。"
-  },
-  {
    "id": "0d5e0b66ffb5",
    "source": "GIGAZINE",
    "source_id": "gigazine",
@@ -568,7 +538,7 @@
    "url": "https://hamel.dev/blog/posts/benchmarks/",
    "published": "2026-12-18T08:44+00:00",
    "published_jst": "2026-12-18 17:44",
-   "summary": "Article URL: https://hamel.dev/blog/posts/benchmarks/ Comments URL: https://news.ycombinator.com/item?id=50948647 Points: 386 # Comments: 148",
+   "summary": "Article URL: https://hamel.dev/blog/posts/benchmarks/ Comments URL: https://news.ycombinator.com/item?id=50948647 Points: 415 # Comments: 162",
    "ai_related": true,
    "title_ja": "嘘、大嘘、そしてAIベンチマーク",
    "summary_ja": "AIベンチマークの信頼性や現状についての記事と、それに対するHacker News上のコメントや議論を紹介している。"
@@ -876,7 +846,7 @@
    "url": "https://github.com/web-casa/divemakeup",
    "published": "2026-12-18T05:30+00:00",
    "published_jst": "2026-12-18 14:30",
-   "summary": "Article URL: https://github.com/web-casa/divemakeup Comments URL: https://news.ycombinator.com/item?id=50947359 Points: 236 # Comments: 111",
+   "summary": "Article URL: https://github.com/web-casa/divemakeup Comments URL: https://news.ycombinator.com/item?id=50947359 Points: 260 # Comments: 115",
    "ai_related": true,
    "title_ja": "OpenAI Skydiveの代替となるオープンソースのGo製ツール",
    "summary_ja": "GitHub上で公開された約30MBのGo製オープンソースツールに関する情報とコメントが共有されている。"
@@ -1278,13 +1248,13 @@
    "ai_related": true
   },
   {
-   "id": "afe9ad24af5d",
+   "id": "25640ea0acf6",
    "source": "財経新聞",
    "source_id": "gnews_kensetsu_ai",
    "category": "construction_japan",
    "lang": "ja",
    "title": "AIデータセンター建設が「需要主導のインフレ」招く恐れ―シカゴ連銀総裁が警告",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBwYTdocHhsU3FPbHNJSjduQmlLLWtkLXMyaFBINDdHcGtzRTFuWTNPTHQxVVpaeXdIS0lNb2dJbWdwamxlNndPd0d0UzdSMHA4WVo3UUJ0VU52R0FfM0l5RGxjVQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBwYTdocHhsU3FPbHNJSjduQmlLLWtkLXMyaFBINDdHcGtzRTFuWTNPTHQxVVpaeXdIS0lNb2dJbWdwamxlNndPd0d0UzdSMHA4WVo3UUJ0VU52R0FfM0l5RGxjVdIBaEFVX3lxTE5hUExaeWJSd0FuMFNKNmRUSklvMTNZdGwyM3FTLTNxdXZ0eGxHLTNzS1Y5VExqR09panUwZUtuTVRSZ1ZqMVVKSm5RekRZZ0hCajJnXzhlRWNGSEZDT0w0NTVCZUNNdHpu?oc=5",
    "published": "2026-12-18T00:44+00:00",
    "published_jst": "2026-12-18 09:44",
    "summary": "",
@@ -1751,7 +1721,7 @@
    "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
    "published": "2026-12-17T20:52+00:00",
    "published_jst": "2026-12-18 05:52",
-   "summary": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
+   "summary": "\"You realize how crazy this is,\" one senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
    "ai_related": true,
    "title_ja": "ラトニック長官、Nvidiaのジェンスン・フアンCEOを擁護",
    "summary_ja": "Nvidiaが国家安全保障を脅かした認識はないと述べたラトニック商務長官に対し、上院議員が「正気か」と問い質した。"
@@ -1779,7 +1749,7 @@
    "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
    "published": "2026-12-17T19:55+00:00",
    "published_jst": "2026-12-18 04:55",
-   "summary": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
+   "summary": "Lutnick wants to require chipmakers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
    "ai_related": true,
    "title_ja": "ラトニック長官、中国に密輸されたチップやGPUの無効化技術を義務付けへ",
    "summary_ja": "輸出規制対象のチップが禁止地域に渡った場合、使用不能にするソフトウェアの組み込みをメーカーに義務付ける方針。"
@@ -1881,11 +1851,11 @@
    "source_id": "techcrunch_ai",
    "category": "ai_global",
    "lang": "en",
-   "title": "Small pipes could be a big business—if Autofac can automate it",
+   "title": "Small pipes could be a big business — if Autofac can automate it",
    "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
    "published": "2026-12-17T19:30+00:00",
    "published_jst": "2026-12-18 04:30",
-   "summary": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty of what it takes to make those a reality, new opportunities emerge. The next one?",
+   "summary": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visibility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty-gritty of what it takes to make those a reality, new opportunities emerge. The next one",
    "ai_related": true,
    "title_ja": "小型配管が巨大ビジネスに？Autofacの自動化への挑戦",
    "summary_ja": "ベンチャーキャピタルはロケットなどの目立つ技術に注目しがちだが、起業家が地道な分野を掘り下げる動きもある。"
@@ -1936,27 +1906,12 @@
    "summary_ja": "暗証番号の推測や読唇術など、OpenAIの最新モデルが驚異的な情報抽出能力を発揮しているとして話題に。"
   },
   {
-   "id": "ec20de4376ee",
-   "source": "Hacker News (150pt+)",
-   "source_id": "hn_top",
-   "category": "ai_global",
-   "lang": "en",
-   "title": "Mistral 5 Nano and Flash",
-   "url": "https://mistral.ai/news/mistral-5/",
-   "published": "2026-12-17T18:33+00:00",
-   "published_jst": "2026-12-18 03:33",
-   "summary": "Article URL: https://mistral.ai/news/mistral-5/ Comments URL: https://news.ycombinator.com/item?id=50940325 Points: 1611 # Comments: 379",
-   "ai_related": true,
-   "title_ja": "Mistral 5 NanoおよびFlash",
-   "summary_ja": "Mistral AIが発表した新モデル「Mistral 5 Nano」および「Flash」に関するニュース記事。"
-  },
-  {
    "id": "76c0668f7fa6",
    "source": "TechCrunch AI",
    "source_id": "techcrunch_ai",
    "category": "ai_global",
    "lang": "en",
-   "title": "Mistral takes aim at China’s open AI dominance with two new models",
+   "title": "Mistral takes aim at China’s open AI dominance with 2 new models",
    "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
    "published": "2026-12-17T18:29+00:00",
    "published_jst": "2026-12-18 03:29",
@@ -2251,19 +2206,6 @@
    "summary_ja": "映像作家や音楽家らが求めるクリエイティブツールの要件とは。2026年の4つの教訓を振り返る。"
   },
   {
-   "id": "7e4da1de2560",
-   "source": "GIGAZINE",
-   "source_id": "gigazine",
-   "category": "ai_japan",
-   "lang": "ja",
-   "title": "複数のAIエージェントを並列実行しスマホからも作業を続けられる開発環境「Orca」、ノーコードではなく開発者がAIを使いこなすための設計",
-   "url": "https://gigazine.net/news/20261217-orca/",
-   "published": "2026-12-17T14:00+00:00",
-   "published_jst": "2026-12-17 23:00",
-   "summary": "ノーコードツールのようにAIへ丸投げするのではなく、プログラミング経験者が手持ちのAIツールを使いこなすために設計されたオープンソースのAIエージェント開発環境が「Orca」です。Orca本体は無料で利用でき、ユーザー自身が契約するClaude Code・OpenCode・Antigravity CLIなどをGitの作業フォルダー分割機能であるgit worktreeを使って並列実行・連携させ、PC・リモートサーバー・スマートフォンから開発を続けられます。 続きを読む...",
-   "ai_related": true
-  },
-  {
    "id": "beea060f0914",
    "source": "The Verge AI",
    "source_id": "verge_ai",
@@ -2277,66 +2219,6 @@
    "ai_related": true,
    "title_ja": "AIエージェントによる金銭被害の責任は誰に？",
    "summary_ja": "金融機関が顧客に警告を発する中、AIエージェントに口座アクセスを許可した際の責任の所在は不透明なままである。"
-  },
-  {
-   "id": "43f4f71a9591",
-   "source": "Construction News (UK)",
-   "source_id": "constructionnews_uk",
-   "category": "construction_global",
-   "lang": "en",
-   "title": "The Commercial Payments Bill: could no more retentions mean more disputes?",
-   "url": "https://www.constructionnews.co.uk/sections/long-reads/the-commercial-payments-bill-could-no-more-retentions-mean-more-disputes-17-12-2026/",
-   "published": "2026-12-17T12:51+00:00",
-   "published_jst": "2026-12-17 21:51",
-   "summary": "Carly Thorpe and Alex Jones are construction and engineering partners at Walker Morris The Commercial Payments Bill, which is expected to come into force in 2027, promises to transform payment practices in the construction industry. But while the proposed abolition of retentions may be welcomed… The",
-   "ai_related": false,
-   "title_ja": "商取引支払い法案：留保金の廃止は紛争を増加させるか？",
-   "summary_ja": "2027年施行予定の商取引支払い法案は建設業界の支払い慣行を一変させると期待されているが、新たな懸念も生んでいる。"
-  },
-  {
-   "id": "9d04c1cbd443",
-   "source": "Construction News (UK)",
-   "source_id": "constructionnews_uk",
-   "category": "construction_global",
-   "lang": "en",
-   "title": "Burnham’s 10-year plan axes £20bn in future carbon capture investment",
-   "url": "https://www.constructionnews.co.uk/government/burnhams-10-year-plan-axes-20bn-in-future-carbon-capture-investment-17-12-2026/",
-   "published": "2026-12-17T12:45+00:00",
-   "published_jst": "2026-12-17 21:45",
-   "summary": "Andy Burnham has scrapped plans to invest £20bn in carbon capture and storage (CCS) projects to fund his council housebuilding drive. On Thursday, the prime minister announced that the government would no longer provide new capital funding or financing support for additional CCS clusters, beyond… Th",
-   "ai_related": false,
-   "title_ja": "バーナム氏の10年計画、CCUSへの200億ポンド投資を撤回",
-   "summary_ja": "市営住宅建設の資金を確保するため、アンディ・バーナム氏は炭素回収・貯留（CCS）プロジェクトへの200億ポンドの投資計画を撤回した。"
-  },
-  {
-   "id": "270be6b13a1d",
-   "source": "Construction News (UK)",
-   "source_id": "constructionnews_uk",
-   "category": "construction_global",
-   "lang": "en",
-   "title": "Contractors could face fresh scrutiny as BSR urges concrete slab checks",
-   "url": "https://www.constructionnews.co.uk/buildings/building-safety/contractors-could-face-fresh-scrutiny-as-bsr-urges-concrete-slab-checks-17-12-2026/",
-   "published": "2026-12-17T12:45+00:00",
-   "published_jst": "2026-12-17 21:45",
-   "summary": "Contractors could be called in to carry out remedial works on buildings containing reinforced concrete transfer slabs amid concerns that design and construction failings could lead to partial collapse. The Building Safety Regulator (BSR) has urged building owners in England to check for the presence",
-   "ai_related": false,
-   "title_ja": "BSRがコンクリートスラブの点検を要請、請負業者に新たな審査か",
-   "summary_ja": "設計や施工の不備による部分崩壊の懸念から、RCスラブを含む建物の改修工事のため、請負業者が招集される可能性がある。"
-  },
-  {
-   "id": "63879d93a118",
-   "source": "Construction News (UK)",
-   "source_id": "constructionnews_uk",
-   "category": "construction_global",
-   "lang": "en",
-   "title": "Government plans update on principal contractor licensing in February",
-   "url": "https://www.constructionnews.co.uk/government/government-plans-update-on-principal-contractor-licensing-in-february-17-12-2026/",
-   "published": "2026-12-17T12:45+00:00",
-   "published_jst": "2026-12-17 21:45",
-   "summary": "The government has said it reviewed evidence to inform its policy on construction professions and will develop a proposed model for principal contractor licensing in the coming months. The Ministry of Housing, Communities and Local Government (MHCLG) said in its latest progress report on the… The po",
-   "ai_related": true,
-   "title_ja": "政府、2月に元請業者ライセンスに関する最新情報を計画",
-   "summary_ja": "政府は建設業に関する政策立案のために証拠を検討し、今後数か月以内に元請業者ライセンスの提案モデルを策定すると発表した。"
   },
   {
    "id": "82b4cc9627bf",
@@ -2555,6 +2437,19 @@
    "lang": "ja",
    "title": "人手不足の建設現場を生成AI・AIエージェントで支える。長崎の建設会社・亮への支援を開始",
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1ITWFrQW9aOHQwSUZqSXdSWUxsT2lmb1pqUjQ1REl3OHV3VmlVQWhtVnIxVG43cnRqekFJZTg4Vmt6cTVsZVRHdDNXTTRQeEdNVXpiNy1vRmR6SnA3QmpRSkx3SlpGRVBLZmpkc3NWSF9ieXJ6MkROTTVwTQ?oc=5",
+   "published": "2026-12-17T06:30+00:00",
+   "published_jst": "2026-12-17 15:30",
+   "summary": "",
+   "ai_related": true
+  },
+  {
+   "id": "e2acff1fa429",
+   "source": "ライブドアニュース",
+   "source_id": "gnews_kensetsu_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "人手不足の建設現場を生成AI・AIエージェントで支える。長崎の建設会社・亮への支援を開始 (2026年12月17日掲載)",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1mS3lyODdqb3RmNjFhcjVlZnc1THN5Yi1BcDEwRUZoaXZsdm1NbGkyYUxtUjBHOHdCVDhYaVBTLW5TVkx2QzV6dFZqa1JSM1ZPNzFiNEc2ZjlKNWJWUnpkWDRB?oc=5",
    "published": "2026-12-17T06:30+00:00",
    "published_jst": "2026-12-17 15:30",
    "summary": "",
@@ -2808,6 +2703,97 @@
    "published_jst": "2026-12-17 10:09",
    "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
    "ai_related": true
+  },
+  {
+   "id": "79d5b69d558f",
+   "source": "Simon Willison",
+   "source_id": "simonw",
+   "category": "ai_global",
+   "lang": "en",
+   "title": "datasette-enrichments-re2 0.2a0",
+   "url": "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/",
+   "published": "2026-12-17T01:02+00:00",
+   "published_jst": "2026-12-17 10:02",
+   "summary": "Release: datasette-enrichments-re2 0.2a0 Enrichment plugin for running regular expression transformations against data stored in SQLite, using Google's re2 library. This version adds hints for Datasette Agent (see recent video ), a preview of the expected edits, and uses my new re2-pyodide library w",
+   "ai_related": true
+  },
+  {
+   "id": "fc3cfabae843",
+   "source": "BuildApp News",
+   "source_id": "buildapp",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "竹中工務店、建物計画向け将来気象データMet.boxに設備設計用と極端気象用を追加",
+   "url": "https://news.build-app.jp/article/44543",
+   "published": "2026-12-17T01:00+00:00",
+   "published_jst": "2026-12-17 10:00",
+   "summary": "竹中工務店は2026年12月16日、建物の計画に使う将来気象データ「Met.box®（メットボックス）」の機能を広げたと発表しました。Met...",
+   "ai_related": false
+  },
+  {
+   "id": "d974cc3f4eb2",
+   "source": "PR TIMES",
+   "source_id": "gnews_sekokan_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "現場AIプラットフォーム「KANNA」、図面上で写真の撮影位置と撮影方向を記録可能に",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8yMFlNT3VUZkNwd3hCV3gycXdZMUpuTmJYbUlmTUNyb0lNS25XTC1heDhCQTlPV24wclNWR1FKb2V6WFlncjFDcDlCb09PTUpyTjRrZWZLX3FLU1o5ZWl0Y3V5OUd0XzJiZVE?oc=5",
+   "published": "2026-12-17T01:00+00:00",
+   "published_jst": "2026-12-17 10:00",
+   "summary": "",
+   "ai_related": false
+  },
+  {
+   "id": "19f05d8a26a9",
+   "source": "Infoseek",
+   "source_id": "gnews_sekokan_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "【全150テーマ】建設業に特化した画期的なプログラムが誕生「e-JINZAI for construction」本日リリース！",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB6OXpJdHhzQVpRd0hBVVZNZVFIcTVLclhfbTlMeWZaQ081Z2xqdDVOZkZMSDMwY3pRVllLeUZORzRkY0xhUTRCQlRCRldyVzRDbTlXUGQ2cHhNcmx1bnZSR1EwUWlmVkp3ZGdlaHdfbHRzQQ?oc=5",
+   "published": "2026-12-17T01:00+00:00",
+   "published_jst": "2026-12-17 10:00",
+   "summary": "",
+   "ai_related": false
+  },
+  {
+   "id": "e90868c3787e",
+   "source": "産経ニュース",
+   "source_id": "gnews_bim_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "フィジカルAI × BIM/CIMの連携をテーマとした特設サイトを開設",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE81WUFvWUtKUmhfdk9rNFNSS2E1ajRwWWFtaWd2RWl0dUMxa1dOdjZESTI2OGN0ZlVBRkxfcHpEVmU3bFlvdTF5SktJTW9wanV0UFBUQk04UnlzcTdHdUdQUF9hNUx1MUxVZEEwcjYyZVVoYU91NnBsOG9obw?oc=5",
+   "published": "2026-12-17T01:00+00:00",
+   "published_jst": "2026-12-17 10:00",
+   "summary": "",
+   "ai_related": true
+  },
+  {
+   "id": "b63c8b25f3af",
+   "source": "PR TIMES",
+   "source_id": "gnews_bim_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "株式会社キャパ、共同カイテック株式会社のRevit向けバスダクト設計支援ソフトウェア「BUS DRAFT BIM」の開発実績記事を公開",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE53WUJSTUt3aVVrNFRDM09iSHVFRFBPM1hNOWlWWnpkVkZUT193eFhwQnBaZ0pPQmthVi1Va3VUMmtubS1fWUlONmdPdlN4ZXhQWVBaNGJBd3RlS0hFeWhFOTFTazFFazJZTkE?oc=5",
+   "published": "2026-12-17T01:00+00:00",
+   "published_jst": "2026-12-17 10:00",
+   "summary": "",
+   "ai_related": true
+  },
+  {
+   "id": "8e28b2b0e1bb",
+   "source": "Infoseek",
+   "source_id": "gnews_sekisan_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "紙の図面を、直せるCAD図面に。当社の検証でA3の平面図1枚を6分24秒で描き直した建設業向け「CADトレースAI」の提供を開始し、図面1枚の無料試作を受け付けます",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBlWV83ckt1ZE41SWpOOUtSaFRDcUtsd3FJV2hjU2tjS1R4OFREd2hGNlNvUGppVmlfSEp6bFhwWTJWT1NqaHVJQS1PNzU3eGhMQ2c3OXhRa05fY0JRbU9sSW9meGtoV196cGJYNUhKN3Mydw?oc=5",
+   "published": "2026-12-17T01:00+00:00",
+   "published_jst": "2026-12-17 10:00",
+   "summary": "",
+   "ai_related": false
   }
  ]
 }
