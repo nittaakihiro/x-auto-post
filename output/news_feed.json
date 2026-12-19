@@ -1,24 +1,63 @@
 {
- "generated_at": "2026-12-19T13:16+00:00",
- "generated_at_jst": "2026-12-19 22:16",
+ "generated_at": "2026-12-19T14:43+00:00",
+ "generated_at_jst": "2026-12-19 23:43",
  "window_hours": 48,
  "counts": {
-  "ai_global": 75,
-  "construction_japan": 54,
+  "ai_global": 73,
+  "construction_japan": 53,
   "ai_japan": 29,
-  "construction_global": 22
+  "construction_global": 27
  },
  "errors": [
   {
-   "feed": "venturebeat_ai",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "feed": "deepmind",
+   "error": "ParseError: not well-formed (invalid token): line 1, column 0"
   },
   {
-   "feed": "constructionnews_uk",
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "feed": "venturebeat_ai",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   }
  ],
  "items": [
+  {
+   "id": "b7ec5f09b0d6",
+   "source": "The Decoder",
+   "source_id": "the_decoder",
+   "category": "ai_global",
+   "lang": "en",
+   "title": "OpenAI launches Skydive to let ChatGPT control computers via live video",
+   "url": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/",
+   "published": "2026-12-19T14:30+00:00",
+   "published_jst": "2026-12-19 23:30",
+   "summary": "With Skydive, OpenAI is bringing much faster computer control to the ChatGPT macOS and Windows apps. Instead of working from individual screenshots, the AI now processes a live video feed of the screen. Pro users in Europe, however, are locked out at launch. The article OpenAI launches Skydive to le",
+   "ai_related": true
+  },
+  {
+   "id": "a08493666aee",
+   "source": "The Decoder",
+   "source_id": "the_decoder",
+   "category": "ai_global",
+   "lang": "en",
+   "title": "Anthropic built Rattle, a Rust-inspired language that formally verifies code down to machine level",
+   "url": "https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level/",
+   "published": "2026-12-19T14:17+00:00",
+   "published_jst": "2026-12-19 23:17",
+   "summary": "Anthropic has released Rattle, a Rust-inspired programming language designed to formally verify correctness all the way down to machine code. The research project targets a future where AI models write most of the code and its safety needs to be provable. Rattle is explicitly not intended for produc",
+   "ai_related": true
+  },
+  {
+   "id": "e6d959b1ae83",
+   "source": "The Verge AI",
+   "source_id": "verge_ai",
+   "category": "ai_global",
+   "lang": "en",
+   "title": "Of course AI can’t make GTA VI",
+   "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+   "published": "2026-12-19T14:00+00:00",
+   "published_jst": "2026-12-19 23:00",
+   "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make i",
+   "ai_related": true
+  },
   {
    "id": "628588c4c4ef",
    "source": "The Verge AI",
@@ -83,6 +122,19 @@
    "published_jst": "2026-12-19 21:04",
    "summary": "Starting with the next Opus model, Anthropic will block requests related to pretraining large language models. It's already limiting those capabilities during training. The goal is to keep public versions of Claude from getting significantly better at AI research than Claude Opus 5.5. Anthropic's ow",
    "ai_related": true
+  },
+  {
+   "id": "eeda808b379c",
+   "source": "朝日新聞",
+   "source_id": "gnews_bim_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "LIXIL、設計図面からインテリア建材を自動で拾い出す「AI見積システム」を導入",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBmWnRDcVBrYThOUFN3UXdSMkNudGxRQ3h5S2k1MXA0SnlVZVlINno1WnZYZHNQQkhlTEg2cy0yakg4TzBNM1JiOVR4QTRBY2FiNXIzNjFiNFF6X2c?oc=5",
+   "published": "2026-12-19T11:11+00:00",
+   "published_jst": "2026-12-19 20:11",
+   "summary": "",
+   "ai_related": false
   },
   {
    "id": "b399f23d2d28",
@@ -243,7 +295,7 @@
    "url": "https://news.ycombinator.com/item?id=50960937",
    "published": "2026-12-19T03:07+00:00",
    "published_jst": "2026-12-19 12:07",
-   "summary": "in the wake of anthropic's restrictions on pretraining research, i am curious, how can one help improve open models? Comments URL: https://news.ycombinator.com/item?id=50960937 Points: 296 # Comments: 99",
+   "summary": "in the wake of anthropic's restrictions on pretraining research, i am curious, how can one help improve open models? Comments URL: https://news.ycombinator.com/item?id=50960937 Points: 326 # Comments: 109",
    "ai_related": true,
    "title_ja": "Ask HN：オープンモデルの改善にどう貢献できるか？",
    "summary_ja": "Anthropic社による事前学習研究の制限を受け、オープンモデルの性能向上にどのように協力できるかという疑問が寄せられている。"
@@ -271,7 +323,7 @@
    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
    "published": "2026-12-19T01:45+00:00",
    "published_jst": "2026-12-19 10:45",
-   "summary": "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research Comments URL: https://news.ycombinator.com/item?id=50960304 Points: 579 # Comments: 603",
+   "summary": "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research Comments URL: https://news.ycombinator.com/item?id=50960304 Points: 608 # Comments: 635",
    "ai_related": true,
    "title_ja": "Anthropic、AI研究の安全対策を拡大",
    "summary_ja": "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research Comments URL: https://news.ycombinator.com/item?id=50960304 Points: 208 # Comments: 137"
@@ -327,7 +379,7 @@
    "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
    "published": "2026-12-18T23:17+00:00",
    "published_jst": "2026-12-19 08:17",
-   "summary": "Article URL: https://modulovalue.com/blog/bugs-in-a-verified-parser/ Comments URL: https://news.ycombinator.com/item?id=50958822 Points: 499 # Comments: 128",
+   "summary": "Article URL: https://modulovalue.com/blog/bugs-in-a-verified-parser/ Comments URL: https://news.ycombinator.com/item?id=50958822 Points: 516 # Comments: 131",
    "ai_related": true,
    "title_ja": "Anthropicの検証済みRattleパーサーに3つのバグ",
    "summary_ja": "Article URL: https://modulovalue.com/blog/bugs-in-a-verified-parser/ Comments URL: https://news.ycombinator.com/item?id=50958822 Points: 381 # Comments: 90"
@@ -430,7 +482,7 @@
    "url": "https://dev.meta.ai/models/muse-glimmer",
    "published": "2026-12-18T21:24+00:00",
    "published_jst": "2026-12-19 06:24",
-   "summary": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B Comments URL: https://news.ycombinator.com/item?id=50957517 Points: 606 # Comments: 179",
+   "summary": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B Comments URL: https://news.ycombinator.com/item?id=50957517 Points: 635 # Comments: 186",
    "ai_related": true,
    "title_ja": "Muse Glimmer 1.5",
    "summary_ja": "Hugging Faceで公開されたMuse-Glimmer-1.5-30Bに関するHacker Newsの議論ページ。"
@@ -496,19 +548,6 @@
    "summary_ja": "AIが新たな暗号解読手法を発見するリスクを挙げ、主要製品における耐量子暗号への移行期限を2029年から2027年末へと前倒しした。"
   },
   {
-   "id": "26ced005075b",
-   "source": "釧路新聞電子版",
-   "source_id": "gnews_kensetsu_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "第５部 ＡＩ、ＩＣＴ活用した企業の挑戦① 村井建設（釧路市） 「点群測量」を本格導入【釧路市】",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5MZXhpOUJiRWVDN29Kcm5jWkt0T3doYXNxV3R1WEtkb2NKdGpwZGEwRFBxSDJIVXpCWTZiRVEzSVhOOEZ5WUxIX1VJRFpxWXpyWGJB?oc=5",
-   "published": "2026-12-18T19:07+00:00",
-   "published_jst": "2026-12-19 04:07",
-   "summary": "",
-   "ai_related": true
-  },
-  {
    "id": "b7cbb42aff2d",
    "source": "Construction Dive",
    "source_id": "construction_dive",
@@ -524,21 +563,6 @@
    "summary_ja": "米連邦地裁が、第三者代表の現場立ち会いを認めていた規則を無効とし、商工会議所や使用者側の勝訴とした。"
   },
   {
-   "id": "a377a07b8ee6",
-   "source": "The Decoder",
-   "source_id": "the_decoder",
-   "category": "ai_global",
-   "lang": "en",
-   "title": "Google launches Gemini Helium, a fast new AI model for everyday work and AI agents",
-   "url": "https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/",
-   "published": "2026-12-18T18:34+00:00",
-   "published_jst": "2026-12-19 03:34",
-   "summary": "Google has launched Gemini Helium, a faster, cheaper AI model for coding, routine workflows, and AI agents that work in parallel. At its highest reasoning setting, Helium matches Claude Opus 5.5 on the Artificial Analysis Intelligence Index at about a third of the cost. The article Google launches G",
-   "ai_related": true,
-   "title_ja": "Google、日常業務向け高速AIモデル「Gemini Helium」を発表",
-   "summary_ja": "Googleは、コーディングや日常のワークフロー向けに高速かつ安価なAIモデル「Gemini Helium」を発表した。最高推論設定ではClaude Opus 5.5に匹敵する性能を持つ。"
-  },
-  {
    "id": "964c096dc983",
    "source": "Ars Technica AI",
    "source_id": "arstechnica_ai",
@@ -552,21 +576,6 @@
    "ai_related": true,
    "title_ja": "軍事通信を隠すためイルカのように通信するドローン群",
    "summary_ja": "欧州が海底インターネットケーブルの保護や機雷探知のために「Greyshark」ドローンを購入。"
-  },
-  {
-   "id": "f77cb564e224",
-   "source": "The Decoder",
-   "source_id": "the_decoder",
-   "category": "ai_global",
-   "lang": "en",
-   "title": "GPT-Live-1.2 lets ChatGPT see, hear, and speak at the same time",
-   "url": "https://the-decoder.com/gpt-live-1-2-lets-chatgpt-see-hear-and-speak-at-the-same-time/",
-   "published": "2026-12-18T17:43+00:00",
-   "published_jst": "2026-12-19 02:43",
-   "summary": "OpenAI has replaced its Advanced Voice Mode with GPT-Live-1.2, a voice model that natively processes live video. ChatGPT can now respond to what it sees on camera or on a shared screen in real time, and it's getting 15 new voices. Developers can now access full-duplex video through the API, too. The",
-   "ai_related": true,
-   "title_ja": "ChatGPTが同時音声・映像認識に対応した「GPT-Live-1.2」",
-   "summary_ja": "OpenAIは従来の音声モードを刷新し、ライブ映像を直接処理できる音声モデル「GPT-Live-1.2」を導入。カメラや画面共有の映像にリアルタイムで応答可能になった。"
   },
   {
    "id": "7654c1a5d078",
@@ -638,7 +647,7 @@
    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
    "published": "2026-12-18T16:33+00:00",
    "published_jst": "2026-12-19 01:33",
-   "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/ Comments URL: https://news.ycombinator.com/item?id=50953587 Points: 734 # Comments: 606",
+   "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/ Comments URL: https://news.ycombinator.com/item?id=50953587 Points: 756 # Comments: 615",
    "ai_related": true,
    "title_ja": "Gemini Heliumの発表について",
    "summary_ja": "Googleの公式ブログによるGemini Heliumモデルの発表記事と、Hacker Newsでの議論ページ。"
@@ -653,7 +662,7 @@
    "url": "https://github.com/anthropics/rattle",
    "published": "2026-12-18T16:15+00:00",
    "published_jst": "2026-12-19 01:15",
-   "summary": "Article URL: https://github.com/anthropics/rattle Comments URL: https://news.ycombinator.com/item?id=50953345 Points: 706 # Comments: 400",
+   "summary": "Article URL: https://github.com/anthropics/rattle Comments URL: https://news.ycombinator.com/item?id=50953345 Points: 729 # Comments: 405",
    "ai_related": true,
    "title_ja": "Anthropicの「Rattle Language」",
    "summary_ja": "Anthropic社が公開したRattle言語に関するGitHubリポジトリとHacker Newsでの議論。"
@@ -668,7 +677,7 @@
    "url": "https://openai.com/index/introducing-gpt-live-1-2/",
    "published": "2026-12-18T16:04+00:00",
    "published_jst": "2026-12-19 01:04",
-   "summary": "Article URL: https://openai.com/index/introducing-gpt-live-1-2/ Comments URL: https://news.ycombinator.com/item?id=50953208 Points: 450 # Comments: 202",
+   "summary": "Article URL: https://openai.com/index/introducing-gpt-live-1-2/ Comments URL: https://news.ycombinator.com/item?id=50953208 Points: 457 # Comments: 203",
    "ai_related": true,
    "title_ja": "全二重ビデオ対応の「GPT-Live-1.2」",
    "summary_ja": "OpenAIによる「GPT-Live-1.2」の発表記事と、それに関するHacker Newsの議論ページ。"
@@ -749,6 +758,19 @@
    "summary_ja": "アムトラックが6億ドルのボルティモアトンネル工事の入札を募集し、Trimbleが2部門を売却。スカンスカやジャコブスなどの動向も。"
   },
   {
+   "id": "39e5dfb9f8e1",
+   "source": "RBB TODAY",
+   "source_id": "gnews_kensetsu_dx",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "BIMobject Japan、建材の再利用性や耐用年数などの「サーキュラリティ情報」をBIMobjectサイトで試行提供",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9iTnZEdjJwdFVqUEVjbmgwMENLUkVRUjR5WjRjWGNVTmVqTm9Od2V0X2V0dDR5c1NWeWxhekFrWEhDZEJWWDFqT3B2RDBFQzE5d2Uwajd0cS0wQ0RIT21fWkxoQUxfUVhmT0hpNDVOLXhYMkVYbkNZcA?oc=5",
+   "published": "2026-12-18T14:10+00:00",
+   "published_jst": "2026-12-18 23:10",
+   "summary": "",
+   "ai_related": true
+  },
+  {
    "id": "2d01740fb775",
    "source": "The Verge AI",
    "source_id": "verge_ai",
@@ -769,12 +791,77 @@
    "source_id": "gigazine",
    "category": "ai_japan",
    "lang": "ja",
-   "title": "鴻海(Foxconn)がNDIVIA製半導体の香港・中国への横流しに関与した疑いで子会社の従業員全員を解雇",
+   "title": "鴻海(Foxconn)がNVIDIA製半導体の香港・中国への横流しに関与した疑いで子会社の従業員全員を解雇",
    "url": "https://gigazine.net/news/20261218-hon-hai-dismiss-subsidiary-employees/",
    "published": "2026-12-18T13:00+00:00",
    "published_jst": "2026-12-18 22:00",
    "summary": "スマートフォンやゲーム機、PCパーツといった電子機器の受託生産を行っている、「Foxconn」のブランド名で知られる台湾の企業グループ・鴻海科技集団が、2000万台湾ドル(約9740万円)以上に相当するNVIDIA製半導体が子会社の工場から消えた事件を受ける形で、当該子会社の従業員全員を解雇したことがわかりました。消えた半導体は少なくとも10人の従業員が香港や中国に向けて売却していたとみられています。 続きを読む...",
    "ai_related": true
+  },
+  {
+   "id": "5891bfc2f5c2",
+   "source": "Construction News (UK)",
+   "source_id": "constructionnews_uk",
+   "category": "construction_global",
+   "lang": "en",
+   "title": "CMA provisionally finds 13 firms rigged bids ‘on a massive scale’",
+   "url": "https://www.constructionnews.co.uk/legal/cma-provisionally-finds-13-firms-rigged-bids-on-a-massive-scale-18-12-2026/",
+   "published": "2026-12-18T12:49+00:00",
+   "published_jst": "2026-12-18 21:49",
+   "summary": "A group of 13 companies, including contractors and building surveyors, have provisionally been found to have formed an illegal cartel to rig construction bids “on a massive scale”, the Competition and Markets Authority (CMA) has said. The watchdog said it estimates more than 1,100 tenders… The post ",
+   "ai_related": false
+  },
+  {
+   "id": "b207ee020b9e",
+   "source": "Construction News (UK)",
+   "source_id": "constructionnews_uk",
+   "category": "construction_global",
+   "lang": "en",
+   "title": "Orkney power link could disturb radioactive nuclear fuel",
+   "url": "https://www.constructionnews.co.uk/civils/orkney-power-link-could-disturb-radioactive-nuclear-fuel-18-12-2026/",
+   "published": "2026-12-18T12:45+00:00",
+   "published_jst": "2026-12-18 21:45",
+   "summary": "Construction work on a £900m Scottish electricity transmission project could disturb radioactive nuclear fuel fragments, causing them to wash ashore, the government has warned. Ministers have issued a formal direction granting the Nuclear Decommissioning Authority (NDA) powers to deal with any radio",
+   "ai_related": false
+  },
+  {
+   "id": "f84363f86246",
+   "source": "Construction News (UK)",
+   "source_id": "constructionnews_uk",
+   "category": "construction_global",
+   "lang": "en",
+   "title": "Willmott Dixon health job on red alert over fears contractor may quit",
+   "url": "https://www.constructionnews.co.uk/contracts/willmott-dixon-health-job-on-red-alert-over-fears-contractor-may-quit-18-12-2026/",
+   "published": "2026-12-18T12:45+00:00",
+   "published_jst": "2026-12-18 21:45",
+   "summary": "An NHS health board has warned that Willmott Dixon could walk away from a £53m health hub in Wales after the contractor sought to renegotiate commercial terms. The contractor has insisted it remains committed to delivering the Cross Hands Health and Wellbeing Centre, despite warning… The post Willmo",
+   "ai_related": true
+  },
+  {
+   "id": "4e2709157f53",
+   "source": "Construction News (UK)",
+   "source_id": "constructionnews_uk",
+   "category": "construction_global",
+   "lang": "en",
+   "title": "Luton Town FC changes stadium design to boost ‘construction efficiency’",
+   "url": "https://www.constructionnews.co.uk/buildings/luton-town-fc-changes-stadium-design-to-boost-construction-efficiency-18-12-2026/",
+   "published": "2026-12-18T12:45+00:00",
+   "published_jst": "2026-12-18 21:45",
+   "summary": "League One football club Luton Town is to redesign elements of its under-construction stadium in a bid to prevent further time and cost escalations. The Bedfordshire outfit said the changes to its 25,000-capacity Power Court project would “improve construction efficiency”. Luton Town's management re",
+   "ai_related": false
+  },
+  {
+   "id": "07235613aa70",
+   "source": "Construction News (UK)",
+   "source_id": "constructionnews_uk",
+   "category": "construction_global",
+   "lang": "en",
+   "title": "Apex issues delay notice on £15m council headquarters refurbishment",
+   "url": "https://www.constructionnews.co.uk/buildings/apex-issues-delay-notice-on-15m-council-headquarters-refurbishment-18-12-2026/",
+   "published": "2026-12-18T12:45+00:00",
+   "published_jst": "2026-12-18 21:45",
+   "summary": "A major refurbishment of Medway Council’s headquarters in Chatham faces delays and budget pressures after contractor Apex raised concerns over late design information and additional works. The Kent-based contractor raised “a number” of early warning notices relating to mechanical, engineering and pl",
+   "ai_related": false
   },
   {
    "id": "d225c941f473",
@@ -874,6 +961,19 @@
    "published_jst": "2026-12-18 19:00",
    "summary": "中国の清華大学で博士研究員として働く数学者の張凱毅氏が、OpenAIのコーディングエージェントであるCodexでGPT-6.3 Astraを使い、RSA暗号よりも短い鍵で高い強度と高速処理を実現する楕円曲線暗号の脆弱(ぜいじゃく)性を発見したと報告しています。 続きを読む...",
    "ai_related": true
+  },
+  {
+   "id": "518f18aa9baa",
+   "source": "Construction News (UK)",
+   "source_id": "constructionnews_uk",
+   "category": "construction_global",
+   "lang": "en",
+   "title": "MPs cast doubt on £2bn HS2 contract savings",
+   "url": "https://www.constructionnews.co.uk/civils/hs2/mps-cast-doubt-on-2bn-hs2-contract-savings-18-12-2026/",
+   "published": "2026-12-18T09:53+00:00",
+   "published_jst": "2026-12-18 18:53",
+   "summary": "MPs have cast doubt on whether HS2 can deliver around £2bn in savings through the renegotiation of its major contracts, warning that earlier commercial decisions have left it in a weak bargaining position. The Public Accounts Committee (PAC) has called on HS2 and the Department… The post MPs cast do",
+   "ai_related": false
   },
   {
    "id": "0d5e0b66ffb5",
@@ -1705,19 +1805,6 @@
    "ai_related": false
   },
   {
-   "id": "24fc20ed82e1",
-   "source": "ai.freelance-job.com",
-   "source_id": "gnews_kensetsu_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "米国とアルゼンチンが「技術繁栄協定」に署名 — 35億ドルのAIデータセンター建設計画で、AI外交の新たな形が動き出す",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9TTHZ6Y1JfZjJhM1Jhd3MzWnIzcFFMTXBWdG1zcVRjQUZIcnJDRzFRU1BWOTZpMzBaa2JwMmVZMDloSUNHV1BDSU0yQmlwcV92TWIzQTRwZWtIREZhQWMzZzVDYXV5enYtM3dMRXpB?oc=5",
-   "published": "2026-12-17T23:35+00:00",
-   "published_jst": "2026-12-18 08:35",
-   "summary": "",
-   "ai_related": false
-  },
-  {
    "id": "730813dbaae1",
    "source": "ITmedia AI+",
    "source_id": "itmedia_ai",
@@ -2469,79 +2556,6 @@
    "ai_related": true,
    "title_ja": "SignalのMeredith Whittaker氏がAIの脅威に警告",
    "summary_ja": "暗号化メッセージアプリSignalを統括する非営利団体の代表が、AIによって2年以内にプライベートメッセージが消滅する可能性を警告。"
-  },
-  {
-   "id": "56f9452eece9",
-   "source": "Construction Dive",
-   "source_id": "construction_dive",
-   "category": "construction_global",
-   "lang": "en",
-   "title": "Third Key Bridge replacement contract opens for bids",
-   "url": "https://www.constructiondive.com/news/third-key-bridge-contract-opens-for-bids-baltimore/886145/",
-   "published": "2026-12-17T14:35+00:00",
-   "published_jst": "2026-12-17 23:35",
-   "summary": "The MDTA previously estimated the south land approach contract would cost between $300 million and $400 million.",
-   "ai_related": false,
-   "title_ja": "キーブリッジ再建の第3期契約で入札開始",
-   "summary_ja": "MDTAは南側陸上アプローチ契約の費用を3億ドルから4億ドルと見積もっていた。"
-  },
-  {
-   "id": "837108cf9ff0",
-   "source": "TechCrunch AI",
-   "source_id": "techcrunch_ai",
-   "category": "ai_global",
-   "lang": "en",
-   "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
-   "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
-   "published": "2026-12-17T14:30+00:00",
-   "published_jst": "2026-12-17 23:30",
-   "summary": "Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed blacklisting Megaspeed despite four agencies urging action.",
-   "ai_related": true,
-   "title_ja": "ルトニック氏、メガスピードの遅延巡り証言",
-   "summary_ja": "商務長官がNvidiaスキャンダルに関する上院銀行委員会で証言し、ブラックリスト入りの遅延について追及を受けた。"
-  },
-  {
-   "id": "9536f9f14d79",
-   "source": "Google AI Blog",
-   "source_id": "google_ai",
-   "category": "ai_global",
-   "lang": "en",
-   "title": "What artists taught us about creative tools in 2026",
-   "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
-   "published": "2026-12-17T14:00+00:00",
-   "published_jst": "2026-12-17 23:00",
-   "summary": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026.",
-   "ai_related": true,
-   "title_ja": "アーティストが語る2026年のクリエイティブツール",
-   "summary_ja": "映像作家や音楽家らが求めるクリエイティブツールの要件とは。2026年の4つの教訓を振り返る。"
-  },
-  {
-   "id": "beea060f0914",
-   "source": "The Verge AI",
-   "source_id": "verge_ai",
-   "category": "ai_global",
-   "lang": "en",
-   "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
-   "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
-   "published": "2026-12-17T13:30+00:00",
-   "published_jst": "2026-12-17 22:30",
-   "summary": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us. As users begin giving agents access to just about everything in their lives, institutions",
-   "ai_related": true,
-   "title_ja": "AIエージェントによる金銭被害の責任は誰に？",
-   "summary_ja": "金融機関が顧客に警告を発する中、AIエージェントに口座アクセスを許可した際の責任の所在は不透明なままである。"
-  },
-  {
-   "id": "abbbd5c2fd1b",
-   "source": "デジコン",
-   "source_id": "gnews_kensetsu_dx",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "建機の自動・自律施工を加速。DeepX、日立建機グループへ参画",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5oZ2h6VVNTZE1nbi00cEY0WXBOdThTWlBHNllQTnB0a1dKUkZ6VGl2SjJLZ3g4Y0JEVlVXWkN3STJRSXNacEhqU3lFakx0cDIyRG9F?oc=5",
-   "published": "2026-12-17T13:21+00:00",
-   "published_jst": "2026-12-17 22:21",
-   "summary": "",
-   "ai_related": true
   }
  ]
 }
