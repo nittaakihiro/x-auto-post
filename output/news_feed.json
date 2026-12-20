@@ -1,23 +1,81 @@
 {
- "generated_at": "2026-12-20T22:52+00:00",
- "generated_at_jst": "2026-12-21 07:52",
+ "generated_at": "2026-12-20T23:31+00:00",
+ "generated_at_jst": "2026-12-21 08:31",
  "window_hours": 48,
  "counts": {
-  "ai_japan": 9,
-  "construction_japan": 33,
-  "ai_global": 28
+  "ai_japan": 12,
+  "ai_global": 29,
+  "construction_japan": 30
  },
  "errors": [
   {
-   "feed": "deepmind",
-   "error": "ParseError: not well-formed (invalid token): line 1, column 0"
+   "feed": "venturebeat_ai",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
-   "feed": "venturebeat_ai",
+   "feed": "gnews_sekokan_ai",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "feed": "gnews_bim_ai",
    "error": "HTTPError: HTTP Error 429: Too Many Requests"
   }
  ],
  "items": [
+  {
+   "id": "c7eef21e2726",
+   "source": "ITmedia AI+",
+   "source_id": "itmedia_ai",
+   "category": "ai_japan",
+   "lang": "ja",
+   "title": "「AIツールを足しただけ」からどう脱却する？ PoC止まりを越えた企業の共通点",
+   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/18/news006.html",
+   "published": "2026-12-20T23:00+00:00",
+   "published_jst": "2026-12-21 08:00",
+   "summary": "AIツールを導入したのに現場が変わらない企業と、成果を出した企業は何が違うのか。30分かかっていた手続き業務を2分に縮めた企業の事例を基に、PoC（実証実験）を越えるための業務プロセスの見直し方と、人とAIの役割分担の決め方を解説する。",
+   "ai_related": true
+  },
+  {
+   "id": "4447de07f652",
+   "source": "ITmedia AI+",
+   "source_id": "itmedia_ai",
+   "category": "ai_japan",
+   "lang": "ja",
+   "title": "日本のAIは米中に振り回され続けるのか 3人の識者に聞く「ソブリンAI」の本当の意味",
+   "url": "https://www.itmedia.co.jp/news/article/2612/21/2000004162/",
+   "published": "2026-12-20T23:00+00:00",
+   "published_jst": "2026-12-21 08:00",
+   "summary": "2026年6月、米国政府は米Anthropicの最先端AIモデルについて外国籍者のアクセス制限を命じた。同盟国であっても、米国製AIを使い続けられる保証はない。そこで注目されるのが「ソブリンAI」だ。国産モデルを作ればいいのか、データを国内に置けば済むのか。政策、モデル開発、企業支援の第一線に立つ3人に聞くと、日本企業が見落としがちな論点が浮かび上がった。",
+   "ai_related": true
+  },
+  {
+   "id": "c8f82caec708",
+   "source": "Simon Willison",
+   "source_id": "simonw",
+   "category": "ai_global",
+   "lang": "en",
+   "title": "The Web Component (Datasette Advent Day 20)",
+   "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
+   "published": "2026-12-20T22:50+00:00",
+   "published_jst": "2026-12-21 07:50",
+   "summary": "The <datasette-lite> Web Component (Datasette Advent Day 20) Datasette Lite runs Datasette entirely in your web browser using Pyodide and WebAssembly - see this previous video for more on how that works. Until recently, self-hosting Datasette Lite on your own site has been an undocumented and convol",
+   "ai_related": true,
+   "title_ja": "Web Component解説：Datasette Lite",
+   "summary_ja": "Datasette LiteはPyodideとWebAssemblyを使い、ブラウザ上でDatasetteを完全に実行します。"
+  },
+  {
+   "id": "10cb3cbe3372",
+   "source": "ITmedia AI+",
+   "source_id": "itmedia_ai",
+   "category": "ai_japan",
+   "lang": "ja",
+   "title": "Meta、AIエージェント「Muse」との会話を広告に活用へ 無効化しても共有済み情報は利用継続の可能性",
+   "url": "https://www.itmedia.co.jp/news/article/2612/21/2000004214/",
+   "published": "2026-12-20T22:25+00:00",
+   "published_jst": "2026-12-21 07:25",
+   "summary": "Metaは、AIエージェント「Muse」の会話から抽出した興味・関心の情報をInstagramやFacebookと共有する新機能「Interests Connector」を発表した。早ければ2027年3月31日から広告にも活用する。新規ユーザーは初期設定で有効になっており、無効化しても取得済み情報の利用は続く可能性がある。",
+   "ai_related": true
+  },
   {
    "id": "9478946ef9aa",
    "source": "ITmedia AI+",
@@ -55,7 +113,9 @@
    "published": "2026-12-20T21:48+00:00",
    "published_jst": "2026-12-21 06:48",
    "summary": "\"If it replaces human creativity, then there's a problem.\"",
-   "ai_related": true
+   "ai_related": true,
+   "title_ja": "映画『Dune』監督「AIは使用していない」",
+   "summary_ja": "「人間の創造性に取って代わるなら、それは問題だ」と監督は語っています。"
   },
   {
    "id": "b58f6db9e047",
@@ -68,7 +128,9 @@
    "published": "2026-12-20T21:05+00:00",
    "published_jst": "2026-12-21 06:05",
    "summary": "The House could take up the bill on Monday.",
-   "ai_related": true
+   "ai_related": true,
+   "title_ja": "米上院、新たな半導体輸出規制を可決",
+   "summary_ja": "下院でも月曜日にはこの法案が取り上げられる可能性があります。"
   },
   {
    "id": "a73629a26785",
@@ -175,16 +237,16 @@
    "ai_related": false
   },
   {
-   "id": "0bdaba47b956",
-   "source": "ニッキンONLINE",
-   "source_id": "gnews_sekokan_ai",
+   "id": "00c17370dbcb",
+   "source": "建設通信新聞",
+   "source_id": "kensetsunews",
    "category": "construction_japan",
    "lang": "ja",
-   "title": "技術者など4千件超回答/施工管理の実態調査/国交省",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5TQVdINnQ1azVqRjVnQTlZSFJMblhFNmU2NUNVMHJ5UHVvNTY4RFdRUk5xeFJCRVF4bVBRR0lZOXpGTUdBNDlJOHBLdEF3dVM5NVhEbWxR?oc=5",
-   "published": "2026-12-20T20:00+00:00",
-   "published_jst": "2026-12-21 05:00",
-   "summary": "",
+   "title": "基本設計委託で提案競技/参加表明1月15日まで/おいらせ病院・新病院",
+   "url": "https://www.kensetsunews.com/archives/1324486",
+   "published": "2026-12-20T19:55+00:00",
+   "published_jst": "2026-12-21 04:55",
+   "summary": "国民健康保険おいらせ病院（開設者・成田光寿青森県おいらせ町長）は１８日、「国民健康保険おいらせ病院… The post 基本設計委託で提案競技/参加表明1月15日まで/おいらせ病院・新病院 first appeared on 建設通信新聞Digital .",
    "ai_related": false
   },
   {
@@ -227,30 +289,19 @@
    "ai_related": false
   },
   {
-   "id": "00c17370dbcb",
-   "source": "建設通信新聞",
-   "source_id": "kensetsunews",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "基本設計委託で提案競技/参加表明1月15日まで/おいらせ病院・新病院",
-   "url": "https://www.kensetsunews.com/archives/1324486",
-   "published": "2026-12-20T19:55+00:00",
-   "published_jst": "2026-12-21 04:55",
-   "summary": "国民健康保険おいらせ病院（開設者・成田光寿青森県おいらせ町長）は１８日、「国民健康保険おいらせ病院… The post 基本設計委託で提案競技/参加表明1月15日まで/おいらせ病院・新病院 first appeared on 建設通信新聞Digital .",
-   "ai_related": false
-  },
-  {
    "id": "a0e914825c36",
    "source": "Hacker News (150pt+)",
    "source_id": "hn_top",
    "category": "ai_global",
    "lang": "en",
-   "title": "I Got a Live Feed of Everyone's Gemini Chat Titles",
+   "title": "I got a live feed of everyone's Gemini chat titles",
    "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
    "published": "2026-12-20T19:52+00:00",
    "published_jst": "2026-12-21 04:52",
-   "summary": "Article URL: https://paul.koeck.dev/writeups/gemini-chat-titles Comments URL: https://news.ycombinator.com/item?id=50980867 Points: 191 # Comments: 52",
-   "ai_related": true
+   "summary": "Article URL: https://paul.koeck.dev/writeups/gemini-chat-titles Comments URL: https://news.ycombinator.com/item?id=50980867 Points: 267 # Comments: 77",
+   "ai_related": true,
+   "title_ja": "Geminiのチャット履歴が流出？その詳細",
+   "summary_ja": "全員のGeminiチャットのタイトルがライブフィードで取得できたという記事と議論。"
   },
   {
    "id": "dc955f0de454",
@@ -262,8 +313,10 @@
    "url": "https://github.com/deepseek-ai/3fs",
    "published": "2026-12-20T18:22+00:00",
    "published_jst": "2026-12-21 03:22",
-   "summary": "Article URL: https://github.com/deepseek-ai/3fs Comments URL: https://news.ycombinator.com/item?id=50979897 Points: 215 # Comments: 45",
-   "ai_related": true
+   "summary": "Article URL: https://github.com/deepseek-ai/3fs Comments URL: https://news.ycombinator.com/item?id=50979897 Points: 228 # Comments: 47",
+   "ai_related": true,
+   "title_ja": "3FS：高性能分散ファイルシステム",
+   "summary_ja": "deepseek-aiによって開発された高性能な分散ファイルシステムのGitHubリポジトリ。"
   },
   {
    "id": "a0b59f8d6d20",
@@ -339,6 +392,21 @@
    "ai_related": true,
    "title_ja": "テック企業、利用規約で独立系AIテストをブロック",
    "summary_ja": "スタンフォード大学の研究者が3万件以上の利用規約を分析したところ、AIのテストを制限する条項の割合が約70%増加していたことが判明した。"
+  },
+  {
+   "id": "8bb62a1bcd12",
+   "source": "Hacker News (150pt+)",
+   "source_id": "hn_top",
+   "category": "ai_global",
+   "lang": "en",
+   "title": "Ask HN: Future of AI?",
+   "url": "https://news.ycombinator.com/item?id=50977135",
+   "published": "2026-12-20T14:12+00:00",
+   "published_jst": "2026-12-20 23:12",
+   "summary": "Considering that AI is currently doing every software job very well and is even eating up many startups, does anyone have a realistic idea of the future? Or an idea about what the competitive advantage might be or what new world and dynamics we are entering? Comments URL: https://news.ycombinator.co",
+   "ai_related": true,
+   "title_ja": "Ask HN：AIの未来はどうなるのか？",
+   "summary_ja": "AIがソフトウェア業務をこなし、多くのスタートアップを飲み込む中、未来や競争優位性についての議論。"
   },
   {
    "id": "ae49519a1f69",
@@ -421,7 +489,7 @@
    "url": "https://github.com/LEXUGE/robotic",
    "published": "2026-12-20T12:37+00:00",
    "published_jst": "2026-12-20 21:37",
-   "summary": "Article URL: https://github.com/LEXUGE/robotic Comments URL: https://news.ycombinator.com/item?id=50976255 Points: 1309 # Comments: 564",
+   "summary": "Article URL: https://github.com/LEXUGE/robotic Comments URL: https://news.ycombinator.com/item?id=50976255 Points: 1339 # Comments: 569",
    "ai_related": true,
    "title_ja": "ウェブサイトへのAnthropicのアクセスをブロックする方法",
    "summary_ja": "ウェブサイトからAnthropicのトラフィックを遮断するためのGitHubリポジトリおよび関連する議論が共有されている。"
@@ -526,19 +594,6 @@
    "published_jst": "2026-12-20 18:00",
    "summary": "AIエージェントを使ってアプリの見た目を整える場合、ターミナル上の文字だけでは完成イメージをつかみにくく、微調整や複数案の比較に時間がかかります。そこで契約中のAIエージェントを接続し、実際のアプリがリアルタイムで動作する様子をキャンバス上で確認しながら複数案を比較したり、ローカルのフォントや画像などのアセットを使ってアプリ・ウェブサイト・ポスター・グラフィックなどをデザインしたりできる無料のオープンソース開発ツールが「Onlook」です。 続きを読む...",
    "ai_related": true
-  },
-  {
-   "id": "cbdf10bb606a",
-   "source": "매일경제",
-   "source_id": "gnews_kensetsu_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "【毎経春秋】先端インフラの頭脳、設計",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE95RDE3Qmt0M2NyLTN5bHBhY0h4TWlQal9ISVgtYW5QcFVBalpMbUkzZlZvczR0OXhYMlJVblBBQ0t3ZEVMN1VtY0wxeEtrS0tMeTZmakNmcnk?oc=5",
-   "published": "2026-12-20T08:29+00:00",
-   "published_jst": "2026-12-20 17:29",
-   "summary": "",
-   "ai_related": false
   },
   {
    "id": "3077cb11176f",
@@ -752,19 +807,6 @@
    "summary_ja": "日常を豊かにする最高で最もVergeらしい製品やサービスを紹介する「Installer」の第156回をお届けします。"
   },
   {
-   "id": "eeda808b379c",
-   "source": "朝日新聞",
-   "source_id": "gnews_bim_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "LIXIL、設計図面からインテリア建材を自動で拾い出す「AI見積システム」を導入",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBmWnRDcVBrYThOUFN3UXdSMkNudGxRQ3h5S2k1MXA0SnlVZVlINno1WnZYZHNQQkhlTEg2cy0yakg4TzBNM1JiOVR4QTRBY2FiNXIzNjFiNFF6X2c?oc=5",
-   "published": "2026-12-19T11:11+00:00",
-   "published_jst": "2026-12-19 20:11",
-   "summary": "",
-   "ai_related": false
-  },
-  {
    "id": "3b34a03bfdcd",
    "source": "Yahoo!ニュース",
    "source_id": "gnews_kensetsu_ai",
@@ -960,21 +1002,6 @@
    "ai_related": true,
    "title_ja": "AIセキュリティの終焉を恐れる必要はない",
    "summary_ja": "Andreessen Horowitzの著名投資家Martin Casadoが、AIに関する多くの懸念事項の中でサイバーセキュリティは恐るるに足りないと語る。"
-  },
-  {
-   "id": "2fe628f83eba",
-   "source": "The Verge AI",
-   "source_id": "verge_ai",
-   "category": "ai_global",
-   "lang": "en",
-   "title": "ChatGPT’s Skydive voice control is now on Windows",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-   "published": "2026-12-18T23:04+00:00",
-   "published_jst": "2026-12-19 08:04",
-   "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initi",
-   "ai_related": true,
-   "title_ja": "ChatGPTの音声制御、Windowsにも対応",
-   "summary_ja": "OpenAIはmacOS向けに公開したSkydive音声制御モードを、WindowsのChatGPTデスクトップアプリでも利用可能にしたと発表した。"
   }
  ]
 }
