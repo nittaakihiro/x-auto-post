@@ -1,17 +1,21 @@
 {
- "generated_at": "2026-12-20T01:28+00:00",
- "generated_at_jst": "2026-12-20 10:28",
+ "generated_at": "2026-12-20T01:57+00:00",
+ "generated_at_jst": "2026-12-20 10:57",
  "window_hours": 48,
  "counts": {
-  "ai_japan": 24,
-  "ai_global": 45,
-  "construction_japan": 35,
-  "construction_global": 19
+  "ai_japan": 21,
+  "ai_global": 44,
+  "construction_japan": 37,
+  "construction_global": 13
  },
  "errors": [
   {
    "feed": "venturebeat_ai",
    "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "feed": "constructionnews_uk",
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   }
  ],
  "items": [
@@ -66,7 +70,7 @@
    "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
    "published": "2026-12-19T22:47+00:00",
    "published_jst": "2026-12-20 07:47",
-   "summary": "Article URL: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html Comments URL: https://news.ycombinator.com/item?id=50971112 Points: 352 # Comments: 177",
+   "summary": "Article URL: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html Comments URL: https://news.ycombinator.com/item?id=50971112 Points: 392 # Comments: 199",
    "ai_related": true,
    "title_ja": "Claude APIの料金を節約する方法",
    "summary_ja": "Claude APIのコストを抑えるための手法や考察について解説した記事と、HNでのコメントを紹介。"
@@ -182,7 +186,7 @@
    "url": "https://github.com/the-shop/mitnc",
    "published": "2026-12-19T16:14+00:00",
    "published_jst": "2026-12-20 01:14",
-   "summary": "Article URL: https://github.com/the-shop/mitnc Comments URL: https://news.ycombinator.com/item?id=50966598 Points: 1663 # Comments: 406",
+   "summary": "Article URL: https://github.com/the-shop/mitnc Comments URL: https://news.ycombinator.com/item?id=50966598 Points: 1682 # Comments: 410",
    "ai_related": true,
    "title_ja": "MIT + NO CLAUDE ライセンス（MITNC-1.0）",
    "summary_ja": "Hacker Newsで議論されている新しいライセンスに関する記事へのリンクとコメント。"
@@ -242,7 +246,7 @@
    "url": "https://twitter.com/mark_k/status/2134189805395120497",
    "published": "2026-12-19T14:06+00:00",
    "published_jst": "2026-12-19 23:06",
-   "summary": "https://twitter.com/ylecun/status/2134295429923676256 Comments URL: https://news.ycombinator.com/item?id=50965083 Points: 1992 # Comments: 701",
+   "summary": "https://twitter.com/ylecun/status/2134295429923676256 Comments URL: https://news.ycombinator.com/item?id=50965083 Points: 2021 # Comments: 711",
    "ai_related": true,
    "title_ja": "Anthropicが科学の自由を脅かす存在に",
    "summary_ja": "Anthropicの動向が科学的な研究の自由やオープンな開発環境にどのような影響を与えているのかについての議論を紹介します。"
@@ -353,7 +357,7 @@
   {
    "id": "eeda808b379c",
    "source": "朝日新聞",
-   "source_id": "gnews_bim_ai",
+   "source_id": "gnews_sekisan_ai",
    "category": "construction_japan",
    "lang": "ja",
    "title": "LIXIL、設計図面からインテリア建材を自動で拾い出す「AI見積システム」を導入",
@@ -470,6 +474,19 @@
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5KcEF2SEN3NVJ2R3VkVFdtODFMNmliTnNieExsM0gySC0wMnM2bi1TTGpuY0hDOHFrR2QzM0kwSXR3dnBzN0xrV0FVSllrRVVvMC1xNlNFMjRWRUpleEJMWV9EWHMtNWNC?oc=5",
    "published": "2026-12-19T07:52+00:00",
    "published_jst": "2026-12-19 16:52",
+   "summary": "",
+   "ai_related": true
+  },
+  {
+   "id": "69f2ad70a65a",
+   "source": "Dellows News",
+   "source_id": "gnews_kensetsu_dx",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "広島工業大学など、建設DX技術を体験する共同授業を実施へ",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE10by14RF94ZmRrSTdNRkYtTkdmS1VNWTMwOXh2bkRfUkpWdzg2WkZ3ekRFMkQ0TjNtNXdfbzVPbUFDQnRkT2lN?oc=5",
+   "published": "2026-12-19T07:46+00:00",
+   "published_jst": "2026-12-19 16:46",
    "summary": "",
    "ai_related": true
   },
@@ -919,81 +936,6 @@
    "ai_related": true
   },
   {
-   "id": "5891bfc2f5c2",
-   "source": "Construction News (UK)",
-   "source_id": "constructionnews_uk",
-   "category": "construction_global",
-   "lang": "en",
-   "title": "CMA provisionally finds 13 firms rigged bids ‘on a massive scale’",
-   "url": "https://www.constructionnews.co.uk/legal/cma-provisionally-finds-13-firms-rigged-bids-on-a-massive-scale-18-12-2026/",
-   "published": "2026-12-18T12:49+00:00",
-   "published_jst": "2026-12-18 21:49",
-   "summary": "A group of 13 companies, including contractors and building surveyors, have provisionally been found to have formed an illegal cartel to rig construction bids “on a massive scale”, the Competition and Markets Authority (CMA) has said. The watchdog said it estimates more than 1,100 tenders… The post ",
-   "ai_related": false,
-   "title_ja": "CMA、13社の大規模入札不正を暫定認定",
-   "summary_ja": "建設業者や調査会社を含む13社が、大規模な違法カルテルを結んで建設入札を操作していたとCMAが暫定発表。"
-  },
-  {
-   "id": "b207ee020b9e",
-   "source": "Construction News (UK)",
-   "source_id": "constructionnews_uk",
-   "category": "construction_global",
-   "lang": "en",
-   "title": "Orkney power link could disturb radioactive nuclear fuel",
-   "url": "https://www.constructionnews.co.uk/civils/orkney-power-link-could-disturb-radioactive-nuclear-fuel-18-12-2026/",
-   "published": "2026-12-18T12:45+00:00",
-   "published_jst": "2026-12-18 21:45",
-   "summary": "Construction work on a £900m Scottish electricity transmission project could disturb radioactive nuclear fuel fragments, causing them to wash ashore, the government has warned. Ministers have issued a formal direction granting the Nuclear Decommissioning Authority (NDA) powers to deal with any radio",
-   "ai_related": false,
-   "title_ja": "オークニー諸島の送電線事業に放射性物質の懸念",
-   "summary_ja": "9億ポンドの送電プロジェクトの工事により、放射性核燃料の破片が海岸に打ち上げられる恐れがあると政府が警告。"
-  },
-  {
-   "id": "f84363f86246",
-   "source": "Construction News (UK)",
-   "source_id": "constructionnews_uk",
-   "category": "construction_global",
-   "lang": "en",
-   "title": "Willmott Dixon health job on red alert over fears contractor may quit",
-   "url": "https://www.constructionnews.co.uk/contracts/willmott-dixon-health-job-on-red-alert-over-fears-contractor-may-quit-18-12-2026/",
-   "published": "2026-12-18T12:45+00:00",
-   "published_jst": "2026-12-18 21:45",
-   "summary": "An NHS health board has warned that Willmott Dixon could walk away from a £53m health hub in Wales after the contractor sought to renegotiate commercial terms. The contractor has insisted it remains committed to delivering the Cross Hands Health and Wellbeing Centre, despite warning… The post Willmo",
-   "ai_related": true,
-   "title_ja": "Willmott Dixonの医療施設工事に撤退の懸念",
-   "summary_ja": "契約条件の再交渉を求めたことを受け、NHS保健委員会がWillmott Dixonの事業撤退リスクを警告。"
-  },
-  {
-   "id": "4e2709157f53",
-   "source": "Construction News (UK)",
-   "source_id": "constructionnews_uk",
-   "category": "construction_global",
-   "lang": "en",
-   "title": "Luton Town FC changes stadium design to boost ‘construction efficiency’",
-   "url": "https://www.constructionnews.co.uk/buildings/luton-town-fc-changes-stadium-design-to-boost-construction-efficiency-18-12-2026/",
-   "published": "2026-12-18T12:45+00:00",
-   "published_jst": "2026-12-18 21:45",
-   "summary": "League One football club Luton Town is to redesign elements of its under-construction stadium in a bid to prevent further time and cost escalations. The Bedfordshire outfit said the changes to its 25,000-capacity Power Court project would “improve construction efficiency”. Luton Town's management re",
-   "ai_related": false,
-   "title_ja": "Luton Town FC、建設効率向上のためスタジアム設計変更",
-   "summary_ja": "工期と費用のさらなる膨張を防ぐため、建設中の新スタジアムの一部設計を見直す方針を発表。"
-  },
-  {
-   "id": "07235613aa70",
-   "source": "Construction News (UK)",
-   "source_id": "constructionnews_uk",
-   "category": "construction_global",
-   "lang": "en",
-   "title": "Apex issues delay notice on £15m council headquarters refurbishment",
-   "url": "https://www.constructionnews.co.uk/buildings/apex-issues-delay-notice-on-15m-council-headquarters-refurbishment-18-12-2026/",
-   "published": "2026-12-18T12:45+00:00",
-   "published_jst": "2026-12-18 21:45",
-   "summary": "A major refurbishment of Medway Council’s headquarters in Chatham faces delays and budget pressures after contractor Apex raised concerns over late design information and additional works. The Kent-based contractor raised “a number” of early warning notices relating to mechanical, engineering and pl",
-   "ai_related": false,
-   "title_ja": "Apex、1500万ポンドの自治体本庁舎改修で遅延通知",
-   "summary_ja": "設計情報の遅れや追加工事を理由に、エイペックス社が手がけるメドウェー議会本庁舎の改修工事で遅れと予算圧迫が発生。"
-  },
-  {
    "id": "d225c941f473",
    "source": "GIGAZINE",
    "source_id": "gigazine",
@@ -1106,21 +1048,6 @@
    "ai_related": true
   },
   {
-   "id": "518f18aa9baa",
-   "source": "Construction News (UK)",
-   "source_id": "constructionnews_uk",
-   "category": "construction_global",
-   "lang": "en",
-   "title": "MPs cast doubt on £2bn HS2 contract savings",
-   "url": "https://www.constructionnews.co.uk/civils/hs2/mps-cast-doubt-on-2bn-hs2-contract-savings-18-12-2026/",
-   "published": "2026-12-18T09:53+00:00",
-   "published_jst": "2026-12-18 18:53",
-   "summary": "MPs have cast doubt on whether HS2 can deliver around £2bn in savings through the renegotiation of its major contracts, warning that earlier commercial decisions have left it in a weak bargaining position. The Public Accounts Committee (PAC) has called on HS2 and the Department… The post MPs cast do",
-   "ai_related": false,
-   "title_ja": "議員、HS2の20億ポンド契約削減目標に疑問",
-   "summary_ja": "過去の商業上の決定により交渉力が低下しており、主要契約の再交渉による20億ポンドのコスト削減達成に疑問の声。"
-  },
-  {
    "id": "0d5e0b66ffb5",
    "source": "GIGAZINE",
    "source_id": "gigazine",
@@ -1131,6 +1058,19 @@
    "published": "2026-12-18T09:35+00:00",
    "published_jst": "2026-12-18 18:35",
    "summary": "富士通は2026年10月に5シリーズ11機種の新しいノートPCを発表しました。そのうち、軽さと性能を両立したモバイルノートPC「FMV Note U」シリーズの中でも世界最軽量のモデルとうたう「FMV Note U(UX-L3B)」を借りることができたので、使い心地を体感してみました。 続きを読む...",
+   "ai_related": true
+  },
+  {
+   "id": "f7a76fe8a7d3",
+   "source": "TBS NEWS DIG",
+   "source_id": "gnews_kensetsu_dx",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "「学生達に最先端技術をみせてあげたい」遠隔操作やＡＩなど最先端のＤＸ技術で人手不足解消や生産性向上へ 広島のゼネコンが産学官連携で大学で出張授業 | RCC NEWS | 広島ニュース | RCC中国放送 (1ページ)",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9laFc1VlhhZjdEWFFnNVV4S1ZUN1B0WXhMYmhRa0RzSGF3VEtBejRoenIyNTZmM0VXZWk5T2duNXc2cXM2LTFUZTI0dHhpRzhwOGx2Qlhza1FRaF9jRnJlbGNHWVFxWjA?oc=5",
+   "published": "2026-12-18T09:19+00:00",
+   "published_jst": "2026-12-18 18:19",
+   "summary": "",
    "ai_related": true
   },
   {
@@ -1687,60 +1627,6 @@
    "ai_related": true,
    "title_ja": "Metaの巨大AIデータセンターが新法を試す",
    "summary_ja": "ルイジアナ州のMetaの計画地で、電力会社Entergyがガス火力発電所を7基建設する方針。AIの電力需要が住民の負担増を招く好例となっている。"
-  },
-  {
-   "id": "9ae0bf51ac41",
-   "source": "ITmedia AI+",
-   "source_id": "itmedia_ai",
-   "category": "ai_japan",
-   "lang": "ja",
-   "title": "Museと“ビデオ通話”できる「ボイスモード」日本で開始 「爽やかな自転車」など21種の声が選べる",
-   "url": "https://www.itmedia.co.jp/aiplus/article/2612/18/2000004175/",
-   "published": "2026-12-18T01:45+00:00",
-   "published_jst": "2026-12-18 10:45",
-   "summary": "Museアプリの画面右上の電話アイコンをタップすると、Museとリアルタイムで音声対話でき、会話に応じてMuseの“表情”も変化する。",
-   "ai_related": true
-  },
-  {
-   "id": "d08ce1fd2caa",
-   "source": "ITmedia AI+",
-   "source_id": "itmedia_ai",
-   "category": "ai_japan",
-   "lang": "ja",
-   "title": "GitHub、プルリクエストに画像・図・グラフなど添付できる「Pull request artifacts」パブリックプレビュー公開",
-   "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004172/",
-   "published": "2026-12-18T01:36+00:00",
-   "published_jst": "2026-12-18 10:36",
-   "summary": "米GitHubは、プルリクエストの理解を助けるために画像や図、グラフなどを添付できる新機能「Pull request artifacts」をパブリックプレビューとして公開しました。",
-   "ai_related": true
-  },
-  {
-   "id": "4171b26b7b93",
-   "source": "ITmedia AI+",
-   "source_id": "itmedia_ai",
-   "category": "ai_japan",
-   "lang": "ja",
-   "title": "11月の大規模障害、結局何が原因なのか？ 5割のIT責任者が「拙速なパッチ」を選ぶ",
-   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/18/news049.html",
-   "published": "2026-12-18T01:35+00:00",
-   "published_jst": "2026-12-18 10:35",
-   "summary": "2026年11月に相次いだ大規模IT障害は、何が原因だったのか。米国企業を対象にした調査で48％が選んだのは、新たに発見された欠陥に対する「拙速なパッチ」だった。",
-   "ai_related": true
-  },
-  {
-   "id": "1fd9096066a5",
-   "source": "TechCrunch AI",
-   "source_id": "techcrunch_ai",
-   "category": "ai_global",
-   "lang": "en",
-   "title": "Thinking Machines launches its real-time AI model in limited preview",
-   "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-   "published": "2026-12-18T01:32+00:00",
-   "published_jst": "2026-12-18 10:32",
-   "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
-   "ai_related": true,
-   "title_ja": "Thinking MachinesがリアルタイムAIモデルを公開",
-   "summary_ja": "混乱の1年を経て、ムラティ率いる同社が予告していたリアルタイムAIモデルの限定プレビュー版を公開し、小さな成果を挙げた。"
   }
  ]
 }
