@@ -1,21 +1,21 @@
 {
- "generated_at": "2026-12-24T17:14+00:00",
- "generated_at_jst": "2026-12-25 02:14",
+ "generated_at": "2026-12-24T17:56+00:00",
+ "generated_at_jst": "2026-12-25 02:56",
  "window_hours": 48,
  "counts": {
   "ai_japan": 35,
-  "ai_global": 51,
-  "construction_japan": 77,
-  "construction_global": 8
+  "ai_global": 50,
+  "construction_global": 15,
+  "construction_japan": 79
  },
  "errors": [
   {
-   "feed": "venturebeat_ai",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "feed": "deepmind",
+   "error": "ParseError: not well-formed (invalid token): line 1, column 0"
   },
   {
-   "feed": "constructionnews_uk",
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "feed": "venturebeat_ai",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   }
  ],
  "items": [
@@ -104,6 +104,19 @@
    "ai_related": true
   },
   {
+   "id": "e1f24277c0b3",
+   "source": "Construction Enquirer (UK)",
+   "source_id": "construction_enquirer",
+   "category": "construction_global",
+   "lang": "en",
+   "title": "GMI doubles profits as order book hits £485m",
+   "url": "https://www.constructionenquirer.com/2026/12/24/gmi-doubles-profits-as-order-book-hits-485m/",
+   "published": "2026-12-24T13:43+00:00",
+   "published_jst": "2026-12-24 22:43",
+   "summary": "Turnover climbs 16% as Leeds builder targets more public sector work",
+   "ai_related": false
+  },
+  {
    "id": "ef080b5efb91",
    "source": "The Verge AI",
    "source_id": "verge_ai",
@@ -141,7 +154,7 @@
    "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
    "published": "2026-12-24T12:47+00:00",
    "published_jst": "2026-12-24 21:47",
-   "summary": "Article URL: https://www.reddit.com/r/codex/s/Tgrc4tzo4a Comments URL: https://news.ycombinator.com/item?id=51036911 Points: 282 # Comments: 148",
+   "summary": "Article URL: https://www.reddit.com/r/codex/s/Tgrc4tzo4a Comments URL: https://news.ycombinator.com/item?id=51036911 Points: 305 # Comments: 168",
    "ai_related": true,
    "title_ja": "OpenAIがCodexでの音楽作曲を禁止",
    "summary_ja": "この記事はRedditおよびHacker News上の議論やコメントへのリンクを共有している。"
@@ -199,7 +212,7 @@
    "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
    "published": "2026-12-24T11:33+00:00",
    "published_jst": "2026-12-24 20:33",
-   "summary": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 716 # Comments: 443",
+   "summary": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 775 # Comments: 470",
    "ai_related": true,
    "title_ja": "NvidiaはフロンティアAIモデル企業になるとジェンスン・フアンが表明",
    "summary_ja": "この記事はNvidiaの今後のAIモデル開発方針に関する外部記事およびHacker News上の議論を紹介している。"
@@ -276,6 +289,19 @@
    "ai_related": true
   },
   {
+   "id": "fccbaf5c7d3e",
+   "source": "Construction News (UK)",
+   "source_id": "constructionnews_uk",
+   "category": "construction_global",
+   "lang": "en",
+   "title": "CN’s top 10 long reads of 2026",
+   "url": "https://www.constructionnews.co.uk/sections/long-reads/features/cns-top-10-long-reads-of-2026-24-12-2026/",
+   "published": "2026-12-24T10:00+00:00",
+   "published_jst": "2026-12-24 19:00",
+   "summary": "From AI to executive pay and gateway three to the war with Iran, Construction News went into detailed analysis of all this year's major industry issues. Here we look at the most-read feature articles in CN's 2026 coverage 10. Pay up: the 20 highest-paid construction… The post CN’s top 10 long reads ",
+   "ai_related": true
+  },
+  {
    "id": "7c6f04799072",
    "source": "The Decoder",
    "source_id": "the_decoder",
@@ -332,6 +358,19 @@
    "ai_related": true
   },
   {
+   "id": "0165d7d437d5",
+   "source": "日経クロステック",
+   "source_id": "gnews_kensetsu_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "あなたの現場に建設ロボット",
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOQXF4bUFiQWItZ3NyMDJIRTBqRWNRUHE1VFE4WG9MdDZrRElsTFF4VWxHbl9OZXFBT1hzTEJ1WGI5RmJoX0dWX3FENEZmTHUyYXkzMmVTUGxjbERyNGw4U0laM0FrUTBVS3c4ZXI4NU5oYlBqSnJwMkI5VXNsUUlxaFZpTjFQLTR1a0ZqZlVpUlhST3dUZFN3ZEJCUFA1Vi1WaTNlalVZcUpyRTUtcG9mTl83dnpTc3NXVjRYbnNtQzZDazhsbmgxVlZEd2w5dndYdVJ3MTd6MDdvYlpVaWJidjlrMXV1NnpGeTBMV290WTNGWXEwWVNrS25n?oc=5",
+   "published": "2026-12-24T09:31+00:00",
+   "published_jst": "2026-12-24 18:31",
+   "summary": "",
+   "ai_related": true
+  },
+  {
    "id": "ed48b9d23112",
    "source": "AIsmiley",
    "source_id": "gnews_kensetsu_ai",
@@ -343,6 +382,19 @@
    "published_jst": "2026-12-24 18:12",
    "summary": "",
    "ai_related": true
+  },
+  {
+   "id": "479192076054",
+   "source": "Construction News (UK)",
+   "source_id": "constructionnews_uk",
+   "category": "construction_global",
+   "lang": "en",
+   "title": "News review 2026: Falling workloads and rising costs",
+   "url": "https://www.constructionnews.co.uk/sections/long-reads/news-review-2026-a-year-of-falling-workloads-and-rising-costs-24-12-2026/",
+   "published": "2026-12-24T09:00+00:00",
+   "published_jst": "2026-12-24 18:00",
+   "summary": "A war in the Middle East, a change of prime minister and a furnace-hot summer made 2026 another turbulent year for UK construction. The US-Israeli conflict with Iran, Andy Burnham replacing Keir Starmer and a succession of heatwaves came as the industry continued to struggle… The post News review 20",
+   "ai_related": false
   },
   {
    "id": "57130c04831a",
@@ -685,6 +737,19 @@
    "ai_related": true
   },
   {
+   "id": "747864fbe92f",
+   "source": "ライブドアニュース",
+   "source_id": "gnews_zenecon_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "【画像】一般社団法人バイローカルとの共催で「地域ゼネコン×バイローカルサミット」を2027年1月19日（火）に三島で開催",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9nVGRGT0VTeEQ0V0dOeE9iVHhnX1hTdjBpdTNnS2QtSUZaazhRNG9lTnVZWDV4dWJyb2xvVFNqa1BWUEl5bS1FQXpqa20zNG5lRlk4XzhpalFJb1dweWxBcFJRa0ZRYmJIb25DRW40empGTFBzckZn?oc=5",
+   "published": "2026-12-24T02:00+00:00",
+   "published_jst": "2026-12-24 11:00",
+   "summary": "",
+   "ai_related": false
+  },
+  {
    "id": "159f1df5711e",
    "source": "ITmedia AI+",
    "source_id": "itmedia_ai",
@@ -865,7 +930,7 @@
    "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
    "published": "2026-12-23T23:53+00:00",
    "published_jst": "2026-12-24 08:53",
-   "summary": "Article URL: https://micjm.com/blog/opus-5.6-most-condescending/ Comments URL: https://news.ycombinator.com/item?id=51030873 Points: 595 # Comments: 278",
+   "summary": "Article URL: https://micjm.com/blog/opus-5.6-most-condescending/ Comments URL: https://news.ycombinator.com/item?id=51030873 Points: 605 # Comments: 278",
    "ai_related": true,
    "title_ja": "最も上から目線のモデルにOpus 5.6",
    "summary_ja": "Opus 5.6がOpus 5.5を超えて最も高慢なモデルになったことに関するブログ記事と議論。"
@@ -880,7 +945,7 @@
    "url": "https://devin.ai/blog/neon-vs-opus",
    "published": "2026-12-23T23:51+00:00",
    "published_jst": "2026-12-24 08:51",
-   "summary": "Article URL: https://devin.ai/blog/neon-vs-opus Comments URL: https://news.ycombinator.com/item?id=51030851 Points: 467 # Comments: 167",
+   "summary": "Article URL: https://devin.ai/blog/neon-vs-opus Comments URL: https://news.ycombinator.com/item?id=51030851 Points: 475 # Comments: 170",
    "ai_related": true,
    "title_ja": "Neon対Opus：ベンチマークの裏側を検証",
    "summary_ja": "ベンチマークテストでは分からない違いについて、両モデルを実際に測定して比較した記事。"
@@ -947,6 +1012,19 @@
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1KLWlWdjVoclhrTWp3NE1DREdsVUNHd25OOGJMWlcxRlFJMk42NDZNLTMyVWcwVHFPNE9vdERvcGJlWEZMS205eDR3WUV6Z3c3RnktMDV6WGlWNkp2OHhNXzFkaFdZeWt5MU9TZg?oc=5",
    "published": "2026-12-23T22:45+00:00",
    "published_jst": "2026-12-24 07:45",
+   "summary": "",
+   "ai_related": true
+  },
+  {
+   "id": "c2a87a0fc3a6",
+   "source": "MONOist",
+   "source_id": "gnews_kensetsu_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "人間より安い!? 月額25万円のヒューマノイドが登場、警備や重機運転も：ロボット開発ニュース（1/2 ページ）",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE95QVIwaXdfcDZ3eG5aY0tWYWxsam0tblVPcXRBenRxRl9KNXowdUtqOUlHRUhVY01qeF93WTdUMnhQaFdScXdBa1FnN0tKZW94bkZyUDRLMlYtZU1OTGdfdDhxU3FXeGgyRHNkWVdiQQ?oc=5",
+   "published": "2026-12-23T22:30+00:00",
+   "published_jst": "2026-12-24 07:30",
    "summary": "",
    "ai_related": true
   },
@@ -1193,7 +1271,7 @@
    "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
    "published": "2026-12-23T17:46+00:00",
    "published_jst": "2026-12-24 02:46",
-   "summary": "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/ Comments URL: https://news.ycombinator.com/item?id=51026332 Points: 477 # Comments: 224",
+   "summary": "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/ Comments URL: https://news.ycombinator.com/item?id=51026332 Points: 478 # Comments: 226",
    "ai_related": true,
    "title_ja": "AIラボやモデルに対するHNの感情を追跡するツール",
    "summary_ja": "Hacker News上のAIラボやモデルに関する議論の雰囲気をトラッキングする記事。"
@@ -1485,7 +1563,7 @@
    "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
    "published": "2026-12-23T12:35+00:00",
    "published_jst": "2026-12-23 21:35",
-   "summary": "Article URL: https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/ Comments URL: https://news.ycombinator.com/item?id=51022204 Points: 151 # Comments: 98",
+   "summary": "Article URL: https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/ Comments URL: https://news.ycombinator.com/item?id=51022204 Points: 161 # Comments: 104",
    "ai_related": true,
    "title_ja": "AIに関するNYTの記事を巡り、元生徒が私を騙した件とその本質",
    "summary_ja": "この記事はWiredに掲載されたAI関連のストーリーに関する背景やコメントのやり取りを紹介している。"
@@ -1536,6 +1614,19 @@
    "summary_ja": "Joe Liemandtが称賛する製品Timebackと、先進的なアルファ・スクールに通う新入生を巡るストーリー。"
   },
   {
+   "id": "3cc9bbf070f1",
+   "source": "Construction News (UK)",
+   "source_id": "constructionnews_uk",
+   "category": "construction_global",
+   "lang": "en",
+   "title": "Three acquitted over fatal crane incident",
+   "url": "https://www.constructionnews.co.uk/legal/three-acquitted-over-fatal-crane-incident-23-12-2026/",
+   "published": "2026-12-23T11:20+00:00",
+   "published_jst": "2026-12-23 20:20",
+   "summary": "Three men have been acquitted of gross negligence manslaughter and health and safety offences relating to the death of a woman in east London in 2018. Stephen Coulson, Dawood Maan and Alexander McInnes were acquitted at the Central Criminal Court on 11 December 2026. Coulson… The post Three acquitte",
+   "ai_related": false
+  },
+  {
    "id": "f5bbfbc08964",
    "source": "Construction Executive",
    "source_id": "constructionexec",
@@ -1581,6 +1672,19 @@
    "summary_ja": "AnthropicでClaude Code導入当初は数パーセントだったAIによるコード生成が、現在ではほぼ100%に達しています。"
   },
   {
+   "id": "3c81975515ec",
+   "source": "Construction News (UK)",
+   "source_id": "constructionnews_uk",
+   "category": "construction_global",
+   "lang": "en",
+   "title": "GMI profit jumps 128% as margin nearly doubles",
+   "url": "https://www.constructionnews.co.uk/financial/gmi-profit-jumps-128-as-margin-nearly-doubles-23-12-2026/",
+   "published": "2026-12-23T10:01+00:00",
+   "published_jst": "2026-12-23 19:01",
+   "summary": "GMI Construction Holdings has posted a 128 per cent increase in pre-tax profit as its pre-tax margin climbed from 1.2 per cent to 2.3 per cent. The group, which ranked 79th in the CN100 2026, recorded a pre-tax profit of £6.2m for the year to… The post GMI profit jumps 128% as margin nearly doubles ",
+   "ai_related": false
+  },
+  {
    "id": "a0c835c8d6cc",
    "source": "ITmedia",
    "source_id": "gnews_kensetsu_dx",
@@ -1605,6 +1709,32 @@
    "published_jst": "2026-12-23 18:22",
    "summary": "VTuber事務所「ホロライブプロダクション」を運営するカバーは、同社が利用するクラウド型ワークスペース「Notion」のAI機能「Notion AI」で扱った一部の情報が漏えいした可能性があると発表した。",
    "ai_related": true
+  },
+  {
+   "id": "f511c96ed063",
+   "source": "Construction News (UK)",
+   "source_id": "constructionnews_uk",
+   "category": "construction_global",
+   "lang": "en",
+   "title": "2027 Preview: can UK construction turn growth into delivery?",
+   "url": "https://www.constructionnews.co.uk/sections/long-reads/2027-preview-can-uk-construction-turn-growth-into-delivery-23-12-2026/",
+   "published": "2026-12-23T09:05+00:00",
+   "published_jst": "2026-12-23 18:05",
+   "summary": "Andy Temple is executive managing director, property & buildings, at WSP UK & Ireland For UK construction, the question in 2027 is not simply where growth will come from but how and where that growth will translate into actual work. The Construction Products Association expects… The post 2027 Previe",
+   "ai_related": false
+  },
+  {
+   "id": "7e746ea2179a",
+   "source": "Construction News (UK)",
+   "source_id": "constructionnews_uk",
+   "category": "construction_global",
+   "lang": "en",
+   "title": "CN’s top 10 opinion pieces of 2026",
+   "url": "https://www.constructionnews.co.uk/sections/long-reads/opinion/cns-top-10-opinion-pieces-of-2026-23-12-2026/",
+   "published": "2026-12-23T09:04+00:00",
+   "published_jst": "2026-12-23 18:04",
+   "summary": "This year, Construction News contributors have shared a wealth of views and experience on topics ranging from conflict resolution and the upcoming cash retentions ban to the Building Safety Levy and the impact of the war in the Middle East. Here are the 10 opinion… The post CN’s top 10 opinion piece",
+   "ai_related": false
   },
   {
    "id": "8f8e101ed78b",
@@ -1800,19 +1930,6 @@
    "published_jst": "2026-12-23 12:00",
    "summary": "竹中工務店（社長：丁野成人）は、経験豊富な技術者が積み重ねてきた施工現場（作業所）の知識を、若手や中堅の施工系技術者に引き継ぐための社内向け...",
    "ai_related": false
-  },
-  {
-   "id": "f476d3c7873e",
-   "source": "日刊工業新聞",
-   "source_id": "gnews_bim_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "インタビュー/野原グループ社長・野原弘輔氏 建設向けデジタル基盤、海外開拓",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE81YzB2RmlIaVJQNDNKZEtNbnByeHZBU1ZSRG1nd2VTdkdSVUN0U19ieTRIWlRrQjA0NGZrUVpEdnhsdUFzbGNhMDRYVjdTWG40ODVCYWNYWG4?oc=5",
-   "published": "2026-12-23T03:00+00:00",
-   "published_jst": "2026-12-23 12:00",
-   "summary": "",
-   "ai_related": true
   },
   {
    "id": "c2210a074c54",
@@ -2074,13 +2191,13 @@
    "summary_ja": "Starletteのgzip圧縮を模倣するライブラリ。最新の変更に対応したアップデートを実施。"
   },
   {
-   "id": "b878d2582dd1",
-   "source": "valuepress",
+   "id": "d6fe226e4071",
+   "source": "Howl.link",
    "source_id": "gnews_bim_ai",
    "category": "construction_japan",
    "lang": "ja",
    "title": "『i-Construction最新動向 2026年度上期版』レポートを販売 〜「i-Con 2.0」時代のインフラ整備と地域別発注トレンドを俯瞰〜",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1hZTJZU0RUWlVFX3V2ZGllQ2xPUGZOOTZ0bjNiY0hFU0U3M3luVTAyeHJaTE5GNE9Ba0JJM2d3dGpUdWExUlZDamRKVm5TODd1eTM2REhuOENvVUE?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1NUnI1enNLald4Ry1rUVM1cmg0NXcyaDJMcFMtQi1oTmZqUFpQNVVscGh5YmpTSFZvX1Nv?oc=5",
    "published": "2026-12-22T23:00+00:00",
    "published_jst": "2026-12-23 08:00",
    "summary": "",
@@ -2312,7 +2429,7 @@
    "url": "https://thinkingmachines.ai/news/inkling-interaction/",
    "published": "2026-12-22T19:03+00:00",
    "published_jst": "2026-12-23 04:03",
-   "summary": "Article URL: https://thinkingmachines.ai/news/inkling-interaction/ Comments URL: https://news.ycombinator.com/item?id=51011477 Points: 165 # Comments: 32",
+   "summary": "Article URL: https://thinkingmachines.ai/news/inkling-interaction/ Comments URL: https://news.ycombinator.com/item?id=51011477 Points: 173 # Comments: 32",
    "ai_related": true,
    "title_ja": "新しいInklingインタラクションモデル",
    "summary_ja": "この記事はThinking Machines社によるInklingインタラクションモデルの発表と関連する議論を紹介している。"
@@ -2344,21 +2461,6 @@
    "published_jst": "2026-12-23 03:20",
    "summary": "",
    "ai_related": true
-  },
-  {
-   "id": "e910a601dff8",
-   "source": "Ars Technica AI",
-   "source_id": "arstechnica_ai",
-   "category": "ai_global",
-   "lang": "en",
-   "title": "Congress just made it a lot harder for Trump to keep his trade truce with China",
-   "url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
-   "published": "2026-12-22T17:20+00:00",
-   "published_jst": "2026-12-23 02:20",
-   "summary": "Congress calls it the “strongest package of export controls of all time.” China calls it \"coercion.\"",
-   "ai_related": true,
-   "title_ja": "米議会、トランプ氏の中国との貿易休戦維持を困難に",
-   "summary_ja": "米議会は史上最強の輸出管理パッケージと称し、中国側はこれを威圧と強く非難している。"
   }
  ]
 }
