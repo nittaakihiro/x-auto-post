@@ -1,24 +1,50 @@
 {
- "generated_at": "2026-12-25T19:48+00:00",
- "generated_at_jst": "2026-12-26 04:48",
+ "generated_at": "2026-12-25T23:13+00:00",
+ "generated_at_jst": "2026-12-26 08:13",
  "window_hours": 48,
  "counts": {
-  "ai_global": 24,
-  "construction_japan": 69,
+  "construction_japan": 56,
   "ai_japan": 34,
-  "construction_global": 5
+  "ai_global": 24,
+  "construction_global": 4
  },
  "errors": [
   {
-   "feed": "venturebeat_ai",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "feed": "deepmind",
+   "error": "ParseError: not well-formed (invalid token): line 1, column 0"
   },
   {
-   "feed": "hn_top",
-   "error": "URLError: <urlopen error timed out>"
+   "feed": "venturebeat_ai",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   }
  ],
  "items": [
+  {
+   "id": "d54bee79bdaa",
+   "source": "建設通信新聞Digital",
+   "source_id": "gnews_sekokan_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "高級ホテルのNOTAが建設会社設立、社長は日建設計出身",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE13UzhSV0lSeXhxdml3YnRFTkVSQjFZRzBIalZHRU0zQmxPbm82WXVTRUlnMFRpaktXU1JKOVhYcF9QcFlWUkhVelFSTV9JQjBSS3BHSVJ3?oc=5",
+   "published": "2026-12-25T22:10+00:00",
+   "published_jst": "2026-12-26 07:10",
+   "summary": "",
+   "ai_related": false
+  },
+  {
+   "id": "e03cf6cafebb",
+   "source": "ITmedia AI+",
+   "source_id": "itmedia_ai",
+   "category": "ai_japan",
+   "lang": "ja",
+   "title": "NEC社長に聞く「フィジカルAI」の勝算 「AI・DX事業で1兆円」への手応えと課題は？",
+   "url": "https://www.itmedia.co.jp/business/articles/2612/26/news007.html",
+   "published": "2026-12-25T22:00+00:00",
+   "published_jst": "2026-12-26 07:00",
+   "summary": "AIが実社会で動く「フィジカルAI」が話題となった2026年。年初に実施したNEC・森田隆之社長のインタビューを再掲する。万博で世界を驚かせた「顔認証」と、自社を実験台にする「クライアントゼロ」を武器に、同社が掲げる「AI・DX事業1兆円」の勝算は何か。「見栄えのいい資料では進まない」と現場の泥臭い変革を語るトップの本音と、「個人主権」の顔認証が拓く未来を振り返る。",
+   "ai_related": true
+  },
   {
    "id": "8544511bf901",
    "source": "The Decoder",
@@ -33,19 +59,6 @@
    "ai_related": true,
    "title_ja": "PC操作AIのオープンソース版「FlashCUA」登場",
    "summary_ja": "カーネギーメロン大学の研究者が、特別な訓練なしでPCをリアルタイム操作できるAIエージェントのオープンソースツールキット「FlashCUA」を発表した。"
-  },
-  {
-   "id": "d54bee79bdaa",
-   "source": "建設通信新聞Digital",
-   "source_id": "gnews_sekokan_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "高級ホテルのNOTAが建設会社設立、社長は日建設計出身",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE13UzhSV0lSeXhxdml3YnRFTkVSQjFZRzBIalZHRU0zQmxPbm82WXVTRUlnMFRpaktXU1JKOVhYcF9QcFlWUkhVelFSTV9JQjBSS3BHSVJ3?oc=5",
-   "published": "2026-12-25T19:09+00:00",
-   "published_jst": "2026-12-26 04:09",
-   "summary": "",
-   "ai_related": false
   },
   {
    "id": "c606270bcd8c",
@@ -102,6 +115,19 @@
    "published_jst": "2026-12-26 00:36",
    "summary": "",
    "ai_related": false
+  },
+  {
+   "id": "4f2ac1f04158",
+   "source": "Hacker News (150pt+)",
+   "source_id": "hn_top",
+   "category": "ai_global",
+   "lang": "en",
+   "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+   "url": "https://news.ycombinator.com/item?id=51050528",
+   "published": "2026-12-25T15:34+00:00",
+   "published_jst": "2026-12-26 00:34",
+   "summary": "Just read through Anthropic’s privacy policy https://www.anthropic.com/legal/privacy Section 10 says about my inputs and outputs: To improve the Services and conduct research (excluding model training) Section 2 says: ...to train and improve Anthropic AI models, unless you opt out through your accou",
+   "ai_related": true
   },
   {
    "id": "3a27f28c632a",
@@ -326,7 +352,7 @@
   {
    "id": "2fb778670214",
    "source": "リヴプラス",
-   "source_id": "gnews_bim_ai",
+   "source_id": "gnews_kensetsu_ai",
    "category": "construction_japan",
    "lang": "ja",
    "title": "建築ライフサイクルDX戦略を国交省が公表、BIM・AI活用で不動産評価や建物価値向上へ",
@@ -560,6 +586,19 @@
    "ai_related": true
   },
   {
+   "id": "d72e5f62462d",
+   "source": "ライブドアニュース",
+   "source_id": "gnews_sekokan_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "【画像】【令和9年度試験対策】過去7年分の問題を詳しく解説！『1級土木施工管理第一次検定問題解説集 2027年版』発売 1/4",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5OaUJPRWYwN0FTTWFwbVBFOXgzTHJjTW85Mjd4NE12R21feVVncDJ2bDhXSU5KMF9SZ051dXJkUDl1MzRqNWZCOHYxSE9TcTNxa3gyWW1RQzdoZUFYMndfVS12aWd2U0FxaGlJcWw4d0V3M05YNXdJ?oc=5",
+   "published": "2026-12-25T01:54+00:00",
+   "published_jst": "2026-12-25 10:54",
+   "summary": "",
+   "ai_related": false
+  },
+  {
    "id": "dce52ec6efea",
    "source": "ITmedia AI+",
    "source_id": "itmedia_ai",
@@ -636,19 +675,6 @@
    "published_jst": "2026-12-25 10:00",
    "summary": "岡山県勝田郡勝央町に本社を置き、建築や土木、住宅などの事業を手がける佐藤建設は2026年12月23日、BIMの活用を住宅分野にも広げる方針を...",
    "ai_related": true
-  },
-  {
-   "id": "23c3472bd900",
-   "source": "日本経済新聞",
-   "source_id": "gnews_kensetsu_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "ＪＤＳＣ[4418]：JDSC、国土交通省の「建設分野のフィジカルAI活用推進コンソーシアム」に参画 2026年12月25日(適時開示) ：日経会社情報DIGITAL",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBMZ1JDbnR0SXMyclF5ZXJtU20yaG9ZNlRzLXBuM2Q1dXp1TEhtSUM0QVBLQWdnMVRhSTlwUWh3eFhyVVRldDZTa0Y1Ymt5Z2h5Sk1sdUhGUkJrNEY1b2FZUTZpcWQ5b1JZcnc?oc=5",
-   "published": "2026-12-25T01:00+00:00",
-   "published_jst": "2026-12-25 10:00",
-   "summary": "",
-   "ai_related": false
   },
   {
    "id": "4a540c0df210",
@@ -1255,19 +1281,6 @@
    "ai_related": true
   },
   {
-   "id": "4b9f4019c250",
-   "source": "XenoSpectrum",
-   "source_id": "gnews_kensetsu_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "SK hynix、NVIDIAとAMDのGPUを使うAI検証施設を米国に建設 HBMの最適な構成を探る",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBETzRMRUNTT0RSRmpZbUtGYlZRWU51WFNCSFFaSzMzUjNHTTdURjM2bS1OWEkxbzBsa3ozdmRfcFRMVXVSNHJRRDU0c3NGRXN5bkU2ejB6MFNJckVSTzZGMjJFUHg?oc=5",
-   "published": "2026-12-24T08:24+00:00",
-   "published_jst": "2026-12-24 17:24",
-   "summary": "",
-   "ai_related": true
-  },
-  {
    "id": "069c1284fa01",
    "source": "Excite エキサイト",
    "source_id": "gnews_kensetsu_ai",
@@ -1413,7 +1426,7 @@
   {
    "id": "7114e3813ca0",
    "source": "Dellows News",
-   "source_id": "gnews_sekokan_ai",
+   "source_id": "gnews_sekisan_ai",
    "category": "construction_japan",
    "lang": "ja",
    "title": "NOTA株式会社、施工事業を本格始動 新卒採用も開始",
@@ -1502,19 +1515,6 @@
    "ai_related": true
   },
   {
-   "id": "b021e9372ec6",
-   "source": "au Webポータル",
-   "source_id": "gnews_kensetsu_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "建設業向けクラウド型原価管理システム「どっと原価3」に、請求書・見積書の入力・転記をAIで効率化する新オプション",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA4em5sNDVLVkZSZTE3bkcwNWMyYzFzUWlEZUdWR3hrUGxCVlZUMUZ0NHdPcHdodlV0MGR0MjJHTG5NS2c4dzZ4MUh4NVVGSVJxcklaZW9XbTd5ZE84eGlPaktMaGNUWURPcDBRUlVB?oc=5",
-   "published": "2026-12-24T01:21+00:00",
-   "published_jst": "2026-12-24 10:21",
-   "summary": "",
-   "ai_related": false
-  },
-  {
    "id": "9550fdf2ee9f",
    "source": "ITmedia AI+",
    "source_id": "itmedia_ai",
@@ -1538,19 +1538,6 @@
    "published": "2026-12-24T00:30+00:00",
    "published_jst": "2026-12-24 09:30",
    "summary": "「AI活用がなぜ成果につながらないのか」という問いに対し、「AI人材の不足」を挙げる企業は多い。では、AI活用を外販事業につなげている企業はAI人材をどのように確保しているのか。矢崎総業の丹下 博氏にその考え方と手法を聞いた。",
-   "ai_related": true
-  },
-  {
-   "id": "2d9e256b924f",
-   "source": "ITmedia AI+",
-   "source_id": "itmedia_ai",
-   "category": "ai_japan",
-   "lang": "ja",
-   "title": "Cloudflare、AIサイバー攻撃の急増を報告 インシデント対応の依頼は12月に入り3000％増",
-   "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004362/",
-   "published": "2026-12-24T00:23+00:00",
-   "published_jst": "2026-12-24 09:23",
-   "summary": "Cloudflareは、AIエージェントを用いたサイバー攻撃の実態を報告した。インシデント対応チームへの依頼は12月1日以降で3000％増えたという。開発用サイトやエラー情報を足掛かりに侵入する手口を解説したほか、通信の異常をAIで検知して遮断ルールを提案する「Autonomous WAF」も発表した。",
    "ai_related": true
   },
   {
@@ -1619,179 +1606,6 @@
    "published_jst": "2026-12-24 08:33",
    "summary": "",
    "ai_related": true
-  },
-  {
-   "id": "0a1922c37775",
-   "source": "朝鮮日報",
-   "source_id": "gnews_kensetsu_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "人類滅亡に備え？ オープンAIのアルトマンCEO、400億ウォン「要塞型別荘」建設",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0wMTZsYk5hUzVsUFlDVUpONEFvcG9LTTAxT3c3Z0tUdEQ3cHhjVXBoU1poMTUwQVFtZWRYVC00MXB0b3RheHFZRHBUaGtiZnpiVVZLczE3QkpXaTJENGFoRXRicTNkZlNkdHVueldhaEFKdUdQXy04?oc=5",
-   "published": "2026-12-23T23:30+00:00",
-   "published_jst": "2026-12-24 08:30",
-   "summary": "",
-   "ai_related": false
-  },
-  {
-   "id": "bd6d74a5afce",
-   "source": "ITmedia",
-   "source_id": "gnews_kensetsu_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "「基幹は堅牢に、周辺はアジャイルに」AI×IoTのMODEが示すインフラDX実装術：土木の日セミナー 2026（1/2 ページ）",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1KLWlWdjVoclhrTWp3NE1DREdsVUNHd25OOGJMWlcxRlFJMk42NDZNLTMyVWcwVHFPNE9vdERvcGJlWEZMS205eDR3WUV6Z3c3RnktMDV6WGlWNkp2OHhNXzFkaFdZeWt5MU9TZg?oc=5",
-   "published": "2026-12-23T22:45+00:00",
-   "published_jst": "2026-12-24 07:45",
-   "summary": "",
-   "ai_related": true
-  },
-  {
-   "id": "c84272766056",
-   "source": "Construction Enquirer (UK)",
-   "source_id": "construction_enquirer",
-   "category": "construction_global",
-   "lang": "en",
-   "title": "Tipper truck driver killed during road repair delivery",
-   "url": "https://www.constructionenquirer.com/2026/12/23/tipper-truck-driver-killed-during-road-repair-delivery/",
-   "published": "2026-12-23T22:25+00:00",
-   "published_jst": "2026-12-24 07:25",
-   "summary": "Lancashire County Council fined £120,000 following tragedy",
-   "ai_related": false,
-   "title_ja": "道路工事の資材搬入中にダンプ運転手が死亡",
-   "summary_ja": "ランカシャー州議会が事故を受け12万ポンドの罰金を科された。"
-  },
-  {
-   "id": "afb5de3acfc7",
-   "source": "TechCrunch AI",
-   "source_id": "techcrunch_ai",
-   "category": "ai_global",
-   "lang": "en",
-   "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-   "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-   "published": "2026-12-23T22:19+00:00",
-   "published_jst": "2026-12-24 07:19",
-   "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
-   "ai_related": true,
-   "title_ja": "サム・アルトマン氏が新連邦機関の設立を提案",
-   "summary_ja": "AIの安全性には連邦政府の関与が必要だとXへの投稿で訴えた。"
-  },
-  {
-   "id": "3421c99765ac",
-   "source": "BuildApp News",
-   "source_id": "buildapp",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "座標計算の求め方｜公式・計算例とエクセル数式をわかりやすく解説",
-   "url": "https://news.build-app.jp/article/44890",
-   "published": "2026-12-23T22:00+00:00",
-   "published_jst": "2026-12-24 07:00",
-   "summary": "座標計算は、「X＝基準点のX＋距離×cos（方向角）」「Y＝基準点のY＋距離×sin（方向角）」で求めます。とはいえ、公式を見ただけでは「ど...",
-   "ai_related": false
-  },
-  {
-   "id": "cae7a80697c0",
-   "source": "Reinforz",
-   "source_id": "gnews_kensetsu_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "建設の音声AIで仕上検査は33%短縮 数字の条件と人手不足への効き目",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5qTWVMYmVrRHhUQkF2Q19MLXpsX3lDQUhLa1c4ZEl3Sm5lRGl3UUt6Q1dIbV94M0tZREtpOU1JZFhVTkJuLUpZVFFaVi1KOURf?oc=5",
-   "published": "2026-12-23T21:31+00:00",
-   "published_jst": "2026-12-24 06:31",
-   "summary": "",
-   "ai_related": false
-  },
-  {
-   "id": "7f164651e801",
-   "source": "施工の神様",
-   "source_id": "sekokan_navi",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "「普通の仕上がり」の裏にある緻密な先読みと段取り力――ホーク・ワン加門哲也氏が語る、注文住宅施工管理の真髄",
-   "url": "https://sekokan-navi.jp/magazine/88856",
-   "published": "2026-12-23T21:00+00:00",
-   "published_jst": "2026-12-24 06:00",
-   "summary": "オープンハウスグループの一員として、首都圏・中京圏を中心に年間約3,000棟もの住宅供給実績を誇る株式会社ホーク・ワン(本社: 東京都杉並区、大島 健人社長)。自社ブランド「ミラスモ（MIRASUMO）」を筆頭とする分譲... The post 「普通の仕上がり」の裏にある緻密な先読みと段取り力――ホーク・ワン加門哲也氏が語る、注文住宅施工管理の真髄 first appeared on 施工の神様 .",
-   "ai_related": false
-  },
-  {
-   "id": "edd8ed65f0e1",
-   "source": "建設通信新聞",
-   "source_id": "kensetsunews",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "土建ともさらに上昇/全体は20年度比で約2割向上/日建連の25年度生産性指標",
-   "url": "https://www.kensetsunews.com/archives/1326048",
-   "published": "2026-12-23T19:55+00:00",
-   "published_jst": "2026-12-24 04:55",
-   "summary": "日本建設業連合会（押味至一会長）は、生産性向上推進要綱の２０２５年度フォローアップ報告書をまとめ、… The post 土建ともさらに上昇/全体は20年度比で約2割向上/日建連の25年度生産性指標 first appeared on 建設通信新聞Digital .",
-   "ai_related": false
-  },
-  {
-   "id": "de469e502836",
-   "source": "建設通信新聞",
-   "source_id": "kensetsunews",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "「就業機会確保」見直し着手/資格要件、制度周知焦点に/厚労省労政審",
-   "url": "https://www.kensetsunews.com/archives/1326046",
-   "published": "2026-12-23T19:55+00:00",
-   "published_jst": "2026-12-24 04:55",
-   "summary": "厚生労働省は２３日、労働政策審議会職業安定分科会雇用対策基本問題部会を開き、事業主が常時雇用する労… The post 「就業機会確保」見直し着手/資格要件、制度周知焦点に/厚労省労政審 first appeared on 建設通信新聞Digital .",
-   "ai_related": false
-  },
-  {
-   "id": "aabb5d0cb37d",
-   "source": "建設通信新聞",
-   "source_id": "kensetsunews",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "全国展開へ28年度先行実施/新たな教育訓練体系/人材協検討会中間整理骨子",
-   "url": "https://www.kensetsunews.com/archives/1326050",
-   "published": "2026-12-23T19:55+00:00",
-   "published_jst": "2026-12-24 04:55",
-   "summary": "建設産業人材確保・育成推進協議会（事務局・建設業振興基金）に設置する「新たな教育訓練体系構築検討会… The post 全国展開へ28年度先行実施/新たな教育訓練体系/人材協検討会中間整理骨子 first appeared on 建設通信新聞Digital .",
-   "ai_related": false
-  },
-  {
-   "id": "a2de4461a7d7",
-   "source": "建設通信新聞",
-   "source_id": "kensetsunews",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "大規模木造普及の試金石に/日本橋本町の&forest/三井不・竹中工務店",
-   "url": "https://www.kensetsunews.com/archives/1326111",
-   "published": "2026-12-23T19:55+00:00",
-   "published_jst": "2026-12-24 04:55",
-   "summary": "【国内最大・最高層の木造オフィスビル】 三井不動産と竹中工務店は１２月２３日、東京都中央区の「日本橋… The post 大規模木造普及の試金石に/日本橋本町の&forest/三井不・竹中工務店 first appeared on 建設通信新聞Digital .",
-   "ai_related": false
-  },
-  {
-   "id": "268c513eff93",
-   "source": "建設通信新聞",
-   "source_id": "kensetsunews",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "特定業務代行者を募集/施設規模は9万平米超/27年1月29日まで受付/立石駅南口西再開発準備組合",
-   "url": "https://www.kensetsunews.com/archives/1326108",
-   "published": "2026-12-23T19:55+00:00",
-   "published_jst": "2026-12-24 04:55",
-   "summary": "立石駅南口西地区市街地再開発準備組合（高野新吉理事長）は、東京都葛飾区で計画する「立石駅南口西地区… The post 特定業務代行者を募集/施設規模は9万平米超/27年1月29日まで受付/立石駅南口西再開発準備組合 first appeared on 建設通信新聞Digital .",
-   "ai_related": false
-  },
-  {
-   "id": "2772fd5a1d5c",
-   "source": "建設通信新聞",
-   "source_id": "kensetsunews",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "技術者育成機関の検討着手/ニーズ把握し具体化/長野建協にアンケート/長野県",
-   "url": "https://www.kensetsunews.com/archives/1326126",
-   "published": "2026-12-23T19:55+00:00",
-   "published_jst": "2026-12-24 04:55",
-   "summary": "長野県は、建設技術学園の廃止以降、県内になかった建設技術者の育成機能・機関の在り方について、具体的… The post 技術者育成機関の検討着手/ニーズ把握し具体化/長野建協にアンケート/長野県 first appeared on 建設通信新聞Digital .",
-   "ai_related": false
   }
  ]
 }
