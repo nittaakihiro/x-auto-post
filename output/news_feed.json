@@ -1,24 +1,262 @@
 {
- "generated_at": "2026-12-25T05:56+00:00",
- "generated_at_jst": "2026-12-25 14:56",
+ "generated_at": "2026-12-25T10:39+00:00",
+ "generated_at_jst": "2026-12-25 19:39",
  "window_hours": 48,
  "counts": {
-  "construction_japan": 74,
-  "ai_japan": 37,
+  "construction_japan": 76,
   "ai_global": 39,
-  "construction_global": 8
+  "ai_japan": 38,
+  "construction_global": 11
  },
  "errors": [
+  {
+   "feed": "deepmind",
+   "error": "ParseError: not well-formed (invalid token): line 1, column 0"
+  },
   {
    "feed": "venturebeat_ai",
    "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
-   "feed": "constructionnews_uk",
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "feed": "gnews_zenecon_ai",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   }
  ],
  "items": [
+  {
+   "id": "c36ca04ca02c",
+   "source": "日刊建設工業新聞",
+   "source_id": "decn",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "鹿島／不動テトラをＴＯＢで非公開化・連結子会社化／買い付け総額６２６億円",
+   "url": "https://www.decn.co.jp/?p=193095",
+   "published": "2026-12-25T10:16+00:00",
+   "published_jst": "2026-12-25 19:16",
+   "summary": "鹿島は２８日、不動テトラの連結子会社化と株式の非公開化を目的にＴＯＢ（株式公開買い付け）を開始する。期間は２０２７年２月１５日まで。１株当たりの買い付け価格は５８００円で、２４日終値（２８４０円）に２９６０円のプレミア […]",
+   "ai_related": false
+  },
+  {
+   "id": "23b3088b2063",
+   "source": "The Decoder",
+   "source_id": "the_decoder",
+   "category": "ai_global",
+   "lang": "en",
+   "title": "AI agents still struggle to turn meeting videos into finished file edits, study shows",
+   "url": "https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/",
+   "published": "2026-12-25T10:15+00:00",
+   "published_jst": "2026-12-25 19:15",
+   "summary": "Alibaba researchers used Omni-CoWork to test whether AI agents could watch a meeting and make the changes participants discussed to the files on their own. Even the best models failed almost every time, while humans completed most tasks. The researchers say AI agents are still a long way from being ",
+   "ai_related": true
+  },
+  {
+   "id": "d54bee79bdaa",
+   "source": "建設通信新聞Digital",
+   "source_id": "gnews_sekokan_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "高級ホテルのNOTAが建設会社設立、社長は日建設計出身",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE13UzhSV0lSeXhxdml3YnRFTkVSQjFZRzBIalZHRU0zQmxPbm82WXVTRUlnMFRpaktXU1JKOVhYcF9QcFlWUkhVelFSTV9JQjBSS3BHSVJ3?oc=5",
+   "published": "2026-12-25T10:03+00:00",
+   "published_jst": "2026-12-25 19:03",
+   "summary": "",
+   "ai_related": false
+  },
+  {
+   "id": "415bacc18468",
+   "source": "GIGAZINE",
+   "source_id": "gigazine",
+   "category": "ai_japan",
+   "lang": "ja",
+   "title": "Gemini 4 NeonとClaude Opus 5.5はAIコーディングベンチマークで同程度のスコアを記録しているのになぜ多くのユーザーは「Gemini 4 Neonの方が使いやすい」と感じるのか？",
+   "url": "https://gigazine.net/news/20261225-gemini-4-neon-vs-claude-opus-5-5/",
+   "published": "2026-12-25T10:00+00:00",
+   "published_jst": "2026-12-25 19:00",
+   "summary": "GoogleのGemini 4 NeonとAnthropicのClaude Opus 5.5はプログラミング能力を測定するベンチマークで同程度のスコアを記録しています。しかし、「多くのユーザーが『Gemini 4 Neonの方が使い心地が良い』と報告している」とのことで、AIソフトウェアエンジニアリングプラットフォーム・Devinを開発するCognitionが、実際のユーザーによる利用データを分析し、ベンチマークのスコアには表れない両モデルの違いを明らかにしました。 続きを読む...",
+   "ai_related": true
+  },
+  {
+   "id": "7a967cb69ebd",
+   "source": "GIGAZINE",
+   "source_id": "gigazine",
+   "category": "ai_japan",
+   "lang": "ja",
+   "title": "OpenAIが未公開だった7つの社内限定AIモデルを追加して総合能力指標「ECI」を更新、能力スコアが年間22ポイントも急上昇していることが明らかに",
+   "url": "https://gigazine.net/news/20261225-openai-eci/",
+   "published": "2026-12-25T09:25+00:00",
+   "published_jst": "2026-12-25 18:25",
+   "summary": "OpenAIが2026年11月に公開したAI研究の加速に関するブログを12月23日に更新し、モデル性能の総合指標であるOpenAI ECIにおいて、年間のスコア上昇値が2025年には約9ポイントだったのに対し、2026年には22ポイントと大きく上昇していることを報告しました。 続きを読む...",
+   "ai_related": true
+  },
+  {
+   "id": "8ff300d6f933",
+   "source": "The Decoder",
+   "source_id": "the_decoder",
+   "category": "ai_global",
+   "lang": "en",
+   "title": "New text models aim to fool AI detectors into thinking a human wrote the text",
+   "url": "https://the-decoder.com/new-text-models-aim-to-fool-ai-detectors-into-thinking-a-human-wrote-the-text/",
+   "published": "2026-12-25T09:20+00:00",
+   "published_jst": "2026-12-25 18:20",
+   "summary": "Slashy Labs and EcoGPT are fueling the AI writing arms race with three new models. Two rewrite AI-generated text to make it sound human. The third tries to catch them in the act. EcoGPT is playing both sides, but neither company's impressive success rates have been independently confirmed. The artic",
+   "ai_related": true
+  },
+  {
+   "id": "8c0dc492aaa7",
+   "source": "GIGAZINE",
+   "source_id": "gigazine",
+   "category": "ai_japan",
+   "lang": "ja",
+   "title": "中国製AIモデル「Hy4.1-flash」が無償公開される、GGUF版が同時公開されローカル実行も可能",
+   "url": "https://gigazine.net/news/20261225-tencent-hy4-1-flash/",
+   "published": "2026-12-25T09:10+00:00",
+   "published_jst": "2026-12-25 18:10",
+   "summary": "中国の大手テクノロジー企業であるTencentがAIモデル「Hy4.1-flash」を2026年12月24日に公開しました。 続きを読む...",
+   "ai_related": true
+  },
+  {
+   "id": "ce1e163182dc",
+   "source": "西日本新聞me",
+   "source_id": "gnews_kensetsu_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "大和インフラロボティクス、国土交通省の「建設分野のフィジカルAI活用推進コンソーシアム」に参画 - 写真・画像(1/1)",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5nVTlKckEwaElfYW40TUcxbjdLaHBDc2M4ODNIVGZiZl93SkNON3NrTUt2WEtvQWNpbGFWbUtNaUZzb0g2OTZYcWJOd2NheHZKeG5POFdOaw?oc=5",
+   "published": "2026-12-25T09:09+00:00",
+   "published_jst": "2026-12-25 18:09",
+   "summary": "",
+   "ai_related": false
+  },
+  {
+   "id": "6038a0dc87cc",
+   "source": "日刊建設工業新聞",
+   "source_id": "gnews_kensetsu_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "経営スコープ／米ペガサス・テック・ベンチャーズ／大成建設と先端スタートアップ仲介",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBnT1BDWTBaUmNKQUN3Q0hqeVZCM2lxRUZGU3dIUVNLSy1zYW5mZlNFSDJ1UHd3X2t2dHZPd2k2WlFBYWFocG1z?oc=5",
+   "published": "2026-12-25T08:33+00:00",
+   "published_jst": "2026-12-25 17:33",
+   "summary": "",
+   "ai_related": false
+  },
+  {
+   "id": "d893fd360c49",
+   "source": "日刊建設工業新聞",
+   "source_id": "gnews_bim_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "ＪＲ西日本総合ビルサービスら／ビル設備管理３割超省力化／ＡＩ活用システム共同開発",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9zcW9YN3RVRG0wQUtBekppN05XREo0M2NIOVFKV2dLSGUzNS14LXVPWjdIVzZIaVVWQlh0NnNSOU1HZVhlZldz?oc=5",
+   "published": "2026-12-25T08:33+00:00",
+   "published_jst": "2026-12-25 17:33",
+   "summary": "",
+   "ai_related": true
+  },
+  {
+   "id": "5dfe21911d1e",
+   "source": "Dellows News",
+   "source_id": "gnews_kensetsu_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "コプロス専務が山口大学などで建設会社のDXを講義",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5tT1duclJtR2lpNEpYRGVIRW1GNnFxU2RoQ0ZzMUZyMjNDTHVDQy02Tm5iek1zQldYOUxQclh5VGJfTXd3ck1Z?oc=5",
+   "published": "2026-12-25T08:25+00:00",
+   "published_jst": "2026-12-25 17:25",
+   "summary": "",
+   "ai_related": true
+  },
+  {
+   "id": "60ea37b52c41",
+   "source": "Infoseek",
+   "source_id": "gnews_kensetsu_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "大和インフラロボティクス、国土交通省の「建設分野のフィジカルAI活用推進コンソーシアム」に参画",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9GY3VHNG5EOF85LUhpMFRGQlF3RXF3YzBRT3ZRcmJFMDVZWm1Hb2dqRFFoRktHU3U2UjB2TjZxNi1kYjhHeExFRXJiMktaYXlSY2IzbmVST2ktRktUZlFnMHpFS0RMbGJWWGZyVDB4X2k5UQ?oc=5",
+   "published": "2026-12-25T08:15+00:00",
+   "published_jst": "2026-12-25 17:15",
+   "summary": "",
+   "ai_related": false
+  },
+  {
+   "id": "2fb778670214",
+   "source": "リヴプラス",
+   "source_id": "gnews_bim_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "建築ライフサイクルDX戦略を国交省が公表、BIM・AI活用で不動産評価や建物価値向上へ",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE50QzlvelhGbUhDekplWjJtdUJTQURwcVI2UWR6LUdlSTZSZkJsRU1ndXRlWW45UVpKSWpRWDhSekZFUjNYY19KYTFlc3dXVXd0b2c?oc=5",
+   "published": "2026-12-25T08:06+00:00",
+   "published_jst": "2026-12-25 17:06",
+   "summary": "",
+   "ai_related": true
+  },
+  {
+   "id": "6d578a182cf6",
+   "source": "The Decoder",
+   "source_id": "the_decoder",
+   "category": "ai_global",
+   "lang": "en",
+   "title": "Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds",
+   "url": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/",
+   "published": "2026-12-25T08:00+00:00",
+   "published_jst": "2026-12-25 17:00",
+   "summary": "Google Deepmind's new MultiVerse benchmark tests 12 AI models on everyday tasks in replicas of Gmail, Slack, and 33 other services. GPT-6 Astra leads with a success rate of about 70 percent. But nearly 30 percent of attempts fail because agents don't ask users for missing information. The article Ev",
+   "ai_related": true
+  },
+  {
+   "id": "a3722a0c9670",
+   "source": "Dellows News",
+   "source_id": "gnews_kensetsu_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "大和インフラロボティクス、国交省のフィジカルAI活用推進コンソーシアムに参画",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE11S3BlRlQxdlZHNy1pZnMwNHItVjJST1BmQ1BzdXNCNWMxUWZfZDVsR2ZPdHpwNEktWjV1c2VmXzJOdm9tZkJF?oc=5",
+   "published": "2026-12-25T07:39+00:00",
+   "published_jst": "2026-12-25 16:39",
+   "summary": "",
+   "ai_related": false
+  },
+  {
+   "id": "5046992d7c84",
+   "source": "GIGAZINE",
+   "source_id": "gigazine",
+   "category": "ai_japan",
+   "lang": "ja",
+   "title": "日本語特化のAIモデル「GPT-OSS Swallow 20B RL v0.2」が登場、gpt-oss-20bベースでツール使用能力やエージェント性能を強化",
+   "url": "https://gigazine.net/news/20261225-gptoss-swallow-v02-japanese-ai/",
+   "published": "2026-12-25T06:30+00:00",
+   "published_jst": "2026-12-25 15:30",
+   "summary": "東京科学大学情報理工学院の岡崎研究室と横田研究室、国立研究開発法人産業技術総合研究所(産総研：AIST)の研究チームが、日本語能力と思考力を強化した推論型大規模言語モデル「GPT-OSS Swallow v0.2」を2026年12月24日にリリースしました。 続きを読む...",
+   "ai_related": true
+  },
+  {
+   "id": "2155aefda471",
+   "source": "GIGAZINE",
+   "source_id": "gigazine",
+   "category": "ai_japan",
+   "lang": "ja",
+   "title": "OpenAIのサム・アルトマンCEOを描く映画『Artificial』の配給からAmazonはなぜ手を引いたのか？",
+   "url": "https://gigazine.net/news/20261225-artificial-movie-amazon-studio/",
+   "published": "2026-12-25T06:20+00:00",
+   "published_jst": "2026-12-25 15:20",
+   "summary": "OpenAIの創業者でCEOのサム・アルトマン氏を描く映画『Artificial』が、2026年12月25日からニューヨークやロサンゼルスで限定公開され、2027年1月8日から一般公開されます。配給はAmazonの映画制作・配給部門であるAmazon MGMスタジオが行う予定でしたが撤退しNeonが担当しています。なぜAmazon MGMスタジオが本作から手を引いたのか、関係者の証言などから事情が明らかになってきています。 続きを読む...",
+   "ai_related": true
+  },
+  {
+   "id": "0cefa7b4c480",
+   "source": "GIGAZINE",
+   "source_id": "gigazine",
+   "category": "ai_japan",
+   "lang": "ja",
+   "title": "妊娠検査薬に使われる160✕80ピクセルという極小液晶パネルで『GTA6』をプレイすることに成功",
+   "url": "https://gigazine.net/news/20261225-gta6-on-pregnancy-test/",
+   "published": "2026-12-25T06:00+00:00",
+   "published_jst": "2026-12-25 15:00",
+   "summary": "世界的な人気を誇るオープンワールドゲームシリーズの最新作『グランド・セフト・オートVI(GTA6)』は、記事作成時点ではPlayStation 5とXbox Series X|Sでのみプレイ可能で、PC版の発売は発表されていません。YouTuberのMorph氏がそんな『GTA6』を、デジタル妊娠検査薬に搭載したわずか160×80ピクセルのディスプレイでプレイすることに成功しました。 続きを読む...",
+   "ai_related": true
+  },
   {
    "id": "89754ab8b90e",
    "source": "日本経済新聞",
@@ -46,19 +284,6 @@
    "ai_related": true
   },
   {
-   "id": "d54bee79bdaa",
-   "source": "建設通信新聞Digital",
-   "source_id": "gnews_sekokan_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "高級ホテルのNOTAが建設会社設立、社長は日建設計出身",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE13UzhSV0lSeXhxdml3YnRFTkVSQjFZRzBIalZHRU0zQmxPbm82WXVTRUlnMFRpaktXU1JKOVhYcF9QcFlWUkhVelFSTV9JQjBSS3BHSVJ3?oc=5",
-   "published": "2026-12-25T04:03+00:00",
-   "published_jst": "2026-12-25 13:03",
-   "summary": "",
-   "ai_related": false
-  },
-  {
    "id": "361633269c10",
    "source": "BuildApp News",
    "source_id": "buildapp",
@@ -70,6 +295,19 @@
    "published_jst": "2026-12-25 13:00",
    "summary": "プロフィール 矢嶋 和美（やじま かずみ）氏 株式会社グローバルBIM 代表取締役社長 一般社団法人 building...",
    "ai_related": true
+  },
+  {
+   "id": "a297b4584faf",
+   "source": "PR TIMES",
+   "source_id": "gnews_sekokan_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "建築・製造分野を支える3D設計ソフト「Rhinoceros」を国内で約30年展開するアプリクラフトを承継",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE45YUJURVJ6Sks1MzFmblNBZnhRZHYxOXIxaTJlWW9JOEw2ZkpzUldBVk9MYTZMeW5oT2hyTC1lcUJwb1M3Vmx3enBXUEQxYklVd3NRSTc3cWZ4a3lGX01DZkNPc29FVmZjejRr?oc=5",
+   "published": "2026-12-25T04:00+00:00",
+   "published_jst": "2026-12-25 13:00",
+   "summary": "",
+   "ai_related": false
   },
   {
    "id": "da6dae81201a",
@@ -319,17 +557,17 @@
    "ai_related": true
   },
   {
-   "id": "030b2595e7fb",
+   "id": "4a540c0df210",
    "source": "PR TIMES",
    "source_id": "gnews_kensetsu_ai",
    "category": "construction_japan",
    "lang": "ja",
-   "title": "JDSC、国土交通省の「建設分野のフィジカルAI活用推進コンソーシアム」に参画",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBDWVRuT0Z4WEhkUU85YVdMbjFPV3dJczV4eWJsWW4tRE9vNXZRY05LNFVIaUE1b0lRV0lqVFl0THkwVTdtN1lfQmpIaFlYWkd1Sjc4Z2hoT3dLdVhlWGdOcnNxYTk4UWtuX2dB?oc=5",
+   "title": "【吉積情報株式会社】建設業のカシワバラ・コーポレーション、Google Workspace で AI 活用の土台となる情報基盤を約半年で整備",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBUb1FLWUZvbzlEcW1VUWpvNm9PZlZKa01HUUx5MEdicG1FUkFPcHRmYjhuY09GS1dENG5vTUUzVXRkMkpSb0EzM21KeTNhNU5qaVhRMHpZdVFXbGFxUWU5SVZGSS1wWWtyRF9v?oc=5",
    "published": "2026-12-25T01:00+00:00",
    "published_jst": "2026-12-25 10:00",
    "summary": "",
-   "ai_related": false
+   "ai_related": true
   },
   {
    "id": "23c3472bd900",
@@ -492,6 +730,19 @@
    "ai_related": true
   },
   {
+   "id": "d67cbf1b6426",
+   "source": "BuildApp News",
+   "source_id": "buildapp",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "電気工事士の合格率は？｜第一種・第二種の最新データと推移【2026年度情報】",
+   "url": "https://news.build-app.jp/article/44893",
+   "published": "2026-12-24T22:00+00:00",
+   "published_jst": "2026-12-25 07:00",
+   "summary": "「電気工事士の試験は、どのくらいの人が受かるのだろう」「働きながらでも合格を狙えるのか」と、受験前に気になっている人は多いのではないでしょう...",
+   "ai_related": false
+  },
+  {
    "id": "e617354ad367",
    "source": "BuildApp News",
    "source_id": "buildapp",
@@ -503,19 +754,6 @@
    "published_jst": "2026-12-25 07:00",
    "summary": "2026年12月2日（水）～4日（金）に開催された「建設DX展［東京］」。BuildApp Newsでは会場を取材し、建設業界のDXを後押し...",
    "ai_related": true
-  },
-  {
-   "id": "4a8e444a5fea",
-   "source": "日刊建設工業新聞",
-   "source_id": "decn",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "獅子吼保育園仮園舎改修工事・既存園舎解体工事",
-   "url": "https://www.decn.co.jp/?p=192945",
-   "published": "2026-12-24T21:20+00:00",
-   "published_jst": "2026-12-25 06:20",
-   "summary": "公告詳細",
-   "ai_related": false
   },
   {
    "id": "93fa54f73881",
@@ -544,16 +782,42 @@
    "ai_related": false
   },
   {
+   "id": "e2caad019e4d",
+   "source": "建設通信新聞",
+   "source_id": "kensetsunews",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "30単位超で在学中受験可能に/1級建築士試験 29年から/国交省",
+   "url": "https://www.kensetsunews.com/archives/1326522",
+   "published": "2026-12-24T19:55+00:00",
+   "published_jst": "2026-12-25 04:55",
+   "summary": "国土交通省は２４日、改正建築士法を踏まえ中央建築士審査会の小委員会で議論している１級建築士試験制度… The post 30単位超で在学中受験可能に/1級建築士試験 29年から/国交省 first appeared on 建設通信新聞Digital .",
+   "ai_related": false
+  },
+  {
+   "id": "f9e70832cbb8",
+   "source": "建設通信新聞",
+   "source_id": "kensetsunews",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "担い手確保モデル創設/JV代表者を中小に拡大/東京都財務局の技術者育成モデルJV工事",
+   "url": "https://www.kensetsunews.com/archives/1326567",
+   "published": "2026-12-24T19:55+00:00",
+   "published_jst": "2026-12-25 04:55",
+   "summary": "東京都財務局は、中小企業の技術力向上を目的とした「技術者育成モデルＪＶ工事」について、より発展した… The post 担い手確保モデル創設/JV代表者を中小に拡大/東京都財務局の技術者育成モデルJV工事 first appeared on 建設通信新聞Digital .",
+   "ai_related": true
+  },
+  {
    "id": "3570b0a98f5f",
    "source": "建設通信新聞",
    "source_id": "kensetsunews",
    "category": "construction_japan",
    "lang": "ja",
-   "title": "東京都下水道局/24億円の鴻池組/東部第一下水道事務所",
+   "title": "24億円の鴻池組/東部第一下水道事務所/東京都下水道局",
    "url": "https://www.kensetsunews.com/archives/1326568",
    "published": "2026-12-24T19:55+00:00",
    "published_jst": "2026-12-25 04:55",
-   "summary": "東京都下水道局は、「東部第一下水道事務所新築工事」を一般競争入札し、２４億１７８０万円（税込み、以… The post 東京都下水道局/24億円の鴻池組/東部第一下水道事務所 first appeared on 建設通信新聞Digital .",
+   "summary": "東京都下水道局は、「東部第一下水道事務所新築工事」を一般競争入札し、２４億１７８０万円（税込み、以… The post 24億円の鴻池組/東部第一下水道事務所/東京都下水道局 first appeared on 建設通信新聞Digital .",
    "ai_related": false
   },
   {
@@ -583,19 +847,6 @@
    "ai_related": true,
    "title_ja": "Rabbit R1がOS3の大型アップデートで「新生」",
    "summary_ja": "AI専用端末Rabbit R1が、不評だったハードウェアの刷新を謳う新OS「OS3」で生まれ変わった。"
-  },
-  {
-   "id": "3be1a49671c9",
-   "source": "BigGo ファイナンス",
-   "source_id": "gnews_kensetsu_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "マスク氏：太陽光駆動のAIは人類の知能を数京倍上回る可能性、SpaceXは軌道上データセンターを建設中",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1RdGdDYmE4ckp4ZlVLWVVLS21QZXlzV1oxamlDcVNmRXFKY0NUSndYNUZXWTlDZXRVaUo2Vkx4eUFja3hNTGgySmJxLWhuTlczUkVKVkdGTzFmMVhZbWZZYzltWG9QbkF1WUtFUmN1N3Z4Q0Vv?oc=5",
-   "published": "2026-12-24T16:29+00:00",
-   "published_jst": "2026-12-25 01:29",
-   "summary": "",
-   "ai_related": false
   },
   {
    "id": "624826883194",
@@ -697,19 +948,6 @@
    "summary_ja": "強い風や塩害、日射にさらされる約45度の急斜面に建てられ、過酷な環境条件に的確に対応した住宅。"
   },
   {
-   "id": "541009d42f64",
-   "source": "GIGAZINE",
-   "source_id": "gigazine",
-   "category": "ai_japan",
-   "lang": "ja",
-   "title": "席を外しても作業を続けられるAIコーディングエージェント「Octomind」、設定ファイル制御で承認待ちを解消",
-   "url": "https://gigazine.net/news/20261224-octomind/",
-   "published": "2026-12-24T14:00+00:00",
-   "published_jst": "2026-12-24 23:00",
-   "summary": "AIにコーディング作業を任せても操作のたびに承認を求められて処理が止まり、席を外している間に作業が進まないことがあります。そこで設定ファイルで制御ルールと予算上限を定め、画面を見張っていなくても裏側で常駐するデーモンや自動テストを担うCI上で作業を続けられる無料のオープンソースAIコーディングエージェント「Octomind」を実際に使ってみました。 続きを読む...",
-   "ai_related": true
-  },
-  {
    "id": "ef080b5efb91",
    "source": "The Verge AI",
    "source_id": "verge_ai",
@@ -725,19 +963,6 @@
    "summary_ja": "訴訟の非公開文書には、AIモデルが学習元サイトに与えるリスクについて議論するメタ従業員の生々しい言葉が引用されている。"
   },
   {
-   "id": "c05bb73f752d",
-   "source": "GIGAZINE",
-   "source_id": "gigazine",
-   "category": "ai_japan",
-   "lang": "ja",
-   "title": "Anthropicは法律や監査によるAI規制を推進しており「アクセス権の階層化」をもくろんでいるとの指摘",
-   "url": "https://gigazine.net/news/20261224-anthropic-ai-guardrails/",
-   "published": "2026-12-24T13:00+00:00",
-   "published_jst": "2026-12-24 22:00",
-   "summary": "AIモデルのClaudeを開発するAnthropicは、AI業界をけん引する企業のひとつとしてAI規制や監視に向けた取り組みにも関与しています。シリコンバレーの起業家であるダン・クラーク氏が、2026年の夏以降にAnthropicが発表したが発表した内容を調べた結果見えてきた「Anthropicが目指すAI規制の形」についてブログでまとめています。 続きを読む...",
-   "ai_related": true
-  },
-  {
    "id": "ec3aab4dd015",
    "source": "The Verge AI",
    "source_id": "verge_ai",
@@ -751,19 +976,6 @@
    "ai_related": true,
    "title_ja": "夜空はあなたのサーバーファームではない",
    "summary_ja": "誰もがデータセンターを嫌うが、計算能力の需要は高まる一方だ。誰もいない場所にデータセンターを打ち上げるのはどうか。"
-  },
-  {
-   "id": "11c844021c13",
-   "source": "GIGAZINE",
-   "source_id": "gigazine",
-   "category": "ai_japan",
-   "lang": "ja",
-   "title": "AnthropicがClaude 5.6でJSON出力の保証を廃止し失敗時にも課金へ",
-   "url": "https://gigazine.net/news/20261224-claude-json-structured-outputs/",
-   "published": "2026-12-24T12:00+00:00",
-   "published_jst": "2026-12-24 21:00",
-   "summary": "Claudeのバージョン5.6以降(Claude Opus 5.6など)では、5.5までとは異なり、JSONデータの構造を定義する「JSON Schema」を渡しても従わない場合があることがわかりました。 続きを読む...",
-   "ai_related": true
   },
   {
    "id": "3b815b00820d",
@@ -790,7 +1002,7 @@
    "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
    "published": "2026-12-24T11:33+00:00",
    "published_jst": "2026-12-24 20:33",
-   "summary": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 1148 # Comments: 704",
+   "summary": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 1214 # Comments: 725",
    "ai_related": true,
    "title_ja": "NvidiaはフロンティアAIモデル企業になるとジェンスン・フアンが表明",
    "summary_ja": "この記事はNvidiaの今後のAIモデル開発方針に関する外部記事およびHacker News上の議論を紹介している。"
@@ -867,16 +1079,16 @@
    "summary_ja": "昨年の夏、歴史学教授ルイス・ハイマンがビーチで息子と過ごしている間に、AnthropicのAIソフトウェアが動いていたという話。"
   },
   {
-   "id": "526f37721446",
-   "source": "GIGAZINE",
-   "source_id": "gigazine",
-   "category": "ai_japan",
-   "lang": "ja",
-   "title": "ノートPCサイズのオープンモデルは11カ月遅れで最先端AIに追いつく、2027年半ばには「Claude Fable 5」レベルのAIをノートPCで実行可能か",
-   "url": "https://gigazine.net/news/20261224-frontier-ai-laptop-open-models/",
+   "id": "fccbaf5c7d3e",
+   "source": "Construction News (UK)",
+   "source_id": "constructionnews_uk",
+   "category": "construction_global",
+   "lang": "en",
+   "title": "CN’s top 10 long reads of 2026",
+   "url": "https://www.constructionnews.co.uk/sections/long-reads/features/cns-top-10-long-reads-of-2026-24-12-2026/",
    "published": "2026-12-24T10:00+00:00",
    "published_jst": "2026-12-24 19:00",
-   "summary": "AIの進歩やインフラについて調査する非営利研究機関Epoch AIの研究者であるエイブリー・ヤン氏が、「ノートPCで動作する小型で高性能なオープンウェイトモデルは、約11カ月遅れで最先端AIモデルに追いつく」との調査結果を報告しました。 続きを読む...",
+   "summary": "From AI to executive pay and gateway three to the war with Iran, Construction News went into detailed analysis of all this year's major industry issues. Here we look at the most-read feature articles in CN's 2026 coverage 10. Pay up: the 20 highest-paid construction… The post CN’s top 10 long reads ",
    "ai_related": true
   },
   {
@@ -923,19 +1135,6 @@
    "summary_ja": "歴史的証明とされる膨大なLeanコードが「Leanslop」だと批判され、数学者547人がAnthropicの研究者に対するボイコットを求めています。"
   },
   {
-   "id": "00df8323b67c",
-   "source": "GIGAZINE",
-   "source_id": "gigazine",
-   "category": "ai_japan",
-   "lang": "ja",
-   "title": "ChatGPTとCodexで音声生成AIが利用可能になり効果音やBGMなどを作成可能に",
-   "url": "https://gigazine.net/news/20261224-chatgpt-codex-sound-generation/",
-   "published": "2026-12-24T09:37+00:00",
-   "published_jst": "2026-12-24 18:37",
-   "summary": "OpenAIはChatGPTとCodexのサウンド生成を改善したことを2026年12月24日に発表しました。ChatGPTとCodexで音声生成専用に構築されたモデルを利用できるようになり、既存のプロジェクトに音声を追加したり、最初から音声を念頭に置いて新しいものを作ったりできます。 続きを読む...",
-   "ai_related": true
-  },
-  {
    "id": "0165d7d437d5",
    "source": "日経クロステック",
    "source_id": "gnews_kensetsu_ai",
@@ -960,6 +1159,19 @@
    "published_jst": "2026-12-24 18:12",
    "summary": "",
    "ai_related": true
+  },
+  {
+   "id": "479192076054",
+   "source": "Construction News (UK)",
+   "source_id": "constructionnews_uk",
+   "category": "construction_global",
+   "lang": "en",
+   "title": "News review 2026: Falling workloads and rising costs",
+   "url": "https://www.constructionnews.co.uk/sections/long-reads/news-review-2026-a-year-of-falling-workloads-and-rising-costs-24-12-2026/",
+   "published": "2026-12-24T09:00+00:00",
+   "published_jst": "2026-12-24 18:00",
+   "summary": "A war in the Middle East, a change of prime minister and a furnace-hot summer made 2026 another turbulent year for UK construction. The US-Israeli conflict with Iran, Andy Burnham replacing Keir Starmer and a succession of heatwaves came as the industry continued to struggle… The post News review 20",
+   "ai_related": false
   },
   {
    "id": "57130c04831a",
@@ -1001,6 +1213,19 @@
    "published_jst": "2026-12-24 17:24",
    "summary": "",
    "ai_related": true
+  },
+  {
+   "id": "069c1284fa01",
+   "source": "Excite エキサイト",
+   "source_id": "gnews_kensetsu_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "建設会社向け「AI事務代行 カワリミ」に2つの事務を追加 現場のメモからの見積と、建物の調査写真からの報告書づくり",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5keHhiUnAtNkJ4UkZwbUdQNjE5NWpKZXlmYzF2TnNHQWMxNW43ZzBheUxlSHJwdHBOMFBIVUFBMXFOZzh3RXpNOVc5Q3ZHX3k3Z2M5WHJ4eHZSdzc4SHdsNF9tblRMOXN5T1JhcmhrMkJnNl9jUVlCLUJGb3FlUQ?oc=5",
+   "published": "2026-12-24T08:10+00:00",
+   "published_jst": "2026-12-24 17:10",
+   "summary": "",
+   "ai_related": false
   },
   {
    "id": "23fa810bfbf5",
@@ -1133,19 +1358,6 @@
    "ai_related": true
   },
   {
-   "id": "3f034629897e",
-   "source": "PR TIMES",
-   "source_id": "gnews_sekokan_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "NOT A HOTELをはじめとする建築施工を手がけるNOT A CONSTRUCTION株式会社を設立、施工事業を本格始動",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAwaXBtZU1LR1FNblVRM1pJcGFwVFRWanYwZ0NsNXNoS2NLWnRZcnMtcmhRSE1PY2FNTmtZcHc4LVZsV2xKMXRrRmM1SUstVV9nY0dNdmVFZDVlcmRDVF9IOUliTTNfY3dhUFlR?oc=5",
-   "published": "2026-12-24T03:00+00:00",
-   "published_jst": "2026-12-24 12:00",
-   "summary": "",
-   "ai_related": false
-  },
-  {
    "id": "c0eb61aa5646",
    "source": "ITmedia",
    "source_id": "gnews_sekokan_ai",
@@ -1153,6 +1365,19 @@
    "lang": "ja",
    "title": "「KANNA」の2段階認証を全プランで無料開放 不正ログイン対策を強化：現場管理",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE05TWhLbVZpOXFCdmlwY19ERTc0ZlRRVUhaTmVTRzRlazZrS3JRZWdjVm1VVG5BdU9ab01vd1phdE1zUHIwSzVyZjJ3SlRDODZHd0gyR3ZzN21VZ0RmRGxReDRGLWM5cHNPT1ZkbA?oc=5",
+   "published": "2026-12-24T03:00+00:00",
+   "published_jst": "2026-12-24 12:00",
+   "summary": "",
+   "ai_related": false
+  },
+  {
+   "id": "3f034629897e",
+   "source": "PR TIMES",
+   "source_id": "gnews_sekokan_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "NOT A HOTELをはじめとする建築施工を手がけるNOT A CONSTRUCTION株式会社を設立、施工事業を本格始動",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAwaXBtZU1LR1FNblVRM1pJcGFwVFRWanYwZ0NsNXNoS2NLWnRZcnMtcmhRSE1PY2FNTmtZcHc4LVZsV2xKMXRrRmM1SUstVV9nY0dNdmVFZDVlcmRDVF9IOUliTTNfY3dhUFlR?oc=5",
    "published": "2026-12-24T03:00+00:00",
    "published_jst": "2026-12-24 12:00",
    "summary": "",
@@ -1185,6 +1410,19 @@
    "ai_related": true
   },
   {
+   "id": "ba65deea6fb2",
+   "source": "Yahoo!ニュース",
+   "source_id": "gnews_kensetsu_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "人類滅亡に備え？ オープンAIのアルトマンCEO、400億ウォン「要塞型別荘」建設（朝鮮日報日本語版）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1JZFFFcHNLbzBtcjRLMzg5d21PeFluLWpYeWNNSWxNOEw1bXdnTTdXQ2pyT0lpckNFUVVKXzFiczlzME5fVV9uekYtTUFaZ1VZRno5bC1zdi1IWG1UZ1QwTmFXR242TUtkWlQ1V2tYb1VZWWwzZGVSSno1aFdBUXM?oc=5",
+   "published": "2026-12-24T02:23+00:00",
+   "published_jst": "2026-12-24 11:23",
+   "summary": "",
+   "ai_related": false
+  },
+  {
    "id": "6d5944ce58d2",
    "source": "ニッキンONLINE",
    "source_id": "gnews_kensetsu_ai",
@@ -1209,19 +1447,6 @@
    "published_jst": "2026-12-24 11:00",
    "summary": "",
    "ai_related": true
-  },
-  {
-   "id": "747864fbe92f",
-   "source": "ライブドアニュース",
-   "source_id": "gnews_zenecon_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "【画像】一般社団法人バイローカルとの共催で「地域ゼネコン×バイローカルサミット」を2027年1月19日（火）に三島で開催",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9nVGRGT0VTeEQ0V0dOeE9iVHhnX1hTdjBpdTNnS2QtSUZaazhRNG9lTnVZWDV4dWJyb2xvVFNqa1BWUEl5bS1FQXpqa20zNG5lRlk4XzhpalFJb1dweWxBcFJRa0ZRYmJIb25DRW40empGTFBzckZn?oc=5",
-   "published": "2026-12-24T02:00+00:00",
-   "published_jst": "2026-12-24 11:00",
-   "summary": "",
-   "ai_related": false
   },
   {
    "id": "159f1df5711e",
@@ -1315,6 +1540,19 @@
    "ai_related": true
   },
   {
+   "id": "93a917b2a075",
+   "source": "朝日新聞",
+   "source_id": "gnews_kensetsu_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "ロボスタ、戸田建設と共同でロボットの実機展示と企業交流を通じて社会実装を促進する「ROBOT FRONTIER 2027」を2027年3月30日に開催",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5xNDQ1VGo5ODZodmtDZ0E1bEYxWHYyNDVJZ19seE5oUGFtVllabnJORTJmNjdnbk8xVGtBRG1XelhHRTBFY2tVbkpHdEFieVVtM2hfVHJzVkcyNW8?oc=5",
+   "published": "2026-12-24T00:06+00:00",
+   "published_jst": "2026-12-24 09:06",
+   "summary": "",
+   "ai_related": true
+  },
+  {
    "id": "60a5b019ed66",
    "source": "デジコン",
    "source_id": "gnews_kensetsu_ai",
@@ -1367,19 +1605,6 @@
    "ai_related": true
   },
   {
-   "id": "2454ba383308",
-   "source": "Dellows News",
-   "source_id": "gnews_kensetsu_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "DAIJOBU、建設業界向けClaude Code活用ガイドを公開",
-   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBaZUtNSmFEczA0TjJaOXBBSEhHR2xHNE0tdVNmQ0tzV0ZIU1lRbUVYT2g0UDh2d1BOUklDT3ZHRE8ydGpaNm5n?oc=5",
-   "published": "2026-12-24T00:00+00:00",
-   "published_jst": "2026-12-24 09:00",
-   "summary": "",
-   "ai_related": true
-  },
-  {
    "id": "e521bba02d9b",
    "source": "Dellows News",
    "source_id": "gnews_sekokan_ai",
@@ -1417,7 +1642,7 @@
    "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
    "published": "2026-12-23T23:50+00:00",
    "published_jst": "2026-12-24 08:50",
-   "summary": "Article URL: https://www.astralcodexten.com/p/the-hard-problem-of-consciousness Comments URL: https://news.ycombinator.com/item?id=51030842 Points: 227 # Comments: 396",
+   "summary": "Article URL: https://www.astralcodexten.com/p/the-hard-problem-of-consciousness Comments URL: https://news.ycombinator.com/item?id=51030842 Points: 271 # Comments: 459",
    "ai_related": true,
    "title_ja": "意識のハードプロブレムは何とも相関しない",
    "summary_ja": "意識の難問に関する議論を取り上げた記事。Hacker Newsでのコメントや議論の状況が共有されています。"
@@ -1436,28 +1661,15 @@
    "ai_related": true
   },
   {
-   "id": "a6e57bc544ec",
+   "id": "0a1922c37775",
    "source": "朝鮮日報",
    "source_id": "gnews_kensetsu_ai",
    "category": "construction_japan",
    "lang": "ja",
    "title": "人類滅亡に備え？ オープンAIのアルトマンCEO、400億ウォン「要塞型別荘」建設",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPV0tibEhXWW9NaW1FT2ZsLXZFZ2JiWV9NcGFxN2EwVENZOEhDTm41REF0anFyTjVNNzFUMURrb0lEZjE3b0pncWJMbjIyU0pNVDg2TEFGTm11V2NEVDNBWjVUUkliUEtSeHFibmtsNkhvYTFzbFA3RUxDcHotdEctSXV0Z9IBfEFVX3lxTE5FSW9JN09NbDRseUh0NUJuRG9Ba0k4RVRWTGY1eVJ4ZUhXQ3Q4OXY0WWhuTlduZWpja3FCWjNqX0dvaGhxbEF3Yk1KYU51cHdCVXlzQ2R5ZVMxWDZFNXZvbkJlQ2JERG5QZWpvTjZpNDRYUDRza2N6MEs3WEE?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0wMTZsYk5hUzVsUFlDVUpONEFvcG9LTTAxT3c3Z0tUdEQ3cHhjVXBoU1poMTUwQVFtZWRYVC00MXB0b3RheHFZRHBUaGtiZnpiVVZLczE3QkpXaTJENGFoRXRicTNkZlNkdHVueldhaEFKdUdQXy04?oc=5",
    "published": "2026-12-23T23:30+00:00",
    "published_jst": "2026-12-24 08:30",
-   "summary": "",
-   "ai_related": false
-  },
-  {
-   "id": "f172c7938c52",
-   "source": "デジコン",
-   "source_id": "gnews_bim_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "斜面の動きを、3次元で時間を追って確認。熊谷組、「CIM-CRAFT®」に動態観測表示機能を追加",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1VVTRlMExkN0VJZFFFQnlibUdPal93OFE4RFlPZ3RzYW5CMUd2cFE3MkpYdWM0S2NXR2dOTHpYelJsWl9FaHd0NDZ3LWU5RjA3VXFR?oc=5",
-   "published": "2026-12-23T23:04+00:00",
-   "published_jst": "2026-12-24 08:04",
    "summary": "",
    "ai_related": false
   },
@@ -1559,45 +1771,6 @@
    "summary_ja": "Anthropicでは社員が数ヶ月もコードを書いておらず、膨大なエージェントの群れが仕事の大部分を処理していると幹部が語っています。"
   },
   {
-   "id": "268c513eff93",
-   "source": "建設通信新聞",
-   "source_id": "kensetsunews",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "立石駅南口西再開発準備組合/特定業務代行者を募集/1月29日まで受付/施設規模は9万㎡超",
-   "url": "https://www.kensetsunews.com/archives/1326108",
-   "published": "2026-12-23T19:55+00:00",
-   "published_jst": "2026-12-24 04:55",
-   "summary": "立石駅南口西地区市街地再開発準備組合（高野新吉理事長）は、東京都葛飾区で計画する「立石駅南口西地区… The post 立石駅南口西再開発準備組合/特定業務代行者を募集/1月29日まで受付/施設規模は9万㎡超 first appeared on 建設通信新聞Digital .",
-   "ai_related": false
-  },
-  {
-   "id": "50ef601af853",
-   "source": "建設通信新聞",
-   "source_id": "kensetsunews",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "石岡市/2月10日まで受付/府中小基本実施設計",
-   "url": "https://www.kensetsunews.com/archives/1326127",
-   "published": "2026-12-23T19:55+00:00",
-   "published_jst": "2026-12-24 04:55",
-   "summary": "茨城県石岡市は２２日、「府中小学校建設基本実施設計業務委託」の一般競争入札を公告した。予定価格は２… The post 石岡市/2月10日まで受付/府中小基本実施設計 first appeared on 建設通信新聞Digital .",
-   "ai_related": false
-  },
-  {
-   "id": "646f9c45ff6e",
-   "source": "建設通信新聞",
-   "source_id": "kensetsunews",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "申請受付1月19日まで/WTO道東道トマム川橋PC上部/NEXCO",
-   "url": "https://www.kensetsunews.com/archives/1326144",
-   "published": "2026-12-23T19:55+00:00",
-   "published_jst": "2026-12-24 04:55",
-   "summary": "ＮＥＸＣＯ東日本北海道支社は、ＷＴＯ対象となる「道東自動車道トマム川橋（ＰＣ上部工）工事」の一般競… The post 申請受付1月19日まで/WTO道東道トマム川橋PC上部/NEXCO first appeared on 建設通信新聞Digital .",
-   "ai_related": false
-  },
-  {
    "id": "3c8bf1916b04",
    "source": "建設通信新聞",
    "source_id": "kensetsunews",
@@ -1611,6 +1784,71 @@
    "ai_related": false
   },
   {
+   "id": "c4cf9d3e5a16",
+   "source": "建設通信新聞",
+   "source_id": "kensetsunews",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "32年度の開院目指す/総事業費390億 26年度内に基本計画/奈良県の新西和医療センター",
+   "url": "https://www.kensetsunews.com/archives/1326230",
+   "published": "2026-12-23T19:55+00:00",
+   "published_jst": "2026-12-24 04:55",
+   "summary": "奈良県は、新西和医療センターの整備方針案を明らかにした。整備スケジュールを見直し、２０３２年度ごろ… The post 32年度の開院目指す/総事業費390億 26年度内に基本計画/奈良県の新西和医療センター first appeared on 建設通信新聞Digital .",
+   "ai_related": false
+  },
+  {
+   "id": "edd8ed65f0e1",
+   "source": "建設通信新聞",
+   "source_id": "kensetsunews",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "土建ともさらに上昇/全体は20年度比で約2割向上/日建連の25年度生産性指標",
+   "url": "https://www.kensetsunews.com/archives/1326048",
+   "published": "2026-12-23T19:55+00:00",
+   "published_jst": "2026-12-24 04:55",
+   "summary": "日本建設業連合会（押味至一会長）は、生産性向上推進要綱の２０２５年度フォローアップ報告書をまとめ、… The post 土建ともさらに上昇/全体は20年度比で約2割向上/日建連の25年度生産性指標 first appeared on 建設通信新聞Digital .",
+   "ai_related": false
+  },
+  {
+   "id": "de469e502836",
+   "source": "建設通信新聞",
+   "source_id": "kensetsunews",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "「就業機会確保」見直し着手/資格要件、制度周知焦点に/厚労省労政審",
+   "url": "https://www.kensetsunews.com/archives/1326046",
+   "published": "2026-12-23T19:55+00:00",
+   "published_jst": "2026-12-24 04:55",
+   "summary": "厚生労働省は２３日、労働政策審議会職業安定分科会雇用対策基本問題部会を開き、事業主が常時雇用する労… The post 「就業機会確保」見直し着手/資格要件、制度周知焦点に/厚労省労政審 first appeared on 建設通信新聞Digital .",
+   "ai_related": false
+  },
+  {
+   "id": "aabb5d0cb37d",
+   "source": "建設通信新聞",
+   "source_id": "kensetsunews",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "全国展開へ28年度先行実施/新たな教育訓練体系/人材協検討会中間整理骨子",
+   "url": "https://www.kensetsunews.com/archives/1326050",
+   "published": "2026-12-23T19:55+00:00",
+   "published_jst": "2026-12-24 04:55",
+   "summary": "建設産業人材確保・育成推進協議会（事務局・建設業振興基金）に設置する「新たな教育訓練体系構築検討会… The post 全国展開へ28年度先行実施/新たな教育訓練体系/人材協検討会中間整理骨子 first appeared on 建設通信新聞Digital .",
+   "ai_related": false
+  },
+  {
+   "id": "a2de4461a7d7",
+   "source": "建設通信新聞",
+   "source_id": "kensetsunews",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "大規模木造普及の試金石に/日本橋本町の&forest/三井不・竹中工務店",
+   "url": "https://www.kensetsunews.com/archives/1326111",
+   "published": "2026-12-23T19:55+00:00",
+   "published_jst": "2026-12-24 04:55",
+   "summary": "【国内最大・最高層の木造オフィスビル】 三井不動産と竹中工務店は１２月２３日、東京都中央区の「日本橋… The post 大規模木造普及の試金石に/日本橋本町の&forest/三井不・竹中工務店 first appeared on 建設通信新聞Digital .",
+   "ai_related": false
+  },
+  {
    "id": "026de195031c",
    "source": "Hacker News (150pt+)",
    "source_id": "hn_top",
@@ -1620,7 +1858,7 @@
    "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
    "published": "2026-12-23T19:17+00:00",
    "published_jst": "2026-12-24 04:17",
-   "summary": "Article URL: https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight Comments URL: https://news.ycombinator.com/item?id=51027595 Points: 1303 # Comments: 451",
+   "summary": "Article URL: https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight Comments URL: https://news.ycombinator.com/item?id=51027595 Points: 1583 # Comments: 546",
    "ai_related": true,
    "title_ja": "オープンソースAIの支持者たちがワシントンで結集",
    "summary_ja": "オープンソースAIの推進派が、政策や規制をめぐるワシントンでの闘いに向けて組織化を進めている。"
@@ -1830,21 +2068,6 @@
    "summary_ja": "アルドラ・ネルソン博士が、米国がどのようにAI規制に対処し得るかについて語る。"
   },
   {
-   "id": "ce5bea9ab48e",
-   "source": "The Decoder",
-   "source_id": "the_decoder",
-   "category": "ai_global",
-   "lang": "en",
-   "title": "Google Creative Lab open-sources eight skills that teach AI agents music theory and browser audio",
-   "url": "https://the-decoder.com/google-creative-lab-open-sources-eight-skills-that-teach-ai-agents-music-theory-and-browser-audio/",
-   "published": "2026-12-23T15:45+00:00",
-   "published_jst": "2026-12-24 00:45",
-   "summary": "Google Creative Lab has released GemJam, an open-source package on GitHub that gives AI agents eight music skills developers can mix and match, from music theory and notation to MIDI control. Developers can use them to build apps like a digital music teacher or an interactive jazz trio. GemJam isn't",
-   "ai_related": true,
-   "title_ja": "Google、AIに音楽理論を教えるオープンソース公開",
-   "summary_ja": "Google Creative Labが、AIエージェントに音楽理論やMIDI制御などのスキルを付与するオープンソースパッケージ「GemJam」を公開しました。"
-  },
-  {
    "id": "aa3125f81557",
    "source": "Construction Dive",
    "source_id": "construction_dive",
@@ -1875,21 +2098,6 @@
    "summary_ja": "Anthropic社は最高峰の性能を持つ新モデルを発表したが、その性能の高さゆえに機能制限がかけられている。"
   },
   {
-   "id": "72ca9e46c8cf",
-   "source": "The Decoder",
-   "source_id": "the_decoder",
-   "category": "ai_global",
-   "lang": "en",
-   "title": "Coding agents can pause their own work to rewrite the software that runs them",
-   "url": "https://the-decoder.com/coding-agents-can-pause-their-own-work-to-rewrite-the-software-that-runs-them/",
-   "published": "2026-12-23T15:06+00:00",
-   "published_jst": "2026-12-24 00:06",
-   "summary": "With Boxbox, Microsoft researchers gave an AI coding agent the ability to rework its own harness on the fly. In tests on real-world software projects, the agent produced faster code at a lower cost than most alternatives. But it still lacks the safeguards it would need to run in production. The arti",
-   "ai_related": true,
-   "title_ja": "コーディングAIが自らを動かすソフトウェアを書き換え",
-   "summary_ja": "Microsoftの研究者らは、AIコーディングエージェントが実行環境をその場で自ら書き換えられる仕組みを開発し、テストで高い成果を上げています。"
-  },
-  {
    "id": "73a27226e9a4",
    "source": "日経クロステック Active",
    "source_id": "gnews_kensetsu_dx",
@@ -1900,6 +2108,19 @@
    "published": "2026-12-23T15:00+00:00",
    "published_jst": "2026-12-24 00:00",
    "summary": "",
+   "ai_related": true
+  },
+  {
+   "id": "29c437d621ba",
+   "source": "Hacker News (150pt+)",
+   "source_id": "hn_top",
+   "category": "ai_global",
+   "lang": "en",
+   "title": "I spent three months investigating Pangram's false positives",
+   "url": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/",
+   "published": "2026-12-23T14:39+00:00",
+   "published_jst": "2026-12-23 23:39",
+   "summary": "Article URL: https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/ Comments URL: https://news.ycombinator.com/item?id=51023662 Points: 162 # Comments: 87",
    "ai_related": true
   },
   {
@@ -1963,21 +2184,6 @@
    "summary_ja": "先月、Metaの広報担当者から奇妙なメールが届いた。長年スマートグラスに独自のプライバシー機能が含まれていたという。"
   },
   {
-   "id": "36a7dc4a7a38",
-   "source": "The Decoder",
-   "source_id": "the_decoder",
-   "category": "ai_global",
-   "lang": "en",
-   "title": "Shanghai launches automatic monthly AI-token subsidies of up to 5,000 yuan for microbusinesses",
-   "url": "https://the-decoder.com/shanghai-launches-automatic-monthly-ai-token-subsidies-of-up-to-5000-yuan-for-microbusinesses/",
-   "published": "2026-12-23T12:10+00:00",
-   "published_jst": "2026-12-23 21:10",
-   "summary": "Shanghai is subsidizing AI tokens for microbusinesses, offering up to 5,000 yuan a month through a central cloud platform. The credits kick in as companies use the tokens, with no application required. The city is also building a library of AI agents and wants to encourage government agencies to use",
-   "ai_related": true,
-   "title_ja": "上海市、小規模企業向けに毎月最大5000元のAI補助金",
-   "summary_ja": "上海市は中央クラウドプラットフォームを通じ、小規模企業を対象に毎月最大5000元のAIトークン費用を補助する取り組みを開始しました。"
-  },
-  {
    "id": "544dbd742c34",
    "source": "The Verge AI",
    "source_id": "verge_ai",
@@ -1991,6 +2197,19 @@
    "ai_related": true,
    "title_ja": "人間の介入なし：先進的な教育と製品の未来",
    "summary_ja": "Joe Liemandtが称賛する製品Timebackと、先進的なアルファ・スクールに通う新入生を巡るストーリー。"
+  },
+  {
+   "id": "3cc9bbf070f1",
+   "source": "Construction News (UK)",
+   "source_id": "constructionnews_uk",
+   "category": "construction_global",
+   "lang": "en",
+   "title": "Three acquitted over fatal crane incident",
+   "url": "https://www.constructionnews.co.uk/legal/three-acquitted-over-fatal-crane-incident-23-12-2026/",
+   "published": "2026-12-23T11:20+00:00",
+   "published_jst": "2026-12-23 20:20",
+   "summary": "Three men have been acquitted of gross negligence manslaughter and health and safety offences relating to the death of a woman in east London in 2018. Stephen Coulson, Dawood Maan and Alexander McInnes were acquitted at the Central Criminal Court on 11 December 2026. Coulson… The post Three acquitte",
+   "ai_related": false
   },
   {
    "id": "f5bbfbc08964",
@@ -2021,151 +2240,6 @@
    "ai_related": true,
    "title_ja": "99ドルのAI対応OS搭載スマートフォン",
    "summary_ja": "AIで独自アプリをコーディングする動きが進む中、ソフトウェアの大部分をAIで作れる携帯電話が登場しました。"
-  },
-  {
-   "id": "1fee6f221105",
-   "source": "Simon Willison",
-   "source_id": "simonw",
-   "category": "ai_global",
-   "lang": "en",
-   "title": "Quoting Boris Cherny",
-   "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
-   "published": "2026-12-23T10:29+00:00",
-   "published_jst": "2026-12-23 19:29",
-   "summary": "When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100% , and I haven’t written a line by hand in over a year. [...] When I started the Claude Code team, we built six-",
-   "ai_related": true,
-   "title_ja": "ボリス・チェルニーの引用",
-   "summary_ja": "AnthropicでClaude Code導入当初は数パーセントだったAIによるコード生成が、現在ではほぼ100%に達しています。"
-  },
-  {
-   "id": "a0c835c8d6cc",
-   "source": "ITmedia",
-   "source_id": "gnews_kensetsu_dx",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "猛暑で変わる建設現場の働き方、地場ゼネコンのDXなど 2026年を振り返る",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0wdDBVLUpWMTVfZG5PU0h4T3RtS1ZhbkFVRlh5bjNNSDFKUXhMMEFzcVZwZEVJc0NDRFhUcUxMZm9UaUNXZVkwUnllaTZfeGFxNVdVMGk1LVRiclFzYVRBeFRFZ2E4dHBuejNaNQ?oc=5",
-   "published": "2026-12-23T10:00+00:00",
-   "published_jst": "2026-12-23 19:00",
-   "summary": "",
-   "ai_related": true
-  },
-  {
-   "id": "a86fd8e5edb7",
-   "source": "建設通信新聞Digital",
-   "source_id": "gnews_kensetsu_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "ソフトバンクと大和ハウス、建設フィジカルAIで協業",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE53NzFZTDFPVy0xc2xoZEIwTWhyV2YwS2ozOVlxWFJhcGNxa1llbnFtYnZKR0JEWk5ic1RXZFNXbmlUNV9XOE1YeGd2XzBLV2lRODFzVnhB?oc=5",
-   "published": "2026-12-23T08:00+00:00",
-   "published_jst": "2026-12-23 17:00",
-   "summary": "",
-   "ai_related": false
-  },
-  {
-   "id": "e38ab0d6a465",
-   "source": "ダイヤモンド・オンライン",
-   "source_id": "gnews_kensetsu_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "日産が時価総額でホンダの約10分の1まで売り込まれた理由・【独自】鳥取砂丘のマリオット最高級ホテル建設予定地が「差し押さえ」の異常事態！・【27年の通信業界】AIブームが携帯料金に波及",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE93QUZDejdVWi1QTnFDaFFKRGJsNnRiQXl1QTEtZ1Q0ZjRMckxaaC1RZlEybjVIUUtuNWgwdDBRc1U0eWJoaEp5djB1djY?oc=5",
-   "published": "2026-12-23T08:00+00:00",
-   "published_jst": "2026-12-23 17:00",
-   "summary": "",
-   "ai_related": false
-  },
-  {
-   "id": "9e49b17bc59e",
-   "source": "Plus Web3",
-   "source_id": "gnews_kensetsu_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "ADEKAが神栖に新設備を建設 AI向け先端半導体材料を拡充",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9JX1dpXzg1TVI1THBobVBvY2l6SFNPNEJGM0tnUTJMMTM1SGdKYzdNRWR6a3ptcS1YM184NVJtSS1KZmF0akJFY0lLZ3I3RU9jLTBpT1prMVIxQkhIYWlZ?oc=5",
-   "published": "2026-12-23T07:20+00:00",
-   "published_jst": "2026-12-23 16:20",
-   "summary": "",
-   "ai_related": false
-  },
-  {
-   "id": "881831ec427d",
-   "source": "日刊建設工業新聞",
-   "source_id": "gnews_sekisan_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "建設テック協会／交流イベント開く／約５０人が参加",
-   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1ORFlWZkp1WTJNZjJ2UmFLVEtpYmx3cHB5ekNXeTRHQUpVTWlmNUxidnh4QlpULUZaRllWLVhzbnRxWHhMVlBB?oc=5",
-   "published": "2026-12-23T07:07+00:00",
-   "published_jst": "2026-12-23 16:07",
-   "summary": "",
-   "ai_related": false
-  },
-  {
-   "id": "3f5fe4fe348c",
-   "source": "日刊建設工業新聞",
-   "source_id": "gnews_kensetsu_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "大和ハウス工業、ソフトバンク／建設業に特化したフィジカルＡＩの社会実装へ協業",
-   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBIVWUyQ3MwUGp0amhqbXZOMUt3WU9wRnFPUnlvbmF2UlA2MVNJMnF3dmNVZXd4SVNxNGdoVXVnMUxfRVJSaG5B?oc=5",
-   "published": "2026-12-23T07:03+00:00",
-   "published_jst": "2026-12-23 16:03",
-   "summary": "",
-   "ai_related": true
-  },
-  {
-   "id": "3482a5785db9",
-   "source": "日刊建設工業新聞",
-   "source_id": "gnews_sekokan_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "清水建設／台湾ゼネコンと資本提携／台湾市場での工事受注拡大",
-   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBaVVdELTVfczNZVWlybmRQSDlTSnZrSno5cVcwTGJ3cDRwV05kYktxd05CeVM2RkVwaEM3V2VWeDFtWUQxaWs4?oc=5",
-   "published": "2026-12-23T07:03+00:00",
-   "published_jst": "2026-12-23 16:03",
-   "summary": "",
-   "ai_related": false
-  },
-  {
-   "id": "578fcfc605ff",
-   "source": "デジコン",
-   "source_id": "gnews_kensetsu_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "会社のやり方を覚えて事務を代行。Hearize、建設会社向け「AI事務代行 カワリミ」を提供",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5tVm9JQzJ4cE1RM2JUenJXYXNFMnZ2cDZIelRjZVRkdmxnbk9tMWRnYy1YQi1OVVJMeExRZ0thWUVBNUowN1QtaUo3akZ3WTBKMndV?oc=5",
-   "published": "2026-12-23T06:51+00:00",
-   "published_jst": "2026-12-23 15:51",
-   "summary": "",
-   "ai_related": false
-  },
-  {
-   "id": "edc33974b90f",
-   "source": "ZDNET Japan",
-   "source_id": "gnews_kensetsu_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "ソフトバンクと大和ハウス、建設業界特化フィジカルAIで協業",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE53cUxKUVVHanBta2I3V2VxTjFSbjJQbk9TTHBhdUpnOUJ3QVpuUGZzM3VTWi03elFoc1VLWF9DNE9sOWJ4RlRoWXVMTm00RTh1ejE4?oc=5",
-   "published": "2026-12-23T06:00+00:00",
-   "published_jst": "2026-12-23 15:00",
-   "summary": "",
-   "ai_related": false
-  },
-  {
-   "id": "669ec7c6e95c",
-   "source": "ライブドアニュース",
-   "source_id": "gnews_sekokan_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "【画像】《CONSTRUCTORS EDGE 第2回 開催報告》ものづくりの「実行者」にとどまらず「提案者」であること。スペース・天野泰己氏が語る、境界線のないワークフローと施工管理のやりがい 1/14 - ライブドアニュース",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9uODFTSmlwOVN4N2pHMGhRTWdNcmVKZm5fZ1kzcWowajE5VnBnQ3JmUXRzbFhPLW5PVEF6UjRXZGF3SjE1TThOUk0tOV9TWXBuQUZhSGJmT2pRTlZFZnZmZTRqWlZtZDRfZGh6c1ZyX1hVOVNZMElz?oc=5",
-   "published": "2026-12-23T06:00+00:00",
-   "published_jst": "2026-12-23 15:00",
-   "summary": "",
-   "ai_related": false
   }
  ]
 }
