@@ -1,28 +1,39 @@
 {
- "generated_at": "2026-12-25T17:56+00:00",
- "generated_at_jst": "2026-12-26 02:56",
+ "generated_at": "2026-12-25T19:48+00:00",
+ "generated_at_jst": "2026-12-26 04:48",
  "window_hours": 48,
  "counts": {
-  "construction_japan": 70,
-  "ai_global": 27,
+  "ai_global": 24,
+  "construction_japan": 69,
   "ai_japan": 34,
   "construction_global": 5
  },
  "errors": [
-  {
-   "feed": "deepmind",
-   "error": "ParseError: not well-formed (invalid token): line 1, column 0"
-  },
   {
    "feed": "venturebeat_ai",
    "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "feed": "hn_top",
-   "error": "HTTPError: HTTP Error 502: Bad Gateway"
+   "error": "URLError: <urlopen error timed out>"
   }
  ],
  "items": [
+  {
+   "id": "8544511bf901",
+   "source": "The Decoder",
+   "source_id": "the_decoder",
+   "category": "ai_global",
+   "lang": "en",
+   "title": "FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use",
+   "url": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/",
+   "published": "2026-12-25T19:35+00:00",
+   "published_jst": "2026-12-26 04:35",
+   "summary": "Researchers at Carnegie Mellon University have unveiled FlashCUA, an open-source toolkit that turns open models into AI agents that can operate a computer in real time without specialized training. With FlashCUA, Qwen4-35B-A3B responds in about 100 milliseconds per step on a single B300 GPU, roughly",
+   "ai_related": true,
+   "title_ja": "PC操作AIのオープンソース版「FlashCUA」登場",
+   "summary_ja": "カーネギーメロン大学の研究者が、特別な訓練なしでPCをリアルタイム操作できるAIエージェントのオープンソースツールキット「FlashCUA」を発表した。"
+  },
   {
    "id": "d54bee79bdaa",
    "source": "建設通信新聞Digital",
@@ -31,10 +42,25 @@
    "lang": "ja",
    "title": "高級ホテルのNOTAが建設会社設立、社長は日建設計出身",
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE13UzhSV0lSeXhxdml3YnRFTkVSQjFZRzBIalZHRU0zQmxPbm82WXVTRUlnMFRpaktXU1JKOVhYcF9QcFlWUkhVelFSTV9JQjBSS3BHSVJ3?oc=5",
-   "published": "2026-12-25T16:08+00:00",
-   "published_jst": "2026-12-26 01:08",
+   "published": "2026-12-25T19:09+00:00",
+   "published_jst": "2026-12-26 04:09",
    "summary": "",
    "ai_related": false
+  },
+  {
+   "id": "c606270bcd8c",
+   "source": "The Decoder",
+   "source_id": "the_decoder",
+   "category": "ai_global",
+   "lang": "en",
+   "title": "Nvidia's open-source nano-code2video agent turns code into editable 3D scenes",
+   "url": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/",
+   "published": "2026-12-25T18:45+00:00",
+   "published_jst": "2026-12-26 03:45",
+   "summary": "Nvidia's Nanolize team has open-sourced a code-to-video agent called \"nano-code2video\" that creates editable 3D scenes in Blender. A rally racing demo complete with tire physics took 515 agents, 33 hours, and about $4,500 to produce. A new \"nano-skill\" aims to bring down those AI costs. The article ",
+   "ai_related": true,
+   "title_ja": "Nvidia、コードを3Dシーンに変換するAI公開",
+   "summary_ja": "Nvidiaのチームが、コードからBlenderの編集可能な3Dシーンを生成するオープンソースのエージェント「nano-code2video」を公開した。"
   },
   {
    "id": "c6bdb1722217",
@@ -60,7 +86,9 @@
    "published": "2026-12-25T15:45+00:00",
    "published_jst": "2026-12-26 00:45",
    "summary": "For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals. Don't miss the diva pelican hidden in the gift box at the back of the scene! Tags: claude",
-   "ai_related": true
+   "ai_related": true,
+   "title_ja": "ペリカン金管バンドのクリスマスアニメ",
+   "summary_ja": "Claude（Opus 5.6）を用いて、ペリカンの金管バンドがクリスマスキャロルを演奏するアニメーションシーンを作成した。"
   },
   {
    "id": "2a4bf739dfc5",
@@ -86,7 +114,9 @@
    "published": "2026-12-25T14:43+00:00",
    "published_jst": "2026-12-25 23:43",
    "summary": "A Dutch court has ordered Meta to immediately stop selling its AI smart glasses and barred the company from processing recordings for AI training. The court found that the glasses' discreet design makes it easier to film people without their knowledge and that Meta is violating the GDPR. Meta faces ",
-   "ai_related": true
+   "ai_related": true,
+   "title_ja": "オランダ裁判所、MetaのAIグラスに販売停止命令",
+   "summary_ja": "オランダの裁判所は、Metaに対しAIスマートグラスの即時販売停止と、AI学習用の録音データ処理の禁止を命じた。"
   },
   {
    "id": "305b6cba958e",
@@ -99,7 +129,9 @@
    "published": "2026-12-25T14:32+00:00",
    "published_jst": "2026-12-25 23:32",
    "summary": "ChatGPT can personalize your search results even if you've turned off Memory. Your location, earlier messages, and even other search engines can all influence which sources it draws on and how it answers your questions. For neutral answers, you'll need to use a temporary chat. The article OpenAI exp",
-   "ai_related": true
+   "ai_related": true,
+   "title_ja": "OpenAI、個人データがChatGPTに与える影響を解説",
+   "summary_ja": "ChatGPTはメモリ機能がオフでも、位置情報や過去のメッセージなどを基に検索結果や回答をパーソナライズすることが判明した。"
   },
   {
    "id": "06fb64f08fe7",
@@ -181,7 +213,9 @@
    "published": "2026-12-25T10:15+00:00",
    "published_jst": "2026-12-25 19:15",
    "summary": "Alibaba researchers used Omni-CoWork to test whether AI agents could watch a meeting and make the changes participants discussed to the files on their own. Even the best models failed almost every time, while humans completed most tasks. The researchers say AI agents are still a long way from being ",
-   "ai_related": true
+   "ai_related": true,
+   "title_ja": "AIエージェントの会議動画からのファイル編集は困難",
+   "summary_ja": "アリババの研究による調査で、AIエージェントが会議の動画を見てファイル編集を行う実験を行ったが、最高性能のモデルでもほぼ失敗した。"
   },
   {
    "id": "415bacc18468",
@@ -220,7 +254,9 @@
    "published": "2026-12-25T09:20+00:00",
    "published_jst": "2026-12-25 18:20",
    "summary": "Slashy Labs and EcoGPT are fueling the AI writing arms race with three new models. Two rewrite AI-generated text to make it sound human. The third tries to catch them in the act. EcoGPT is playing both sides, but neither company's impressive success rates have been independently confirmed. The artic",
-   "ai_related": true
+   "ai_related": true,
+   "title_ja": "AI検出を回避して人間らしい文章を作る新モデル",
+   "summary_ja": "Slashy LabsなどがAI検出器を欺くための新しい文章書き換えモデルを発表し、AI文章生成の競争がさらに激化している。"
   },
   {
    "id": "8c0dc492aaa7",
@@ -288,19 +324,6 @@
    "ai_related": true
   },
   {
-   "id": "60ea37b52c41",
-   "source": "Infoseek",
-   "source_id": "gnews_kensetsu_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "大和インフラロボティクス、国土交通省の「建設分野のフィジカルAI活用推進コンソーシアム」に参画",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9GY3VHNG5EOF85LUhpMFRGQlF3RXF3YzBRT3ZRcmJFMDVZWm1Hb2dqRFFoRktHU3U2UjB2TjZxNi1kYjhHeExFRXJiMktaYXlSY2IzbmVST2ktRktUZlFnMHpFS0RMbGJWWGZyVDB4X2k5UQ?oc=5",
-   "published": "2026-12-25T08:15+00:00",
-   "published_jst": "2026-12-25 17:15",
-   "summary": "",
-   "ai_related": false
-  },
-  {
    "id": "2fb778670214",
    "source": "リヴプラス",
    "source_id": "gnews_bim_ai",
@@ -324,7 +347,9 @@
    "published": "2026-12-25T08:00+00:00",
    "published_jst": "2026-12-25 17:00",
    "summary": "Google Deepmind's new MultiVerse benchmark tests 12 AI models on everyday tasks in replicas of Gmail, Slack, and 33 other services. GPT-6 Astra leads with a success rate of about 70 percent. But nearly 30 percent of attempts fail because agents don't ask users for missing information. The article Ev",
-   "ai_related": true
+   "ai_related": true,
+   "title_ja": "最高峰のAIエージェントでも日常的タスクの3割に失敗",
+   "summary_ja": "Google Deepmindのベンチマークによると、最新のAIモデルでも日常的なタスクの約30%を依然として完了できないことが分かった。"
   },
   {
    "id": "a3722a0c9670",
@@ -812,6 +837,19 @@
    "ai_related": true
   },
   {
+   "id": "6035956738bd",
+   "source": "山陽新聞",
+   "source_id": "gnews_kensetsu_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "病院のＡＩ活用「５０％以上に」 政府、建設など分野別で目標値",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1raHdqSjg3d1Fmbm1iOGd4RmJReTNUWk1JQTZsemRQSnhCbS1qSW91aGYzSFpXZGFadVJpNzB0ODVBdS1MOEs1Zkd1bzk2MlpwQ0JibTdzZUNaQ080RGJBbmJvTnZxb1cwd1J6UXFRUXkwOS14VEducDJLalk?oc=5",
+   "published": "2026-12-24T21:29+00:00",
+   "published_jst": "2026-12-25 06:29",
+   "summary": "",
+   "ai_related": true
+  },
+  {
    "id": "93fa54f73881",
    "source": "施工の神様",
    "source_id": "sekokan_navi",
@@ -969,7 +1007,9 @@
    "published": "2026-12-24T15:01+00:00",
    "published_jst": "2026-12-25 00:01",
    "summary": "Claude Code creator Boris Cherny does 95% of his work in the cloud. Instead of spelling out every step, he hands off entire chunks of work to independent sessions running in auto mode. At Anthropic, Claude now handles most code reviews and even approves pull requests. The article How Claude Code's c",
-   "ai_related": true
+   "ai_related": true,
+   "title_ja": "Claude Code開発者が明かす自身の開発スタイル",
+   "summary_ja": "Claude Codeの作者ボリス・チェルニー氏は、作業の大部分をクラウド上の独立したセッションに自動モードで任せている。"
   },
   {
    "id": "ff1d0d2ea57e",
@@ -1057,7 +1097,9 @@
    "published": "2026-12-24T11:46+00:00",
    "published_jst": "2026-12-24 20:46",
    "summary": "Google's new AI model for cyber defense, Gemini Helium for cyber, is designed to coordinate multiple subagents in parallel. Google says it patched security vulnerabilities nearly as well as the larger Neon model on CWE-Bench v2 at half the cost. Access is limited to the Fairwind Program. The article",
-   "ai_related": true
+   "ai_related": true,
+   "title_ja": "Google、サイバー防衛用AIモデルを発表",
+   "summary_ja": "Googleの新しいサイバー防衛用AIモデル「Gemini Helium for cyber」は、複数のサブエージェントを並列制御する設計となっている。"
   },
   {
    "id": "18eedc814dc8",
@@ -1083,7 +1125,9 @@
    "published": "2026-12-24T11:23+00:00",
    "published_jst": "2026-12-24 20:23",
    "summary": "Anthropic's Exploration Grant Program requires applicants to waive any claim arising from similarities with research the company pursues independently. Nothing in the terms obliges Anthropic to hold back from independent work in any field. The provisions feed into a broader debate over trust that in",
-   "ai_related": true
+   "ai_related": true,
+   "title_ja": "Anthropic、助成金応募者に類似研究の権利放棄を要求",
+   "summary_ja": "Anthropicの助成金プログラムでは、応募者に対し同社が独自に進める研究との類似性に関する異議申し立ての権利放棄を求めている。"
   },
   {
    "id": "59aa7564c363",
@@ -1144,19 +1188,6 @@
    "summary_ja": "AIや役員報酬からイランとの戦争まで、Construction Newsが報じた2年の主要業界課題のなかから最も読まれた特集を振り返る。"
   },
   {
-   "id": "7c6f04799072",
-   "source": "The Decoder",
-   "source_id": "the_decoder",
-   "category": "ai_global",
-   "lang": "en",
-   "title": "OpenAI is pushing for a federal agency to oversee the world's most powerful AI",
-   "url": "https://the-decoder.com/openai-is-pushing-for-a-federal-agency-to-oversee-the-worlds-most-powerful-ai/",
-   "published": "2026-12-24T09:55+00:00",
-   "published_jst": "2026-12-24 18:55",
-   "summary": "OpenAI CEO Sam Altman is calling for a federal agency to oversee powerful AI systems and require companies to demonstrate that their models are safe. The agency would regulate only the handful of companies whose models could cause catastrophic harm. In the long run, Altman also wants limits on how s",
-   "ai_related": true
-  },
-  {
    "id": "6943b51b6884",
    "source": "https://access-online.net/",
    "source_id": "gnews_sekokan_ai",
@@ -1168,19 +1199,6 @@
    "published_jst": "2026-12-24 18:54",
    "summary": "",
    "ai_related": false
-  },
-  {
-   "id": "bc93a35380d4",
-   "source": "The Decoder",
-   "source_id": "the_decoder",
-   "category": "ai_global",
-   "lang": "en",
-   "title": "Mathematicians call for boycott of Anthropic researcher over millions spent on supposedly historic proofs they dismiss as \"Leanslop\"",
-   "url": "https://the-decoder.com/mathematicians-call-for-boycott-of-anthropic-researcher-over-millions-spent-on-supposedly-historic-proofs-they-dismiss-as-leanslop/",
-   "published": "2026-12-24T09:45+00:00",
-   "published_jst": "2026-12-24 18:45",
-   "summary": "Mathematicians are calling for a boycott of Anthropic researcher Levent Alpöge in an open letter with 547 signatures. They accuse him of submitting 14.58 million lines of deliberately obfuscated Lean code for what he claims are landmark proofs of the abc conjecture, the extended Riemann hypothesis, ",
-   "ai_related": true
   },
   {
    "id": "0165d7d437d5",
@@ -1380,19 +1398,6 @@
    "ai_related": true
   },
   {
-   "id": "c0eb61aa5646",
-   "source": "ITmedia",
-   "source_id": "gnews_sekokan_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "「KANNA」の2段階認証を全プランで無料開放 不正ログイン対策を強化：現場管理",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE05TWhLbVZpOXFCdmlwY19ERTc0ZlRRVUhaTmVTRzRlazZrS3JRZWdjVm1VVG5BdU9ab01vd1phdE1zUHIwSzVyZjJ3SlRDODZHd0gyR3ZzN21VZ0RmRGxReDRGLWM5cHNPT1ZkbA?oc=5",
-   "published": "2026-12-24T03:00+00:00",
-   "published_jst": "2026-12-24 12:00",
-   "summary": "",
-   "ai_related": false
-  },
-  {
    "id": "3f034629897e",
    "source": "PR TIMES",
    "source_id": "gnews_sekokan_ai",
@@ -1549,19 +1554,6 @@
    "ai_related": true
   },
   {
-   "id": "93a917b2a075",
-   "source": "朝日新聞",
-   "source_id": "gnews_kensetsu_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "ロボスタ、戸田建設と共同でロボットの実機展示と企業交流を通じて社会実装を促進する「ROBOT FRONTIER 2027」を2027年3月30日に開催",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5xNDQ1VGo5ODZodmtDZ0E1bEYxWHYyNDVJZ19seE5oUGFtVllabnJORTJmNjdnbk8xVGtBRG1XelhHRTBFY2tVbkpHdEFieVVtM2hfVHJzVkcyNW8?oc=5",
-   "published": "2026-12-24T00:06+00:00",
-   "published_jst": "2026-12-24 09:06",
-   "summary": "",
-   "ai_related": true
-  },
-  {
    "id": "60a5b019ed66",
    "source": "デジコン",
    "source_id": "gnews_kensetsu_ai",
@@ -1627,6 +1619,19 @@
    "published_jst": "2026-12-24 08:33",
    "summary": "",
    "ai_related": true
+  },
+  {
+   "id": "0a1922c37775",
+   "source": "朝鮮日報",
+   "source_id": "gnews_kensetsu_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "人類滅亡に備え？ オープンAIのアルトマンCEO、400億ウォン「要塞型別荘」建設",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0wMTZsYk5hUzVsUFlDVUpONEFvcG9LTTAxT3c3Z0tUdEQ3cHhjVXBoU1poMTUwQVFtZWRYVC00MXB0b3RheHFZRHBUaGtiZnpiVVZLczE3QkpXaTJENGFoRXRicTNkZlNkdHVueldhaEFKdUdQXy04?oc=5",
+   "published": "2026-12-23T23:30+00:00",
+   "published_jst": "2026-12-24 08:30",
+   "summary": "",
+   "ai_related": false
   },
   {
    "id": "bd6d74a5afce",
@@ -1787,51 +1792,6 @@
    "published_jst": "2026-12-24 04:55",
    "summary": "長野県は、建設技術学園の廃止以降、県内になかった建設技術者の育成機能・機関の在り方について、具体的… The post 技術者育成機関の検討着手/ニーズ把握し具体化/長野建協にアンケート/長野県 first appeared on 建設通信新聞Digital .",
    "ai_related": false
-  },
-  {
-   "id": "cd2da7871ea3",
-   "source": "TechCrunch AI",
-   "source_id": "techcrunch_ai",
-   "category": "ai_global",
-   "lang": "en",
-   "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-   "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-   "published": "2026-12-23T18:51+00:00",
-   "published_jst": "2026-12-24 03:51",
-   "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
-   "ai_related": true,
-   "title_ja": "Anthropic内部、AIエージェントが主導権を握り人間が追いつく事態に",
-   "summary_ja": "上場AI企業であるAnthropic社は数万のAIエージェントによって運営されており、従業員や研究者によれば人間がその管理に苦戦しているという。"
-  },
-  {
-   "id": "a22e85875d45",
-   "source": "Ars Technica AI",
-   "source_id": "arstechnica_ai",
-   "category": "ai_global",
-   "lang": "en",
-   "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
-   "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
-   "published": "2026-12-23T18:30+00:00",
-   "published_jst": "2026-12-24 03:30",
-   "summary": "Without good prompts, AI writes too many words too quickly.",
-   "ai_related": true,
-   "title_ja": "「アメリカismsを避けよ」AIの苦情に悩む英判事がプロンプト改善を提案",
-   "summary_ja": "適切なプロンプトがなければ、AIは過剰な文章をあまりにも高速に生成してしまう。"
-  },
-  {
-   "id": "f5c85fb931b0",
-   "source": "TechCrunch AI",
-   "source_id": "techcrunch_ai",
-   "category": "ai_global",
-   "lang": "en",
-   "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-   "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-   "published": "2026-12-23T18:12+00:00",
-   "published_jst": "2026-12-24 03:12",
-   "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
-   "ai_related": true,
-   "title_ja": "Palo Alto NetworksがTerra Securityを買収",
-   "summary_ja": "AIを活用した攻撃から組織を守るため、セキュリティ上の欠陥を事前に修正する支援を行う。"
   }
  ]
 }
