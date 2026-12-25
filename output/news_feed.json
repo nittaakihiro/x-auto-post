@@ -1,17 +1,21 @@
 {
- "generated_at": "2026-12-25T23:26+00:00",
- "generated_at_jst": "2026-12-26 08:26",
+ "generated_at": "2026-12-25T23:58+00:00",
+ "generated_at_jst": "2026-12-26 08:58",
  "window_hours": 48,
  "counts": {
-  "ai_global": 25,
-  "construction_japan": 56,
+  "ai_global": 24,
   "ai_japan": 34,
+  "construction_japan": 54,
   "construction_global": 4
  },
  "errors": [
   {
    "feed": "venturebeat_ai",
    "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "feed": "sekokan_navi",
+   "error": "TimeoutError: The read operation timed out"
   }
  ],
  "items": [
@@ -26,6 +30,21 @@
    "published": "2026-12-25T23:25+00:00",
    "published_jst": "2026-12-26 08:25",
    "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+   "ai_related": true,
+   "title_ja": "2026年、AI研究者の「ペース辞め」がトレンドに",
+   "summary_ja": "開発が安全性を超越する懸念から、AI研究者が「ペース辞め」を選択。規制強化の動きが加速し、2027年以降の超知能開発レースに影響を与えている。"
+  },
+  {
+   "id": "6dddb1e83765",
+   "source": "ITmedia AI+",
+   "source_id": "itmedia_ai",
+   "category": "ai_japan",
+   "lang": "ja",
+   "title": "人間の「逐次承認」がボトルネックに？ AIエージェントの作業を毎回確認する企業でROIが伸びない理由",
+   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news034.html",
+   "published": "2026-12-25T23:00+00:00",
+   "published_jst": "2026-12-26 08:00",
+   "summary": "AIエージェントを利用する部門は3分の2に達した一方、承認なしでタスクを完了させているのはわずか17％だ。米ウォートン校らの調査は、人間による過剰なレビューがリターンを弱めていると指摘。強いROIを生む組織に共通する5つの取り組みをまとめた。",
    "ai_related": true
   },
   {
@@ -136,7 +155,9 @@
    "published": "2026-12-25T15:34+00:00",
    "published_jst": "2026-12-26 00:34",
    "summary": "Just read through Anthropic’s privacy policy https://www.anthropic.com/legal/privacy Section 10 says about my inputs and outputs: To improve the Services and conduct research (excluding model training) Section 2 says: ...to train and improve Anthropic AI models, unless you opt out through your accou",
-   "ai_related": true
+   "ai_related": true,
+   "title_ja": "Hacker News：AnthropicはオプトアウトされたClaudeのログをRL環境の構築に使用しているのか？",
+   "summary_ja": "Anthropicのプライバシーポリシー第10条にはサービス改善や研究（モデル訓練を除く）への入力・出力利用について記載されている。"
   },
   {
    "id": "3a27f28c632a",
@@ -595,19 +616,6 @@
    "ai_related": true
   },
   {
-   "id": "d72e5f62462d",
-   "source": "ライブドアニュース",
-   "source_id": "gnews_sekokan_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "【画像】【令和9年度試験対策】過去7年分の問題を詳しく解説！『1級土木施工管理第一次検定問題解説集 2027年版』発売 1/4",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5OaUJPRWYwN0FTTWFwbVBFOXgzTHJjTW85Mjd4NE12R21feVVncDJ2bDhXSU5KMF9SZ051dXJkUDl1MzRqNWZCOHYxSE9TcTNxa3gyWW1RQzdoZUFYMndfVS12aWd2U0FxaGlJcWw4d0V3M05YNXdJ?oc=5",
-   "published": "2026-12-25T01:54+00:00",
-   "published_jst": "2026-12-25 10:54",
-   "summary": "",
-   "ai_related": false
-  },
-  {
    "id": "dce52ec6efea",
    "source": "ITmedia AI+",
    "source_id": "itmedia_ai",
@@ -883,19 +891,6 @@
    "published_jst": "2026-12-25 06:29",
    "summary": "",
    "ai_related": true
-  },
-  {
-   "id": "93fa54f73881",
-   "source": "施工の神様",
-   "source_id": "sekokan_navi",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "【マンガ】解体屋ゲン #881 第877話 時間との闘い（7）",
-   "url": "https://sekokan-navi.jp/magazine/88936",
-   "published": "2026-12-24T21:00+00:00",
-   "published_jst": "2026-12-25 06:00",
-   "summary": "次のページ The post 【マンガ】解体屋ゲン #881 第877話 時間との闘い（7） first appeared on 施工の神様 .",
-   "ai_related": false
   },
   {
    "id": "61c7517a2360",
@@ -1435,7 +1430,7 @@
   {
    "id": "7114e3813ca0",
    "source": "Dellows News",
-   "source_id": "gnews_sekisan_ai",
+   "source_id": "gnews_sekokan_ai",
    "category": "construction_japan",
    "lang": "ja",
    "title": "NOTA株式会社、施工事業を本格始動 新卒採用も開始",
@@ -1537,16 +1532,16 @@
    "ai_related": true
   },
   {
-   "id": "3aee6354ac17",
-   "source": "ITmedia AI+",
-   "source_id": "itmedia_ai",
-   "category": "ai_japan",
+   "id": "93a917b2a075",
+   "source": "朝日新聞",
+   "source_id": "gnews_kensetsu_ai",
+   "category": "construction_japan",
    "lang": "ja",
-   "title": "「どこもいない」AI人材、どう確保している？ AIソリューションを外販する矢崎総業に聞く",
-   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/24/news010.html",
-   "published": "2026-12-24T00:30+00:00",
-   "published_jst": "2026-12-24 09:30",
-   "summary": "「AI活用がなぜ成果につながらないのか」という問いに対し、「AI人材の不足」を挙げる企業は多い。では、AI活用を外販事業につなげている企業はAI人材をどのように確保しているのか。矢崎総業の丹下 博氏にその考え方と手法を聞いた。",
+   "title": "ロボスタ、戸田建設と共同でロボットの実機展示と企業交流を通じて社会実装を促進する「ROBOT FRONTIER 2027」を2027年3月30日に開催",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5xNDQ1VGo5ODZodmtDZ0E1bEYxWHYyNDVJZ19seE5oUGFtVllabnJORTJmNjdnbk8xVGtBRG1XelhHRTBFY2tVbkpHdEFieVVtM2hfVHJzVkcyNW8?oc=5",
+   "published": "2026-12-24T00:06+00:00",
+   "published_jst": "2026-12-24 09:06",
+   "summary": "",
    "ai_related": true
   },
   {
@@ -1585,34 +1580,6 @@
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9tNElqSF9PeUxkWG5mQjdQVU5COVRSdHRtUm91amhfYUpEclkwTXNXelo3NTNpUHFGX0ZoZ3NMQVRwRGI1NUR4Vi1pVGFJX3JSeG56Tm5DdWN5S1ZFVG90MGlfSzJDaklHcHlV?oc=5",
    "published": "2026-12-24T00:00+00:00",
    "published_jst": "2026-12-24 09:00",
-   "summary": "",
-   "ai_related": true
-  },
-  {
-   "id": "61a9eafa0d27",
-   "source": "Simon Willison",
-   "source_id": "simonw",
-   "category": "ai_global",
-   "lang": "en",
-   "title": "Datasette Edit (Datasette Advent Day 23)",
-   "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
-   "published": "2026-12-23T23:55+00:00",
-   "published_jst": "2026-12-24 08:55",
-   "summary": "Datasette Edit (Datasette Advent Day 23) Datasette Edit (at edit.datasette.io ) provides a new way to use Datasette that's designed to help create, modify, and clean SQLite database files. Datasette Edit evolved from Datasette Lite - Datasette in your browser using WebAssembly and Pyodide - but with",
-   "ai_related": true,
-   "title_ja": "Datasette Editが登場",
-   "summary_ja": "SQLiteデータベースの作成や修正、クリーンアップを簡単に行える新しい利用方法を提供。"
-  },
-  {
-   "id": "f340e2174e10",
-   "source": "LIGARE（リガーレ）",
-   "source_id": "gnews_kensetsu_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "ソフトバンクと大和ハウス工業、建設業向けフィジカルAIで協業 ヒューマノイドロボットで内装工事の自動化を検証",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBkZjlqTmVMUHNncGtZMGFMaUxPMXZ5bDBJNHpPNFFGRDlncFhCaXN5TkpqX3R0YklVN1Vtd1RkYVBzSlFYNTZwV01Ma1p5QTNnM21TVVU0ZEtpdU0?oc=5",
-   "published": "2026-12-23T23:33+00:00",
-   "published_jst": "2026-12-24 08:33",
    "summary": "",
    "ai_related": true
   }
