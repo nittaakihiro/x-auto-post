@@ -1,20 +1,24 @@
 {
- "generated_at": "2026-12-26T20:29+00:00",
- "generated_at_jst": "2026-12-27 05:29",
+ "generated_at": "2026-12-26T20:55+00:00",
+ "generated_at_jst": "2026-12-27 05:55",
  "window_hours": 48,
  "counts": {
-  "construction_japan": 36,
-  "ai_global": 23,
+  "construction_japan": 34,
+  "ai_global": 19,
   "ai_japan": 23
  },
  "errors": [
   {
-   "feed": "deepmind",
-   "error": "ParseError: not well-formed (invalid token): line 1, column 0"
-  },
-  {
    "feed": "venturebeat_ai",
    "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "feed": "hn_top",
+   "error": "URLError: <urlopen error timed out>"
+  },
+  {
+   "feed": "ken_it_world",
+   "error": "HTTPError: HTTP Error 500: Internal Server Error"
   }
  ],
  "items": [
@@ -60,64 +64,6 @@
    "summary_ja": "AIチャットボットは最初の質問には的確な医療アドバイスを提供するが、ユーザーが反発するとそれを撤回することが多いという。"
   },
   {
-   "id": "8fa88aba7f82",
-   "source": "Hacker News (150pt+)",
-   "source_id": "hn_top",
-   "category": "ai_global",
-   "lang": "en",
-   "title": "Ask HN: What is with the whole stop reading code posts?",
-   "url": "https://news.ycombinator.com/item?id=51063238",
-   "published": "2026-12-26T16:42+00:00",
-   "published_jst": "2026-12-27 01:42",
-   "summary": "TLDR; Code is the most precise behavior specification of a program. Natural language does not offer a precise substitute. Even if we don’t write code, reading code produces the best mental model of what is going on. The past 6 months has been full of “programming is dead”, “don’t read code”, “just p",
-   "ai_related": true
-  },
-  {
-   "id": "a9af9ae6594c",
-   "source": "Hacker News (150pt+)",
-   "source_id": "hn_top",
-   "category": "ai_global",
-   "lang": "en",
-   "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-   "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-   "published": "2026-12-26T16:19+00:00",
-   "published_jst": "2026-12-27 01:19",
-   "summary": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 481 # Comments: 191",
-   "ai_related": true,
-   "title_ja": "フロンティアAIがノートPCサイズのオープンモデルとして約11か月遅れで登場",
-   "summary_ja": "最新のデータインサイト記事とそれに対するHacker Newsでの議論を紹介している。"
-  },
-  {
-   "id": "b26dd95c8a71",
-   "source": "Hacker News (150pt+)",
-   "source_id": "hn_top",
-   "category": "ai_global",
-   "lang": "en",
-   "title": "If using Opus 5.6, check your projects and skills with a different provider",
-   "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
-   "published": "2026-12-26T15:33+00:00",
-   "published_jst": "2026-12-27 00:33",
-   "summary": "Article URL: https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/ Comments URL: https://news.ycombinator.com/item?id=51062162 Points: 382 # Comments: 171",
-   "ai_related": true,
-   "title_ja": "Opus 5.6を使用中なら、別のプロバイダーでプロジェクトやスキルを確認を",
-   "summary_ja": "RedditのClaudeコミュニティにおいて、Opus 5.6ユーザーに向けた注意喚起と議論が共有されている。"
-  },
-  {
-   "id": "2dd5cb59a388",
-   "source": "Hacker News (150pt+)",
-   "source_id": "hn_top",
-   "category": "ai_global",
-   "lang": "en",
-   "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
-   "url": "https://github.com/CyberTofue/Superintelligence-1",
-   "published": "2026-12-26T15:29+00:00",
-   "published_jst": "2026-12-27 00:29",
-   "summary": "Article URL: https://github.com/CyberTofue/Superintelligence-1 Comments URL: https://news.ycombinator.com/item?id=51062125 Points: 181 # Comments: 111",
-   "ai_related": true,
-   "title_ja": "Superintelligence 1: 72.9MのSOTAフロンティア推論言語モデル",
-   "summary_ja": "新しいオープンソースの推論言語モデルに関するGitHubリポジトリと、それに対するコミュニティの反応。"
-  },
-  {
    "id": "7f08fed84013",
    "source": "The Decoder",
    "source_id": "the_decoder",
@@ -146,19 +92,6 @@
    "ai_related": true,
    "title_ja": "AIが論文で10万件超の偽の引用を生成、査読で見落としも",
    "summary_ja": "Natureの調査によると、2025年にAIが論文内で10万件以上の偽引用を生成し、査読の約半数が見落としたという。"
-  },
-  {
-   "id": "f096b10e4efc",
-   "source": "日経クロステック",
-   "source_id": "gnews_kensetsu_dx",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "建設DX、注目政策一気見せ",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZGZkQ3JIRGEyWHlmeUhxd1d5OVVvbE82aWNXUUFCMUU0RGMyVkVoc1MtY09iTk1fTUxtc3RjUmE0MnFxb2YwMGlSdGRDcFFKU21pcW9kaVpYSDhIenVqaTlXaGJyTWF1dlN4QWNWaDJKWG9faG1qN1k2WldpZENfYnJ2VGtDV0xnZld1cXMwNU1SdndLRG5ITzZ5eURuNVVpQk16bWRyaDRPLVRnQk9xZmxNS3kwYVpMcFRyN044VW4yWVk0MjVDZEtGa1ZQdEhzVXJVcw?oc=5",
-   "published": "2026-12-26T11:31+00:00",
-   "published_jst": "2026-12-26 20:31",
-   "summary": "",
-   "ai_related": true
   },
   {
    "id": "f3b0f44b8aff",
@@ -629,19 +562,6 @@
    "ai_related": false
   },
   {
-   "id": "48c105e7f3d0",
-   "source": "日経クロステック",
-   "source_id": "gnews_kensetsu_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "あなたの現場に建設ロボット",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVXpPeXAxdXI2VTVCM19zSlQzMFctMWg2QU5OM00tc0JkbTJ4WHE1QXNzdFlXWlc3SDRCa1VhOW15TGluQ3Jlamh0SG14SHIxUlQ3aXZCQWFTT0JyQ18wQnlsVmdaTFNNN2lIWDlvaHdRRFJYdTRtU0toUVJGR1dKaDJEaXUxT19aaTBieUpRY1JwaGRmUWNtbXRPZHFpUnZxcFp4Mi01X3ZxZFNOaUdhVDlYYTFLU0pNRzdrZU95SUowU1k?oc=5",
-   "published": "2026-12-25T07:26+00:00",
-   "published_jst": "2026-12-25 16:26",
-   "summary": "",
-   "ai_related": true
-  },
-  {
    "id": "5046992d7c84",
    "source": "GIGAZINE",
    "source_id": "gigazine",
@@ -798,6 +718,19 @@
    "ai_related": false
   },
   {
+   "id": "c081706df1b9",
+   "source": "PR TIMES",
+   "source_id": "gnews_kensetsu_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "AIを、一部の人のものにしない。山形の建設会社・後藤組が、“全社員”参加の「AIと向き合う1週間 〜FACE THE AI〜」を2027年1月18日から開催",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA3YkxkMzNLSWludFZNNl92aEw1ZW90LXdWWFhXNjZsWlBVSmltTEZKdEFfbEJaajE2aERialY5enRVWDhxSzFncFJfSGNIdWdpSTkwZmFYbDJOZWRqTF94c0E4RG1wdzlQU284?oc=5",
+   "published": "2026-12-25T03:00+00:00",
+   "published_jst": "2026-12-25 12:00",
+   "summary": "",
+   "ai_related": true
+  },
+  {
    "id": "eb144ac40073",
    "source": "MarkeZine",
    "source_id": "gnews_kensetsu_ai",
@@ -809,19 +742,6 @@
    "published_jst": "2026-12-25 12:00",
    "summary": "",
    "ai_related": false
-  },
-  {
-   "id": "c081706df1b9",
-   "source": "PR TIMES",
-   "source_id": "gnews_kensetsu_dx",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "AIを、一部の人のものにしない。山形の建設会社・後藤組が、“全社員”参加の「AIと向き合う1週間 〜FACE THE AI〜」を2027年1月18日から開催",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA3YkxkMzNLSWludFZNNl92aEw1ZW90LXdWWFhXNjZsWlBVSmltTEZKdEFfbEJaajE2aERialY5enRVWDhxSzFncFJfSGNIdWdpSTkwZmFYbDJOZWRqTF94c0E4RG1wdzlQU284?oc=5",
-   "published": "2026-12-25T03:00+00:00",
-   "published_jst": "2026-12-25 12:00",
-   "summary": "",
-   "ai_related": true
   },
   {
    "id": "d72e5f62462d",
