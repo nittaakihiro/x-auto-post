@@ -1,19 +1,49 @@
 {
- "generated_at": "2026-12-26T18:50+00:00",
- "generated_at_jst": "2026-12-27 03:50",
+ "generated_at": "2026-12-26T20:29+00:00",
+ "generated_at_jst": "2026-12-27 05:29",
  "window_hours": 48,
  "counts": {
-  "ai_global": 22,
   "construction_japan": 36,
+  "ai_global": 23,
   "ai_japan": 23
  },
  "errors": [
+  {
+   "feed": "deepmind",
+   "error": "ParseError: not well-formed (invalid token): line 1, column 0"
+  },
   {
    "feed": "venturebeat_ai",
    "error": "HTTPError: HTTP Error 429: Too Many Requests"
   }
  ],
  "items": [
+  {
+   "id": "d54bee79bdaa",
+   "source": "建設通信新聞Digital",
+   "source_id": "gnews_sekokan_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "高級ホテルのNOTAが建設会社設立、社長は日建設計出身",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE13UzhSV0lSeXhxdml3YnRFTkVSQjFZRzBIalZHRU0zQmxPbm82WXVTRUlnMFRpaktXU1JKOVhYcF9QcFlWUkhVelFSTV9JQjBSS3BHSVJ3?oc=5",
+   "published": "2026-12-26T19:17+00:00",
+   "published_jst": "2026-12-27 04:17",
+   "summary": "",
+   "ai_related": false
+  },
+  {
+   "id": "506c9be76b2e",
+   "source": "The Decoder",
+   "source_id": "the_decoder",
+   "category": "ai_global",
+   "lang": "en",
+   "title": "Anthropic's internal \"Model 7\" can solve complex problems without showing its work",
+   "url": "https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/",
+   "published": "2026-12-26T19:10+00:00",
+   "published_jst": "2026-12-27 04:10",
+   "summary": "Anthropic's unreleased Model 7 solves tough math problems without spelling out its reasoning and can even write attack code in fewer than 320 characters. Its ability to do so much \"in its head\" could make AI systems much harder to monitor. In a study by METR, the model also saw through about half of",
+   "ai_related": true
+  },
   {
    "id": "a2c63a5590a1",
    "source": "TechCrunch AI",
@@ -30,6 +60,19 @@
    "summary_ja": "AIチャットボットは最初の質問には的確な医療アドバイスを提供するが、ユーザーが反発するとそれを撤回することが多いという。"
   },
   {
+   "id": "8fa88aba7f82",
+   "source": "Hacker News (150pt+)",
+   "source_id": "hn_top",
+   "category": "ai_global",
+   "lang": "en",
+   "title": "Ask HN: What is with the whole stop reading code posts?",
+   "url": "https://news.ycombinator.com/item?id=51063238",
+   "published": "2026-12-26T16:42+00:00",
+   "published_jst": "2026-12-27 01:42",
+   "summary": "TLDR; Code is the most precise behavior specification of a program. Natural language does not offer a precise substitute. Even if we don’t write code, reading code produces the best mental model of what is going on. The past 6 months has been full of “programming is dead”, “don’t read code”, “just p",
+   "ai_related": true
+  },
+  {
    "id": "a9af9ae6594c",
    "source": "Hacker News (150pt+)",
    "source_id": "hn_top",
@@ -39,23 +82,10 @@
    "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
    "published": "2026-12-26T16:19+00:00",
    "published_jst": "2026-12-27 01:19",
-   "summary": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 308 # Comments: 122",
+   "summary": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 481 # Comments: 191",
    "ai_related": true,
    "title_ja": "フロンティアAIがノートPCサイズのオープンモデルとして約11か月遅れで登場",
    "summary_ja": "最新のデータインサイト記事とそれに対するHacker Newsでの議論を紹介している。"
-  },
-  {
-   "id": "d54bee79bdaa",
-   "source": "建設通信新聞Digital",
-   "source_id": "gnews_sekokan_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "高級ホテルのNOTAが建設会社設立、社長は日建設計出身",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE13UzhSV0lSeXhxdml3YnRFTkVSQjFZRzBIalZHRU0zQmxPbm82WXVTRUlnMFRpaktXU1JKOVhYcF9QcFlWUkhVelFSTV9JQjBSS3BHSVJ3?oc=5",
-   "published": "2026-12-26T16:15+00:00",
-   "published_jst": "2026-12-27 01:15",
-   "summary": "",
-   "ai_related": false
   },
   {
    "id": "b26dd95c8a71",
@@ -67,7 +97,7 @@
    "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
    "published": "2026-12-26T15:33+00:00",
    "published_jst": "2026-12-27 00:33",
-   "summary": "Article URL: https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/ Comments URL: https://news.ycombinator.com/item?id=51062162 Points: 309 # Comments: 116",
+   "summary": "Article URL: https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/ Comments URL: https://news.ycombinator.com/item?id=51062162 Points: 382 # Comments: 171",
    "ai_related": true,
    "title_ja": "Opus 5.6を使用中なら、別のプロバイダーでプロジェクトやスキルを確認を",
    "summary_ja": "RedditのClaudeコミュニティにおいて、Opus 5.6ユーザーに向けた注意喚起と議論が共有されている。"
@@ -82,7 +112,7 @@
    "url": "https://github.com/CyberTofue/Superintelligence-1",
    "published": "2026-12-26T15:29+00:00",
    "published_jst": "2026-12-27 00:29",
-   "summary": "Article URL: https://github.com/CyberTofue/Superintelligence-1 Comments URL: https://news.ycombinator.com/item?id=51062125 Points: 158 # Comments: 101",
+   "summary": "Article URL: https://github.com/CyberTofue/Superintelligence-1 Comments URL: https://news.ycombinator.com/item?id=51062125 Points: 181 # Comments: 111",
    "ai_related": true,
    "title_ja": "Superintelligence 1: 72.9MのSOTAフロンティア推論言語モデル",
    "summary_ja": "新しいオープンソースの推論言語モデルに関するGitHubリポジトリと、それに対するコミュニティの反応。"
@@ -275,6 +305,19 @@
    "ai_related": false
   },
   {
+   "id": "392b17f0a9a4",
+   "source": "山陽新聞",
+   "source_id": "gnews_kensetsu_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "【公開調査4件を業種別に統合分析】生成AIの活用推進は情報通信64.4%、建設25.7%。金融は4調査とも2位以内｜ネクストスケール調べ",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1mbHhhSmdadkx0OU1vXzNVU1NpU241Um90M2xobnU5U29RNTNrc0FKUk42eFRnQ2VIZjdOaDVtQXp1TWxaLWtMVk5rRXZXQk4tNlE?oc=5",
+   "published": "2026-12-26T01:11+00:00",
+   "published_jst": "2026-12-26 10:11",
+   "summary": "",
+   "ai_related": true
+  },
+  {
    "id": "a8120882957d",
    "source": "TechCrunch AI",
    "source_id": "techcrunch_ai",
@@ -329,21 +372,6 @@
    "ai_related": true,
    "title_ja": "PC操作AIのオープンソース代替「FlashCUA」が登場",
    "summary_ja": "カーネギーメロン大学の研究チームが、特別な訓練なしでオープンモデルをPC操作AIに変換できるツールキット「FlashCUA」を発表した。"
-  },
-  {
-   "id": "c606270bcd8c",
-   "source": "The Decoder",
-   "source_id": "the_decoder",
-   "category": "ai_global",
-   "lang": "en",
-   "title": "Nvidia's open-source nano-code2video agent turns code into editable 3D scenes",
-   "url": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/",
-   "published": "2026-12-25T18:45+00:00",
-   "published_jst": "2026-12-26 03:45",
-   "summary": "Nvidia's Nanolize team has open-sourced a code-to-video agent called \"nano-code2video\" that creates editable 3D scenes in Blender. A rally racing demo complete with tire physics took 515 agents, 33 hours, and about $4,500 to produce. A new \"nano-skill\" aims to bring down those AI costs. The article ",
-   "ai_related": true,
-   "title_ja": "Nvidia、コードを3Dシーンに変換するAIエージェント公開",
-   "summary_ja": "Nvidiaのチームが、コードからBlenderで編集可能な3Dシーンを作成するオープンソースのエージェント「nano-code2video」を公開した。"
   },
   {
    "id": "c6bdb1722217",
@@ -601,6 +629,19 @@
    "ai_related": false
   },
   {
+   "id": "48c105e7f3d0",
+   "source": "日経クロステック",
+   "source_id": "gnews_kensetsu_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "あなたの現場に建設ロボット",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVXpPeXAxdXI2VTVCM19zSlQzMFctMWg2QU5OM00tc0JkbTJ4WHE1QXNzdFlXWlc3SDRCa1VhOW15TGluQ3Jlamh0SG14SHIxUlQ3aXZCQWFTT0JyQ18wQnlsVmdaTFNNN2lIWDlvaHdRRFJYdTRtU0toUVJGR1dKaDJEaXUxT19aaTBieUpRY1JwaGRmUWNtbXRPZHFpUnZxcFp4Mi01X3ZxZFNOaUdhVDlYYTFLU0pNRzdrZU95SUowU1k?oc=5",
+   "published": "2026-12-25T07:26+00:00",
+   "published_jst": "2026-12-25 16:26",
+   "summary": "",
+   "ai_related": true
+  },
+  {
    "id": "5046992d7c84",
    "source": "GIGAZINE",
    "source_id": "gigazine",
@@ -770,6 +811,19 @@
    "ai_related": false
   },
   {
+   "id": "c081706df1b9",
+   "source": "PR TIMES",
+   "source_id": "gnews_kensetsu_dx",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "AIを、一部の人のものにしない。山形の建設会社・後藤組が、“全社員”参加の「AIと向き合う1週間 〜FACE THE AI〜」を2027年1月18日から開催",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA3YkxkMzNLSWludFZNNl92aEw1ZW90LXdWWFhXNjZsWlBVSmltTEZKdEFfbEJaajE2aERialY5enRVWDhxSzFncFJfSGNIdWdpSTkwZmFYbDJOZWRqTF94c0E4RG1wdzlQU284?oc=5",
+   "published": "2026-12-25T03:00+00:00",
+   "published_jst": "2026-12-25 12:00",
+   "summary": "",
+   "ai_related": true
+  },
+  {
    "id": "d72e5f62462d",
    "source": "ライブドアニュース",
    "source_id": "gnews_sekokan_ai",
@@ -793,6 +847,19 @@
    "published": "2026-12-25T01:38+00:00",
    "published_jst": "2026-12-25 10:38",
    "summary": "Microsoftは、AIエージェントを用いたサイバー攻撃の実態を、攻撃者の設定不備で露出した会話記録の分析に基づいて公開した。指示を誤解して全額を移し攻撃者に叱責される例や、架空データを返す例を紹介。約16億トークンの推論コストはわずか約30ドルと試算した。",
+   "ai_related": true
+  },
+  {
+   "id": "e61e49893600",
+   "source": "山陽新聞",
+   "source_id": "gnews_kensetsu_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "ＡＩデータセンター建設促進へ 首相に規制見直しを答申",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBpbmJRblYzNXVaNVNKR2hLRU5YaXVfSnp3aXNheGRndmlFa2NHeDE4aWh5VnlUUHp0dXdMY0p1MUhYV3N4eWpyRmtZUTVwdnFIQzJlcWJCOWxZaHdHaS11b3dERzExTDZjRzlZa1E0OWJvSTQ?oc=5",
+   "published": "2026-12-25T01:34+00:00",
+   "published_jst": "2026-12-25 10:34",
+   "summary": "",
    "ai_related": true
   },
   {
@@ -1034,6 +1101,19 @@
    "ai_related": true
   },
   {
+   "id": "6035956738bd",
+   "source": "山陽新聞",
+   "source_id": "gnews_kensetsu_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "病院のＡＩ活用「５０％以上に」 政府、建設など分野別で目標値",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1raHdqSjg3d1Fmbm1iOGd4RmJReTNUWk1JQTZsemRQSnhCbS1qSW91aGYzSFpXZGFadVJpNzB0ODVBdS1MOEs1Zkd1bzk2MlpwQ0JibTdzZUNaQ080RGJBbmJvTnZxb1cwd1J6UXFRUXkwOS14VEducDJLalk?oc=5",
+   "published": "2026-12-24T21:29+00:00",
+   "published_jst": "2026-12-25 06:29",
+   "summary": "",
+   "ai_related": true
+  },
+  {
    "id": "93fa54f73881",
    "source": "施工の神様",
    "source_id": "sekokan_navi",
@@ -1044,71 +1124,6 @@
    "published": "2026-12-24T21:00+00:00",
    "published_jst": "2026-12-25 06:00",
    "summary": "次のページ The post 【マンガ】解体屋ゲン #881 第877話 時間との闘い（7） first appeared on 施工の神様 .",
-   "ai_related": false
-  },
-  {
-   "id": "61c7517a2360",
-   "source": "日経クロステック",
-   "source_id": "gnews_kensetsu_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "AIロボが現場監督の一員に、巡回業務を代行し品質や安全を確認 清水建設",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1RaHgwMURka0dxVE92T2JmZXBGMlpFR1Y1dkpyM2g4dUF4UXotMHkwaE80X3p4a2xLdHQ2MUJ6OGphRDhUQjBENDFyam9MYVBoMUljMVh3WDRuRUgyU2t4SV9UZGctd28?oc=5",
-   "published": "2026-12-24T20:00+00:00",
-   "published_jst": "2026-12-25 05:00",
-   "summary": "",
-   "ai_related": false
-  },
-  {
-   "id": "e2caad019e4d",
-   "source": "建設通信新聞",
-   "source_id": "kensetsunews",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "30単位超で在学中受験可能に/1級建築士試験 29年から/国交省",
-   "url": "https://www.kensetsunews.com/archives/1326522",
-   "published": "2026-12-24T19:55+00:00",
-   "published_jst": "2026-12-25 04:55",
-   "summary": "国土交通省は２４日、改正建築士法を踏まえ中央建築士審査会の小委員会で議論している１級建築士試験制度… The post 30単位超で在学中受験可能に/1級建築士試験 29年から/国交省 first appeared on 建設通信新聞Digital .",
-   "ai_related": false
-  },
-  {
-   "id": "f9e70832cbb8",
-   "source": "建設通信新聞",
-   "source_id": "kensetsunews",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "担い手確保モデル創設/JV代表者を中小に拡大/東京都財務局の技術者育成モデルJV工事",
-   "url": "https://www.kensetsunews.com/archives/1326567",
-   "published": "2026-12-24T19:55+00:00",
-   "published_jst": "2026-12-25 04:55",
-   "summary": "東京都財務局は、中小企業の技術力向上を目的とした「技術者育成モデルＪＶ工事」について、より発展した… The post 担い手確保モデル創設/JV代表者を中小に拡大/東京都財務局の技術者育成モデルJV工事 first appeared on 建設通信新聞Digital .",
-   "ai_related": true
-  },
-  {
-   "id": "3570b0a98f5f",
-   "source": "建設通信新聞",
-   "source_id": "kensetsunews",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "24億円の鴻池組/東部第一下水道事務所/東京都下水道局",
-   "url": "https://www.kensetsunews.com/archives/1326568",
-   "published": "2026-12-24T19:55+00:00",
-   "published_jst": "2026-12-25 04:55",
-   "summary": "東京都下水道局は、「東部第一下水道事務所新築工事」を一般競争入札し、２４億１７８０万円（税込み、以… The post 24億円の鴻池組/東部第一下水道事務所/東京都下水道局 first appeared on 建設通信新聞Digital .",
-   "ai_related": false
-  },
-  {
-   "id": "ec0cf06ab924",
-   "source": "建設通信新聞",
-   "source_id": "kensetsunews",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "大和市/参加申込1月8日まで/市有施設再配置計画支援",
-   "url": "https://www.kensetsunews.com/archives/1326581",
-   "published": "2026-12-24T19:55+00:00",
-   "published_jst": "2026-12-25 04:55",
-   "summary": "神奈川県大和市は、「（仮称）大和市市有施設再配置計画策定支援業務委託（債務負担行為）」の公募型プロ… The post 大和市/参加申込1月8日まで/市有施設再配置計画支援 first appeared on 建設通信新聞Digital .",
    "ai_related": false
   }
  ]
