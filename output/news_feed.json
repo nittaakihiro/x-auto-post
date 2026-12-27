@@ -1,15 +1,23 @@
 {
- "generated_at": "2026-12-27T13:10+00:00",
- "generated_at_jst": "2026-12-27 22:10",
+ "generated_at": "2026-12-27T14:00+00:00",
+ "generated_at_jst": "2026-12-27 23:00",
  "window_hours": 48,
  "counts": {
-  "ai_japan": 12,
+  "ai_japan": 11,
   "ai_global": 20,
-  "construction_japan": 17
+  "construction_japan": 16
  },
  "errors": [
   {
    "feed": "venturebeat_ai",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "feed": "constructionnews_uk",
+   "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+   "feed": "gnews_sekisan_ai",
    "error": "HTTPError: HTTP Error 429: Too Many Requests"
   }
  ],
@@ -140,7 +148,7 @@
    "url": "https://www.nippon.com/en/articles/-/58275",
    "published": "2026-12-27T09:16+00:00",
    "published_jst": "2026-12-27 18:16",
-   "summary": "Article URL: https://www.nippon.com/en/articles/-/58275 Comments URL: https://news.ycombinator.com/item?id=51072023 Points: 164 # Comments: 109",
+   "summary": "Article URL: https://www.nippon.com/en/articles/-/58275 Comments URL: https://news.ycombinator.com/item?id=51072023 Points: 219 # Comments: 151",
    "ai_related": true,
    "title_ja": "今年の漢字ならぬ今年の言葉は「AIに仕事を奪われる」を意味する造語",
    "summary_ja": "AIの普及により職を失うことを指す新しい言葉が、今年の言葉として選出されたことを伝えるニュース記事の紹介。"
@@ -156,6 +164,19 @@
    "published": "2026-12-27T09:00+00:00",
    "published_jst": "2026-12-27 18:00",
    "summary": "AIエージェントに外部のウェブサービスを操作させようとすると、ブラウザ画面の読み取りやドキュメント調査に時間がかかり、処理量に応じたトークン消費も膨らみやすいのが課題です。そこでサービス名・URL・API仕様書をもとに裏側の非公開APIも含めて解析し、コマンドで高速かつ低コストに扱える専用CLIや、AIと外部ツールをつなぐ共通規格MCPのサーバーを自動生成するツールが「CLI Printing Press」です。 続きを読む...",
+   "ai_related": true
+  },
+  {
+   "id": "50fe8a453a6d",
+   "source": "山陽新聞",
+   "source_id": "gnews_kensetsu_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "ＡＩデータセンター建設促進へ 首相に規制見直しを答申",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1MR2RaQWhJUjl4QjRVblR4aGNhMHBYMkF6TkV1STdsZzFJZmFUSzZpXzlFWVVJYnZLRTNmQlR3aWNrVXIyX3VXb1dGNjNTNHEwckVkYVRFSTBFblltTC1kTGUtaw?oc=5",
+   "published": "2026-12-27T07:57+00:00",
+   "published_jst": "2026-12-27 16:57",
+   "summary": "",
    "ai_related": true
   },
   {
@@ -198,13 +219,13 @@
    "ai_related": false
   },
   {
-   "id": "5dcc056f8119",
-   "source": "Infoseek",
+   "id": "612e74d8289d",
+   "source": "イザ！",
    "source_id": "gnews_kensetsu_ai",
    "category": "construction_japan",
    "lang": "ja",
    "title": "約20ページの見積書をAIが約1分で読み取り――CONOC×LIFEFUND、工務店の見積もりAI化を実演",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5MMkZ1elI2QlJPeUdJTElvTmE4OEQzR3Ayb2VvUUpCQlhjNHNORnhNVlFBeUY2Vy0ycXFRV1cteGUxWmRSei0xY1owNmNYcVF3OEtjc1hxU3Jsc1JEZGdPcGFJMi1jWi1SeXJ1TmFJTlNsZw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5PTUdtRW5wVkthMzJNOF8wNmQ1TFNqVURJX3hpbTlWcEpKdy1lazJrek0wSk91T2VIZzZ3dlJRT1NlOWF4bU9BUk9zNnRmN1BST3IwMHN6bnJyNS1rODctUWZ5b3V5aHc1M0pSNzJPU05hTTRyUGMtWVh3?oc=5",
    "published": "2026-12-27T04:33+00:00",
    "published_jst": "2026-12-27 13:33",
    "summary": "",
@@ -291,7 +312,7 @@
   {
    "id": "38c148626bc3",
    "source": "山陽新聞",
-   "source_id": "gnews_kensetsu_ai",
+   "source_id": "gnews_sekokan_ai",
    "category": "construction_japan",
    "lang": "ja",
    "title": "RIZAPグループ、黒字転換で攻勢へ chocoZAP“AI店長・ちょこあ”の稼働＆220人リスキリングで『RIZAP建設』が急拡大",
@@ -369,7 +390,7 @@
    "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
    "published": "2026-12-26T16:19+00:00",
    "published_jst": "2026-12-27 01:19",
-   "summary": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 1083 # Comments: 423",
+   "summary": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 1097 # Comments: 434",
    "ai_related": true,
    "title_ja": "フロンティアAI、約11ヶ月遅れでノートPCサイズに",
    "summary_ja": "オープンなフロンティアAIモデルが、約11ヶ月のタイムラグを経てノートPCサイズで利用可能になったことを伝える記事と議論のリンク。"
@@ -651,45 +672,6 @@
    "ai_related": true,
    "title_ja": "ペリカン金管バンドのクリスマスアニメ",
    "summary_ja": "Claude（Opus 5.6）を用いて、ペリカンの金管バンドがクリスマスキャロルを演奏するアニメーションシーンを作成した。"
-  },
-  {
-   "id": "06fb64f08fe7",
-   "source": "Infoseek",
-   "source_id": "gnews_sekokan_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "建築・土木・電気工事・管工事の施工管理求人サービス「アゲルクラフト」を提供開始",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1zaXplZWVmVlhGTlVPajk0N3pHeEh1Rk1aZUppR2kxSjBId05MU2NvbWtpWDZib24yNUtrODZjVm1RMElrTV9vYzZFOTZKc254VGZiUkZXQWpIZWU4T2lOQ0NjUU9wbWNiYXVZS1Z4QXVUZw?oc=5",
-   "published": "2026-12-25T13:40+00:00",
-   "published_jst": "2026-12-25 22:40",
-   "summary": "",
-   "ai_related": false
-  },
-  {
-   "id": "8b06e0291311",
-   "source": "日経クロステック",
-   "source_id": "gnews_kensetsu_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "今すぐ人材開発が不可欠、「AI×ビッグデータ×建築・都市」の世界的拠点つくる（2ページ目）",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbGZwdVlNZjRuTXRyMnFMZGdVYUpnRFlSOEpsdXdKS09SRkljVFJBaUpoU1pid0VGVGExaWRxdXRzTEp5dTE2R0xhX1p6YjVfbmUtQ2wwWU9sUm1VYUwzX1J1czYtT3Y0bjAzWm1iLUx5dzlaX25Ib09fYjM0aEoxQXdDMF9COU5MV2VtYXd4VUpfbml4eU41aHRYTTg4VlpkSkxpdFJtVWhPbmpVWURpakV4T0p5UVM3QVdBVFk5cw?oc=5",
-   "published": "2026-12-25T13:39+00:00",
-   "published_jst": "2026-12-25 22:39",
-   "summary": "",
-   "ai_related": true
-  },
-  {
-   "id": "6c49950e91e2",
-   "source": "GIGAZINE",
-   "source_id": "gigazine",
-   "category": "ai_japan",
-   "lang": "ja",
-   "title": "ASUSのメモリ64GB搭載14型ビジネス向けノートPC「ASUS ExpertBook Ultra(B9406CAA)」レビュー",
-   "url": "https://gigazine.net/news/20261225-asus-expertbook-ultra-b9406/",
-   "published": "2026-12-25T13:30+00:00",
-   "published_jst": "2026-12-25 22:30",
-   "summary": "「ASUS ExpertBook Ultra(B9406CAA)」は14型の有機ELディスプレイを備えた重さ約1.1kgのビジネス向けノートPCです。Intelの「Core Ultra X7 358H」と64GBのメモリを搭載したモデルを借りることができたので、外観をチェックしたり各種ベンチマークを実行したりしてみました。 続きを読む...",
-   "ai_related": true
   }
  ]
 }
