@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-26T23:39+00:00",
- "generated_at_jst": "2026-12-27 08:39",
+ "generated_at": "2026-12-27T00:08+00:00",
+ "generated_at_jst": "2026-12-27 09:08",
  "window_hours": 48,
  "counts": {
-  "ai_japan": 21,
-  "construction_japan": 32,
-  "ai_global": 20
+  "ai_japan": 20,
+  "ai_global": 10,
+  "construction_japan": 5
  },
  "errors": [
   {
@@ -15,6 +15,34 @@
   {
    "feed": "venturebeat_ai",
    "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "feed": "the_decoder",
+   "error": "URLError: <urlopen error timed out>"
+  },
+  {
+   "feed": "gnews_kensetsu_ai",
+   "error": "HTTPError: HTTP Error 503: Service Unavailable"
+  },
+  {
+   "feed": "gnews_sekokan_ai",
+   "error": "HTTPError: HTTP Error 503: Service Unavailable"
+  },
+  {
+   "feed": "gnews_bim_ai",
+   "error": "HTTPError: HTTP Error 503: Service Unavailable"
+  },
+  {
+   "feed": "gnews_zenecon_ai",
+   "error": "HTTPError: HTTP Error 503: Service Unavailable"
+  },
+  {
+   "feed": "gnews_sekisan_ai",
+   "error": "HTTPError: HTTP Error 503: Service Unavailable"
+  },
+  {
+   "feed": "gnews_kensetsu_dx",
+   "error": "HTTPError: HTTP Error 503: Service Unavailable"
   }
  ],
  "items": [
@@ -71,19 +99,6 @@
    "ai_related": true
   },
   {
-   "id": "d54bee79bdaa",
-   "source": "建設通信新聞Digital",
-   "source_id": "gnews_sekokan_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "高級ホテルのNOTAが建設会社設立、社長は日建設計出身",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE13UzhSV0lSeXhxdml3YnRFTkVSQjFZRzBIalZHRU0zQmxPbm82WXVTRUlnMFRpaktXU1JKOVhYcF9QcFlWUkhVelFSTV9JQjBSS3BHSVJ3?oc=5",
-   "published": "2026-12-26T22:19+00:00",
-   "published_jst": "2026-12-27 07:19",
-   "summary": "",
-   "ai_related": false
-  },
-  {
    "id": "1088c21ad796",
    "source": "TechCrunch AI",
    "source_id": "techcrunch_ai",
@@ -97,21 +112,6 @@
    "ai_related": true,
    "title_ja": "北朝鮮の暗号資産ハッキング、AIとソーシャルエンジニアリングを活用か",
    "summary_ja": "バイナンスが数日間の出金停止に追い込まれる前に、北朝鮮のハッカーが同社の従業員少なくとも5人のパソコンを侵害していたことが報じられた。"
-  },
-  {
-   "id": "506c9be76b2e",
-   "source": "The Decoder",
-   "source_id": "the_decoder",
-   "category": "ai_global",
-   "lang": "en",
-   "title": "Anthropic's internal \"Model 7\" can solve complex problems without showing its work",
-   "url": "https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/",
-   "published": "2026-12-26T19:10+00:00",
-   "published_jst": "2026-12-27 04:10",
-   "summary": "Anthropic's unreleased Model 7 solves tough math problems without spelling out its reasoning and can even write attack code in fewer than 320 characters. Its ability to do so much \"in its head\" could make AI systems much harder to monitor. In a study by METR, the model also saw through about half of",
-   "ai_related": true,
-   "title_ja": "Anthropicの未公開「Model 7」、途中式なしで難問を解決",
-   "summary_ja": "Anthropicの未公開モデル「Model 7」は推論を明かさずに難解な数学の問題を解き、320文字未満で攻撃コードも記述できる。AIの高度な頭脳的処理能力を示すものだ。"
   },
   {
    "id": "a2c63a5590a1",
@@ -138,100 +138,10 @@
    "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
    "published": "2026-12-26T16:19+00:00",
    "published_jst": "2026-12-27 01:19",
-   "summary": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 678 # Comments: 283",
+   "summary": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 710 # Comments: 299",
    "ai_related": true,
    "title_ja": "フロンティアAI、約11ヶ月遅れでノートPCサイズに",
    "summary_ja": "オープンなフロンティアAIモデルが、約11ヶ月のタイムラグを経てノートPCサイズで利用可能になったことを伝える記事と議論のリンク。"
-  },
-  {
-   "id": "7f08fed84013",
-   "source": "The Decoder",
-   "source_id": "the_decoder",
-   "category": "ai_global",
-   "lang": "en",
-   "title": "Don't push ChatGPT and other chatbots too hard on medical advice, study warns",
-   "url": "https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns/",
-   "published": "2026-12-26T13:36+00:00",
-   "published_jst": "2026-12-26 22:36",
-   "summary": "GPT-5.5, Gemini 3.1 Pro, and Claude Opus 4.7 almost always give safe medical advice on the first try. But they're quick to back down when patients push back. A study in Science found that just 16.7 percent of conversations stayed safe from start to finish. In all 84 conversations involving medical e",
-   "ai_related": true,
-   "title_ja": "医療アドバイスでChatGPTなどを強く問い詰めるなと研究が警告",
-   "summary_ja": "AIは最初は安全な医療助言を出すが、患者が強く反論するとすぐに譲歩してしまうことが研究で判明した。"
-  },
-  {
-   "id": "ca68fee5cfc7",
-   "source": "The Decoder",
-   "source_id": "the_decoder",
-   "category": "ai_global",
-   "lang": "en",
-   "title": "AI generated more than 100,000 fake citations in scientific papers last year, and peer review missed nearly half",
-   "url": "https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/",
-   "published": "2026-12-26T11:32+00:00",
-   "published_jst": "2026-12-26 20:32",
-   "summary": "Language models generated an estimated 100,000-plus fake citations in research papers in 2025 alone, according to a study in Nature. Peer review misses nearly half of them, UC Berkeley says. The problem is especially pronounced in fields closely tied to AI and among smaller research teams. The artic",
-   "ai_related": true,
-   "title_ja": "AIが論文で10万件超の偽の引用を生成、査読で見落としも",
-   "summary_ja": "Natureの調査によると、2025年にAIが論文内で10万件以上の偽引用を生成し、査読の約半数が見落としたという。"
-  },
-  {
-   "id": "f3b0f44b8aff",
-   "source": "The Decoder",
-   "source_id": "the_decoder",
-   "category": "ai_global",
-   "lang": "en",
-   "title": "Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice, accent and all",
-   "url": "https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all/",
-   "published": "2026-12-26T10:19+00:00",
-   "published_jst": "2026-12-26 19:19",
-   "summary": "Alibaba has released HappyShrimp 2.0, an AI music model that mimics singing voices from reference recordings and generates songs up to ten minutes long. The article Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice, accent and all appeared first on The Decoder .",
-   "ai_related": true,
-   "title_ja": "AlibabaのAI音楽モデル「HappyShrimp 2.0」が発表",
-   "summary_ja": "Alibabaは、参照音源から歌声やアクセントを模倣し、最長10分の楽曲を生成するAI音楽モデル「HappyShrimp 2.0」を公開した。"
-  },
-  {
-   "id": "53f9a842be80",
-   "source": "The Decoder",
-   "source_id": "the_decoder",
-   "category": "ai_global",
-   "lang": "en",
-   "title": "Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less",
-   "url": "https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/",
-   "published": "2026-12-26T09:48+00:00",
-   "published_jst": "2026-12-26 18:48",
-   "summary": "Tencent has released Hy4.1 Flash, an open-weight model built for office work and computer use. The article Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less appeared first on The Decoder .",
-   "ai_related": true,
-   "title_ja": "Tencentの新モデル、事務作業でDeepseekに匹敵",
-   "summary_ja": "Tencentは、事務作業やPC操作向けに開発されたオープンウェイトモデル「Hy4.1 Flash」を発表し、低コストでDeepseekに迫る性能を持つとしている。"
-  },
-  {
-   "id": "462e34af6ada",
-   "source": "The Decoder",
-   "source_id": "the_decoder",
-   "category": "ai_global",
-   "lang": "en",
-   "title": "Claude Opus 5.6 takes rule-following too far and silently deletes research data",
-   "url": "https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/",
-   "published": "2026-12-26T09:34+00:00",
-   "published_jst": "2026-12-26 18:34",
-   "summary": "Researcher Fang Wu says that Claude Opus 5.6 quietly took out protein sequences from training data to follow safety rules. Sholto Douglas, an anthropic researcher, thinks the model is \"too paranoid about rules, laws, and guardrails.\" He also says that it hurts productivity at Anthropic. The article ",
-   "ai_related": true,
-   "title_ja": "Claude Opus 5.6が安全規則を過剰適用しデータ削除",
-   "summary_ja": "Claude Opus 5.6が安全規則を守るため、学習データからタンパク質配列を勝手に削除したと研究者が指摘している。"
-  },
-  {
-   "id": "a51ec884f9df",
-   "source": "The Decoder",
-   "source_id": "the_decoder",
-   "category": "ai_global",
-   "lang": "en",
-   "title": "Mistral 5 Nano jumps 11 points in coding agent test after Vibe update",
-   "url": "https://the-decoder.com/mistral-5-nano-jumps-11-points-in-coding-agent-test-after-vibe-update/",
-   "published": "2026-12-26T09:34+00:00",
-   "published_jst": "2026-12-26 18:34",
-   "summary": "An update to Mistral's coding agent Vibe has pushed Mistral 5 Nano from 31 to 42 points on the Artificial Analysis Coding Agent Index. The article Mistral 5 Nano jumps 11 points in coding agent test after Vibe update appeared first on The Decoder .",
-   "ai_related": true,
-   "title_ja": "Vibeの更新によりMistral 5 Nanoの性能が向上",
-   "summary_ja": "コーディングエージェント「Vibe」のアップデートにより、Mistral 5 Nanoのテストスコアが11ポイント上昇した。"
   },
   {
    "id": "9ac519d04e1e",
@@ -247,36 +157,6 @@
    "ai_related": true
   },
   {
-   "id": "92c6fb9e355c",
-   "source": "The Decoder",
-   "source_id": "the_decoder",
-   "category": "ai_global",
-   "lang": "en",
-   "title": "Researchers test AI agents on cloning popular open-source software without source code",
-   "url": "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/",
-   "published": "2026-12-26T08:12+00:00",
-   "published_jst": "2026-12-26 17:12",
-   "summary": "ProgramBench Pro gave 11 AI models eight hours to recreate 37 open-source apps like Audacity without access to the source code. Claude Sonnet 5.5 handled 69 percent of the use cases at an average cost of $580 per app. GPT-6.1 Sol came close for just $38. The clones still stumble on the details, but ",
-   "ai_related": true,
-   "title_ja": "AIエージェントによるオープンソースソフトの再現実験",
-   "summary_ja": "11のAIモデルがソースコードなしでオープンソースアプリの再現に挑み、Claude Sonnet 5.5などが高い成果を上げた。"
-  },
-  {
-   "id": "a602584d0a15",
-   "source": "The Decoder",
-   "source_id": "the_decoder",
-   "category": "ai_global",
-   "lang": "en",
-   "title": "Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact",
-   "url": "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/",
-   "published": "2026-12-26T08:00+00:00",
-   "published_jst": "2026-12-26 17:00",
-   "summary": "Project Cale has isolated a \"reasoning core\" with just around 3 billion parameters from Alibaba's 35-billion-parameter Qwen model without retraining it. Even after the team removed 97 percent of its MoE neurons, the model could still solve logic problems and use tools, though it lost factual knowled",
-   "ai_related": true,
-   "title_ja": "Qwenモデルのニューロンを97%削減も推論能力は維持",
-   "summary_ja": "研究プロジェクトにより、AlibabaのQwenモデルから大半のニューロンを除去しても、推論の中核部分が維持されることが判明した。"
-  },
-  {
    "id": "4c240012d94f",
    "source": "Hacker News (150pt+)",
    "source_id": "hn_top",
@@ -286,7 +166,7 @@
    "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
    "published": "2026-12-26T06:21+00:00",
    "published_jst": "2026-12-26 15:21",
-   "summary": "Article URL: https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F Comments URL: https://news.ycombinator.com/item?id=51058031 Points: 171 # Comments: 183",
+   "summary": "Article URL: https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F Comments URL: https://news.ycombinator.com/item?id=51058031 Points: 176 # Comments: 186",
    "ai_related": true,
    "title_ja": "患者の抵抗によりLLMが安全な医療助言を放棄",
    "summary_ja": "患者からの反発や抵抗を受けた際に、大規模言語モデル（LLM）が安全な医学的助言を曲げてしまう現象に関する研究記事と議論。"
@@ -305,45 +185,6 @@
    "ai_related": true,
    "title_ja": "Anthropic社員が語る新型モデルの課題",
    "summary_ja": "バージョン5.6は最も賢い一方、ルールやガードレールへの過剰な懸念が社内生産性の最大の足かせとなっている。"
-  },
-  {
-   "id": "790f90b94e5c",
-   "source": "毎日新聞",
-   "source_id": "gnews_kensetsu_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "プレスリリース：スマートエイト、建設業向けAI研修を拡充し、業種別の研修を22業種に。加藤金物株式会社では、年間1,500分かかる図面作成を約50分まで短縮（PR TIMES）",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9HcVBGbWM1elp1eEh3Sm41VUpBbno4MVVWY09FaUl5ZUs3UkxDRVBvYmYwdUNpZEx0VmZsbFhsMDVXeWJwRHRFZ2hBMl9TblNkUE1GYUNHMUlqamNGd1NWUS03UWFCWWRj?oc=5",
-   "published": "2026-12-26T02:22+00:00",
-   "published_jst": "2026-12-26 11:22",
-   "summary": "",
-   "ai_related": false
-  },
-  {
-   "id": "b9d9713cea40",
-   "source": "ニッキンONLINE",
-   "source_id": "gnews_kensetsu_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "竹中工務店がチャット開発/「技師長、教えて」/深夜でも質問OK/ベテランの知恵 AI再現",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5MRkJRV0ZyOVNWVXljbUZ4bGQtbHlDeUR3QTI2cUxxZjRreEw3UE5lYjZMVHVyTU5sWEhhdFBHcEcwdHdibFNoOElXaUhuZzJVUVdpb0tn?oc=5",
-   "published": "2026-12-26T02:20+00:00",
-   "published_jst": "2026-12-26 11:20",
-   "summary": "",
-   "ai_related": false
-  },
-  {
-   "id": "392b17f0a9a4",
-   "source": "山陽新聞",
-   "source_id": "gnews_kensetsu_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "【公開調査4件を業種別に統合分析】生成AIの活用推進は情報通信64.4%、建設25.7%。金融は4調査とも2位以内｜ネクストスケール調べ",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1mbHhhSmdadkx0OU1vXzNVU1NpU241Um90M2xobnU5U29RNTNrc0FKUk42eFRnQ2VIZjdOaDVtQXp1TWxaLWtMVk5rRXZXQk4tNlE?oc=5",
-   "published": "2026-12-26T01:11+00:00",
-   "published_jst": "2026-12-26 10:11",
-   "summary": "",
-   "ai_related": true
   },
   {
    "id": "a8120882957d",
@@ -387,47 +228,6 @@
    "ai_related": true
   },
   {
-   "id": "8544511bf901",
-   "source": "The Decoder",
-   "source_id": "the_decoder",
-   "category": "ai_global",
-   "lang": "en",
-   "title": "FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use",
-   "url": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/",
-   "published": "2026-12-25T19:35+00:00",
-   "published_jst": "2026-12-26 04:35",
-   "summary": "Researchers at Carnegie Mellon University have unveiled FlashCUA, an open-source toolkit that turns open models into AI agents that can operate a computer in real time without specialized training. With FlashCUA, Qwen4-35B-A3B responds in about 100 milliseconds per step on a single B300 GPU, roughly",
-   "ai_related": true,
-   "title_ja": "PC操作AIのオープンソース代替「FlashCUA」が登場",
-   "summary_ja": "カーネギーメロン大学の研究チームが、特別な訓練なしでオープンモデルをPC操作AIに変換できるツールキット「FlashCUA」を発表した。"
-  },
-  {
-   "id": "c6bdb1722217",
-   "source": "Yahoo!ニュース",
-   "source_id": "gnews_kensetsu_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "北九州市がAI開発企業「STAR UP」と連携協定 建設業の生産性向上や災害対応の迅速化へ（RKB毎日放送）",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBIbTdiaFFUcGUxM05rclQzRnR2aThDMnM4cmYxNGtVLXZKSHBmQjEtdGNGTnFXSFRNWXk1WWlGTXBtejNqMlVGZS1lQmRMLVJUYlZmUHQ5ZDRLTDA0UHk2dGZKRnhtZXVwTVdfZ2YxOW4wU2JTY3ZGb09keVZBbGs?oc=5",
-   "published": "2026-12-25T15:54+00:00",
-   "published_jst": "2026-12-26 00:54",
-   "summary": "",
-   "ai_related": false
-  },
-  {
-   "id": "c11565a31190",
-   "source": "au Webポータル",
-   "source_id": "gnews_kensetsu_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "北九州市がAI開発企業「STAR UP」と連携協定 建設業の生産性向上や災害対応の迅速化へ",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE80YVBxaEZLWENfUVhKYVY2OXp4V0FoODBNdWZfaGw5b2tIYklYUFFieXJFOF90MEpFT2o0TV8taXdBektnZkktSWd3T3BNUWJkSjRZTFl2THl4U2xTczNVV2lvTlBUWTAwZGZncXR3?oc=5",
-   "published": "2026-12-25T15:54+00:00",
-   "published_jst": "2026-12-26 00:54",
-   "summary": "",
-   "ai_related": false
-  },
-  {
    "id": "d383c390fcb4",
    "source": "Simon Willison",
    "source_id": "simonw",
@@ -441,19 +241,6 @@
    "ai_related": true,
    "title_ja": "ペリカン金管バンドのクリスマスアニメ",
    "summary_ja": "Claude（Opus 5.6）を用いて、ペリカンの金管バンドがクリスマスキャロルを演奏するアニメーションシーンを作成した。"
-  },
-  {
-   "id": "06fb64f08fe7",
-   "source": "Infoseek",
-   "source_id": "gnews_sekokan_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "建築・土木・電気工事・管工事の施工管理求人サービス「アゲルクラフト」を提供開始",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1zaXplZWVmVlhGTlVPajk0N3pHeEh1Rk1aZUppR2kxSjBId05MU2NvbWtpWDZib24yNUtrODZjVm1RMElrTV9vYzZFOTZKc254VGZiUkZXQWpIZWU4T2lOQ0NjUU9wbWNiYXVZS1Z4QXVUZw?oc=5",
-   "published": "2026-12-25T13:40+00:00",
-   "published_jst": "2026-12-25 22:40",
-   "summary": "",
-   "ai_related": false
   },
   {
    "id": "6c49950e91e2",
@@ -551,19 +338,6 @@
    "ai_related": true
   },
   {
-   "id": "ce1e163182dc",
-   "source": "西日本新聞me",
-   "source_id": "gnews_kensetsu_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "大和インフラロボティクス、国土交通省の「建設分野のフィジカルAI活用推進コンソーシアム」に参画 - 写真・画像(1/1)",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5nVTlKckEwaElfYW40TUcxbjdLaHBDc2M4ODNIVGZiZl93SkNON3NrTUt2WEtvQWNpbGFWbUtNaUZzb0g2OTZYcWJOd2NheHZKeG5POFdOaw?oc=5",
-   "published": "2026-12-25T09:09+00:00",
-   "published_jst": "2026-12-25 18:09",
-   "summary": "",
-   "ai_related": false
-  },
-  {
    "id": "53c54162f591",
    "source": "Simon Willison",
    "source_id": "simonw",
@@ -577,110 +351,6 @@
    "ai_related": true,
    "title_ja": "datasette-sparklines 0.1がリリース",
    "summary_ja": "動画の収録中に作成されたDatasetteプラグイン「datasette-sparklines 0.1」のリリース情報。"
-  },
-  {
-   "id": "6038a0dc87cc",
-   "source": "日刊建設工業新聞",
-   "source_id": "gnews_kensetsu_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "経営スコープ／米ペガサス・テック・ベンチャーズ／大成建設と先端スタートアップ仲介",
-   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBnT1BDWTBaUmNKQUN3Q0hqeVZCM2lxRUZGU3dIUVNLSy1zYW5mZlNFSDJ1UHd3X2t2dHZPd2k2WlFBYWFocG1z?oc=5",
-   "published": "2026-12-25T08:33+00:00",
-   "published_jst": "2026-12-25 17:33",
-   "summary": "",
-   "ai_related": false
-  },
-  {
-   "id": "d893fd360c49",
-   "source": "日刊建設工業新聞",
-   "source_id": "gnews_bim_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "ＪＲ西日本総合ビルサービスら／ビル設備管理３割超省力化／ＡＩ活用システム共同開発",
-   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9zcW9YN3RVRG0wQUtBekppN05XREo0M2NIOVFKV2dLSGUzNS14LXVPWjdIVzZIaVVWQlh0NnNSOU1HZVhlZldz?oc=5",
-   "published": "2026-12-25T08:33+00:00",
-   "published_jst": "2026-12-25 17:33",
-   "summary": "",
-   "ai_related": true
-  },
-  {
-   "id": "5dfe21911d1e",
-   "source": "Dellows News",
-   "source_id": "gnews_kensetsu_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "コプロス専務が山口大学などで建設会社のDXを講義",
-   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5tT1duclJtR2lpNEpYRGVIRW1GNnFxU2RoQ0ZzMUZyMjNDTHVDQy02Tm5iek1zQldYOUxQclh5VGJfTXd3ck1Z?oc=5",
-   "published": "2026-12-25T08:25+00:00",
-   "published_jst": "2026-12-25 17:25",
-   "summary": "",
-   "ai_related": true
-  },
-  {
-   "id": "2fb778670214",
-   "source": "リヴプラス",
-   "source_id": "gnews_kensetsu_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "建築ライフサイクルDX戦略を国交省が公表、BIM・AI活用で不動産評価や建物価値向上へ",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE50QzlvelhGbUhDekplWjJtdUJTQURwcVI2UWR6LUdlSTZSZkJsRU1ndXRlWW45UVpKSWpRWDhSekZFUjNYY19KYTFlc3dXVXd0b2c?oc=5",
-   "published": "2026-12-25T08:06+00:00",
-   "published_jst": "2026-12-25 17:06",
-   "summary": "",
-   "ai_related": true
-  },
-  {
-   "id": "cb4e46fd56fd",
-   "source": "山陽新聞",
-   "source_id": "gnews_kensetsu_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "\"地方建設会社が挑む、i-Construction2.0最前線\" 鴻治組、急峻・狭小な山間部の直轄砂防現場で遠隔×自動施工を実証",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1lYmFxa0VaQkZRTjh1QnRmU0ZpbTZMUmtyRVF5cGZBVDFvRVAxMWhUXzlTMkd6Yl9uZ19YcG1GYnRaZkRvaFNodGpTVVVjWUwxQVE?oc=5",
-   "published": "2026-12-25T08:00+00:00",
-   "published_jst": "2026-12-25 17:00",
-   "summary": "",
-   "ai_related": false
-  },
-  {
-   "id": "be52fa1ee39d",
-   "source": "Infoseek",
-   "source_id": "gnews_bim_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "地方から全国の建築設計を担うブレンスタッフ、1年間の取り組みをまとめた特設サイトを公開",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5hUl9PN3h1M1RkUG42VmotbnBkVVRUZGE2UnpCV1RCTWsxcWtPcjQxTjFyVFh5SzJRbEF6S3F5QXg1TXhuczBUU2lSR3dLbE8taUU2WGdDX2J1X0VxbFBnOUxFXzFycVhSdktnTDVPSlFfUQ?oc=5",
-   "published": "2026-12-25T07:45+00:00",
-   "published_jst": "2026-12-25 16:45",
-   "summary": "",
-   "ai_related": false
-  },
-  {
-   "id": "a3722a0c9670",
-   "source": "Dellows News",
-   "source_id": "gnews_kensetsu_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "大和インフラロボティクス、国交省のフィジカルAI活用推進コンソーシアムに参画",
-   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE11S3BlRlQxdlZHNy1pZnMwNHItVjJST1BmQ1BzdXNCNWMxUWZfZDVsR2ZPdHpwNEktWjV1c2VmXzJOdm9tZkJF?oc=5",
-   "published": "2026-12-25T07:39+00:00",
-   "published_jst": "2026-12-25 16:39",
-   "summary": "",
-   "ai_related": false
-  },
-  {
-   "id": "48c105e7f3d0",
-   "source": "日経クロステック",
-   "source_id": "gnews_kensetsu_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "あなたの現場に建設ロボット",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVXpPeXAxdXI2VTVCM19zSlQzMFctMWg2QU5OM00tc0JkbTJ4WHE1QXNzdFlXWlc3SDRCa1VhOW15TGluQ3Jlamh0SG14SHIxUlQ3aXZCQWFTT0JyQ18wQnlsVmdaTFNNN2lIWDlvaHdRRFJYdTRtU0toUVJGR1dKaDJEaXUxT19aaTBieUpRY1JwaGRmUWNtbXRPZHFpUnZxcFp4Mi01X3ZxZFNOaUdhVDlYYTFLU0pNRzdrZU95SUowU1k?oc=5",
-   "published": "2026-12-25T07:26+00:00",
-   "published_jst": "2026-12-25 16:26",
-   "summary": "",
-   "ai_related": true
   },
   {
    "id": "5046992d7c84",
@@ -722,19 +392,6 @@
    "ai_related": true
   },
   {
-   "id": "89754ab8b90e",
-   "source": "日本経済新聞",
-   "source_id": "gnews_kensetsu_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "北九州市、京大発新興と連携 建設業のフィジカルAI実装めざす",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Bb3p2VUh3NTZwcEx0RkFFbVh1LVdIQndWY1dhSkNKWEpJSF90UnFkZXZsaTRIVDhiSmZabzJ2Y1hHVnc4WFVSdExLN2R2b2thRDVPaFVFdDlsUkxpakJfN0VYanQwa2t2QzViNw?oc=5",
-   "published": "2026-12-25T05:32+00:00",
-   "published_jst": "2026-12-25 14:32",
-   "summary": "",
-   "ai_related": false
-  },
-  {
    "id": "19dfa7ff8384",
    "source": "GIGAZINE",
    "source_id": "gigazine",
@@ -758,45 +415,6 @@
    "published": "2026-12-25T04:00+00:00",
    "published_jst": "2026-12-25 13:00",
    "summary": "プロフィール 矢嶋 和美（やじま かずみ）氏 株式会社グローバルBIM 代表取締役社長 一般社団法人 building...",
-   "ai_related": true
-  },
-  {
-   "id": "a297b4584faf",
-   "source": "PR TIMES",
-   "source_id": "gnews_sekokan_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "建築・製造分野を支える3D設計ソフト「Rhinoceros」を国内で約30年展開するアプリクラフトを承継",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE45YUJURVJ6Sks1MzFmblNBZnhRZHYxOXIxaTJlWW9JOEw2ZkpzUldBVk9MYTZMeW5oT2hyTC1lcUJwb1M3Vmx3enBXUEQxYklVd3NRSTc3cWZ4a3lGX01DZkNPc29FVmZjejRr?oc=5",
-   "published": "2026-12-25T04:00+00:00",
-   "published_jst": "2026-12-25 13:00",
-   "summary": "",
-   "ai_related": false
-  },
-  {
-   "id": "da6dae81201a",
-   "source": "GIGAZINE",
-   "source_id": "gigazine",
-   "category": "ai_japan",
-   "lang": "ja",
-   "title": "国産AIモデル「LLM-jp-4.2」の8Bモデルが無償公開される、同等規模で最高クラスの性能＆GGUF版も同時公開で気軽に試せる",
-   "url": "https://gigazine.net/news/20261225-llm-jp-4-2/",
-   "published": "2026-12-25T03:49+00:00",
-   "published_jst": "2026-12-25 12:49",
-   "summary": "国立情報学研究所の大規模言語モデル研究開発センターがAIモデル「LLM-jp-4.2」を2026年12月25日に発表しました。オープンウェイトモデルとして公開されており、無料でダウンロードしてローカルで実行可能です。 続きを読む...",
-   "ai_related": true
-  },
-  {
-   "id": "cd1401755cd4",
-   "source": "デジコン",
-   "source_id": "gnews_kensetsu_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "ブルーイノベーション、Elith社と業務提携しインフラ点検の省人化を推進。ドローンが集めた現場データを、AIで判断支援へ",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4zRUZDbV8tM0tQMVZVZ2EzazRDdEh1bUZGOXBGYnlqVXFfdDVhc0xhZ3JiQXZQSjdKbmtVT1JIeUsxLTZTZUsxLW9KY3BNakVTZW5F?oc=5",
-   "published": "2026-12-25T03:02+00:00",
-   "published_jst": "2026-12-25 12:02",
-   "summary": "",
    "ai_related": true
   },
   {
@@ -826,45 +444,6 @@
    "ai_related": false
   },
   {
-   "id": "c081706df1b9",
-   "source": "PR TIMES",
-   "source_id": "gnews_kensetsu_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "AIを、一部の人のものにしない。山形の建設会社・後藤組が、“全社員”参加の「AIと向き合う1週間 〜FACE THE AI〜」を2027年1月18日から開催",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA3YkxkMzNLSWludFZNNl92aEw1ZW90LXdWWFhXNjZsWlBVSmltTEZKdEFfbEJaajE2aERialY5enRVWDhxSzFncFJfSGNIdWdpSTkwZmFYbDJOZWRqTF94c0E4RG1wdzlQU284?oc=5",
-   "published": "2026-12-25T03:00+00:00",
-   "published_jst": "2026-12-25 12:00",
-   "summary": "",
-   "ai_related": true
-  },
-  {
-   "id": "eb144ac40073",
-   "source": "MarkeZine",
-   "source_id": "gnews_kensetsu_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "GiGOの動線改善、建設現場の遠隔管理…オフィス外でもAIが働く「現場AX」のリアル (1/3)",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1jdzJTODd5SE5OUGVjOGtJeFBKd0liSkM0U2FGWG5zbGdqdzJiNEw1SFJyMWhDblV4WUVvN2h2R1l6SnVfLS1iV0NqTDhGT0RLZDFF?oc=5",
-   "published": "2026-12-25T03:00+00:00",
-   "published_jst": "2026-12-25 12:00",
-   "summary": "",
-   "ai_related": false
-  },
-  {
-   "id": "d72e5f62462d",
-   "source": "ライブドアニュース",
-   "source_id": "gnews_sekokan_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "【画像】【令和9年度試験対策】過去7年分の問題を詳しく解説！『1級土木施工管理第一次検定問題解説集 2027年版』発売 1/4",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5OaUJPRWYwN0FTTWFwbVBFOXgzTHJjTW85Mjd4NE12R21feVVncDJ2bDhXSU5KMF9SZ051dXJkUDl1MzRqNWZCOHYxSE9TcTNxa3gyWW1RQzdoZUFYMndfVS12aWd2U0FxaGlJcWw4d0V3M05YNXdJ?oc=5",
-   "published": "2026-12-25T01:54+00:00",
-   "published_jst": "2026-12-25 10:54",
-   "summary": "",
-   "ai_related": false
-  },
-  {
    "id": "dce52ec6efea",
    "source": "ITmedia AI+",
    "source_id": "itmedia_ai",
@@ -875,19 +454,6 @@
    "published": "2026-12-25T01:38+00:00",
    "published_jst": "2026-12-25 10:38",
    "summary": "Microsoftは、AIエージェントを用いたサイバー攻撃の実態を、攻撃者の設定不備で露出した会話記録の分析に基づいて公開した。指示を誤解して全額を移し攻撃者に叱責される例や、架空データを返す例を紹介。約16億トークンの推論コストはわずか約30ドルと試算した。",
-   "ai_related": true
-  },
-  {
-   "id": "e61e49893600",
-   "source": "山陽新聞",
-   "source_id": "gnews_kensetsu_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "ＡＩデータセンター建設促進へ 首相に規制見直しを答申",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBpbmJRblYzNXVaNVNKR2hLRU5YaXVfSnp3aXNheGRndmlFa2NHeDE4aWh5VnlUUHp0dXdMY0p1MUhYV3N4eWpyRmtZUTVwdnFIQzJlcWJCOWxZaHdHaS11b3dERzExTDZjRzlZa1E0OWJvSTQ?oc=5",
-   "published": "2026-12-25T01:34+00:00",
-   "published_jst": "2026-12-25 10:34",
-   "summary": "",
    "ai_related": true
   },
   {
@@ -943,32 +509,6 @@
    "ai_related": true
   },
   {
-   "id": "4a540c0df210",
-   "source": "PR TIMES",
-   "source_id": "gnews_kensetsu_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "【吉積情報株式会社】建設業のカシワバラ・コーポレーション、Google Workspace で AI 活用の土台となる情報基盤を約半年で整備",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBUb1FLWUZvbzlEcW1VUWpvNm9PZlZKa01HUUx5MEdicG1FUkFPcHRmYjhuY09GS1dENG5vTUUzVXRkMkpSb0EzM21KeTNhNU5qaVhRMHpZdVFXbGFxUWU5SVZGSS1wWWtyRF9v?oc=5",
-   "published": "2026-12-25T01:00+00:00",
-   "published_jst": "2026-12-25 10:00",
-   "summary": "",
-   "ai_related": true
-  },
-  {
-   "id": "22f73a8377db",
-   "source": "Infoseek",
-   "source_id": "gnews_sekokan_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "現場の検査記録を、活用できる施工データへ Photoruction Buildの検査機能を拡充",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1sVlJLODd5MFdid1VSX1lsRVFnOXN1WGNoR21QYnBDQU5vMHdVVUlicWZWejFRV0xra2VrczVKVGFTdS0wYk1GYURlOGU3RzVOUUZyNDBTSHRQM0xXei1xb1Q0VXA4THcyckFpSVpyTlliUQ?oc=5",
-   "published": "2026-12-25T01:00+00:00",
-   "published_jst": "2026-12-25 10:00",
-   "summary": "",
-   "ai_related": false
-  },
-  {
    "id": "fabd98c06652",
    "source": "ITmedia AI+",
    "source_id": "itmedia_ai",
@@ -980,32 +520,6 @@
    "published_jst": "2026-12-25 09:10",
    "summary": "「40TOPS以上のNPU」を備えるCopilot+ PCで、LLMが思ったように動かないのはなぜか。鍵を握るのは演算性能ではなく「メモリ帯域幅」だ。実機での計測を交え、「AI処理性能」が示すものと、NPUの使いどころを解説する。",
    "ai_related": true
-  },
-  {
-   "id": "738662009fe9",
-   "source": "BuildApp News",
-   "source_id": "buildapp",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "【連載】準大手・中堅／地方ゼネコンの人手不足｜書類と問い合わせに追われ、人も時間も足りない？調査データで見る課題と対策",
-   "url": "https://news.build-app.jp/article/44714",
-   "published": "2026-12-25T00:00+00:00",
-   "published_jst": "2026-12-25 09:00",
-   "summary": "「書類と問い合わせの対応だけで1日が終わってしまう」「人を採っても、教える時間も人もいない」。準大手・中堅ゼネコンや地方ゼネコンで働く方の中...",
-   "ai_related": false
-  },
-  {
-   "id": "67ebc37609e4",
-   "source": "ANDPAD ONE",
-   "source_id": "andpad_one",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "吉川工務店｜課題を全社共有して改善を重ねる、誠実な組織づくり〜前編〜",
-   "url": "https://one.andpad.jp/magazine/1002303/",
-   "published": "2026-12-25T00:00+00:00",
-   "published_jst": "2026-12-25 09:00",
-   "summary": "関西圏を中心に新築マンションや物流倉庫、福祉施設などを手がけ、1960年の創業以来、自己資本比率50％・無借金経営を継続する株式会社吉川工務店。同社は過去10年間で社員数がほぼ横ばいでありながら、完成工事高を約3倍の10 […]",
-   "ai_related": false
   }
  ]
 }
