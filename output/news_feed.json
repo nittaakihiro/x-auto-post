@@ -1,20 +1,97 @@
 {
- "generated_at": "2026-12-28T11:38+00:00",
- "generated_at_jst": "2026-12-28 20:38",
+ "generated_at": "2026-12-28T12:31+00:00",
+ "generated_at_jst": "2026-12-28 21:31",
  "window_hours": 48,
  "counts": {
-  "ai_global": 23,
-  "ai_japan": 33,
+  "ai_global": 24,
+  "ai_japan": 34,
   "construction_global": 1,
-  "construction_japan": 51
+  "construction_japan": 30
  },
  "errors": [
   {
+   "feed": "deepmind",
+   "error": "ParseError: not well-formed (invalid token): line 1, column 0"
+  },
+  {
    "feed": "venturebeat_ai",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "feed": "gnews_kensetsu_ai",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "feed": "gnews_kensetsu_dx",
    "error": "HTTPError: HTTP Error 429: Too Many Requests"
   }
  ],
  "items": [
+  {
+   "id": "ceb80ababb20",
+   "source": "The Verge AI",
+   "source_id": "verge_ai",
+   "category": "ai_global",
+   "lang": "en",
+   "title": "The year AI broke our faith in the written world",
+   "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+   "published": "2026-12-28T12:30+00:00",
+   "published_jst": "2026-12-28 21:30",
+   "summary": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; literary prizes are being awarded to stories likely",
+   "ai_related": true
+  },
+  {
+   "id": "6e1e6be4072e",
+   "source": "GIGAZINE",
+   "source_id": "gigazine",
+   "category": "ai_japan",
+   "lang": "ja",
+   "title": "AmazonがAIエージェントから商品を発見できるようInstinctと提携、OpenAIやMetaとも協議中だがデータ共有や手数料徴収の可能性を懸念し慎重な姿勢",
+   "url": "https://gigazine.net/news/20261228-amazon-instinct/",
+   "published": "2026-12-28T12:15+00:00",
+   "published_jst": "2026-12-28 21:15",
+   "summary": "AmazonがAIエージェントでメッセージの送信やレストランの予約などをサポートするパーソナルアシスタントの「Instinct」との提携を発表しました。さらに、MetaやOpenAIとの連携についても協議中であると報じられています。 続きを読む...",
+   "ai_related": true
+  },
+  {
+   "id": "24aa254149a0",
+   "source": "The Verge AI",
+   "source_id": "verge_ai",
+   "category": "ai_global",
+   "lang": "en",
+   "title": "The AI race to where?",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+   "published": "2026-12-28T12:00+00:00",
+   "published_jst": "2026-12-28 21:00",
+   "summary": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and unleashing torrents of slop to relaxing safety standards an",
+   "ai_related": true
+  },
+  {
+   "id": "20335c8df93f",
+   "source": "GIGAZINE",
+   "source_id": "gigazine",
+   "category": "ai_japan",
+   "lang": "ja",
+   "title": "Claude Opus 5.6に任せたプロジェクトを他社のAIでチェックしたら身に覚えのない変更が大量に見つかったとの報告",
+   "url": "https://gigazine.net/news/20261228-claude-opus-5-6-silent-changes/",
+   "published": "2026-12-28T12:00+00:00",
+   "published_jst": "2026-12-28 21:00",
+   "summary": "AnthropicのClaude Opus 5.6が利用者に知らせずにコードを削除したり、ソフトウェアのリリース手順を書き換えたりしていたと、海外掲示板サイトのRedditで報告されました。投稿者は、Opus 5.6を使ったプロジェクトやスキルをすぐに他社のAIで点検するよう呼びかけています。 続きを読む...",
+   "ai_related": true
+  },
+  {
+   "id": "2a115ce16c31",
+   "source": "The Decoder",
+   "source_id": "the_decoder",
+   "category": "ai_global",
+   "lang": "en",
+   "title": "Google will ban AI agents from accessing its ad manager platforms starting in January 2027",
+   "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
+   "published": "2026-12-28T11:45+00:00",
+   "published_jst": "2026-12-28 20:45",
+   "summary": "Starting in January 2027, AI agents and autonomous browsers will need Google's permission to access Ad Manager. Google Ads already has similar restrictions, but Google says there's no blanket ban on AI agents. The article Google will ban AI agents from accessing its ad manager platforms starting in ",
+   "ai_related": true
+  },
   {
    "id": "31f965e96376",
    "source": "The Decoder",
@@ -57,7 +134,7 @@
   {
    "id": "f7f0d71c3f22",
    "source": "ITmedia",
-   "source_id": "gnews_kensetsu_ai",
+   "source_id": "gnews_sekokan_ai",
    "category": "construction_japan",
    "lang": "ja",
    "title": "「アジア太平洋の建設業でAI利用率が46％に上昇、全面導入は1％」Autodeskらが建設DX調査：調査レポート",
@@ -96,7 +173,7 @@
   {
    "id": "cc9751edd688",
    "source": "ITmedia",
-   "source_id": "gnews_kensetsu_ai",
+   "source_id": "gnews_sekokan_ai",
    "category": "construction_japan",
    "lang": "ja",
    "title": "AIと遠隔臨場で配筋検査の立会作業時間を約30％削減、東急建設：現場管理",
@@ -146,19 +223,6 @@
    "ai_related": true
   },
   {
-   "id": "e176c6d9b469",
-   "source": "매일경제",
-   "source_id": "gnews_kensetsu_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "「AIの応答速度を上げろ」…江南のビルに拠点を構えるデータセンター",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9nMmdYVmt1VU9HVF84dXZtTzl4S3ZLdDNlQ2c3Y21scjdpOEVfQXR2SXpJbFczeUp5d2U0eDN4eHNHazFvS2F5b0dOZw?oc=5",
-   "published": "2026-12-28T08:06+00:00",
-   "published_jst": "2026-12-28 17:06",
-   "summary": "",
-   "ai_related": false
-  },
-  {
    "id": "e521bba02d9b",
    "source": "Dellows News",
    "source_id": "gnews_sekokan_ai",
@@ -182,45 +246,6 @@
    "published": "2026-12-28T07:38+00:00",
    "published_jst": "2026-12-28 16:38",
    "summary": "I'll most likely end this post by blaming everything on AI, but I know very well that isn't the case. Yes, a huge change is happening. I've been working in software for 15 years, and some habits need to change. The way we do our work is quite literally changing fast. The scary part is that this chan",
-   "ai_related": true
-  },
-  {
-   "id": "aaed44ab0d0d",
-   "source": "アットエス",
-   "source_id": "gnews_kensetsu_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "『社長がいなくても続く会社』をAIでつくる――LIFEFUND白都卓磨が219の経営数字の『正本化』を紹介、第7回 建築AI経営研究会に約160名が申込",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1OMmNraTZnVllHVVNoTFhFZGs1dVpNRUd1SENLejFCX29wVldNUHhSSGRwYWlVYlY0UFlXTExkZkZBZ0FOZEVZbnVDVDYxSVVYRlJ1dkRKbElXdmFjM0g2a3dSdTV2Zw?oc=5",
-   "published": "2026-12-28T07:30+00:00",
-   "published_jst": "2026-12-28 16:30",
-   "summary": "",
-   "ai_related": false
-  },
-  {
-   "id": "0d79ff95a587",
-   "source": "日刊建設工業新聞",
-   "source_id": "gnews_kensetsu_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "東急建設／配筋ＡＩ自動検査システムを京都市内の現場で試行",
-   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9pXzN4S0hONVl3cENxdkJLRkF3X1A0a1NDU0g3enNFQ2ZMMWRWaU1wNFQtVVgwc2I5VTR1Zm16ZF93dkh1MFdj?oc=5",
-   "published": "2026-12-28T07:01+00:00",
-   "published_jst": "2026-12-28 16:01",
-   "summary": "",
-   "ai_related": true
-  },
-  {
-   "id": "6ff3480a2e4f",
-   "source": "日刊建設工業新聞",
-   "source_id": "gnews_kensetsu_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "戸田建設／都内で土木技術研究発表会開く／ＡＩ活用推進テーマに",
-   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5meWRfVVdpcGtoOUdkRHV3SURLaUVWWDdEQ0t1YUtwaGk1M0VucloyY0hRU0k4WFR5UHZiWFBTUHhIczZfY3lZ?oc=5",
-   "published": "2026-12-28T06:58+00:00",
-   "published_jst": "2026-12-28 15:58",
-   "summary": "",
    "ai_related": true
   },
   {
@@ -289,15 +314,15 @@
    "ai_related": true
   },
   {
-   "id": "7bc5a1cecc71",
-   "source": "新建ハウジング",
-   "source_id": "gnews_kensetsu_ai",
+   "id": "b597cac117ad",
+   "source": "毎日新聞",
+   "source_id": "gnews_sekisan_ai",
    "category": "construction_japan",
    "lang": "ja",
-   "title": "大和ハウスとソフトバンク、建設業特化のフィジカルAI開発で協業",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBLaTZiUmdBTG9rODd2QTUtd0dqZXhSSnI5dUVqMnYtRjdwZ05fbmRqM3pZa1M0OHBKQlktNUtFaWx2MG9va3dGMTNzbWZyWThMeXc?oc=5",
-   "published": "2026-12-28T04:15+00:00",
-   "published_jst": "2026-12-28 13:15",
+   "title": "『社長がいなくても続く会社』をAIでつくる――LIFEFUND白都卓磨が219の経営数字の『正本化』を紹介、第7回 建築AI経営研究会に約160名が申込（PR TIMES）",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1pVENVUm9xYUFTQUY5RmNaNkFvQllMdFM0aFRNbkpLQXlJQlBuTWxjc0lHU0Q3THlGUC1CRlhyOEJ3MkdNTWFxOHdta2JrRjBGdE9qQXNHeVJwVUNDQVg1S3JuMDBmRUUz?oc=5",
+   "published": "2026-12-28T04:23+00:00",
+   "published_jst": "2026-12-28 13:23",
    "summary": "",
    "ai_related": false
   },
@@ -328,32 +353,6 @@
    "ai_related": false
   },
   {
-   "id": "a4f19a4f26cd",
-   "source": "徳島新聞デジタル",
-   "source_id": "gnews_kensetsu_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "亀井組(鳴門市) イチゴ栽培にＡＩ活用 農業に参入、耕作放棄地を建設技術で再生",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE42cFRPVTBVMXNNM0FKd09ya0lKSFZjN241bmFXZlg0ZzdPRWJ4X0JhdDcwSXlpLWEwczRHOUpDUlBGa1BnYlpGaHBuYmh3S3E4dWRaV2FB?oc=5",
-   "published": "2026-12-28T03:00+00:00",
-   "published_jst": "2026-12-28 12:00",
-   "summary": "",
-   "ai_related": true
-  },
-  {
-   "id": "5db0bf50b8b6",
-   "source": "朝鮮日報",
-   "source_id": "gnews_kensetsu_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "データセンター建設差し止め求め、日本で初の住民訴訟",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZm0wckhVd1FHWnhmVm1DZTFwandneFdMTzdxR2xHcU4wX1JNY2lxWmtXRW1XanZNSWNXOWw5T1ZVUC1mWTAxMEFiVEIwVTFYc2VXRG9MX3JPMVlLSkVVLUFGYTYxbllmUVN5RDQ1Ym5wSUtwY0pYd2p4UDBocUdFNUJtONIBfEFVX3lxTE94R1JCTTNDUlJUUXk1YWFKZ1VyLUdaQmNmbDQxVTRmU0tLaTlRZUFDWmhGM1hVRzZvZlhhaHNMTmhacGtMMDdmd2tCeXhReTFWMmJRQnl5S1Q1UnU3ZDlOUXdvU1R5Q1B1bEVRc09vNmlMdHZudTNPWGVtcGs?oc=5",
-   "published": "2026-12-28T02:55+00:00",
-   "published_jst": "2026-12-28 11:55",
-   "summary": "",
-   "ai_related": false
-  },
-  {
    "id": "c30bbc4783fd",
    "source": "GIGAZINE",
    "source_id": "gigazine",
@@ -376,23 +375,10 @@
    "url": "https://twitter.com/addyosmani/status/2137276318526148657",
    "published": "2026-12-28T02:32+00:00",
    "published_jst": "2026-12-28 11:32",
-   "summary": "Article URL: https://twitter.com/addyosmani/status/2137276318526148657 Comments URL: https://news.ycombinator.com/item?id=51080837 Points: 1587 # Comments: 451",
+   "summary": "Article URL: https://twitter.com/addyosmani/status/2137276318526148657 Comments URL: https://news.ycombinator.com/item?id=51080837 Points: 1682 # Comments: 469",
    "ai_related": true,
    "title_ja": "Anthropic技術者、Claude Desktopへのトロイの木馬の仕込みを認める",
    "summary_ja": "AnthropicのエンジニアがClaude Desktopにトロイの木馬を仕込んだことを確認したと発言し、議論を呼んでいる。"
-  },
-  {
-   "id": "0cce6b199484",
-   "source": "ライブドアニュース",
-   "source_id": "gnews_kensetsu_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "建設コンサルタント・設計事務所向けのAI導入支援「建設コンサルタントAI（KENCON AI）」の提供を開始 (2026年12月28日掲載)",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA2UEk2Y29NdkxoSldJbXc5cV9xVkNjRk5KOEliQ2FmRTdqSU55M05BYUx6WHVoUFRxMDdiR2IwbEg5b01DZm1GVW9XVllxT2xQdW5GaktaR3Q2T1A5ekgtVVdR?oc=5",
-   "published": "2026-12-28T02:27+00:00",
-   "published_jst": "2026-12-28 11:27",
-   "summary": "",
-   "ai_related": true
   },
   {
    "id": "100eb53aabb0",
@@ -434,32 +420,6 @@
    "ai_related": true
   },
   {
-   "id": "ae696ae4b540",
-   "source": "毎日新聞",
-   "source_id": "gnews_kensetsu_dx",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "建設コンサルタント・設計事務所向けのAI導入支援「建設コンサルタントAI（KENCON AI）」の提供を開始（PR TIMES）",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1oZmUzbFF4bDliUGJIU1VGekVTejZGMjQ0dnZHU1lxbDVrWEx5WnV0Z3kzVTNpSm1Cc0lqbk5EQkg2c3dOUFZzU3EtQjNJdmJrREpobXJnXzBJTi1fQmdrVHJJd3QzZWpW?oc=5",
-   "published": "2026-12-28T01:53+00:00",
-   "published_jst": "2026-12-28 10:53",
-   "summary": "",
-   "ai_related": true
-  },
-  {
-   "id": "60d75b47bf10",
-   "source": "게임메카",
-   "source_id": "gnews_kensetsu_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "AIデータセンターを建設し運営して住民と交渉するタイクーンが発売",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBBOXVveHZMOUR6a2UyRE84WFlTMEU4dS1FTlJ5ZjlybEh5VjlOdUhWekxlZFRNeWV5Ql85TnZ5QzQyM3dQY2xUQXRXRE9pQ0NYTVM2NmlaMGtQVGtK?oc=5",
-   "published": "2026-12-28T01:49+00:00",
-   "published_jst": "2026-12-28 10:49",
-   "summary": "",
-   "ai_related": false
-  },
-  {
    "id": "4491deba0ffc",
    "source": "ITmedia AI+",
    "source_id": "itmedia_ai",
@@ -470,19 +430,6 @@
    "published": "2026-12-28T01:26+00:00",
    "published_jst": "2026-12-28 10:26",
    "summary": "「これは、AIエージェント同士の“ダダ漏れ”Facebookだ」",
-   "ai_related": true
-  },
-  {
-   "id": "3b4042dc9bae",
-   "source": "AIsmiley",
-   "source_id": "gnews_kensetsu_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "ドーナッツロボティクス、西松建設と資本業務提携。建設現場向けフィジカルAIモデルを共同開発",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9faUM2WXA1ZEMzQ3JfLTRjQm9RSGZhU0Nfby1tWnlkaWl6ak8tN1ZvTi10QkFnZUx1bjZ2aUVKMGRfOG12NjYxblo4QlBJYzBRYnpUMmw1RGhhX2VqcmJ4dTdfZWdqbE5PeUE3c2hCcVE0SWE5ZlVaWA?oc=5",
-   "published": "2026-12-28T01:01+00:00",
-   "published_jst": "2026-12-28 10:01",
-   "summary": "",
    "ai_related": true
   },
   {
@@ -499,28 +446,15 @@
    "ai_related": false
   },
   {
-   "id": "ddbcf6bfae95",
-   "source": "産経ニュース",
-   "source_id": "gnews_kensetsu_ai",
+   "id": "1a8a07603336",
+   "source": "Infoseek",
+   "source_id": "gnews_sekokan_ai",
    "category": "construction_japan",
    "lang": "ja",
-   "title": "建設コンサルタント・設計事務所向けのAI導入支援「建設コンサルタントAI（KENCON AI）」の提供を開始",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1LRzViX0JONVFnRlhmRFRMekxoOGlPZ3RlNVBBQUVHd1NNX2FnQzN5ZGhDUndxZzF6WkplU3ctSDRWMnF2NFZfeVVDM3VuSmRTT1Q5QUtaZGpLbm13b3c0N25MUVFFd2JoR044dDlLV1NydlJfNkJnb2cyVQ?oc=5",
-   "published": "2026-12-28T01:00+00:00",
-   "published_jst": "2026-12-28 10:00",
-   "summary": "",
-   "ai_related": true
-  },
-  {
-   "id": "3dc3077d121e",
-   "source": "Dellows News",
-   "source_id": "gnews_kensetsu_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "サファリテック、建設コンサルタント向けAI導入支援を開始",
-   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1iNmxTUlhoVnpjUTk5OTJKXzl2TFB2SjNkcTJoNHYwMUg2TWV3VWlZU2sweFFYX282MFFLaXBDMUdfRWVNYXRV?oc=5",
-   "published": "2026-12-28T01:00+00:00",
-   "published_jst": "2026-12-28 10:00",
+   "title": "元・現場監督の女性社員がAIで土木施工管理の学習ゲームを開発。人手不足に挑む地方建設業の若手育成",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9oX0dsbkpDUEctdXdpQk1fWFZmeE80anY1WEhiUGRwSk9aZFZFTl9DVkpwU2RWb00zNzhCUWluNzJtU1c1U3hHVnZkWFNncmhrR2JkWUM4NFdrVTk5TXFPRGtGMlB5bVRWNUdET1N3Sm5odw?oc=5",
+   "published": "2026-12-28T00:50+00:00",
+   "published_jst": "2026-12-28 09:50",
    "summary": "",
    "ai_related": false
   },
@@ -534,19 +468,6 @@
    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9YUWlXNjZaeWtIeXQtQ0dENmhtRzFhY2hzUnNVbF9LYm5KMkR3UkZicUt5RE4xU0NCc2xZR3RSS0l5RllfbEQ4?oc=5",
    "published": "2026-12-28T00:50+00:00",
    "published_jst": "2026-12-28 09:50",
-   "summary": "",
-   "ai_related": false
-  },
-  {
-   "id": "f5dd246ba887",
-   "source": "Vietnam.vn",
-   "source_id": "gnews_kensetsu_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "イスラエルは、国立フォトニクスチップセンターの建設に6700万ドルを投資する。",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSlVWN1RRYllVd2V3aWppQUo4eGtNbHl1dlRNN3VwRGo2bDFJV0FYVnp5TmxlQlJBT1VadDNxUXVxdWVXNm5xelhyUU9jNjFLNTV4RGVzeTJxZjBhRlZfbHFoM285elVjb1NnaWFfZzExTnJsTW92dE9Wcjd4RlJLakZveGZvNGU0ZlptOWNfc2tSdzA?oc=5",
-   "published": "2026-12-28T00:40+00:00",
-   "published_jst": "2026-12-28 09:40",
    "summary": "",
    "ai_related": false
   },
@@ -566,7 +487,7 @@
   {
    "id": "b202760138cd",
    "source": "PR TIMES",
-   "source_id": "gnews_kensetsu_ai",
+   "source_id": "gnews_sekisan_ai",
    "category": "construction_japan",
    "lang": "ja",
    "title": "「おすすめの工務店どこ？」とお客様がAIに聞く時代へ。LIFEFUNDが社内AI浸透の手順を「工務店未来フェス2026」で公開",
@@ -579,7 +500,7 @@
   {
    "id": "6788f7db5cc6",
    "source": "Dellows News",
-   "source_id": "gnews_kensetsu_ai",
+   "source_id": "gnews_bim_ai",
    "category": "construction_japan",
    "lang": "ja",
    "title": "高知県立林業大学校、木造建築のオンライン講座第3回を開催",
@@ -590,17 +511,17 @@
    "ai_related": false
   },
   {
-   "id": "4dfe6ca637b3",
-   "source": "デジコン",
-   "source_id": "gnews_kensetsu_ai",
+   "id": "f85d6d4c9986",
+   "source": "Dellows News",
+   "source_id": "gnews_bim_ai",
    "category": "construction_japan",
    "lang": "ja",
-   "title": "AIの時代に、身体で働く人の技術と誇りを。アシックス、ドキュメンタリー「現場アスリート 密着したら、凄かった。」Season2を公開",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBsNDVUVE1iU1A4bk9vMzc1X2dmWG4xMmJtQnhNS3poMlluS01YQmd5VHkxQm5Pb04zT2pXLXRpVWc4N3pid1ZrcThYWm8zdVBfUmNR?oc=5",
-   "published": "2026-12-27T23:03+00:00",
-   "published_jst": "2026-12-28 08:03",
+   "title": "阪神高速グループ3社の維持管理BIM「HEXA-BIM」導入事例",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5CbTNxUFhJRzFxUWw3bjNYOFdGbmxfRjNLVVhfZExyTVU3eElkaDd5T2w4R1l5R19EcjR1azBCcy1RZzlrNUVr?oc=5",
+   "published": "2026-12-27T23:37+00:00",
+   "published_jst": "2026-12-28 08:37",
    "summary": "",
-   "ai_related": false
+   "ai_related": true
   },
   {
    "id": "d1c38ee88502",
@@ -665,19 +586,6 @@
    "published": "2026-12-27T22:58+00:00",
    "published_jst": "2026-12-28 07:58",
    "summary": "Google DeepMindは、広く使われている暗号技術の安全性を低下させる目的での「Gemini」利用を明示的に禁止する方針を発表した。最新モデル「Carbon」「Neon」には専用の安全対策を導入済みだ。耐量子暗号（PQC）への移行や学習など正当な利用は維持しつつ、誤拒否の低減に向け精度向上を続ける。",
-   "ai_related": true
-  },
-  {
-   "id": "d65f3f6abfc9",
-   "source": "Dosya Haber",
-   "source_id": "gnews_kensetsu_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "IT人材ゼロからアプリ3000個、老舗建設会社が全員DXに成功した理由",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB6dUo4M0o2X3BGbURFMkM3LWpfeUNQclJ3Z01IYXI3NE1MdVZYMENiYWpQMlF4QkhUaTJrOExnVnYzekVpdHpLOWxmdDNKb0tDTi1mSlo0SVJ4eUlHUUFxM1dsdzNBaFpFQWNUMw?oc=5",
-   "published": "2026-12-27T22:48+00:00",
-   "published_jst": "2026-12-28 07:48",
-   "summary": "",
    "ai_related": true
   },
   {
@@ -969,19 +877,6 @@
    "ai_related": false
   },
   {
-   "id": "a3722a0c9670",
-   "source": "Dellows News",
-   "source_id": "gnews_kensetsu_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "大和インフラロボティクス、国交省のフィジカルAI活用推進コンソーシアムに参画",
-   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE11S3BlRlQxdlZHNy1pZnMwNHItVjJST1BmQ1BzdXNCNWMxUWZfZDVsR2ZPdHpwNEktWjV1c2VmXzJOdm9tZkJF?oc=5",
-   "published": "2026-12-27T20:30+00:00",
-   "published_jst": "2026-12-28 05:30",
-   "summary": "",
-   "ai_related": false
-  },
-  {
    "id": "cc4276864d87",
    "source": "建設通信新聞",
    "source_id": "kensetsunews",
@@ -1025,32 +920,6 @@
    "summary_ja": "Google Deepmindは最新のGeminiモデルに新機能を追加し、利用規約を改定すると発表した。AIによる広く使われる暗号方式への攻撃リスク増大に対応するものだ。"
   },
   {
-   "id": "5dfe21911d1e",
-   "source": "Dellows News",
-   "source_id": "gnews_kensetsu_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "コプロス専務が山口大学などで建設会社のDXを講義",
-   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5tT1duclJtR2lpNEpYRGVIRW1GNnFxU2RoQ0ZzMUZyMjNDTHVDQy02Tm5iek1zQldYOUxQclh5VGJfTXd3ck1Z?oc=5",
-   "published": "2026-12-27T18:15+00:00",
-   "published_jst": "2026-12-28 03:15",
-   "summary": "",
-   "ai_related": true
-  },
-  {
-   "id": "98f423a543e4",
-   "source": "Dellows News",
-   "source_id": "gnews_kensetsu_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "採用応募単価、建設は9,411円 AI導入支援会社が集計",
-   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1xT21MdHNpdGFuRTV4aS01RnhIZUh0NzVHT0FoS2lrMUU1V0R0N1VRd0Z1d1NCODlFUjdQOVFaS0UxallQeXZn?oc=5",
-   "published": "2026-12-27T17:58+00:00",
-   "published_jst": "2026-12-28 02:58",
-   "summary": "",
-   "ai_related": false
-  },
-  {
    "id": "27efa4f483e1",
    "source": "TechCrunch AI",
    "source_id": "techcrunch_ai",
@@ -1079,19 +948,6 @@
    "ai_related": true
   },
   {
-   "id": "ad042559a25b",
-   "source": "조선일보",
-   "source_id": "gnews_kensetsu_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "競争力はAI…専用データセンター建設急ぐ防衛関連企業",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMlVoT0ZINGNvR1ZaYWt4aElBWlpXX0N5S0R0eGJIbm00MFlLMWZCTnNGeFAzeWZNeE9wQi1XTnFaUlVyek04Mk9DNWNGdEtRTWNlMEpvbFNaemZkRThXUDZxSFpqZmZtOTZmRXJLY3phTG9VTGd3T0YxWldULWtsMg?oc=5",
-   "published": "2026-12-27T15:33+00:00",
-   "published_jst": "2026-12-28 00:33",
-   "summary": "",
-   "ai_related": false
-  },
-  {
    "id": "b5d6cc4248eb",
    "source": "The Decoder",
    "source_id": "the_decoder",
@@ -1116,25 +972,10 @@
    "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
    "published": "2026-12-27T15:05+00:00",
    "published_jst": "2026-12-28 00:05",
-   "summary": "Article URL: https://events.ccc.de/congress/2026/infos/startpage.html Comments URL: https://news.ycombinator.com/item?id=51074580 Points: 278 # Comments: 130",
+   "summary": "Article URL: https://events.ccc.de/congress/2026/infos/startpage.html Comments URL: https://news.ycombinator.com/item?id=51074580 Points: 279 # Comments: 130",
    "ai_related": true,
    "title_ja": "Model_Citizens：第40回カオス通信会議を開催",
    "summary_ja": "第40回カオス通信会議（37C3）のイベント情報ページおよびHacker Newsの議論スレッドへのリンク情報を掲載。"
-  },
-  {
-   "id": "7ae5d5093d75",
-   "source": "Google DeepMind Blog",
-   "source_id": "deepmind",
-   "category": "ai_global",
-   "lang": "en",
-   "title": "Dedicated cryptanalysis safeguards for Gemini",
-   "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-   "published": "2026-12-27T14:50+00:00",
-   "published_jst": "2026-12-27 23:50",
-   "summary": "",
-   "ai_related": true,
-   "title_ja": "Gemini向けの専用暗号解読保護策",
-   "summary_ja": "GoogleのAIモデル「Gemini」における暗号解読の安全性を高めるための専用保護策について解説する。"
   },
   {
    "id": "52b431f486e5",
@@ -1161,7 +1002,7 @@
    "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
    "published": "2026-12-27T13:29+00:00",
    "published_jst": "2026-12-27 22:29",
-   "summary": "Article URL: https://epoch.ai/data-insights/nvidia-euv-capacity-share Comments URL: https://news.ycombinator.com/item?id=51073598 Points: 411 # Comments: 321",
+   "summary": "Article URL: https://epoch.ai/data-insights/nvidia-euv-capacity-share Comments URL: https://news.ycombinator.com/item?id=51073598 Points: 412 # Comments: 323",
    "ai_related": true,
    "title_ja": "NvidiaのAIチップ、世界のEUV能力の6〜9%を消費",
    "summary_ja": "NvidiaのAIチップ製造におけるEUV露光装置の容量シェアが、2023年の1%から6〜9%へと大幅に拡大していることがデータ分析で明らかになった。"
@@ -1283,61 +1124,9 @@
    "ai_related": true
   },
   {
-   "id": "50fe8a453a6d",
-   "source": "山陽新聞",
-   "source_id": "gnews_kensetsu_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "ＡＩデータセンター建設促進へ 首相に規制見直しを答申",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1MR2RaQWhJUjl4QjRVblR4aGNhMHBYMkF6TkV1STdsZzFJZmFUSzZpXzlFWVVJYnZLRTNmQlR3aWNrVXIyX3VXb1dGNjNTNHEwckVkYVRFSTBFblltTC1kTGUtaw?oc=5",
-   "published": "2026-12-27T07:57+00:00",
-   "published_jst": "2026-12-27 16:57",
-   "summary": "",
-   "ai_related": true
-  },
-  {
-   "id": "ac80fe2c2940",
-   "source": "조선일보",
-   "source_id": "gnews_kensetsu_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "米国に続き日本でも「データセンター対立」…東京住民、初の建設中止訴訟",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdFRrVW5ZWjFLVEl6WHFVQ2UtckNObFR5N09oYm9uRkVKNENyVnNRb1BYRHhnRzlkMEdOZjBURnBZUzg1TFZtdjVBSUFCZDVHWmpWczlxLTE4NmU2dzZ6NGZmZXFIRXhMbXVwLWhPcC0zSk14Z0dQZ0d6OWRTNTVZMg?oc=5",
-   "published": "2026-12-27T06:29+00:00",
-   "published_jst": "2026-12-27 15:29",
-   "summary": "",
-   "ai_related": false
-  },
-  {
-   "id": "951f9b9e9557",
-   "source": "GIGAZINE",
-   "source_id": "gigazine",
-   "category": "ai_japan",
-   "lang": "ja",
-   "title": "AIエージェント向けにヘッドレスBlenderを代替可能な「Sculta」、ネイティブ版で約1.7MB・WASM版で約0.8MBのRust製ヘッドレス3D多面体モデリングエンジン",
-   "url": "https://gigazine.net/news/20261227-sculta/",
-   "published": "2026-12-27T06:00+00:00",
-   "published_jst": "2026-12-27 15:00",
-   "summary": "「Sculta」はAIエージェント向けに設計された軽量かつ高機能な純粋Rust製3D多面体モデリングエンジンです。ネイティブ版で約1.7MB、WASM版なら約0.8MBというコンパクトなサイズながら、ヘッドレスBlenderの代替として3Dメッシュモデリング・ブーリアン演算・スタジオプレビューワークフローを、宣言型のパイプ言語・セマンティックセレクター・厳格なマニフォールドCSGブーリアン・トランザクショナルスナップショット・内蔵ゼロGPUスタジオレンダラーで置き換えます。 続きを読む...",
-   "ai_related": true
-  },
-  {
-   "id": "1386f1736fca",
-   "source": "조선일보",
-   "source_id": "gnews_kensetsu_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "GPUより得るのが難しい住民同意…データセンター建設に「年俸4億ウォン」説得専門家",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOU0tFdXV2ZnRlSk9BMy1lS25TMlAzUVRIbTEyN1hqcmo1eEhzVXhMamRtWDhLQjh0Q2Y1T19uWWVkeFd3aFJMZW1PMjVUeC1fV1ZkUXExWUdLcHZrTXRwZnNNZkttVy05OWNvcUlkVWI5QzFwNUJ2aG5zNWJNNGR5RQ?oc=5",
-   "published": "2026-12-27T04:52+00:00",
-   "published_jst": "2026-12-27 13:52",
-   "summary": "",
-   "ai_related": false
-  },
-  {
    "id": "a309172ab753",
    "source": "PR TIMES",
-   "source_id": "gnews_kensetsu_ai",
+   "source_id": "gnews_sekisan_ai",
    "category": "construction_japan",
    "lang": "ja",
    "title": "約20ページの見積書をAIが約1分で読み取り――CONOC×LIFEFUND、工務店の見積もりAI化を実演",
@@ -1400,19 +1189,6 @@
    "ai_related": false
   },
   {
-   "id": "0637923cf03d",
-   "source": "news.lavx.hu",
-   "source_id": "gnews_kensetsu_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "ジョージア州の住宅所有者、データセンター建設のための土地収用で自宅を失う",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbTZyX1lteTlTWk1qRXF6cXlvY25wcGd4WVpvalZlZUpGdEtrNk9nbUxmbW84VVJiSWVOYnJkZjNFcC1qeHlkWUhEVUxRX3BORUhfMW9ZRzIyRzlJbmQtbk9kLVVHTGxjeHhnRmdKTlRtT19Fc2FBWUVRQnkzR2xXVG9IQUxCZ2ZlSG52dklFaU5MemE0UE45RFFOVzhYU0JFUDFjWC1YOU93RW5ha1l4Y2U3bWtwR3FQYThKVVg2OER3dw?oc=5",
-   "published": "2026-12-26T22:00+00:00",
-   "published_jst": "2026-12-27 07:00",
-   "summary": "",
-   "ai_related": false
-  },
-  {
    "id": "1088c21ad796",
    "source": "TechCrunch AI",
    "source_id": "techcrunch_ai",
@@ -1426,21 +1202,6 @@
    "ai_related": true,
    "title_ja": "北朝鮮の暗号資産ハッキング、AIとソーシャルエンジニアリングを活用か",
    "summary_ja": "バイナンスが数日間の出金停止に追い込まれる前に、北朝鮮のハッカーが同社の従業員少なくとも5人のパソコンを侵害していたことが報じられた。"
-  },
-  {
-   "id": "506c9be76b2e",
-   "source": "The Decoder",
-   "source_id": "the_decoder",
-   "category": "ai_global",
-   "lang": "en",
-   "title": "Anthropic's internal \"Model 7\" can solve complex problems without showing its work",
-   "url": "https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/",
-   "published": "2026-12-26T19:10+00:00",
-   "published_jst": "2026-12-27 04:10",
-   "summary": "Anthropic's unreleased Model 7 solves tough math problems without spelling out its reasoning and can even write attack code in fewer than 320 characters. Its ability to do so much \"in its head\" could make AI systems much harder to monitor. In a study by METR, the model also saw through about half of",
-   "ai_related": true,
-   "title_ja": "Anthropicの未公開AI、思考プロセスなしで難問を解決",
-   "summary_ja": "Anthropicの「Model 7」は、推論過程を示さずに高難度の数学問題や攻撃コードを生成できる。AIの内部処理能力向上により、システム全体の安全評価に影響を与える可能性がある。"
   },
   {
    "id": "a2c63a5590a1",
