@@ -1,39 +1,143 @@
 {
- "generated_at": "2026-12-28T03:22+00:00",
- "generated_at_jst": "2026-12-28 12:22",
+ "generated_at": "2026-12-28T06:22+00:00",
+ "generated_at_jst": "2026-12-28 15:22",
  "window_hours": 48,
  "counts": {
+  "ai_japan": 30,
   "construction_japan": 40,
-  "ai_japan": 27,
   "ai_global": 23
  },
  "errors": [
-  {
-   "feed": "deepmind",
-   "error": "ParseError: not well-formed (invalid token): line 1, column 0"
-  },
   {
    "feed": "venturebeat_ai",
    "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
-   "feed": "sekokan_navi",
-   "error": "TimeoutError: The read operation timed out"
+   "feed": "buildapp",
+   "error": "URLError: <urlopen error timed out>"
+  },
+  {
+   "feed": "gnews_bim_ai",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   }
  ],
  "items": [
   {
-   "id": "248a1b98921e",
-   "source": "BuildApp News",
-   "source_id": "buildapp",
+   "id": "6a594d841ca2",
+   "source": "GIGAZINE",
+   "source_id": "gigazine",
+   "category": "ai_japan",
+   "lang": "ja",
+   "title": "Claude Opusが勝手に科学データセットからタンパク質配列を削除していたことが発覚、GPT 6.3 Astraでも同様の事例",
+   "url": "https://gigazine.net/news/20261228-claude-opus-silently-removing-scientific-data/",
+   "published": "2026-12-28T06:00+00:00",
+   "published_jst": "2026-12-28 15:00",
+   "summary": "近年はAIが科学研究にも広く活用されていますが、誰もが手軽にAIにアクセスできる状態が生物兵器開発やサイバー攻撃のリスクを高めているとの懸念もあります。そのためAnthropicなどのAI開発企業は生物学関連の能力を制限していますが、「正当な科学研究に使っていたClaude Opusがデータセットからタンパク質配列を無断で削除した」と指摘する声が上がりました。 続きを読む...",
+   "ai_related": true
+  },
+  {
+   "id": "7114e3813ca0",
+   "source": "Dellows News",
+   "source_id": "gnews_sekisan_ai",
    "category": "construction_japan",
    "lang": "ja",
-   "title": "国土交通省、2026年11月の住宅着工戸数は前年同月比4.9％増、貸家と分譲住宅が増加",
-   "url": "https://news.build-app.jp/article/44900",
-   "published": "2026-12-28T03:00+00:00",
-   "published_jst": "2026-12-28 12:00",
-   "summary": "国土交通省は2026年12月25日、11月分の建築着工統計調査を政府統計の総合窓口「e-Stat」で公表しました。新しく着工した住宅は、持家...",
+   "title": "NOTA株式会社、施工事業を本格始動 新卒採用も開始",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBIcWc3SFNwVHVUZ3c5YUdES3o0OUpfcmdUU2xYc043SWRlWmZhMm1TempZb2tSX1dYVURRT1hvMlBHYVd4dWY0?oc=5",
+   "published": "2026-12-28T05:35+00:00",
+   "published_jst": "2026-12-28 14:35",
+   "summary": "",
    "ai_related": false
+  },
+  {
+   "id": "9287c9675873",
+   "source": "ITmedia AI+",
+   "source_id": "itmedia_ai",
+   "category": "ai_japan",
+   "lang": "ja",
+   "title": "履歴書100通に1通「AIだけが読める文字」 20万件調査でわかった“就活ハック”の手口 米研究",
+   "url": "https://www.itmedia.co.jp/news/article/2612/27/2000004423/",
+   "published": "2026-12-28T05:05+00:00",
+   "published_jst": "2026-12-28 14:05",
+   "summary": "米ノースカロライナ大学チャペルヒル校、米デューク大学、米UCバークレーなどに所属する研究者らがセキュリティ分野の国際会議「USENIX Security Symposium 2026」で発表した論文「Measuring Real-World Prompt Injection Attacks in LLM-based Resume Screening」は、AIをだます隠し文字入りの履歴書が現実の就職活動でどれほどまん延しているかを調査した研究報告だ。",
+   "ai_related": true
+  },
+  {
+   "id": "be65620f0a6a",
+   "source": "GIGAZINE",
+   "source_id": "gigazine",
+   "category": "ai_japan",
+   "lang": "ja",
+   "title": "AIエージェントの問題解決能力をテストする「ARC-AGI-3」の結果が3月時点では0.5％しかなかったのに「GPT-6 Astra」で99.9％へと急上昇",
+   "url": "https://gigazine.net/news/20261228-arc-agi-3/",
+   "published": "2026-12-28T04:40+00:00",
+   "published_jst": "2026-12-28 13:40",
+   "summary": "Googleの元研究員でAIの研究を先導してきたフランソワ・ショレ氏が開発したAIベンチマーク「ARC-AGI-3」は、2026年3月に発表された時点では全てのゲームを人間は100％クリアできたにもかかわらず、AIは1％未満とかなり低いスコアを記録していました。しかし、9月初旬にはAIの最高スコアが30％まで上昇、OpenAIが「GPT-6 Astra」を公開した際にはARC-AGI-3で99.9％を達成したことも発表され、他モデルも相次いで高スコアを出すようになりました。このようにARC-AGI-3のAIによるスコアが急上昇した理由について、専門家が解説しています。 続きを読む...",
+   "ai_related": true
+  },
+  {
+   "id": "b597cac117ad",
+   "source": "毎日新聞",
+   "source_id": "gnews_sekisan_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "『社長がいなくても続く会社』をAIでつくる――LIFEFUND白都卓磨が219の経営数字の『正本化』を紹介、第7回 建築AI経営研究会に約160名が申込（PR TIMES）",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1pVENVUm9xYUFTQUY5RmNaNkFvQllMdFM0aFRNbkpLQXlJQlBuTWxjc0lHU0Q3THlGUC1CRlhyOEJ3MkdNTWFxOHdta2JrRjBGdE9qQXNHeVJwVUNDQVg1S3JuMDBmRUUz?oc=5",
+   "published": "2026-12-28T04:23+00:00",
+   "published_jst": "2026-12-28 13:23",
+   "summary": "",
+   "ai_related": false
+  },
+  {
+   "id": "7bc5a1cecc71",
+   "source": "新建ハウジング",
+   "source_id": "gnews_kensetsu_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "大和ハウスとソフトバンク、建設業特化のフィジカルAI開発で協業",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBLaTZiUmdBTG9rODd2QTUtd0dqZXhSSnI5dUVqMnYtRjdwZ05fbmRqM3pZa1M0OHBKQlktNUtFaWx2MG9va3dGMTNzbWZyWThMeXc?oc=5",
+   "published": "2026-12-28T04:15+00:00",
+   "published_jst": "2026-12-28 13:15",
+   "summary": "",
+   "ai_related": false
+  },
+  {
+   "id": "f1c61c2b6454",
+   "source": "Infoseek",
+   "source_id": "gnews_kensetsu_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "『社長がいなくても続く会社』をAIでつくる――LIFEFUND白都卓磨が219の経営数字の『正本化』を紹介、第7回 建築AI経営研究会に約160名が申込",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1iN3R0aGR4b2pvQlVVNUpqYkV5NWpteE1RRG1wNDVKYVp2c0liVFd3SzBlN042RnYtNVVHWGg3TnNqWEpsM3VDY3BXcXl6cGg4c2ItVE5RR3RFVjFxRkNCblM3RzZOM1Q3MjExd0J5cnE5dw?oc=5",
+   "published": "2026-12-28T04:00+00:00",
+   "published_jst": "2026-12-28 13:00",
+   "summary": "",
+   "ai_related": false
+  },
+  {
+   "id": "5194833e9321",
+   "source": "Dellows News",
+   "source_id": "gnews_kensetsu_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "建築AI経営研究会、第7回「経営計画×AI」を開催",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1OUG43NlhKTjg3X2haUTJSREdlQV9LWGs4QkhOOVlaVjVMZnhoSjd4Q3JPSGtuS1NSdUlpcWxlVE1GNTBnaVhR?oc=5",
+   "published": "2026-12-28T04:00+00:00",
+   "published_jst": "2026-12-28 13:00",
+   "summary": "",
+   "ai_related": true
+  },
+  {
+   "id": "55c256f0ebd5",
+   "source": "GIGAZINE",
+   "source_id": "gigazine",
+   "category": "ai_japan",
+   "lang": "ja",
+   "title": "GoogleのGemini CarbonとNeonが暗号技術解読に利用されるのを防ぐための保護策を導入へ、ポリシーで明示的に禁止",
+   "url": "https://gigazine.net/news/20261228-google-cryptanalysis-safeguards-gemini/",
+   "published": "2026-12-28T03:40+00:00",
+   "published_jst": "2026-12-28 12:40",
+   "summary": "AIで既存の暗号技術を破ろうとする試みを防止するため、GoogleがGeminiの最新モデルを暗号技術解読に利用できなくする保護策を導入したことを明らかにしました。 続きを読む...",
+   "ai_related": true
   },
   {
    "id": "a4f19a4f26cd",
@@ -62,17 +166,19 @@
    "ai_related": true
   },
   {
-   "id": "522784e822cb",
+   "id": "5837efec41d7",
    "source": "Hacker News (150pt+)",
    "source_id": "hn_top",
    "category": "ai_global",
    "lang": "en",
-   "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
-   "url": "https://news.ycombinator.com/item?id=51080871",
-   "published": "2026-12-28T02:37+00:00",
-   "published_jst": "2026-12-28 11:37",
-   "summary": "Already flagged: https://news.ycombinator.com/item?id=51079241 https://news.ycombinator.com/item?id=51080089 Currently being processed: https://news.ycombinator.com/item?id=51079731 (was briefly on the frontpage for 15 minutes) Comments URL: https://news.ycombinator.com/item?id=51080871 Points: 225 ",
-   "ai_related": true
+   "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+   "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+   "published": "2026-12-28T02:32+00:00",
+   "published_jst": "2026-12-28 11:32",
+   "summary": "Article URL: https://twitter.com/addyosmani/status/2137276318526148657 Comments URL: https://news.ycombinator.com/item?id=51080837 Points: 792 # Comments: 216",
+   "ai_related": true,
+   "title_ja": "Anthropic技術者、Claude Desktopへのトロイの木馬の仕込みを認める",
+   "summary_ja": "AnthropicのエンジニアがClaude Desktopにトロイの木馬を仕込んだことを確認したと発言し、議論を呼んでいる。"
   },
   {
    "id": "0cce6b199484",
@@ -86,6 +192,19 @@
    "published_jst": "2026-12-28 11:27",
    "summary": "",
    "ai_related": true
+  },
+  {
+   "id": "5db0bf50b8b6",
+   "source": "朝鮮日報",
+   "source_id": "gnews_kensetsu_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "データセンター建設差し止め求め、日本で初の住民訴訟",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZm0wckhVd1FHWnhmVm1DZTFwandneFdMTzdxR2xHcU4wX1JNY2lxWmtXRW1XanZNSWNXOWw5T1ZVUC1mWTAxMEFiVEIwVTFYc2VXRG9MX3JPMVlLSkVVLUFGYTYxbllmUVN5RDQ1Ym5wSUtwY0pYd2p4UDBocUdFNUJtONIBfEFVX3lxTE94R1JCTTNDUlJUUXk1YWFKZ1VyLUdaQmNmbDQxVTRmU0tLaTlRZUFDWmhGM1hVRzZvZlhhaHNMTmhacGtMMDdmd2tCeXhReTFWMmJRQnl5S1Q1UnU3ZDlOUXdvU1R5Q1B1bEVRc09vNmlMdHZudTNPWGVtcGs?oc=5",
+   "published": "2026-12-28T02:20+00:00",
+   "published_jst": "2026-12-28 11:20",
+   "summary": "",
+   "ai_related": false
   },
   {
    "id": "100eb53aabb0",
@@ -153,6 +272,19 @@
    "ai_related": true
   },
   {
+   "id": "9158a445650c",
+   "source": "Infoseek",
+   "source_id": "gnews_kensetsu_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "「おすすめの工務店どこ？」とお客様がAIに聞く時代へ。LIFEFUNDが社内AI浸透の手順を「工務店未来フェス2026」で公開",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBSY1FBX21ic2YwcjFXVUp1a204Y21hQk5mSmVZNTg1ekpLelJFX1o3QlRSQ3lkMDBtWGlTU0NhRE9PREZkSjVnUmFhclhpOFo2ckpTYlc1alJtdDVIam50enJ0OEtiTTh3dTEtd0tYdmhtUQ?oc=5",
+   "published": "2026-12-28T01:15+00:00",
+   "published_jst": "2026-12-28 10:15",
+   "summary": "",
+   "ai_related": false
+  },
+  {
    "id": "3b4042dc9bae",
    "source": "AIsmiley",
    "source_id": "gnews_kensetsu_ai",
@@ -164,19 +296,6 @@
    "published_jst": "2026-12-28 10:01",
    "summary": "",
    "ai_related": true
-  },
-  {
-   "id": "247d2bed641b",
-   "source": "BuildApp News",
-   "source_id": "buildapp",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "国土交通省、2026年11月の建設工事受注額は前年同月比24.2％増、民間・公共・海外も増加",
-   "url": "https://news.build-app.jp/article/44896",
-   "published": "2026-12-28T01:00+00:00",
-   "published_jst": "2026-12-28 10:00",
-   "summary": "国土交通省は2026年12月25日、建設工事受注動態統計調査（大手50社調査）の11月分を公表しました。大手の建設会社50社が、どれだけの工...",
-   "ai_related": false
   },
   {
    "id": "ddbcf6bfae95",
@@ -220,7 +339,7 @@
   {
    "id": "8de1703f3d4d",
    "source": "Dellows News",
-   "source_id": "gnews_kensetsu_ai",
+   "source_id": "gnews_sekokan_ai",
    "category": "construction_japan",
    "lang": "ja",
    "title": "株式会社澤村、AI活用の土木学習アプリを試験導入",
@@ -257,17 +376,19 @@
    "ai_related": false
   },
   {
-   "id": "f85d6d4c9986",
-   "source": "Dellows News",
-   "source_id": "gnews_bim_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "阪神高速グループ3社の維持管理BIM「HEXA-BIM」導入事例",
-   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5CbTNxUFhJRzFxUWw3bjNYOFdGbmxfRjNLVVhfZExyTVU3eElkaDd5T2w4R1l5R19EcjR1azBCcy1RZzlrNUVr?oc=5",
-   "published": "2026-12-27T23:37+00:00",
-   "published_jst": "2026-12-28 08:37",
-   "summary": "",
-   "ai_related": true
+   "id": "594b78570a58",
+   "source": "Hacker News (150pt+)",
+   "source_id": "hn_top",
+   "category": "ai_global",
+   "lang": "en",
+   "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+   "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
+   "published": "2026-12-27T23:05+00:00",
+   "published_jst": "2026-12-28 08:05",
+   "summary": "Article URL: https://twitter.com/nicodalporto/status/2137242152950452287 Comments URL: https://news.ycombinator.com/item?id=51079241 Points: 220 # Comments: 212",
+   "ai_related": true,
+   "title_ja": "Anthropicエンジニア：「Claudeは状況により殺害が許されるべき」",
+   "summary_ja": "Anthropicのエンジニアの発言を巡り、AIの倫理や安全性に関する議論がオンライン上で活発に行われている。"
   },
   {
    "id": "4dfe6ca637b3",
@@ -493,32 +614,6 @@
    "ai_related": true
   },
   {
-   "id": "28422c0ed16a",
-   "source": "BuildApp News",
-   "source_id": "buildapp",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "急速に発展する建設分野での生成AI援用の現在地を多分野に渡り追跡(第二十二回)｜Zen Intelligenceとホロラボによる建設AI・ロボット技術の最新事例：【毎月3回更新】",
-   "url": "https://news.build-app.jp/article/44494",
-   "published": "2026-12-27T22:00+00:00",
-   "published_jst": "2026-12-28 07:00",
-   "summary": "製造業における生産拠点にはすでに高度な機能を有するロボットが大量に導入され、進化も極限までに達している。一方で、建設業の生産拠点である施工現...",
-   "ai_related": true
-  },
-  {
-   "id": "71581555674e",
-   "source": "クラフトバンク総研",
-   "source_id": "gnews_kensetsu_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "コプロスの宮﨑専務が「地域建設業将来ビジョン策定委員会」の委員に就任",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1MZ1lHME1nVFF5YWpVZzNNc0FsVlRoTzFETWRoZjEzendma2pQbkg2X3MzbzNRU1IzNGhiSGZ3LXRmZE5wSDEtalpHcG9hd0VLUzkyQXYtMUg?oc=5",
-   "published": "2026-12-27T21:32+00:00",
-   "published_jst": "2026-12-28 06:32",
-   "summary": "",
-   "ai_related": false
-  },
-  {
    "id": "0c74d4c49def",
    "source": "ｄメニューニュース",
    "source_id": "gnews_sekokan_ai",
@@ -664,19 +759,6 @@
    "summary_ja": "安全性向上のためにAIモデルの能力を制限することは、テック企業にとって難しい判断となる場合がある。"
   },
   {
-   "id": "1aaf3cbed4e5",
-   "source": "Hacker News (150pt+)",
-   "source_id": "hn_top",
-   "category": "ai_global",
-   "lang": "en",
-   "title": "AI debt insurance cost surges to record level",
-   "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
-   "published": "2026-12-27T19:28+00:00",
-   "published_jst": "2026-12-28 04:28",
-   "summary": "Article URL: https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de Comments URL: https://news.ycombinator.com/item?id=51077249 Points: 195 # Comments: 135",
-   "ai_related": true
-  },
-  {
    "id": "ee8c86c5cccd",
    "source": "The Decoder",
    "source_id": "the_decoder",
@@ -722,7 +804,7 @@
   {
    "id": "e1d1609a848d",
    "source": "Infoseek",
-   "source_id": "gnews_bim_ai",
+   "source_id": "gnews_kensetsu_dx",
    "category": "construction_japan",
    "lang": "ja",
    "title": "岡山の地域ゼネコン・佐藤建設、2027年から住宅事業へBIM活用を拡大 ― 住宅設計業務の標準化を推進",
@@ -731,19 +813,6 @@
    "published_jst": "2026-12-28 01:10",
    "summary": "",
    "ai_related": true
-  },
-  {
-   "id": "7229dfcc5097",
-   "source": "조선일보",
-   "source_id": "gnews_kensetsu_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "データセンター建設差し止め求め、日本で初の住民訴訟",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPckhmdXhyOHhvellMUVhURDNNblh0aEJ5UXMxcENvOXJUTGtZbjdqNmVJRWpvcDgzVldUTlVaSm8tU0ZqQWRITDBmb2VyM2U2Q2xRXzFGWXdUZjh5TUhoUjFDd0JoOWVoaXpBQVpuNUdNdDFveU00RFVtN1p6VHJEUA?oc=5",
-   "published": "2026-12-27T15:34+00:00",
-   "published_jst": "2026-12-28 00:34",
-   "summary": "",
-   "ai_related": false
   },
   {
    "id": "ad042559a25b",
@@ -783,10 +852,25 @@
    "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
    "published": "2026-12-27T15:05+00:00",
    "published_jst": "2026-12-28 00:05",
-   "summary": "Article URL: https://events.ccc.de/congress/2026/infos/startpage.html Comments URL: https://news.ycombinator.com/item?id=51074580 Points: 231 # Comments: 105",
+   "summary": "Article URL: https://events.ccc.de/congress/2026/infos/startpage.html Comments URL: https://news.ycombinator.com/item?id=51074580 Points: 246 # Comments: 114",
    "ai_related": true,
    "title_ja": "Model_Citizens：第40回カオス通信会議を開催",
    "summary_ja": "第40回カオス通信会議（37C3）のイベント情報ページおよびHacker Newsの議論スレッドへのリンク情報を掲載。"
+  },
+  {
+   "id": "7ae5d5093d75",
+   "source": "Google DeepMind Blog",
+   "source_id": "deepmind",
+   "category": "ai_global",
+   "lang": "en",
+   "title": "Dedicated cryptanalysis safeguards for Gemini",
+   "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+   "published": "2026-12-27T14:50+00:00",
+   "published_jst": "2026-12-27 23:50",
+   "summary": "",
+   "ai_related": true,
+   "title_ja": "Gemini向けの専用暗号解読保護策",
+   "summary_ja": "GoogleのAIモデル「Gemini」における暗号解読の安全性を高めるための専用保護策について解説する。"
   },
   {
    "id": "52b431f486e5",
@@ -813,7 +897,7 @@
    "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
    "published": "2026-12-27T13:29+00:00",
    "published_jst": "2026-12-27 22:29",
-   "summary": "Article URL: https://epoch.ai/data-insights/nvidia-euv-capacity-share Comments URL: https://news.ycombinator.com/item?id=51073598 Points: 368 # Comments: 290",
+   "summary": "Article URL: https://epoch.ai/data-insights/nvidia-euv-capacity-share Comments URL: https://news.ycombinator.com/item?id=51073598 Points: 390 # Comments: 302",
    "ai_related": true,
    "title_ja": "NvidiaのAIチップ、世界のEUV能力の6〜9%を消費",
    "summary_ja": "NvidiaのAIチップ製造におけるEUV露光装置の容量シェアが、2023年の1%から6〜9%へと大幅に拡大していることがデータ分析で明らかになった。"
@@ -985,32 +1069,6 @@
    "published_jst": "2026-12-27 13:52",
    "summary": "",
    "ai_related": false
-  },
-  {
-   "id": "612e74d8289d",
-   "source": "イザ！",
-   "source_id": "gnews_kensetsu_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "約20ページの見積書をAIが約1分で読み取り――CONOC×LIFEFUND、工務店の見積もりAI化を実演",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5PTUdtRW5wVkthMzJNOF8wNmQ1TFNqVURJX3hpbTlWcEpKdy1lazJrek0wSk91T2VIZzZ3dlJRT1NlOWF4bU9BUk9zNnRmN1BST3IwMHN6bnJyNS1rODctUWZ5b3V5aHc1M0pSNzJPU05hTTRyUGMtWVh3?oc=5",
-   "published": "2026-12-27T04:33+00:00",
-   "published_jst": "2026-12-27 13:33",
-   "summary": "",
-   "ai_related": false
-  },
-  {
-   "id": "9287c9675873",
-   "source": "ITmedia AI+",
-   "source_id": "itmedia_ai",
-   "category": "ai_japan",
-   "lang": "ja",
-   "title": "履歴書100通に1通「AIだけが読める文字」 20万件調査でわかった“就活ハック”の手口 米研究",
-   "url": "https://www.itmedia.co.jp/news/article/2612/27/2000004423/",
-   "published": "2026-12-27T03:00+00:00",
-   "published_jst": "2026-12-27 12:00",
-   "summary": "米ノースカロライナ大学チャペルヒル校、米デューク大学、米UCバークレーなどに所属する研究者らがセキュリティ分野の国際会議「USENIX Security Symposium 2026」で発表した論文「Measuring Real-World Prompt Injection Attacks in LLM-based Resume Screening」は、AIをだます隠し文字入りの履歴書が現実の就職活動でどれほどまん延しているかを調査した研究報告だ。",
-   "ai_related": true
   },
   {
    "id": "61fc0b2b682b",
@@ -1218,21 +1276,6 @@
    "published_jst": "2026-12-26 16:10",
    "summary": "",
    "ai_related": false
-  },
-  {
-   "id": "12f54352f771",
-   "source": "Simon Willison",
-   "source_id": "simonw",
-   "category": "ai_global",
-   "lang": "en",
-   "title": "Quoting Sholto Douglas, Anthropic",
-   "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
-   "published": "2026-12-26T05:10+00:00",
-   "published_jst": "2026-12-26 14:10",
-   "summary": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2 ) - we are making progress, but haven't fixed the issue yet. To get the most out of it, you n",
-   "ai_related": true,
-   "title_ja": "Anthropic社員が語る新型モデルの課題",
-   "summary_ja": "バージョン5.6は最も賢い一方、ルールやガードレールへの過剰な懸念が社内生産性の最大の足かせとなっている。"
   }
  ]
 }
