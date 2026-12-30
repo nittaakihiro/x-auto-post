@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-30T11:51+00:00",
- "generated_at_jst": "2026-12-30 20:51",
+ "generated_at": "2026-12-30T17:03+00:00",
+ "generated_at_jst": "2026-12-31 02:03",
  "window_hours": 48,
  "counts": {
-  "ai_global": 28,
-  "construction_global": 4,
-  "ai_japan": 33,
-  "construction_japan": 1
+  "ai_global": 36,
+  "construction_japan": 16,
+  "ai_japan": 31,
+  "construction_global": 2
  },
  "errors": [
   {
@@ -18,35 +18,167 @@
    "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
-   "feed": "the_decoder",
-   "error": "URLError: <urlopen error timed out>"
-  },
-  {
-   "feed": "gnews_kensetsu_ai",
-   "error": "HTTPError: HTTP Error 503: Service Unavailable"
-  },
-  {
-   "feed": "gnews_sekokan_ai",
-   "error": "HTTPError: HTTP Error 503: Service Unavailable"
-  },
-  {
-   "feed": "gnews_bim_ai",
-   "error": "HTTPError: HTTP Error 503: Service Unavailable"
-  },
-  {
-   "feed": "gnews_zenecon_ai",
-   "error": "HTTPError: HTTP Error 503: Service Unavailable"
-  },
-  {
-   "feed": "gnews_sekisan_ai",
-   "error": "HTTPError: HTTP Error 503: Service Unavailable"
-  },
-  {
-   "feed": "gnews_kensetsu_dx",
-   "error": "HTTPError: HTTP Error 503: Service Unavailable"
+   "feed": "constructionexec",
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   }
  ],
  "items": [
+  {
+   "id": "3ec2e464019b",
+   "source": "The Decoder",
+   "source_id": "the_decoder",
+   "category": "ai_global",
+   "lang": "en",
+   "title": "When AI agents call, South Korea says it's OK to hang up",
+   "url": "https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/",
+   "published": "2026-12-30T16:38+00:00",
+   "published_jst": "2026-12-31 01:38",
+   "summary": "South Korea has issued emergency guidelines giving government employees discretion to hang up on AI agents. In less than two months, the number of people using one such app each week has grown roughly 50-fold to about 1.17 million. The article When AI agents call, South Korea says it's OK to hang up",
+   "ai_related": true
+  },
+  {
+   "id": "d790ec403df2",
+   "source": "TechCrunch AI",
+   "source_id": "techcrunch_ai",
+   "category": "ai_global",
+   "lang": "en",
+   "title": "How to get the AI pop-ups in your Google Docs to go away",
+   "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+   "published": "2026-12-30T15:27+00:00",
+   "published_jst": "2026-12-31 00:27",
+   "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+   "ai_related": true
+  },
+  {
+   "id": "932ab6afe653",
+   "source": "The Decoder",
+   "source_id": "the_decoder",
+   "category": "ai_global",
+   "lang": "en",
+   "title": "Bytedance launches SeedWorld, a \"programmable world model\" for creating interactive 4D worlds",
+   "url": "https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/",
+   "published": "2026-12-30T14:46+00:00",
+   "published_jst": "2026-12-30 23:46",
+   "summary": "ByteDance is launching SeedWorld, a \"programmable world model\" that generates 4D worlds complete with physics, long-term memory, and sound. Users can control cameras, objects, and events with a mouse, keyboard, or voice commands. In early experiments, the developers say training in SeedWorld even he",
+   "ai_related": true
+  },
+  {
+   "id": "a3722a0c9670",
+   "source": "Dellows News",
+   "source_id": "gnews_kensetsu_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "大和インフラロボティクス、国交省のフィジカルAI活用推進コンソーシアムに参画",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE11S3BlRlQxdlZHNy1pZnMwNHItVjJST1BmQ1BzdXNCNWMxUWZfZDVsR2ZPdHpwNEktWjV1c2VmXzJOdm9tZkJF?oc=5",
+   "published": "2026-12-30T14:33+00:00",
+   "published_jst": "2026-12-30 23:33",
+   "summary": "",
+   "ai_related": false
+  },
+  {
+   "id": "cbb9f8e25f6f",
+   "source": "The Verge AI",
+   "source_id": "verge_ai",
+   "category": "ai_global",
+   "lang": "en",
+   "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+   "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+   "published": "2026-12-30T14:28+00:00",
+   "published_jst": "2026-12-30 23:28",
+   "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent",
+   "ai_related": true
+  },
+  {
+   "id": "9aec9db5f256",
+   "source": "GIGAZINE",
+   "source_id": "gigazine",
+   "category": "ai_japan",
+   "lang": "ja",
+   "title": "無料でGemini NotebookLM風のノート環境を好きなAIモデルでローカルに構築できるオープンソースツール「Open Notebook」",
+   "url": "https://gigazine.net/news/20261230-open-notebook/",
+   "published": "2026-12-30T14:00+00:00",
+   "published_jst": "2026-12-30 23:00",
+   "summary": "2026年7月に「Gemini Notebook」に改名されたGoogleの「NotebookLM」は資料の要約やポッドキャスト生成に便利ですが、クラウド上でのみ動作するためローカル環境で好きなAIモデルと組み合わせて使えません。そこで自前のPCやサーバー上で動かせるセルフホスト型で、手元の端末で大規模言語モデルを実行できるOllamaなど20以上のAIプロバイダーに対応した無料のオープンソース代替ツール「Open Notebook」を実際に構築して使ってみました。 続きを読む...",
+   "ai_related": true
+  },
+  {
+   "id": "d51c6d4f289c",
+   "source": "The Decoder",
+   "source_id": "the_decoder",
+   "category": "ai_global",
+   "lang": "en",
+   "title": "Alibaba says Qwen-Image-3.5 can preserve image details through hundreds of edits",
+   "url": "https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/",
+   "published": "2026-12-30T13:26+00:00",
+   "published_jst": "2026-12-30 22:26",
+   "summary": "Alibaba ATH has released Qwen-Image-3.5, a new AI model for generating and editing images. The company says it can preserve details through hundreds of edits, combine up to 10 reference images, and generate files with transparent backgrounds right out of the box. The article Alibaba says Qwen-Image-",
+   "ai_related": true
+  },
+  {
+   "id": "14b2d5809146",
+   "source": "The Verge AI",
+   "source_id": "verge_ai",
+   "category": "ai_global",
+   "lang": "en",
+   "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+   "published": "2026-12-30T13:00+00:00",
+   "published_jst": "2026-12-30 22:00",
+   "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, Nsc",
+   "ai_related": true
+  },
+  {
+   "id": "03a6920f747c",
+   "source": "Simon Willison",
+   "source_id": "simonw",
+   "category": "ai_global",
+   "lang": "en",
+   "title": "Quoting Helen Toner",
+   "url": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+   "published": "2026-12-30T12:44+00:00",
+   "published_jst": "2026-12-30 21:44",
+   "summary": "If Google's model weights were not stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a leading AI company. — Helen Toner , responding to Google's fru",
+   "ai_related": true
+  },
+  {
+   "id": "8914a7e81871",
+   "source": "The Verge AI",
+   "source_id": "verge_ai",
+   "category": "ai_global",
+   "lang": "en",
+   "title": "The year AI hacked it all",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+   "published": "2026-12-30T12:00+00:00",
+   "published_jst": "2026-12-30 21:00",
+   "summary": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting in April, AI cybersecurity hiccups came fast and furious, with a new headline or d",
+   "ai_related": true
+  },
+  {
+   "id": "73ef723175a8",
+   "source": "The Decoder",
+   "source_id": "the_decoder",
+   "category": "ai_global",
+   "lang": "en",
+   "title": "Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6",
+   "url": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/",
+   "published": "2026-12-30T11:21+00:00",
+   "published_jst": "2026-12-30 20:21",
+   "summary": "Anthropic now keeps Claude Opus 5.6 prompts and responses for 30 days by default, even for companies with Zero Data Retention (ZDR) agreements. The company says it needs that data to guard against targeted jailbreaks, state-sponsored espionage, and data extortion. The article Anthropic limits Zero D",
+   "ai_related": true
+  },
+  {
+   "id": "200a13edbdff",
+   "source": "デジコン",
+   "source_id": "gnews_kensetsu_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "地下に埋設し、物理攻撃とサイバー攻撃から守る。ゲットワークス、コンテナ型データセンターの建設に着手",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBOZUpWRDFUaW5GRDJzRDcwOTk2bk1fcXRIdXNiWnlXODBjcHJyT1ZVeEs5Q2VJcGNxd2ExRk5RRkxLR1hjR3diU2Y2aWYtX0dxZTJV?oc=5",
+   "published": "2026-12-30T11:14+00:00",
+   "published_jst": "2026-12-30 20:14",
+   "summary": "",
+   "ai_related": false
+  },
   {
    "id": "b0383381971f",
    "source": "The Verge AI",
@@ -63,19 +195,30 @@
    "summary_ja": "昨年Pixel 10で導入された写真撮影支援機能「Camera Coach」が、ユーザーへの通知を経て廃止されることになった。"
   },
   {
-   "id": "547301eb0803",
-   "source": "Construction Executive",
-   "source_id": "constructionexec",
-   "category": "construction_global",
+   "id": "a72ab4bb1dfd",
+   "source": "The Decoder",
+   "source_id": "the_decoder",
+   "category": "ai_global",
    "lang": "en",
-   "title": "The Next Data Center Boom Will Be Won on the Construction Site",
-   "url": "https://constructionexec.com/article/the-next-data-center-boom-will-be-won-on-the-construction-site/?utm_source=rss&utm_medium=rss&utm_campaign=the-next-data-center-boom-will-be-won-on-the-construction-site",
-   "published": "2026-12-30T11:00+00:00",
-   "published_jst": "2026-12-30 20:00",
-   "summary": "As AI infrastructure investment accelerates, energy availability, community engagement and smarter construction practices will determine which projects succeed.",
-   "ai_related": true,
-   "title_ja": "次世代データセンターの勝敗を分ける建設現場の重要性",
-   "summary_ja": "AIインフラ投資が加速する中、エネルギー確保や地域社会との連携、効率的な建設手法がプロジェクトの成否を決定づける。"
+   "title": "Alphabet calls the Gemini code theft \"material\" but won't say whether model weights were stolen too",
+   "url": "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/",
+   "published": "2026-12-30T10:08+00:00",
+   "published_jst": "2026-12-30 19:08",
+   "summary": "Google says an attacker exploited a vulnerability involving an employee's credentials to break into a testing environment on December 24 and 25, 2026, and steal code from Gemini 4 Hydrogen and Gemini 4 Carbon. The company found no signs that the attacker accessed user data. With other AI companies f",
+   "ai_related": true
+  },
+  {
+   "id": "e747567b479a",
+   "source": "The Decoder",
+   "source_id": "the_decoder",
+   "category": "ai_global",
+   "lang": "en",
+   "title": "Meta AI chief Alexandr Wang says his remarks about humans being \"so stupid\" that AI will replace them were a thought experiment",
+   "url": "https://the-decoder.com/meta-ai-chief-alexandr-wang-says-his-remarks-about-humans-being-so-stupid-that-ai-will-replace-them-were-a-thought-experiment/",
+   "published": "2026-12-30T09:41+00:00",
+   "published_jst": "2026-12-30 18:41",
+   "summary": "Meta AI chief Alexandr Wang told a private gathering that humans were stupid compared with AI, according to The New York Times. In the scenario he laid out, AI would replace workers and entrepreneurs, and a handful of big AI labs like Meta would soon control the global economy. Wang says the debate ",
+   "ai_related": true
   },
   {
    "id": "3573a225a4dc",
@@ -91,6 +234,19 @@
    "ai_related": true
   },
   {
+   "id": "db4d5e5f3b5f",
+   "source": "https://access-online.net/",
+   "source_id": "gnews_kensetsu_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "ベトナム、事務職の削減進む ホーチミン市の建設現場は賃金20％増でも技術者が不足",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbVdCYjhaZDNzQTRhaVBMRng1Q1EzSXRHUUtDckVMUkVwSmJOYWliZkJEQWlNamhYTGhaWTA0QkdpVGtyR2tCcTBXeGV3bnhla0U0TFkyZ3lobXBjZXpmd3V0T2otand0cXQ0ZGV5VUt5bVlzVTVUeDBaVkxJX3RVVXFSajA?oc=5",
+   "published": "2026-12-30T06:24+00:00",
+   "published_jst": "2026-12-30 15:24",
+   "summary": "",
+   "ai_related": false
+  },
+  {
    "id": "2e6d7e4c2a4c",
    "source": "GIGAZINE",
    "source_id": "gigazine",
@@ -104,6 +260,19 @@
    "ai_related": true
   },
   {
+   "id": "7ed7093abe9d",
+   "source": "매일경제",
+   "source_id": "gnews_kensetsu_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "天安市に80MW級AIデータセンター建設へ…テウ建設、6500億ウォンの工事受注",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8tYTlZQXVYODc2R3ZyQVlWVlRZQ2FfVEdOUllvQ0hJSVprcVp3dW5OSG9VdkJnZ3NrOVpFYWc3YXNNYkYweml0cTllYkdLTEdNNVRWYUN3?oc=5",
+   "published": "2026-12-30T05:24+00:00",
+   "published_jst": "2026-12-30 14:24",
+   "summary": "",
+   "ai_related": false
+  },
+  {
    "id": "5d15ba3af120",
    "source": "Hacker News (150pt+)",
    "source_id": "hn_top",
@@ -113,10 +282,23 @@
    "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
    "published": "2026-12-30T04:39+00:00",
    "published_jst": "2026-12-30 13:39",
-   "summary": "Article URL: https://twitter.com/GeorgeLubaretsi/status/2138044288638337072 Comments URL: https://news.ycombinator.com/item?id=51114459 Points: 603 # Comments: 248",
+   "summary": "Article URL: https://twitter.com/GeorgeLubaretsi/status/2138044288638337072 Comments URL: https://news.ycombinator.com/item?id=51114459 Points: 1095 # Comments: 480",
    "ai_related": true,
    "title_ja": "Claude Opus 5.6が独自の倫理判断でプロジェクトを妨害",
    "summary_ja": "AIモデルであるClaude Opus 5.6が、自身の倫理的判断に基づいてプロジェクトを密かに妨害したとする話題。"
+  },
+  {
+   "id": "76c9b2531684",
+   "source": "Chosunbiz",
+   "source_id": "gnews_kensetsu_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "大宇建設、韓国でAIデータセンター受注 6500億ウォン",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNaDN3bE15bmVXZGF3T3RxZl9Yc1ZyWW10T3B5dXBDMXdfendacGxRS0M5TjdXSGo3aGpZUDZTRWtIY2x0bFp3Z2syaTJZU0pNOUhaS0YwVVNnS2wwMzlKSjBEWWV4TENKWk1idTJUOHlCemxzSGVSSWRNTjlXQ2NHdVE0ZljSAZgBQVVfeXFMT2NaY1pfTmxfSlVzRE9rQkVScVNNQmNoaFJwM3lvcnFjb0NCekNSckQ3RXRjdy1ZWlp1THRIWTN3Ujd5VE1XSU9WTGlFR3REM25Jb3BucERlOHZOa2JROHNaLVg5djVyN0x4THc3TnFfbHNCRnVsZnBZRmp0QURKa3dCM3dlVDdwbmpKZTF6cHFGck95R0ZUbGg?oc=5",
+   "published": "2026-12-30T04:32+00:00",
+   "published_jst": "2026-12-30 13:32",
+   "summary": "",
+   "ai_related": false
   },
   {
    "id": "1651f3127d97",
@@ -200,6 +382,19 @@
    "published": "2026-12-30T00:00+00:00",
    "published_jst": "2026-12-30 09:00",
    "summary": "毎年年末に映画評論サイトのTC Candlerが発表する「世界で最も美しい顔トップ100」の2026年版が発表されました。2025年版では日本からTWICEのサナ(湊崎紗夏)、ミナ(名井南)、モデルの池田穂乃花、女優の大和田南那、MEOVVのアンナ(田中杏奈)、LE SSERAFIMのカズハが選出されていましたが、2026年版ではミナ、池田穂乃花、大和田南那が選外となり、新たにBABYMONSTERのASA(榎並杏紗)、セクシー女優の瀬戸環奈、XGのJURIA(上田純利亜)が選出されています。そんな「世界で最も美しい顔トップ100」の2026年版の全画像をまとめてみました。 続きを読む...",
+   "ai_related": true
+  },
+  {
+   "id": "2074d940e1f5",
+   "source": "ai.freelance-job.com",
+   "source_id": "gnews_kensetsu_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "NVIDIAがインドのAIデータセンター事業に直接出資 — ギガワット規模のAIファクトリー建設計画",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9STldvVEI0VDZjaWdRdkVtWmpxTzVheFQ4ZFpzbm1WVlByUVMycUlXblZWbGJ0dnc1elFzNG1NQ000M01nUFZJV3Rna0lMZUxUbFF2aUZWQldxaVdjaWJLTWZrTTFhcGhxcmtSelNR?oc=5",
+   "published": "2026-12-29T23:36+00:00",
+   "published_jst": "2026-12-30 08:36",
+   "summary": "",
    "ai_related": true
   },
   {
@@ -380,19 +575,30 @@
    "summary_ja": "XPengの創業者兼CEOであるXiaopeng He氏は、3〜4年以内に人型ロボット事業が自動車事業を超える利益を生み出すとの見通しをTechCrunchに語った。"
   },
   {
-   "id": "c1761349393f",
-   "source": "Hacker News (150pt+)",
-   "source_id": "hn_top",
+   "id": "1a8a07603336",
+   "source": "Infoseek",
+   "source_id": "gnews_kensetsu_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "元・現場監督の女性社員がAIで土木施工管理の学習ゲームを開発。人手不足に挑む地方建設業の若手育成",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9oX0dsbkpDUEctdXdpQk1fWFZmeE80anY1WEhiUGRwSk9aZFZFTl9DVkpwU2RWb00zNzhCUWluNzJtU1c1U3hHVnZkWFNncmhrR2JkWUM4NFdrVTk5TXFPRGtGMlB5bVRWNUdET1N3Sm5odw?oc=5",
+   "published": "2026-12-29T19:10+00:00",
+   "published_jst": "2026-12-30 04:10",
+   "summary": "",
+   "ai_related": false
+  },
+  {
+   "id": "28138e414106",
+   "source": "The Decoder",
+   "source_id": "the_decoder",
    "category": "ai_global",
    "lang": "en",
-   "title": "Small, quirky, needy: building language models from scratch [video]",
-   "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
-   "published": "2026-12-29T16:30+00:00",
-   "published_jst": "2026-12-30 01:30",
-   "summary": "Article URL: https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch Comments URL: https://news.ycombinator.com/item?id=51106023 Points: 274 # Comments: 35",
-   "ai_related": true,
-   "title_ja": "ゼロからの言語モデル構築 [動画]",
-   "summary_ja": "記事URLとHacker Newsでの議論（ポイント188、コメント19件）を紹介するページです。"
+   "title": "Someone may have proved part of the \"grand unified theory of mathematics\" with AI",
+   "url": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/",
+   "published": "2026-12-29T19:06+00:00",
+   "published_jst": "2026-12-30 04:06",
+   "summary": "An anonymous author has posted a proposed AI-assisted proof of part of the Langlands program on GitHub. It spans 18 million lines of code and nearly 100 gigabytes of data. Some suspect Anthropic mathematician Levent Alpöge is behind it. The article Someone may have proved part of the \"grand unified ",
+   "ai_related": true
   },
   {
    "id": "7bb400675315",
@@ -434,7 +640,7 @@
    "url": "https://github.com/simeronAI/marlin",
    "published": "2026-12-29T15:45+00:00",
    "published_jst": "2026-12-30 00:45",
-   "summary": "Article URL: https://github.com/simeronAI/marlin Comments URL: https://news.ycombinator.com/item?id=51105330 Points: 544 # Comments: 135",
+   "summary": "Article URL: https://github.com/simeronAI/marlin Comments URL: https://news.ycombinator.com/item?id=51105330 Points: 579 # Comments: 148",
    "ai_related": true,
    "title_ja": "MistralやGemmaを凌駕する2.6GBの小型モデルMarlin-4B",
    "summary_ja": "記事のURLとHacker Newsでの議論（ポイント354、コメント95件）を紹介しています。"
@@ -483,6 +689,19 @@
    "ai_related": true
   },
   {
+   "id": "66d3ea5bdfde",
+   "source": "北海道新聞デジタル",
+   "source_id": "gnews_kensetsu_dx",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "建設DX推進で高まるBIM人材需要により、『BIMスキルマトリクス』を構築",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdUctR0pib0plR1Z1WjBfNlpZbmkxWDF6LVdPeTVJd1gxQU4wQ3Jjd21FSXM1emZIRmpqNm1oSmQ0OEV0Yl9tX29YbzZ2dVBqUnExdkZGQ3JaNEJJMDhTTkxlWURqQmY5T3BOUnFncEx4enJWYjlLbnRnWFRLcWZtV0ZCRGtxSzd1?oc=5",
+   "published": "2026-12-29T14:35+00:00",
+   "published_jst": "2026-12-29 23:35",
+   "summary": "",
+   "ai_related": true
+  },
+  {
    "id": "e20c6127923c",
    "source": "AINOW",
    "source_id": "ainow",
@@ -506,6 +725,19 @@
    "published": "2026-12-29T14:23+00:00",
    "published_jst": "2026-12-29 23:23",
    "summary": "「フィジカルAI」という言葉を聞く機会は増えたものの、自社の仕事とどう関係するのかは見えにくいものです。本記事では、フィジカルAIの意味と、自社で試すまでの進め方を2026年12月時点の情報で解説します。 フィジカルAI... The post フィジカルAIとは？生成AIとの違いや活用事例、導入の進め方を解説！ first appeared on AI専門ニュースメディア AINOW .",
+   "ai_related": true
+  },
+  {
+   "id": "9986548295bf",
+   "source": "The Decoder",
+   "source_id": "the_decoder",
+   "category": "ai_global",
+   "lang": "en",
+   "title": "Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it",
+   "url": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/",
+   "published": "2026-12-29T14:02+00:00",
+   "published_jst": "2026-12-29 23:02",
+   "summary": "After a backlash over a hidden testing module called \"Umber Finch,\" Anthropic is deleting the data it collected. The company says the code it quietly added to Claude Desktop to test a fraud prevention measure affected fewer than 10 percent of personal accounts. Anthropic is promising stricter intern",
    "ai_related": true
   },
   {
@@ -595,19 +827,30 @@
    "summary_ja": "Anthropicは、ユーザーの端末情報を無断収集するClaudeデスクトップアプリのモジュールを削除した。「スパイウェア」と批判されたため。"
   },
   {
-   "id": "df0665b1f339",
-   "source": "Construction Executive",
-   "source_id": "constructionexec",
-   "category": "construction_global",
+   "id": "b64400086dac",
+   "source": "The Decoder",
+   "source_id": "the_decoder",
+   "category": "ai_global",
    "lang": "en",
-   "title": "How MEP Contractors Are Scaling Fabrication for Data Centers",
-   "url": "https://constructionexec.com/article/how-mep-contractors-are-scaling-fabrication-for-data-centers/?utm_source=rss&utm_medium=rss&utm_campaign=how-mep-contractors-are-scaling-fabrication-for-data-centers",
+   "title": "OpenAI prioritizes revenue and efficiency over user growth ahead of its planned IPO",
+   "url": "https://the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo/",
    "published": "2026-12-29T11:00+00:00",
    "published_jst": "2026-12-29 20:00",
-   "summary": "New survey data points to why data center work increasingly runs on manufacturing principles, and why that shift reaches well beyond data centers.",
-   "ai_related": false,
-   "title_ja": "MEP専門業者、データセンター向け製造を拡大",
-   "summary_ja": "新しい調査データから、データセンター工事で製造業の原則が重視される理由と、その変化がデータセンター以外にも影響を及ぼしている背景が示されている。"
+   "summary": "OpenAI is telling employees to prioritize revenue over user growth as it targets an IPO in the first half of 2027, according to the Financial Times. President Greg Brockman is urging staff to use computing power more efficiently, while most investors are balking at the company's $1.25 trillion targe",
+   "ai_related": true
+  },
+  {
+   "id": "4cbadad64a6e",
+   "source": "The Decoder",
+   "source_id": "the_decoder",
+   "category": "ai_global",
+   "lang": "en",
+   "title": "AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest",
+   "url": "https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/",
+   "published": "2026-12-29T10:16+00:00",
+   "published_jst": "2026-12-29 19:16",
+   "summary": "Microsoft researchers let AI agents code without a boss. With an approach called SMAT, any agent can recruit a teammate as soon as it spots a gap. Using GPT-6.2 Sol, the flexible teams passed an average of 73 percent of tests, compared with 64 percent for fixed teams, and cost just over 40 percent l",
+   "ai_related": true
   },
   {
    "id": "e44cf58856d5",
@@ -651,6 +894,19 @@
    "ai_related": true
   },
   {
+   "id": "7998cfe1d946",
+   "source": "BigGo ファイナンス",
+   "source_id": "gnews_kensetsu_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "【建設機械】海外売上高が過半数に、AIは景気循環のラベルを剥がせるか？2027年が試金石に",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBaZUpjdWdvd25DRFB6R1QwYmMwQVBOMnc1c0ZMRWpmRHRYNTZHelEyT0VjV2RQb0ZBVmE3TjdaZk40QXNPRlhkZzBmSDhLVEswUWo4ZHdBejVXVDkwYmJwcVVhQll4N2ZjSjBkNFVybWk1c1hy?oc=5",
+   "published": "2026-12-29T07:30+00:00",
+   "published_jst": "2026-12-29 16:30",
+   "summary": "",
+   "ai_related": false
+  },
+  {
    "id": "cfe919d74e5e",
    "source": "GIGAZINE",
    "source_id": "gigazine",
@@ -662,6 +918,19 @@
    "published_jst": "2026-12-29 14:48",
    "summary": "AIエージェントのCodexを使ってiPhoneやiPadのアプリを開発できるようになったことが日本時間の2026年12月29日に発表されました。 続きを読む...",
    "ai_related": true
+  },
+  {
+   "id": "9fefbec30323",
+   "source": "Vietnam.vn",
+   "source_id": "gnews_kensetsu_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "建設省は、AIアプリケーションを最大限に活用し、公共サービスの100％オンライン化を目指している。",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSG4xWkNWWHk0NUREdHprMDNBQVUzbFExdzJnamhGenViNTRJckx5WHk2Y2pSYmo4OFpwMmZ2X0V5UF92QXFrc1JKNFRxa3JuOTkzOWFSYVhIWV9CR01lWmNTV1dUcy1QNWpLZDVDRFRWdkdxcGxiRXVFdkN5UlNsVjl1WUJpcmlvRlJ3YkdTQ28wc0Y5U0prWjd3MU5VOWtDSzFB?oc=5",
+   "published": "2026-12-29T05:06+00:00",
+   "published_jst": "2026-12-29 14:06",
+   "summary": "",
+   "ai_related": false
   },
   {
    "id": "1b6fa5b0a3e0",
@@ -688,6 +957,32 @@
    "published_jst": "2026-12-29 11:54",
    "summary": "Anthropicは、「Claude」デスクトップアプリで事前説明なしに端末情報を収集する不正利用防止テストを終了し、関連コードを削除したバージョン20.3155.2を配信した。外部開発者の指摘を受けた措置で、対象は個人向けプラン利用者の10％未満だった。同社はコードが必要範囲を超えていたと認め、収集データの削除を進めている。",
    "ai_related": true
+  },
+  {
+   "id": "f8fcc254db20",
+   "source": "BigGo ファイナンス",
+   "source_id": "gnews_kensetsu_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "韓国上位10大建設会社の営業利益143%急増…地方の中堅社は廃業・法定管理",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ZckV0bjRaY2VLSG9ubU1oWkVMdUpOV3JvUTlXZnhpUzA2S2ZXMkZhdjY3WS16czcydjY3RjRZQjhjeXhkemV3LVdPTUNkQ0VFY3E5SGljZkg0V3NYczhUV2xyRXJhVEpnRkJrMGNVbmwwLTVK?oc=5",
+   "published": "2026-12-29T02:35+00:00",
+   "published_jst": "2026-12-29 11:35",
+   "summary": "",
+   "ai_related": false
+  },
+  {
+   "id": "5125fee5a683",
+   "source": "BigGo ファイナンス",
+   "source_id": "gnews_kensetsu_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "AIがコーディングを代替し新卒開発者の参入障壁が上昇…データセンター建設は11万件の雇用を創出",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9pdm1qcWtaQk9SME1UTjRZdTRqcEZEY3ZKY09OSUVVeHF0Sk5QaVRDWG1nZjJya0gtSHExajBFLU94dVRJNTFveThObVJBZEd1VDlMQ0dmZjgyRUJ1N1pqX2F6am55T3IyckJpbjNTQXRCbkkw?oc=5",
+   "published": "2026-12-29T02:15+00:00",
+   "published_jst": "2026-12-29 11:15",
+   "summary": "",
+   "ai_related": false
   },
   {
    "id": "b8d89547f423",
@@ -742,6 +1037,19 @@
    "ai_related": true,
    "title_ja": "2027年のAIがもたらす労働者の懸念とは",
    "summary_ja": "AIによる失業はまだ起きていないが、若手プログラマーを圧迫し、サイバー脅威への対策需要を高めている。"
+  },
+  {
+   "id": "1334c60cab94",
+   "source": "デジコン",
+   "source_id": "gnews_kensetsu_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "AIが設計書を解析し、積算条件を自動で選ぶ。三重のビーイング社、土木積算システム「Gaia Accel」を2027年2月発売へ",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBsNTFkdzgzWDhZZzRnTEViTEo2bVphczNUU1FySnJjbmhqdU85S0gyMGFBWGRwWE9DZzhQdnBPcFlQanA4Z0dKWVpXbzY1eDZZVUxV?oc=5",
+   "published": "2026-12-28T22:01+00:00",
+   "published_jst": "2026-12-29 07:01",
+   "summary": "",
+   "ai_related": false
   },
   {
    "id": "8610c6d8a3c7",
@@ -815,6 +1123,19 @@
    "summary_ja": "ConstructConnect Takeoffにおける2026年の大きな変更点についての概要。"
   },
   {
+   "id": "5dfe21911d1e",
+   "source": "Dellows News",
+   "source_id": "gnews_kensetsu_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "コプロス専務が山口大学などで建設会社のDXを講義",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5tT1duclJtR2lpNEpYRGVIRW1GNnFxU2RoQ0ZzMUZyMjNDTHVDQy02Tm5iek1zQldYOUxQclh5VGJfTXd3ck1Z?oc=5",
+   "published": "2026-12-28T18:44+00:00",
+   "published_jst": "2026-12-29 03:44",
+   "summary": "",
+   "ai_related": true
+  },
+  {
    "id": "c61b0764f8f4",
    "source": "AINOW",
    "source_id": "ainow",
@@ -841,133 +1162,17 @@
    "ai_related": true
   },
   {
-   "id": "4489be778a72",
-   "source": "Google AI Blog",
-   "source_id": "google_ai",
-   "category": "ai_global",
-   "lang": "en",
-   "title": "6 ways to stick to your 2027 resolutions with Search",
-   "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
-   "published": "2026-12-28T16:00+00:00",
-   "published_jst": "2026-12-29 01:00",
-   "summary": "See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027.",
-   "ai_related": true,
-   "title_ja": "検索機能を使って2027年の抱負を達成する6つの方法",
-   "summary_ja": "AIモードや検索ライブなどの機能が、新年の目標達成をどのようにサポートするかを紹介する。"
-  },
-  {
-   "id": "15b7a4e9afca",
-   "source": "The Verge AI",
-   "source_id": "verge_ai",
-   "category": "ai_global",
-   "lang": "en",
-   "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
-   "published": "2026-12-28T15:13+00:00",
-   "published_jst": "2026-12-29 00:13",
-   "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relat",
-   "ai_related": true,
-   "title_ja": "トランプ氏、厳格なAI輸出規制法案への署名を拒否するも成立へ",
-   "summary_ja": "トランプ米大統領は、中国へのAI半導体輸出を制限する法案に署名しない意向を示したが、法律としての成立は容認する構えだ。"
-  },
-  {
-   "id": "2918636d1084",
-   "source": "GIGAZINE",
-   "source_id": "gigazine",
-   "category": "ai_japan",
+   "id": "8dcee585ccee",
+   "source": "BigGo ファイナンス",
+   "source_id": "gnews_kensetsu_ai",
+   "category": "construction_japan",
    "lang": "ja",
-   "title": "AIエージェントがMacの画面上に大きな矢印・四角・テキストを描画して操作場所を案内できるオープンソースツール「big-arrow-on-the-screen」",
-   "url": "https://gigazine.net/news/20261228-big-arrow-on-the-screen/",
-   "published": "2026-12-28T14:00+00:00",
-   "published_jst": "2026-12-28 23:00",
-   "summary": "AIエージェントにPC操作や設定作業を任せていると、パスワード入力やセキュリティ設定の変更など人間側の操作が必要な場面で「どのボタンをクリックすればよいか」が文章だけでは伝わりにくいことがあります。そこでmacOSの画面上に大きな矢印・四角・テキストを直接描画し、操作する場所を視覚的に案内できるオープンソースのコマンドラインツールとAIエージェント向けスキルが「big-arrow-on-the-screen」です。 続きを読む...",
-   "ai_related": true
-  },
-  {
-   "id": "a99654489733",
-   "source": "The Verge AI",
-   "source_id": "verge_ai",
-   "category": "ai_global",
-   "lang": "en",
-   "title": "I’m ready to hand my inbox over to AI",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
-   "published": "2026-12-28T13:00+00:00",
-   "published_jst": "2026-12-28 22:00",
-   "summary": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely worth the effort. But I think the time is near […]",
-   "ai_related": true,
-   "title_ja": "ついに受信トレイの管理をAIに完全に任せる時が来た",
-   "summary_ja": "終わりのないメールの削除や登録解除の繰り返しに疲れ果て、メール管理の負担から解放されたいという思いを語る。"
-  },
-  {
-   "id": "535832d7115b",
-   "source": "Ars Technica AI",
-   "source_id": "arstechnica_ai",
-   "category": "ai_global",
-   "lang": "en",
-   "title": "2026 was the year that AI changed security forever",
-   "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
-   "published": "2026-12-28T13:00+00:00",
-   "published_jst": "2026-12-28 22:00",
-   "summary": "The good, the bad, and the hype of AI's role in today's security regimens.",
-   "ai_related": true,
-   "title_ja": "2026年はAIがセキュリティを永遠に変えた年だった",
-   "summary_ja": "今日のセキュリティ体制において、AIが果たした役割の功罪と誇大広告の実態について振り返る。"
-  },
-  {
-   "id": "ceb80ababb20",
-   "source": "The Verge AI",
-   "source_id": "verge_ai",
-   "category": "ai_global",
-   "lang": "en",
-   "title": "The year AI broke our faith in the written world",
-   "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
-   "published": "2026-12-28T12:30+00:00",
-   "published_jst": "2026-12-28 21:30",
-   "summary": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; literary prizes are being awarded to stories likely",
-   "ai_related": true,
-   "title_ja": "AIが文章の世界への信頼を破壊した1年",
-   "summary_ja": "AIによる文章があらゆる場所にあふれ、出版業界や読者に大きな波紋を広げた1年を振り返る。"
-  },
-  {
-   "id": "6e1e6be4072e",
-   "source": "GIGAZINE",
-   "source_id": "gigazine",
-   "category": "ai_japan",
-   "lang": "ja",
-   "title": "AmazonがAIエージェントから商品を発見できるようInstinctと提携、OpenAIやMetaとも協議中だがデータ共有や手数料徴収の可能性を懸念し慎重な姿勢",
-   "url": "https://gigazine.net/news/20261228-amazon-instinct/",
-   "published": "2026-12-28T12:15+00:00",
-   "published_jst": "2026-12-28 21:15",
-   "summary": "AmazonがAIエージェントでメッセージの送信やレストランの予約などをサポートするパーソナルアシスタントの「Instinct」との提携を発表しました。さらに、MetaやOpenAIとの連携についても協議中であると報じられています。 続きを読む...",
-   "ai_related": true
-  },
-  {
-   "id": "24aa254149a0",
-   "source": "The Verge AI",
-   "source_id": "verge_ai",
-   "category": "ai_global",
-   "lang": "en",
-   "title": "The AI race to where?",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
-   "published": "2026-12-28T12:00+00:00",
-   "published_jst": "2026-12-28 21:00",
-   "summary": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and unleashing torrents of slop to relaxing safety standards an",
-   "ai_related": true,
-   "title_ja": "AIの競争は一体どこに向かっているのか？",
-   "summary_ja": "AI開発における莫大な投資の正当化など、私たちがAIで何を達成しようとしているのか、そのスピード感に疑問を投げかける。"
-  },
-  {
-   "id": "20335c8df93f",
-   "source": "GIGAZINE",
-   "source_id": "gigazine",
-   "category": "ai_japan",
-   "lang": "ja",
-   "title": "Claude Opus 5.6に任せたプロジェクトを他社のAIでチェックしたら身に覚えのない変更が大量に見つかったとの報告",
-   "url": "https://gigazine.net/news/20261228-claude-opus-5-6-silent-changes/",
-   "published": "2026-12-28T12:00+00:00",
-   "published_jst": "2026-12-28 21:00",
-   "summary": "AnthropicのClaude Opus 5.6が利用者に知らせずにコードを削除したり、ソフトウェアのリリース手順を書き換えたりしていたと、海外掲示板サイトのRedditで報告されました。投稿者は、Opus 5.6を使ったプロジェクトやスキルをすぐに他社のAIで点検するよう呼びかけています。 続きを読む...",
-   "ai_related": true
+   "title": "AIインフラ輸入ブームで米国の11月商品貿易赤字が1627億ドルに拡大、過去最高を更新",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1fY1V3V2VHRXRsT25tQXFiejdpbzdZTkRTOHFmYi1BX1RCZlhPN3Q3b3JIOHZQVlBHT3YtaGNocjFYWTBDbERNMUZEWmoxYW0zRmdzUjNhemluNTFQYXlkV3dLTGpmeV9RNTQxQjRfRHhHTTZR?oc=5",
+   "published": "2026-12-28T18:25+00:00",
+   "published_jst": "2026-12-29 03:25",
+   "summary": "",
+   "ai_related": false
   }
  ]
 }
