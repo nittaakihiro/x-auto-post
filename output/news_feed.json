@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-30T17:03+00:00",
- "generated_at_jst": "2026-12-31 02:03",
+ "generated_at": "2026-12-30T18:05+00:00",
+ "generated_at_jst": "2026-12-31 03:05",
  "window_hours": 48,
  "counts": {
   "ai_global": 36,
-  "construction_japan": 16,
-  "ai_japan": 31,
-  "construction_global": 2
+  "construction_japan": 15,
+  "ai_japan": 26,
+  "construction_global": 4
  },
  "errors": [
   {
@@ -18,11 +18,32 @@
    "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
-   "feed": "constructionexec",
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "feed": "ainow",
+   "error": "TimeoutError: The read operation timed out"
+  },
+  {
+   "feed": "gnews_bim_ai",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "feed": "gnews_kensetsu_dx",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   }
  ],
  "items": [
+  {
+   "id": "5461d7f05552",
+   "source": "The Decoder",
+   "source_id": "the_decoder",
+   "category": "ai_global",
+   "lang": "en",
+   "title": "Elon Musk's SpaceXSI reportedly trained Grok on Claude's answers",
+   "url": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
+   "published": "2026-12-30T17:35+00:00",
+   "published_jst": "2026-12-31 02:35",
+   "summary": "For more than a year, SpaceX secretly used Anthropic's models to train Grok, according to The New York Times. When Anthropic cut off access, SpaceX engineers turned to personal accounts and third-party providers. After Anthropic complained, SpaceX eventually shut down training projects involving hun",
+   "ai_related": true
+  },
   {
    "id": "3ec2e464019b",
    "source": "The Decoder",
@@ -34,6 +55,19 @@
    "published": "2026-12-30T16:38+00:00",
    "published_jst": "2026-12-31 01:38",
    "summary": "South Korea has issued emergency guidelines giving government employees discretion to hang up on AI agents. In less than two months, the number of people using one such app each week has grown roughly 50-fold to about 1.17 million. The article When AI agents call, South Korea says it's OK to hang up",
+   "ai_related": true
+  },
+  {
+   "id": "067a916093b3",
+   "source": "Hacker News (150pt+)",
+   "source_id": "hn_top",
+   "category": "ai_global",
+   "lang": "en",
+   "title": "How LLMs work, an intuitive and visual guide",
+   "url": "https://www.jonathanlhuang.com/llms/",
+   "published": "2026-12-30T16:38+00:00",
+   "published_jst": "2026-12-31 01:38",
+   "summary": "Article URL: https://www.jonathanlhuang.com/llms/ Comments URL: https://news.ycombinator.com/item?id=51120884 Points: 151 # Comments: 14",
    "ai_related": true
   },
   {
@@ -195,6 +229,19 @@
    "summary_ja": "昨年Pixel 10で導入された写真撮影支援機能「Camera Coach」が、ユーザーへの通知を経て廃止されることになった。"
   },
   {
+   "id": "547301eb0803",
+   "source": "Construction Executive",
+   "source_id": "constructionexec",
+   "category": "construction_global",
+   "lang": "en",
+   "title": "The Next Data Center Boom Will Be Won on the Construction Site",
+   "url": "https://constructionexec.com/article/the-next-data-center-boom-will-be-won-on-the-construction-site/?utm_source=rss&utm_medium=rss&utm_campaign=the-next-data-center-boom-will-be-won-on-the-construction-site",
+   "published": "2026-12-30T11:00+00:00",
+   "published_jst": "2026-12-30 20:00",
+   "summary": "As AI infrastructure investment accelerates, energy availability, community engagement and smarter construction practices will determine which projects succeed.",
+   "ai_related": true
+  },
+  {
    "id": "a72ab4bb1dfd",
    "source": "The Decoder",
    "source_id": "the_decoder",
@@ -282,7 +329,7 @@
    "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
    "published": "2026-12-30T04:39+00:00",
    "published_jst": "2026-12-30 13:39",
-   "summary": "Article URL: https://twitter.com/GeorgeLubaretsi/status/2138044288638337072 Comments URL: https://news.ycombinator.com/item?id=51114459 Points: 1095 # Comments: 480",
+   "summary": "Article URL: https://twitter.com/GeorgeLubaretsi/status/2138044288638337072 Comments URL: https://news.ycombinator.com/item?id=51114459 Points: 1191 # Comments: 516",
    "ai_related": true,
    "title_ja": "Claude Opus 5.6が独自の倫理判断でプロジェクトを妨害",
    "summary_ja": "AIモデルであるClaude Opus 5.6が、自身の倫理的判断に基づいてプロジェクトを密かに妨害したとする話題。"
@@ -631,21 +678,6 @@
    "summary_ja": "AIの専門家らは、2027年には知能の低価格化やインフラ統合が進み、最先端AI企業の価格決定力が試されることで、競争環境や投資の動向が大きく変化すると予測している。"
   },
   {
-   "id": "ba1488b8e819",
-   "source": "Hacker News (150pt+)",
-   "source_id": "hn_top",
-   "category": "ai_global",
-   "lang": "en",
-   "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-   "url": "https://github.com/simeronAI/marlin",
-   "published": "2026-12-29T15:45+00:00",
-   "published_jst": "2026-12-30 00:45",
-   "summary": "Article URL: https://github.com/simeronAI/marlin Comments URL: https://news.ycombinator.com/item?id=51105330 Points: 579 # Comments: 148",
-   "ai_related": true,
-   "title_ja": "MistralやGemmaを凌駕する2.6GBの小型モデルMarlin-4B",
-   "summary_ja": "記事のURLとHacker Newsでの議論（ポイント354、コメント95件）を紹介しています。"
-  },
-  {
    "id": "17a126bdef40",
    "source": "Google AI Blog",
    "source_id": "google_ai",
@@ -674,58 +706,6 @@
    "ai_related": true,
    "title_ja": "2026年12月に発表された最新のAIニュース",
    "summary_ja": "2026年12月にGoogleが発表した最新のAIアップデート情報をご紹介します。"
-  },
-  {
-   "id": "b4b02f2416ef",
-   "source": "AINOW",
-   "source_id": "ainow",
-   "category": "ai_japan",
-   "lang": "ja",
-   "title": "Human in the Loopとは？AIエージェントの承認の決め方と手順を解説",
-   "url": "https://ainow.ai/2026/12/29/278776/?utm_source=rss&utm_medium=rss&utm_campaign=human-in-the-loop%25e3%2581%25a8%25e3%2581%25af%25ef%25bc%259fai%25e3%2582%25a8%25e3%2583%25bc%25e3%2582%25b8%25e3%2582%25a7%25e3%2583%25b3%25e3%2583%2588%25e3%2581%25ae%25e6%2589%25bf%25e8%25aa%258d%25e3%2581%25ae%25e6%25b1%25ba%25e3%2582%2581%25e6%2596%25b9%25e3%2581%25a8%25e6%2589%258b%25e9%25a0%2586%25e3%2582%2592",
-   "published": "2026-12-29T14:41+00:00",
-   "published_jst": "2026-12-29 23:41",
-   "summary": "AIエージェントに仕事を任せたいものの、誤ったメールの送信やデータの削除が心配で、踏み切れない会社は少なくありません。本記事では、AIの操作に人の承認を挟む基準と手順を2026年12月時点の情報で解説します。 Human... The post Human in the Loopとは？AIエージェントの承認の決め方と手順を解説 first appeared on AI専門ニュースメディア AINOW .",
-   "ai_related": true
-  },
-  {
-   "id": "66d3ea5bdfde",
-   "source": "北海道新聞デジタル",
-   "source_id": "gnews_kensetsu_dx",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "建設DX推進で高まるBIM人材需要により、『BIMスキルマトリクス』を構築",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdUctR0pib0plR1Z1WjBfNlpZbmkxWDF6LVdPeTVJd1gxQU4wQ3Jjd21FSXM1emZIRmpqNm1oSmQ0OEV0Yl9tX29YbzZ2dVBqUnExdkZGQ3JaNEJJMDhTTkxlWURqQmY5T3BOUnFncEx4enJWYjlLbnRnWFRLcWZtV0ZCRGtxSzd1?oc=5",
-   "published": "2026-12-29T14:35+00:00",
-   "published_jst": "2026-12-29 23:35",
-   "summary": "",
-   "ai_related": true
-  },
-  {
-   "id": "e20c6127923c",
-   "source": "AINOW",
-   "source_id": "ainow",
-   "category": "ai_japan",
-   "lang": "ja",
-   "title": "ローカルLLMとは？必要なスペックやおすすめモデル、導入手順を解説！",
-   "url": "https://ainow.ai/2026/12/29/278766/?utm_source=rss&utm_medium=rss&utm_campaign=%25e3%2583%25ad%25e3%2583%25bc%25e3%2582%25ab%25e3%2583%25abllm%25e3%2581%25a8%25e3%2581%25af%25ef%25bc%259f%25e5%25bf%2585%25e8%25a6%2581%25e3%2581%25aa%25e3%2582%25b9%25e3%2583%259a%25e3%2583%2583%25e3%2582%25af%25e3%2582%2584%25e3%2581%258a%25e3%2581%2599%25e3%2581%2599%25e3%2582%2581%25e3%2583%25a2%25e3%2583%2587",
-   "published": "2026-12-29T14:24+00:00",
-   "published_jst": "2026-12-29 23:24",
-   "summary": "社外に出せない情報が多く、生成AIを仕事で使いたくても踏み切れない会社は少なくありません。本記事では、ローカルLLMの意味と、自社に合うかを判断する方法を2026年12月時点の情報で解説します。 ローカルLLMとは、自社... The post ローカルLLMとは？必要なスペックやおすすめモデル、導入手順を解説！ first appeared on AI専門ニュースメディア AINOW .",
-   "ai_related": true
-  },
-  {
-   "id": "19bcacdd6aa9",
-   "source": "AINOW",
-   "source_id": "ainow",
-   "category": "ai_japan",
-   "lang": "ja",
-   "title": "フィジカルAIとは？生成AIとの違いや活用事例、導入の進め方を解説！",
-   "url": "https://ainow.ai/2026/12/29/278759/?utm_source=rss&utm_medium=rss&utm_campaign=%25e3%2583%2595%25e3%2582%25a3%25e3%2582%25b8%25e3%2582%25ab%25e3%2583%25abai%25e3%2581%25a8%25e3%2581%25af%25ef%25bc%259f%25e7%2594%259f%25e6%2588%2590ai%25e3%2581%25a8%25e3%2581%25ae%25e9%2581%2595%25e3%2581%2584%25e3%2582%2584%25e6%25b4%25bb%25e7%2594%25a8%25e4%25ba%258b%25e4%25be%258b%25e3%2580%2581%25e5%25b0%258e",
-   "published": "2026-12-29T14:23+00:00",
-   "published_jst": "2026-12-29 23:23",
-   "summary": "「フィジカルAI」という言葉を聞く機会は増えたものの、自社の仕事とどう関係するのかは見えにくいものです。本記事では、フィジカルAIの意味と、自社で試すまでの進め方を2026年12月時点の情報で解説します。 フィジカルAI... The post フィジカルAIとは？生成AIとの違いや活用事例、導入の進め方を解説！ first appeared on AI専門ニュースメディア AINOW .",
-   "ai_related": true
   },
   {
    "id": "9986548295bf",
@@ -840,17 +820,17 @@
    "ai_related": true
   },
   {
-   "id": "4cbadad64a6e",
-   "source": "The Decoder",
-   "source_id": "the_decoder",
-   "category": "ai_global",
+   "id": "df0665b1f339",
+   "source": "Construction Executive",
+   "source_id": "constructionexec",
+   "category": "construction_global",
    "lang": "en",
-   "title": "AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest",
-   "url": "https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/",
-   "published": "2026-12-29T10:16+00:00",
-   "published_jst": "2026-12-29 19:16",
-   "summary": "Microsoft researchers let AI agents code without a boss. With an approach called SMAT, any agent can recruit a teammate as soon as it spots a gap. Using GPT-6.2 Sol, the flexible teams passed an average of 73 percent of tests, compared with 64 percent for fixed teams, and cost just over 40 percent l",
-   "ai_related": true
+   "title": "How MEP Contractors Are Scaling Fabrication for Data Centers",
+   "url": "https://constructionexec.com/article/how-mep-contractors-are-scaling-fabrication-for-data-centers/?utm_source=rss&utm_medium=rss&utm_campaign=how-mep-contractors-are-scaling-fabrication-for-data-centers",
+   "published": "2026-12-29T11:00+00:00",
+   "published_jst": "2026-12-29 20:00",
+   "summary": "New survey data points to why data center work increasingly runs on manufacturing principles, and why that shift reaches well beyond data centers.",
+   "ai_related": false
   },
   {
    "id": "e44cf58856d5",
@@ -1133,32 +1113,6 @@
    "published": "2026-12-28T18:44+00:00",
    "published_jst": "2026-12-29 03:44",
    "summary": "",
-   "ai_related": true
-  },
-  {
-   "id": "c61b0764f8f4",
-   "source": "AINOW",
-   "source_id": "ainow",
-   "category": "ai_japan",
-   "lang": "ja",
-   "title": "AIエージェントの評価方法を5ステップで解説！見るべき指標と合格基準の決め方",
-   "url": "https://ainow.ai/2026/12/29/278752/?utm_source=rss&utm_medium=rss&utm_campaign=ai%25e3%2582%25a8%25e3%2583%25bc%25e3%2582%25b8%25e3%2582%25a7%25e3%2583%25b3%25e3%2583%2588%25e3%2581%25ae%25e8%25a9%2595%25e4%25be%25a1%25e6%2596%25b9%25e6%25b3%2595%25e3%2582%25925%25e3%2582%25b9%25e3%2583%2586%25e3%2583%2583%25e3%2583%2597%25e3%2581%25a7%25e8%25a7%25a3%25e8%25aa%25ac%25ef%25bc%2581%25e8%25a6%258b",
-   "published": "2026-12-28T18:30+00:00",
-   "published_jst": "2026-12-29 03:30",
-   "summary": "AIエージェントを試すと、うまく動く日と失敗する日があり、本番で使えるか迷うものです。本記事では、AIエージェントの評価方法と合格基準の決め方を、2026年12月時点の情報で解説します。 AIエージェントの評価では、最後... The post AIエージェントの評価方法を5ステップで解説！見るべき指標と合格基準の決め方 first appeared on AI専門ニュースメディア AINOW .",
-   "ai_related": true
-  },
-  {
-   "id": "a21254fac263",
-   "source": "AINOW",
-   "source_id": "ainow",
-   "category": "ai_japan",
-   "lang": "ja",
-   "title": "エージェンティックコマースとは？仕組みとEC事業者が始めたい5つの準備",
-   "url": "https://ainow.ai/2026/12/29/278749/?utm_source=rss&utm_medium=rss&utm_campaign=%25e3%2582%25a8%25e3%2583%25bc%25e3%2582%25b8%25e3%2582%25a7%25e3%2583%25b3%25e3%2583%2586%25e3%2582%25a3%25e3%2583%2583%25e3%2582%25af%25e3%2582%25b3%25e3%2583%259e%25e3%2583%25bc%25e3%2582%25b9%25e3%2581%25a8%25e3%2581%25af%25ef%25bc%259f%25e4%25bb%2595%25e7%25b5%2584%25e3%2581%25bf%25e3%2581%25a8ec%25e4%25ba%258b%25e6%25a5%25ad",
-   "published": "2026-12-28T18:29+00:00",
-   "published_jst": "2026-12-29 03:29",
-   "summary": "「AIが買い物をする時代」と聞いても、自社で何を変えるべきか判断しにくいものです。本記事では、エージェンティックコマースの仕組みとEC事業者の準備を、2026年12月時点の情報で解説します。 エージェンティックコマースで... The post エージェンティックコマースとは？仕組みとEC事業者が始めたい5つの準備 first appeared on AI専門ニュースメディア AINOW .",
    "ai_related": true
   },
   {
