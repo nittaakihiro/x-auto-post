@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-31T00:06+00:00",
- "generated_at_jst": "2026-12-31 09:06",
+ "generated_at": "2026-12-31T01:01+00:00",
+ "generated_at_jst": "2026-12-31 10:01",
  "window_hours": 48,
  "counts": {
-  "ai_japan": 28,
-  "construction_japan": 20,
+  "ai_japan": 29,
+  "construction_japan": 19,
   "construction_global": 4,
-  "ai_global": 33
+  "ai_global": 31
  },
  "errors": [
   {
@@ -16,9 +16,30 @@
   {
    "feed": "venturebeat_ai",
    "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "feed": "hn_top",
+   "error": "URLError: <urlopen error timed out>"
+  },
+  {
+   "feed": "gnews_sekisan_ai",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   }
  ],
  "items": [
+  {
+   "id": "cfd8e9790646",
+   "source": "ITmedia AI+",
+   "source_id": "itmedia_ai",
+   "category": "ai_japan",
+   "lang": "ja",
+   "title": "池田泉州銀行が見直した営業データの残し方 「Excel転記」に頼らない仕組みとは",
+   "url": "https://kn.itmedia.co.jp/kn/article/2612/31/2000004480/",
+   "published": "2026-12-31T00:23+00:00",
+   "published_jst": "2026-12-31 09:23",
+   "summary": "池田泉州銀行では、顧客情報がExcelや担当者の記憶に分散し、営業記録の質や量にもばらつきがあった。SalesforceとbellSalesAIの連携によって、現場の入力負担を抑えながら営業データを蓄積する仕組みに変えたという。",
+   "ai_related": true
+  },
   {
    "id": "24f7ed1c4872",
    "source": "GIGAZINE",
@@ -121,7 +142,9 @@
    "published": "2026-12-30T20:44+00:00",
    "published_jst": "2026-12-31 05:44",
    "summary": "“The 2026 final rule helps streamline long-established operational processes utilized by construction service providers that work together to build America’s infrastructure.\"",
-   "ai_related": false
+   "ai_related": false,
+   "title_ja": "米労働省の共同雇用主規則、建設業界で歓迎",
+   "summary_ja": "2026年の最終規則により、米国のインフラ建設に携わる事業者間の長年の業務プロセスが合理化される。"
   },
   {
    "id": "3dc3077d121e",
@@ -133,19 +156,6 @@
    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1iNmxTUlhoVnpjUTk5OTJKXzl2TFB2SjNkcTJoNHYwMUg2TWV3VWlZU2sweFFYX282MFFLaXBDMUdfRWVNYXRV?oc=5",
    "published": "2026-12-30T20:41+00:00",
    "published_jst": "2026-12-31 05:41",
-   "summary": "",
-   "ai_related": false
-  },
-  {
-   "id": "da627766aa1b",
-   "source": "remio",
-   "source_id": "gnews_kensetsu_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "天安のAIデータセンター、Daewoo E&Cが建設契約",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRnVqa2tfQjN1SURSZ1lqUjRwUW9PSUhfREptNmMxOFozTHY0b1V1bzVuSDRmbEFlcVlTcFRqSGZlWVNScHd1WDJMdGRKWGpDX2R0YndnOU5CUElELVVaRWZlaWFKdnBVWW5CS3puZk5JNzVtbDBSdFZ4aXp6LWFpNnM4bjdNY0FL?oc=5",
-   "published": "2026-12-30T18:24+00:00",
-   "published_jst": "2026-12-31 03:24",
    "summary": "",
    "ai_related": false
   },
@@ -193,34 +203,6 @@
    "ai_related": true,
    "title_ja": "韓国、AIエージェントからの電話を切ることを容認",
    "summary_ja": "韓国政府は、公務員がAIエージェントからの電話を切ることを認める指針を発表した。関連アプリの利用者は過去2か月で約50倍に急増している。"
-  },
-  {
-   "id": "067a916093b3",
-   "source": "Hacker News (150pt+)",
-   "source_id": "hn_top",
-   "category": "ai_global",
-   "lang": "en",
-   "title": "How LLMs work, an intuitive and visual guide",
-   "url": "https://www.jonathanlhuang.com/llms/",
-   "published": "2026-12-30T16:38+00:00",
-   "published_jst": "2026-12-31 01:38",
-   "summary": "Article URL: https://www.jonathanlhuang.com/llms/ Comments URL: https://news.ycombinator.com/item?id=51120884 Points: 657 # Comments: 137",
-   "ai_related": true,
-   "title_ja": "LLMの仕組みを視覚的かつ直感的に解説するガイド",
-   "summary_ja": "大規模言語モデル（LLM）の動作原理について、視覚的かつ分かりやすく解説したオンライン記事。コメントや議論も多数寄せられている。"
-  },
-  {
-   "id": "6396aec831b3",
-   "source": "Hacker News (150pt+)",
-   "source_id": "hn_top",
-   "category": "ai_global",
-   "lang": "en",
-   "title": "Shrooms.md – recreational drugs for your agent",
-   "url": "https://github.com/xraymemory/shrooms.md",
-   "published": "2026-12-30T16:34+00:00",
-   "published_jst": "2026-12-31 01:34",
-   "summary": "Article URL: https://github.com/xraymemory/shrooms.md Comments URL: https://news.ycombinator.com/item?id=51120843 Points: 359 # Comments: 118",
-   "ai_related": true
   },
   {
    "id": "d790ec403df2",
