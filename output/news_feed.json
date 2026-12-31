@@ -1,32 +1,93 @@
 {
- "generated_at": "2026-12-31T01:01+00:00",
- "generated_at_jst": "2026-12-31 10:01",
+ "generated_at": "2026-12-31T03:43+00:00",
+ "generated_at_jst": "2026-12-31 12:43",
  "window_hours": 48,
  "counts": {
   "ai_japan": 29,
-  "construction_japan": 19,
-  "construction_global": 4,
-  "ai_global": 31
+  "ai_global": 34,
+  "construction_japan": 18,
+  "construction_global": 1
  },
  "errors": [
-  {
-   "feed": "deepmind",
-   "error": "ParseError: not well-formed (invalid token): line 1, column 0"
-  },
   {
    "feed": "venturebeat_ai",
    "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
-   "feed": "hn_top",
-   "error": "URLError: <urlopen error timed out>"
+   "feed": "constructionnews_uk",
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
-   "feed": "gnews_sekisan_ai",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "feed": "constructionexec",
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   }
  ],
  "items": [
+  {
+   "id": "e74fe69e3f95",
+   "source": "ITmedia AI+",
+   "source_id": "itmedia_ai",
+   "category": "ai_japan",
+   "lang": "ja",
+   "title": "ChatGPT vs. Google検索──どっちで調べるのが学習効果が高い？ 8日間の実験で検証した研究",
+   "url": "https://www.itmedia.co.jp/news/article/2612/31/2000004461/",
+   "published": "2026-12-31T03:00+00:00",
+   "published_jst": "2026-12-31 12:00",
+   "summary": "米ジョージア工科大学やミシガン大学などに所属する研究者らが発表した論文「Learning by Chatting? Investigating the Impact of Generative AI on Information Seeking and Learning」は、AIチャットbotと検索エンジンではどちらが学習効果が高いかを検証した研究報告だ。",
+   "ai_related": true
+  },
+  {
+   "id": "30b54bd9c8ee",
+   "source": "Hacker News (150pt+)",
+   "source_id": "hn_top",
+   "category": "ai_global",
+   "lang": "en",
+   "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+   "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+   "published": "2026-12-31T01:14+00:00",
+   "published_jst": "2026-12-31 10:14",
+   "summary": "Article URL: https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/ Comments URL: https://news.ycombinator.com/item?id=51127182 Points: 165 # Comments: 34",
+   "ai_related": true
+  },
+  {
+   "id": "5f3910b6b7a1",
+   "source": "BigGo ファイナンス",
+   "source_id": "gnews_kensetsu_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "OpenAIハードウェア担当副社長が示唆、自社ウエハー工場建設も排除せず AIがエンジニアリングの「孤島」を打破",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBkS0N6SlhncnRSbVZLU0dTc1lLOVlSc195TDVJMnR0V3Q1blhoQ3lObjJQTm9xTTREYUxPMWJTU0NDRm0zVHJ1OXpaalRjS3FXZTVLdFU3X1dnbVlJdjIzU1NsS0V4UG00cmgyNEI2YVdhd0Fw?oc=5",
+   "published": "2026-12-31T01:06+00:00",
+   "published_jst": "2026-12-31 10:06",
+   "summary": "",
+   "ai_related": true
+  },
+  {
+   "id": "1387ab142542",
+   "source": "ITmedia AI+",
+   "source_id": "itmedia_ai",
+   "category": "ai_japan",
+   "lang": "ja",
+   "title": "PC作業でAIを開いて打ち込む手間、ボタンと声で減らせるか Gensparkの新デバイスを試す",
+   "url": "https://www.itmedia.co.jp/news/article/2612/31/2000004474/",
+   "published": "2026-12-31T01:00+00:00",
+   "published_jst": "2026-12-31 10:00",
+   "summary": "スマホなら口元に寄せるだけの音声入力も、PCではそうもいかない。そこで欲しくなるのが、5つのボタンとマイクを備えた「SecondBrain VoicePad」だ。声でAIに仕事を頼み、選んだ英文をその場で訳し、会議も議事録にする。便利な機能が多すぎて、今度はボタンが足りない。発売前のサンプルを、背後で動く「Genspark」のサービスごと試した。",
+   "ai_related": true
+  },
+  {
+   "id": "ea78d3a4e965",
+   "source": "Chosunbiz",
+   "source_id": "gnews_kensetsu_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "HD建設機械、米データセンター向け発電エンジン受注拡大",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObE9NMExPeGVpN1l3aWY2SHhBMTVidXFzMHRlSmVoNEtqcFlmNnd2NnR3U2pwNWdsRlBMNi1ya29lQXdiYXhxb2s2ZkVNc0NGQzBvbERxS3JHNW9mbUZzTm0tX3lwb3JmS0FabnFmeGRma2NDcW81ZnctbjhnOE9NbjdR0gGWAUFVX3lxTE1YWmVLU2hDN1Exc3pCNDktNFdFZk1hNTk3eUNhTVZsUms1a01wMUxsUHNmMlFsSnRwRi1mQnBjZWJhX0RUMHVweWhaTEpYUkVFS3RJa1Nia2c1RmNpYnIzTElUcGhlQjk2Mk1FRWV5UTFFa0pVSm5sdHNaZGlPN2NEYlpXSXFZblMwOE1GODlnNmN1LTFxZw?oc=5",
+   "published": "2026-12-31T01:00+00:00",
+   "published_jst": "2026-12-31 10:00",
+   "summary": "",
+   "ai_related": false
+  },
   {
    "id": "cfd8e9790646",
    "source": "ITmedia AI+",
@@ -124,27 +185,12 @@
    "source_id": "gnews_kensetsu_ai",
    "category": "construction_japan",
    "lang": "ja",
-   "title": "データセンター建設の反対運動、米で拡大 各地で規制や凍結の動きに",
+   "title": "騒音や振動…「毎日耳鳴り、逃げ場ない」 データセンター建設反対運動、アメリカで拡大",
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ydjRNWjFzSU1HYjYweV9DeGVuelBRN0Myb2diOUhEVmZZS0FiTXlJekV2VFk0SHY1QkgwR3dRdkNHNllrcm1wTTEwcms1eHhFNDIzVXVB?oc=5",
    "published": "2026-12-30T21:00+00:00",
    "published_jst": "2026-12-31 06:00",
    "summary": "",
    "ai_related": false
-  },
-  {
-   "id": "86e0172f86ea",
-   "source": "Construction Executive",
-   "source_id": "constructionexec",
-   "category": "construction_global",
-   "lang": "en",
-   "title": "DOL Joint-Employer Final Rule a Practical Win for Construction",
-   "url": "https://constructionexec.com/article/dol-joint-employer-final-rule-a-practical-win-for-construction/?utm_source=rss&utm_medium=rss&utm_campaign=dol-joint-employer-final-rule-a-practical-win-for-construction",
-   "published": "2026-12-30T20:44+00:00",
-   "published_jst": "2026-12-31 05:44",
-   "summary": "“The 2026 final rule helps streamline long-established operational processes utilized by construction service providers that work together to build America’s infrastructure.\"",
-   "ai_related": false,
-   "title_ja": "米労働省の共同雇用主規則、建設業界で歓迎",
-   "summary_ja": "2026年の最終規則により、米国のインフラ建設に携わる事業者間の長年の業務プロセスが合理化される。"
   },
   {
    "id": "3dc3077d121e",
@@ -203,6 +249,32 @@
    "ai_related": true,
    "title_ja": "韓国、AIエージェントからの電話を切ることを容認",
    "summary_ja": "韓国政府は、公務員がAIエージェントからの電話を切ることを認める指針を発表した。関連アプリの利用者は過去2か月で約50倍に急増している。"
+  },
+  {
+   "id": "067a916093b3",
+   "source": "Hacker News (150pt+)",
+   "source_id": "hn_top",
+   "category": "ai_global",
+   "lang": "en",
+   "title": "How LLMs work, an intuitive and visual guide",
+   "url": "https://www.jonathanlhuang.com/llms/",
+   "published": "2026-12-30T16:38+00:00",
+   "published_jst": "2026-12-31 01:38",
+   "summary": "Article URL: https://www.jonathanlhuang.com/llms/ Comments URL: https://news.ycombinator.com/item?id=51120884 Points: 812 # Comments: 175",
+   "ai_related": true
+  },
+  {
+   "id": "6396aec831b3",
+   "source": "Hacker News (150pt+)",
+   "source_id": "hn_top",
+   "category": "ai_global",
+   "lang": "en",
+   "title": "Shrooms.md – recreational drugs for your agent",
+   "url": "https://github.com/xraymemory/shrooms.md",
+   "published": "2026-12-30T16:34+00:00",
+   "published_jst": "2026-12-31 01:34",
+   "summary": "Article URL: https://github.com/xraymemory/shrooms.md Comments URL: https://news.ycombinator.com/item?id=51120843 Points: 437 # Comments: 139",
+   "ai_related": true
   },
   {
    "id": "d790ec403df2",
@@ -306,19 +378,6 @@
    "summary_ja": "Nvidiaのチップを購入し計算資源を貸し出すネオクラウド企業にとって、2027年は激動の年になりそうだ。業界はこれまでNvidiaの手厚い支援を受けて成長した。"
   },
   {
-   "id": "bfcdac070e77",
-   "source": "TradingView",
-   "source_id": "gnews_kensetsu_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "ＮＲＧ、15年ＡＩ契約で発電所建設へ",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE82VGJiNmw5c2hIdWs4X0hOVlhXUldkVjVlYTFJc2t6RVZTYkkxaWp0UVdSYzE1MUZ1VGFDd3lBeHdkdVlINHdYZ0t1M3pVQjlfNUxBVWxmUUdnOFRNZUt4dlE5UlRzMEtvUzEtek9WaFcxYXYtLTJaVw?oc=5",
-   "published": "2026-12-30T12:50+00:00",
-   "published_jst": "2026-12-30 21:50",
-   "summary": "",
-   "ai_related": true
-  },
-  {
    "id": "03a6920f747c",
    "source": "Simon Willison",
    "source_id": "simonw",
@@ -390,21 +449,6 @@
    "ai_related": true,
    "title_ja": "Google、発表時に宣伝したPixelのAI機能を早くも終了へ",
    "summary_ja": "昨年Pixel 10で導入された写真撮影支援機能「Camera Coach」が、ユーザーへの通知を経て廃止されることになった。"
-  },
-  {
-   "id": "547301eb0803",
-   "source": "Construction Executive",
-   "source_id": "constructionexec",
-   "category": "construction_global",
-   "lang": "en",
-   "title": "The Next Data Center Boom Will Be Won on the Construction Site",
-   "url": "https://constructionexec.com/article/the-next-data-center-boom-will-be-won-on-the-construction-site/?utm_source=rss&utm_medium=rss&utm_campaign=the-next-data-center-boom-will-be-won-on-the-construction-site",
-   "published": "2026-12-30T11:00+00:00",
-   "published_jst": "2026-12-30 20:00",
-   "summary": "As AI infrastructure investment accelerates, energy availability, community engagement and smarter construction practices will determine which projects succeed.",
-   "ai_related": true,
-   "title_ja": "次世代データセンターの勝負は建設現場にある",
-   "summary_ja": "AIインフラへの投資が加速する中、電力確保や地域との連携、効率的な建設手法がプロジェクトの成否を分ける鍵となる。"
   },
   {
    "id": "a72ab4bb1dfd",
@@ -1030,21 +1074,6 @@
    "summary_ja": "Anthropicは、ユーザーの端末情報を無断収集するClaudeデスクトップアプリのモジュールを削除した。「スパイウェア」と批判されたため。"
   },
   {
-   "id": "df0665b1f339",
-   "source": "Construction Executive",
-   "source_id": "constructionexec",
-   "category": "construction_global",
-   "lang": "en",
-   "title": "How MEP Contractors Are Scaling Fabrication for Data Centers",
-   "url": "https://constructionexec.com/article/how-mep-contractors-are-scaling-fabrication-for-data-centers/?utm_source=rss&utm_medium=rss&utm_campaign=how-mep-contractors-are-scaling-fabrication-for-data-centers",
-   "published": "2026-12-29T11:00+00:00",
-   "published_jst": "2026-12-29 20:00",
-   "summary": "New survey data points to why data center work increasingly runs on manufacturing principles, and why that shift reaches well beyond data centers.",
-   "ai_related": false,
-   "title_ja": "設備工事会社がデータセンター向けに製造プロセスを拡大する理由",
-   "summary_ja": "データセンター工事が製造業の原則を取り入れている背景と、それが業界全体に与える影響について新しい調査データが示している。"
-  },
-  {
    "id": "e44cf58856d5",
    "source": "GIGAZINE",
    "source_id": "gigazine",
@@ -1121,58 +1150,6 @@
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSG4xWkNWWHk0NUREdHprMDNBQVUzbFExdzJnamhGenViNTRJckx5WHk2Y2pSYmo4OFpwMmZ2X0V5UF92QXFrc1JKNFRxa3JuOTkzOWFSYVhIWV9CR01lWmNTV1dUcy1QNWpLZDVDRFRWdkdxcGxiRXVFdkN5UlNsVjl1WUJpcmlvRlJ3YkdTQ28wc0Y5U0prWjd3MU5VOWtDSzFB?oc=5",
    "published": "2026-12-29T05:06+00:00",
    "published_jst": "2026-12-29 14:06",
-   "summary": "",
-   "ai_related": false
-  },
-  {
-   "id": "1b6fa5b0a3e0",
-   "source": "ITmedia AI+",
-   "source_id": "itmedia_ai",
-   "category": "ai_japan",
-   "lang": "ja",
-   "title": "AIに200万円渡してネットショップを1年運営させてみた──Alibabaの研究者らがシミュレーション 資産14倍の例も",
-   "url": "https://www.itmedia.co.jp/news/article/2612/29/2000004459/",
-   "published": "2026-12-29T03:00+00:00",
-   "published_jst": "2026-12-29 12:00",
-   "summary": "中国AlibabaのQwenチームや香港科技大学（HKUST）などに所属する研究者らが発表した論文「E-Commerce Bench: Evaluating LLM Agents on Long-Horizon Autonomous Business Operation」は、AIモデルに1年間のネットショップ経営を任せ、その長期的なビジネス運用能力を検証した研究報告だ。",
-   "ai_related": true
-  },
-  {
-   "id": "6bd8cbcc3cf8",
-   "source": "ITmedia AI+",
-   "source_id": "itmedia_ai",
-   "category": "ai_japan",
-   "lang": "ja",
-   "title": "「Claude」アプリに未公表の端末情報収集モジュール Anthropicが削除・経緯説明",
-   "url": "https://www.itmedia.co.jp/news/article/2612/29/2000004472/",
-   "published": "2026-12-29T02:54+00:00",
-   "published_jst": "2026-12-29 11:54",
-   "summary": "Anthropicは、「Claude」デスクトップアプリで事前説明なしに端末情報を収集する不正利用防止テストを終了し、関連コードを削除したバージョン20.3155.2を配信した。外部開発者の指摘を受けた措置で、対象は個人向けプラン利用者の10％未満だった。同社はコードが必要範囲を超えていたと認め、収集データの削除を進めている。",
-   "ai_related": true
-  },
-  {
-   "id": "f8fcc254db20",
-   "source": "BigGo ファイナンス",
-   "source_id": "gnews_kensetsu_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "韓国上位10大建設会社の営業利益143%急増…地方の中堅社は廃業・法定管理",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ZckV0bjRaY2VLSG9ubU1oWkVMdUpOV3JvUTlXZnhpUzA2S2ZXMkZhdjY3WS16czcydjY3RjRZQjhjeXhkemV3LVdPTUNkQ0VFY3E5SGljZkg0V3NYczhUV2xyRXJhVEpnRkJrMGNVbmwwLTVK?oc=5",
-   "published": "2026-12-29T02:35+00:00",
-   "published_jst": "2026-12-29 11:35",
-   "summary": "",
-   "ai_related": false
-  },
-  {
-   "id": "5125fee5a683",
-   "source": "BigGo ファイナンス",
-   "source_id": "gnews_kensetsu_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "AIがコーディングを代替し新卒開発者の参入障壁が上昇…データセンター建設は11万件の雇用を創出",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9pdm1qcWtaQk9SME1UTjRZdTRqcEZEY3ZKY09OSUVVeHF0Sk5QaVRDWG1nZjJya0gtSHExajBFLU94dVRJNTFveThObVJBZEd1VDlMQ0dmZjgyRUJ1N1pqX2F6am55T3IyckJpbjNTQXRCbkkw?oc=5",
-   "published": "2026-12-29T02:15+00:00",
-   "published_jst": "2026-12-29 11:15",
    "summary": "",
    "ai_related": false
   }
