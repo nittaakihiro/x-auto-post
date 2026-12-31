@@ -1,28 +1,50 @@
 {
- "generated_at": "2026-12-31T03:43+00:00",
- "generated_at_jst": "2026-12-31 12:43",
+ "generated_at": "2026-12-31T07:26+00:00",
+ "generated_at_jst": "2026-12-31 16:26",
  "window_hours": 48,
  "counts": {
   "ai_japan": 29,
-  "ai_global": 34,
-  "construction_japan": 18,
-  "construction_global": 1
+  "ai_global": 35,
+  "construction_japan": 23,
+  "construction_global": 4
  },
  "errors": [
   {
+   "feed": "deepmind",
+   "error": "ParseError: not well-formed (invalid token): line 1, column 0"
+  },
+  {
    "feed": "venturebeat_ai",
    "error": "HTTPError: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "feed": "constructionnews_uk",
-   "error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-   "feed": "constructionexec",
-   "error": "HTTPError: HTTP Error 403: Forbidden"
   }
  ],
  "items": [
+  {
+   "id": "da75df6b3819",
+   "source": "GIGAZINE",
+   "source_id": "gigazine",
+   "category": "ai_japan",
+   "lang": "ja",
+   "title": "無料でAIエージェント向けのスクレイピング・データ抽出をセルフホストできる「Crawl4AI」、クラウド版はページ変更監視・Googleマップ情報取得・人物や企業の調査・有名サイト検索にも対応",
+   "url": "https://gigazine.net/news/20261231-crawl4ai/",
+   "published": "2026-12-31T06:00+00:00",
+   "published_jst": "2026-12-31 15:00",
+   "summary": "AIエージェントでウェブ上の情報を継続的に収集しようとするとページの取得・データ抽出・変更監視・店舗や企業の調査など用途ごとに別々のツールを使い分ける必要があります。こうした作業を1つにまとめウェブページから情報を集めるスクレイピングやデータ抽出を手元の環境で動かせるセルフホスト型のオープンソースとして提供しつつ、公式クラウドサービスではページ変更監視・Googleマップの情報取得・人物や企業の調査・有名サイト検索まで無料で試せるツールが「Crawl4AI」です。 続きを読む...",
+   "ai_related": true
+  },
+  {
+   "id": "390e8a7e6904",
+   "source": "Hacker News (150pt+)",
+   "source_id": "hn_top",
+   "category": "ai_global",
+   "lang": "en",
+   "title": "Request Your Claude Data",
+   "url": "https://declauding.org/",
+   "published": "2026-12-31T04:22+00:00",
+   "published_jst": "2026-12-31 13:22",
+   "summary": "Article URL: https://declauding.org/ Comments URL: https://news.ycombinator.com/item?id=51128612 Points: 230 # Comments: 32",
+   "ai_related": true
+  },
   {
    "id": "e74fe69e3f95",
    "source": "ITmedia AI+",
@@ -46,7 +68,7 @@
    "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
    "published": "2026-12-31T01:14+00:00",
    "published_jst": "2026-12-31 10:14",
-   "summary": "Article URL: https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/ Comments URL: https://news.ycombinator.com/item?id=51127182 Points: 165 # Comments: 34",
+   "summary": "Article URL: https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/ Comments URL: https://news.ycombinator.com/item?id=51127182 Points: 441 # Comments: 111",
    "ai_related": true
   },
   {
@@ -156,7 +178,7 @@
   {
    "id": "a352c67c509f",
    "source": "デジコン",
-   "source_id": "gnews_kensetsu_ai",
+   "source_id": "gnews_bim_ai",
    "category": "construction_japan",
    "lang": "ja",
    "title": "フィジカルAIとBIM/CIMをつなぐ。イクシス、「i-Con Walker」特設サイトを開設",
@@ -180,6 +202,19 @@
    "ai_related": true
   },
   {
+   "id": "f4a16ad4c7c8",
+   "source": "Dosya Haber",
+   "source_id": "gnews_kensetsu_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "次期防衛計画66.3兆円決定、建設国債依存と練習機選定の透明性に課題",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9XbFBKUG9GRmxvOXF1djM3VklfdXhNRmhzakFRUlVSQUI1dC1NM2o4S1VxLXBoZDdqNlFmN3p4WEJtQURLUXhOcHZkbXNMV3FKNkpQVjlfdWFLa2tYMzl3YUZxTDctQkU?oc=5",
+   "published": "2026-12-30T21:16+00:00",
+   "published_jst": "2026-12-31 06:16",
+   "summary": "",
+   "ai_related": false
+  },
+  {
    "id": "b41977c544ae",
    "source": "西日本新聞me",
    "source_id": "gnews_kensetsu_ai",
@@ -187,9 +222,22 @@
    "lang": "ja",
    "title": "騒音や振動…「毎日耳鳴り、逃げ場ない」 データセンター建設反対運動、アメリカで拡大",
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ydjRNWjFzSU1HYjYweV9DeGVuelBRN0Myb2diOUhEVmZZS0FiTXlJekV2VFk0SHY1QkgwR3dRdkNHNllrcm1wTTEwcms1eHhFNDIzVXVB?oc=5",
-   "published": "2026-12-30T21:00+00:00",
-   "published_jst": "2026-12-31 06:00",
+   "published": "2026-12-30T21:01+00:00",
+   "published_jst": "2026-12-31 06:01",
    "summary": "",
+   "ai_related": false
+  },
+  {
+   "id": "86e0172f86ea",
+   "source": "Construction Executive",
+   "source_id": "constructionexec",
+   "category": "construction_global",
+   "lang": "en",
+   "title": "DOL Joint-Employer Final Rule a Practical Win for Construction",
+   "url": "https://constructionexec.com/article/dol-joint-employer-final-rule-a-practical-win-for-construction/?utm_source=rss&utm_medium=rss&utm_campaign=dol-joint-employer-final-rule-a-practical-win-for-construction",
+   "published": "2026-12-30T20:44+00:00",
+   "published_jst": "2026-12-31 05:44",
+   "summary": "“The 2026 final rule helps streamline long-established operational processes utilized by construction service providers that work together to build America’s infrastructure.\"",
    "ai_related": false
   },
   {
@@ -202,6 +250,19 @@
    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1iNmxTUlhoVnpjUTk5OTJKXzl2TFB2SjNkcTJoNHYwMUg2TWV3VWlZU2sweFFYX282MFFLaXBDMUdfRWVNYXRV?oc=5",
    "published": "2026-12-30T20:41+00:00",
    "published_jst": "2026-12-31 05:41",
+   "summary": "",
+   "ai_related": false
+  },
+  {
+   "id": "da627766aa1b",
+   "source": "remio",
+   "source_id": "gnews_kensetsu_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "天安のAIデータセンター、Daewoo E&Cが建設契約",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRnVqa2tfQjN1SURSZ1lqUjRwUW9PSUhfREptNmMxOFozTHY0b1V1bzVuSDRmbEFlcVlTcFRqSGZlWVNScHd1WDJMdGRKWGpDX2R0YndnOU5CUElELVVaRWZlaWFKdnBVWW5CS3puZk5JNzVtbDBSdFZ4aXp6LWFpNnM4bjdNY0FL?oc=5",
+   "published": "2026-12-30T18:24+00:00",
+   "published_jst": "2026-12-31 03:24",
    "summary": "",
    "ai_related": false
   },
@@ -260,7 +321,7 @@
    "url": "https://www.jonathanlhuang.com/llms/",
    "published": "2026-12-30T16:38+00:00",
    "published_jst": "2026-12-31 01:38",
-   "summary": "Article URL: https://www.jonathanlhuang.com/llms/ Comments URL: https://news.ycombinator.com/item?id=51120884 Points: 812 # Comments: 175",
+   "summary": "Article URL: https://www.jonathanlhuang.com/llms/ Comments URL: https://news.ycombinator.com/item?id=51120884 Points: 931 # Comments: 195",
    "ai_related": true
   },
   {
@@ -273,7 +334,7 @@
    "url": "https://github.com/xraymemory/shrooms.md",
    "published": "2026-12-30T16:34+00:00",
    "published_jst": "2026-12-31 01:34",
-   "summary": "Article URL: https://github.com/xraymemory/shrooms.md Comments URL: https://news.ycombinator.com/item?id=51120843 Points: 437 # Comments: 139",
+   "summary": "Article URL: https://github.com/xraymemory/shrooms.md Comments URL: https://news.ycombinator.com/item?id=51120843 Points: 504 # Comments: 155",
    "ai_related": true
   },
   {
@@ -363,6 +424,19 @@
    "summary_ja": "Alibabaは新型の画像生成・編集モデル「Qwen-Image-3.5」を発表。数百回の編集を行っても細部を維持し、最大10枚の参照画像を組み合わせられる。"
   },
   {
+   "id": "ee2024db061d",
+   "source": "Vietnam.vn",
+   "source_id": "gnews_kensetsu_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "イスラエルは人工知能インフラ分野での機会を模索している。",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1Wdlp3ZjYwcWNPOU92ZWVNVkJ3cTBfZzNjZE85MXBRZXlqMHd0cUg4YnBkRDJuQ191WmEtWWhMYkF0dTFJMG45X3h6SU02RXhLbmk2d05jZEd0T3dIN0VISmxCMkUwbWV6UWc0ZGwwc2w4cHE2YkhYZms0Yw?oc=5",
+   "published": "2026-12-30T13:20+00:00",
+   "published_jst": "2026-12-30 22:20",
+   "summary": "",
+   "ai_related": true
+  },
+  {
    "id": "14b2d5809146",
    "source": "The Verge AI",
    "source_id": "verge_ai",
@@ -376,6 +450,19 @@
    "ai_related": true,
    "title_ja": "Nvidia支援のAI企業、2027年に試練の時期か",
    "summary_ja": "Nvidiaのチップを購入し計算資源を貸し出すネオクラウド企業にとって、2027年は激動の年になりそうだ。業界はこれまでNvidiaの手厚い支援を受けて成長した。"
+  },
+  {
+   "id": "bfcdac070e77",
+   "source": "TradingView",
+   "source_id": "gnews_kensetsu_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "ＮＲＧ、15年ＡＩ契約で発電所建設へ",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE82VGJiNmw5c2hIdWs4X0hOVlhXUldkVjVlYTFJc2t6RVZTYkkxaWp0UVdSYzE1MUZ1VGFDd3lBeHdkdVlINHdYZ0t1M3pVQjlfNUxBVWxmUUdnOFRNZUt4dlE5UlRzMEtvUzEtek9WaFcxYXYtLTJaVw?oc=5",
+   "published": "2026-12-30T12:50+00:00",
+   "published_jst": "2026-12-30 21:50",
+   "summary": "",
+   "ai_related": true
   },
   {
    "id": "03a6920f747c",
@@ -406,6 +493,19 @@
    "ai_related": true,
    "title_ja": "AIがすべてをハッキングした年",
    "summary_ja": "2026年はAIセキュリティに関する災害が相次ぎ、それらを防ごうとする人々の苦闘が続いた年となった。年初から重大な事件が表面化している。"
+  },
+  {
+   "id": "eaaddc02c0c5",
+   "source": "Moomoo",
+   "source_id": "gnews_kensetsu_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "資金動向｜本土資金が農業銀行・建設銀行を買越す、智譜AIは3日連続で売越される",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0tc2QzbVBoeXRtQnlqSVRqR0F3Q01kV3l1MzlFWXlxRGVXZkpfOERlX2h1bW54ZDYzS05LQjF4R0F1UGlXSmJiRXJyMVBGZDEtc21ucUhRU0R4UQ?oc=5",
+   "published": "2026-12-30T11:28+00:00",
+   "published_jst": "2026-12-30 20:28",
+   "summary": "",
+   "ai_related": false
   },
   {
    "id": "73ef723175a8",
@@ -449,6 +549,19 @@
    "ai_related": true,
    "title_ja": "Google、発表時に宣伝したPixelのAI機能を早くも終了へ",
    "summary_ja": "昨年Pixel 10で導入された写真撮影支援機能「Camera Coach」が、ユーザーへの通知を経て廃止されることになった。"
+  },
+  {
+   "id": "547301eb0803",
+   "source": "Construction Executive",
+   "source_id": "constructionexec",
+   "category": "construction_global",
+   "lang": "en",
+   "title": "The Next Data Center Boom Will Be Won on the Construction Site",
+   "url": "https://constructionexec.com/article/the-next-data-center-boom-will-be-won-on-the-construction-site/?utm_source=rss&utm_medium=rss&utm_campaign=the-next-data-center-boom-will-be-won-on-the-construction-site",
+   "published": "2026-12-30T11:00+00:00",
+   "published_jst": "2026-12-30 20:00",
+   "summary": "As AI infrastructure investment accelerates, energy availability, community engagement and smarter construction practices will determine which projects succeed.",
+   "ai_related": true
   },
   {
    "id": "a72ab4bb1dfd",
@@ -1074,6 +1187,19 @@
    "summary_ja": "Anthropicは、ユーザーの端末情報を無断収集するClaudeデスクトップアプリのモジュールを削除した。「スパイウェア」と批判されたため。"
   },
   {
+   "id": "df0665b1f339",
+   "source": "Construction Executive",
+   "source_id": "constructionexec",
+   "category": "construction_global",
+   "lang": "en",
+   "title": "How MEP Contractors Are Scaling Fabrication for Data Centers",
+   "url": "https://constructionexec.com/article/how-mep-contractors-are-scaling-fabrication-for-data-centers/?utm_source=rss&utm_medium=rss&utm_campaign=how-mep-contractors-are-scaling-fabrication-for-data-centers",
+   "published": "2026-12-29T11:00+00:00",
+   "published_jst": "2026-12-29 20:00",
+   "summary": "New survey data points to why data center work increasingly runs on manufacturing principles, and why that shift reaches well beyond data centers.",
+   "ai_related": false
+  },
+  {
    "id": "e44cf58856d5",
    "source": "GIGAZINE",
    "source_id": "gigazine",
@@ -1115,6 +1241,19 @@
    "ai_related": true
   },
   {
+   "id": "5255e554ebb8",
+   "source": "UHB 北海道文化放送",
+   "source_id": "gnews_kensetsu_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "【接客は人かAIか】「人手が一人分浮く」「3秒で会計」飲食現場でAI導入が拡大！パン屋や回転寿司で効率化が進む一方『思いやりはAIにはない』専門家が語る“人間が集中すべき仕事”とは",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE54QXlLaU1PMDJNekpfYUpuRXRwa0hWbEpZRG4xYW1tZ3FheXhhNnU1MWZIZkRYeWpGSEFjcTYweGpOUjRVSmVKUG5lZmRZOFBELVV6QjRYQjFVQWhDMU1BcUFtTFRHM1Nka0lncHlkS0RSRElUS0o1MnRBUVJEUQ?oc=5",
+   "published": "2026-12-29T08:13+00:00",
+   "published_jst": "2026-12-29 17:13",
+   "summary": "",
+   "ai_related": false
+  },
+  {
    "id": "7998cfe1d946",
    "source": "BigGo ファイナンス",
    "source_id": "gnews_kensetsu_ai",
@@ -1124,32 +1263,6 @@
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBaZUpjdWdvd25DRFB6R1QwYmMwQVBOMnc1c0ZMRWpmRHRYNTZHelEyT0VjV2RQb0ZBVmE3TjdaZk40QXNPRlhkZzBmSDhLVEswUWo4ZHdBejVXVDkwYmJwcVVhQll4N2ZjSjBkNFVybWk1c1hy?oc=5",
    "published": "2026-12-29T07:30+00:00",
    "published_jst": "2026-12-29 16:30",
-   "summary": "",
-   "ai_related": false
-  },
-  {
-   "id": "cfe919d74e5e",
-   "source": "GIGAZINE",
-   "source_id": "gigazine",
-   "category": "ai_japan",
-   "lang": "ja",
-   "title": "CodexでiPhoneアプリを作成可能に、自分でMacを用意せずiPhoneアプリを作成できる",
-   "url": "https://gigazine.net/news/20261229-codex-iphone-app/",
-   "published": "2026-12-29T05:48+00:00",
-   "published_jst": "2026-12-29 14:48",
-   "summary": "AIエージェントのCodexを使ってiPhoneやiPadのアプリを開発できるようになったことが日本時間の2026年12月29日に発表されました。 続きを読む...",
-   "ai_related": true
-  },
-  {
-   "id": "9fefbec30323",
-   "source": "Vietnam.vn",
-   "source_id": "gnews_kensetsu_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "建設省は、AIアプリケーションを最大限に活用し、公共サービスの100％オンライン化を目指している。",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSG4xWkNWWHk0NUREdHprMDNBQVUzbFExdzJnamhGenViNTRJckx5WHk2Y2pSYmo4OFpwMmZ2X0V5UF92QXFrc1JKNFRxa3JuOTkzOWFSYVhIWV9CR01lWmNTV1dUcy1QNWpLZDVDRFRWdkdxcGxiRXVFdkN5UlNsVjl1WUJpcmlvRlJ3YkdTQ28wc0Y5U0prWjd3MU5VOWtDSzFB?oc=5",
-   "published": "2026-12-29T05:06+00:00",
-   "published_jst": "2026-12-29 14:06",
    "summary": "",
    "ai_related": false
   }
