@@ -1,32 +1,52 @@
 {
- "generated_at": "2027-01-01T20:32+00:00",
- "generated_at_jst": "2027-01-02 05:32",
+ "generated_at": "2027-01-01T23:33+00:00",
+ "generated_at_jst": "2027-01-02 08:33",
  "window_hours": 48,
  "counts": {
-  "ai_japan": 11,
-  "ai_global": 25,
-  "construction_japan": 35,
-  "construction_global": 2
+  "ai_japan": 10,
+  "ai_global": 24,
+  "construction_japan": 31,
+  "construction_global": 1
  },
  "errors": [
-  {
-   "feed": "deepmind",
-   "error": "ParseError: not well-formed (invalid token): line 1, column 0"
-  },
   {
    "feed": "venturebeat_ai",
    "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
-   "feed": "buildapp",
-   "error": "URLError: <urlopen error timed out>"
-  },
-  {
-   "feed": "sekokan_navi",
-   "error": "TimeoutError: The read operation timed out"
+   "feed": "constructionexec",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   }
  ],
  "items": [
+  {
+   "id": "4fa1b8e88221",
+   "source": "ITmedia AI+",
+   "source_id": "itmedia_ai",
+   "category": "ai_japan",
+   "lang": "ja",
+   "title": "膨らむ“AIコスト“にご用心 「4つの問い」で分かるAI投資の判断軸とは",
+   "url": "https://www.itmedia.co.jp/business/articles/2701/02/news002.html",
+   "published": "2027-01-01T23:00+00:00",
+   "published_jst": "2027-01-02 08:00",
+   "summary": "ビジネスを支えるAIへの投資をどう判断すればよいのか。実は、AI投資は「4つの問い」で整理できる。AIの価値や成果をつぶさない、投資の鍵とは。",
+   "ai_related": true
+  },
+  {
+   "id": "51d23a277cd2",
+   "source": "The Verge AI",
+   "source_id": "verge_ai",
+   "category": "ai_global",
+   "lang": "en",
+   "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+   "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+   "published": "2027-01-01T21:08+00:00",
+   "published_jst": "2027-01-02 06:08",
+   "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the most popular brands of",
+   "ai_related": true,
+   "title_ja": "Plaudでハッカーが音声記録や会話にアクセスした可能性",
+   "summary_ja": "Plaud AIボイスレコーダーのデータ侵害が発表され、発言の記録や文字起こし、AI要約が流出した可能性が生じています。"
+  },
   {
    "id": "e649bd026ba0",
    "source": "ITmedia AI+",
@@ -51,7 +71,9 @@
    "published": "2027-01-01T18:00+00:00",
    "published_jst": "2027-01-02 03:00",
    "summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
-   "ai_related": true
+   "ai_related": true,
+   "title_ja": "SNSを辞めずにタイムラインの主導権を取り戻す方法",
+   "summary_ja": "SNSをやめるのは難しいですが、フィードに疲れても利用を続けたい場合、自分好みに再調整する手順を踏むことができます。"
   },
   {
    "id": "08aac68ad429",
@@ -64,7 +86,9 @@
    "published": "2027-01-01T17:12+00:00",
    "published_jst": "2027-01-02 02:12",
    "summary": "Dozens of cyberattacks hit businesses and government agencies over the holidays, forcing French authorities to shut down public services and prompting emergency declarations in several US states. Microsoft's research shows how a single attacker can put AI agents to work for days for as little as $30",
-   "ai_related": true
+   "ai_related": true,
+   "title_ja": "AIの悪用でサイバー攻撃が容易化、年末年始も猛威",
+   "summary_ja": "ホリデーシーズン中に多数の攻撃が発生し、仏当局が公共サービスを停止、米複数州で非常事態宣言が出されました。"
   },
   {
    "id": "953292800cf8",
@@ -77,7 +101,9 @@
    "published": "2027-01-01T16:56+00:00",
    "published_jst": "2027-01-02 01:56",
    "summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported earlier by Axios and B",
-   "ai_related": true
+   "ai_related": true,
+   "title_ja": "Anthropic、チャットと位置情報を誤送信と発表",
+   "summary_ja": "Anthropicは、Claudeのチャットタイトルや位置情報を不正防止プラットフォームのSiftに2年以上にわたり誤って送信していたと発表しました。"
   },
   {
    "id": "511a81fa11bc",
@@ -89,8 +115,10 @@
    "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
    "published": "2027-01-01T16:38+00:00",
    "published_jst": "2027-01-02 01:38",
-   "summary": "Article URL: https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking Comments URL: https://news.ycombinator.com/item?id=51148557 Points: 155 # Comments: 46",
-   "ai_related": true
+   "summary": "Article URL: https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking Comments URL: https://news.ycombinator.com/item?id=51148557 Points: 234 # Comments: 81",
+   "ai_related": true,
+   "title_ja": "新版Claudeはユーザー追跡をより受け入れやすい傾向",
+   "summary_ja": "新しいClaudeモデルにおけるユーザー追跡の実装意欲に関する議論や記事を紹介するリンク集です。"
   },
   {
    "id": "02e246413791",
@@ -117,21 +145,10 @@
    "url": "https://timjansen.id/p/feed/post/21",
    "published": "2027-01-01T15:42+00:00",
    "published_jst": "2027-01-02 00:42",
-   "summary": "Article URL: https://timjansen.id/p/feed/post/21 Comments URL: https://news.ycombinator.com/item?id=51147905 Points: 193 # Comments: 129",
-   "ai_related": true
-  },
-  {
-   "id": "6f442c8be207",
-   "source": "Hacker News (150pt+)",
-   "source_id": "hn_top",
-   "category": "ai_global",
-   "lang": "en",
-   "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
-   "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
-   "published": "2027-01-01T15:04+00:00",
-   "published_jst": "2027-01-02 00:04",
-   "summary": "Article URL: https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/ Comments URL: https://news.ycombinator.com/item?id=51147543 Points: 375 # Comments: 323",
-   "ai_related": true
+   "summary": "Article URL: https://timjansen.id/p/feed/post/21 Comments URL: https://news.ycombinator.com/item?id=51147905 Points: 257 # Comments: 164",
+   "ai_related": true,
+   "title_ja": "AI時代におけるShow HNのフラストレーション",
+   "summary_ja": "AI全盛の現代において、Hacker Newsの「Show HN」セクションが直面している課題やフラストレーションについて議論しています。"
   },
   {
    "id": "2fb550db409c",
@@ -171,8 +188,10 @@
    "url": "https://news.ycombinator.com/item?id=51146328",
    "published": "2027-01-01T13:04+00:00",
    "published_jst": "2027-01-01 22:04",
-   "summary": "Last time I posted this, 11 months ago: https://news.ycombinator.com/item?id=46796779 Comments URL: https://news.ycombinator.com/item?id=51146328 Points: 206 # Comments: 475",
-   "ai_related": true
+   "summary": "Last time I posted this, 11 months ago: https://news.ycombinator.com/item?id=46796779 Comments URL: https://news.ycombinator.com/item?id=51146328 Points: 360 # Comments: 769",
+   "ai_related": true,
+   "title_ja": "AIが開発者を代替したらどんなキャリアに転職する？",
+   "summary_ja": "AIがプログラマーの仕事を奪った際に、どのような職業にキャリアチェンジすべきかについて問いかけるHacker Newsの議論です。"
   },
   {
    "id": "c6fd94d5401c",
@@ -231,17 +250,17 @@
    "ai_related": false
   },
   {
-   "id": "9726b07b3bb1",
-   "source": "BigGo ファイナンス",
-   "source_id": "gnews_kensetsu_ai",
+   "id": "081d53297b9d",
+   "source": "朝日新聞",
+   "source_id": "gnews_kensetsu_dx",
    "category": "construction_japan",
    "lang": "ja",
-   "title": "AIインフラに1600兆ウォン規模の賭け…「データセンター確保」が2027年の勝負を分ける",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBMbjJFVVNRN1BFS2dSQnlrajNXb09IOVNsdU4yT3dCem5DaFRBZGl3TkRJWXNPNmUySFNNaEJRakZ0alRGd3NYVU5DdWNVMU1NRjl3MGdZUm9la2o3OERxNXBvRm1HNU92SW5FMlVId2piSVp1?oc=5",
-   "published": "2027-01-01T09:25+00:00",
-   "published_jst": "2027-01-01 18:25",
+   "title": "【アーカイブ配信開始】「物流DX未来会議2026」― 構想から実装へ 現場は、動くのか ―全30セッション・参加申し込み約2,000名",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1vZlZyQW5wNEtPQ2lfZ1hOeTNodXFGRTNFQWphQVh6SmZlT3VJYTN4eE5HNm5OdlJ0b3B2US1rMGhqM2FRVGF0ZFhFMmYzcnV3dGRwMHZZV05PQmc?oc=5",
+   "published": "2027-01-01T09:09+00:00",
+   "published_jst": "2027-01-01 18:09",
    "summary": "",
-   "ai_related": false
+   "ai_related": true
   },
   {
    "id": "c425ac571b67",
@@ -449,15 +468,15 @@
    "ai_related": true
   },
   {
-   "id": "d80233124e9e",
+   "id": "2e765642a211",
    "source": "山陽新聞",
    "source_id": "gnews_kensetsu_ai",
    "category": "construction_japan",
    "lang": "ja",
    "title": "病院のＡＩ活用「５０％以上に」 政府、建設など分野別で目標値",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE94QjlSMnhjbHpSWmNMaWlKeHluWE04TWhaVlh6c1EyeGdKbWJjX2EzUm1BSXlXQ1ZKT01mV0dBdU0wMUtuWXhISERvM0ZDWElzeHVfZFpJVmg3SFZlUHVOd0xPWmhOSGdNZ2l1YU5vN3R6ZTZib2R0akJ1d1o?oc=5",
-   "published": "2026-12-31T21:08+00:00",
-   "published_jst": "2027-01-01 06:08",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB1MlFUSl8wdTI0WEJTSEpsMnA0Rkx0Z09qWHBTYzFnb1diRVcwbURtcWNrZzZPM1R3aW1BbFJBYVFmQXl6Zk5oZnR1Rm5nUlJXNl8wN3NVWTBiNWtZZks3Q0JjVnA4N3NrZ1NBaXpCU0ZDWkxn?oc=5",
+   "published": "2026-12-31T21:22+00:00",
+   "published_jst": "2027-01-01 06:22",
    "summary": "",
    "ai_related": true
   },
@@ -540,21 +559,6 @@
    "published_jst": "2027-01-01 04:00",
    "summary": "",
    "ai_related": true
-  },
-  {
-   "id": "90f724a692a3",
-   "source": "Hacker News (150pt+)",
-   "source_id": "hn_top",
-   "category": "ai_global",
-   "lang": "en",
-   "title": "River-1-Base: 2.66T-parameter open-weight model",
-   "url": "https://river.ai/river-1-base",
-   "published": "2026-12-31T18:35+00:00",
-   "published_jst": "2027-01-01 03:35",
-   "summary": "https://x.com/river_ai_inc/status/2138699338805301254 Comments URL: https://news.ycombinator.com/item?id=51136885 Points: 1045 # Comments: 261",
-   "ai_related": true,
-   "title_ja": "River-1-Base：2.66兆のオープンモデル",
-   "summary_ja": "パラメータ数が2.66兆に達するオープンウェイトモデル「River-1-Base」に関する情報。"
   },
   {
    "id": "787488f77b6e",
@@ -922,99 +926,6 @@
    "published_jst": "2026-12-31 08:35",
    "summary": "",
    "ai_related": true
-  },
-  {
-   "id": "db3a5c20e881",
-   "source": "ITmedia AI+",
-   "source_id": "itmedia_ai",
-   "category": "ai_japan",
-   "lang": "ja",
-   "title": "生成AIの「モデル」「ハーネス」「アプリ」どう違う？ 知れば納得、AIシステムの仕組み",
-   "url": "https://www.itmedia.co.jp/business/articles/2612/31/news004.html",
-   "published": "2026-12-30T23:00+00:00",
-   "published_jst": "2026-12-31 08:00",
-   "summary": "一口に「生成AI」と言っても、その内側には「モデル」「ハーネス」「アプリ」という3つのレイヤーに分かれています。それぞれどのような役割なのでしょうか。",
-   "ai_related": true
-  },
-  {
-   "id": "0a2d4d658db0",
-   "source": "ITmedia AI+",
-   "source_id": "itmedia_ai",
-   "category": "ai_japan",
-   "lang": "ja",
-   "title": "生成AIはなぜ「人間みたい」に文章を書けるの？ AI時代の“超基礎“を教えます",
-   "url": "https://www.itmedia.co.jp/business/articles/2612/31/news003.html",
-   "published": "2026-12-30T23:00+00:00",
-   "published_jst": "2026-12-31 08:00",
-   "summary": "「ChatGPT」の登場によって一気に普及した生成AI。その発展の裏には、技術的な成果が多数隠れている。なぜ“人間のように”テキストを出力できるのか。その秘密を解説します。",
-   "ai_related": true
-  },
-  {
-   "id": "a352c67c509f",
-   "source": "デジコン",
-   "source_id": "gnews_bim_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "フィジカルAIとBIM/CIMをつなぐ。イクシス、「i-Con Walker」特設サイトを開設",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5lN2tJbFF2eC11QUlZbGZDdTRoR1hPYW9tbmJJTU9KOGFoNGVRZXVlVjBJZDFEUGdvRFhQYmIyTHg1cmxlaF9XVDZuT3dLQUNXaTVZ?oc=5",
-   "published": "2026-12-30T22:00+00:00",
-   "published_jst": "2026-12-31 07:00",
-   "summary": "",
-   "ai_related": true
-  },
-  {
-   "id": "03af9e2291bf",
-   "source": "Excite エキサイト",
-   "source_id": "gnews_zenecon_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "相次ぐ倒産「過去最多」、居酒屋やリフォーム工事など ～ 金利上昇や生成AIなど環境激変 ～",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5VS3BlNkNKaWhMVHpDdFpqdFZ5clVVOTNjTy1GNTZZdENBbFBQZmZSSEh6b3NydkVhQmRDSUhUTmwyWVNxQWk2RkRQTmNUX1RHNkJILWhuMFluUlRtdnc?oc=5",
-   "published": "2026-12-30T22:00+00:00",
-   "published_jst": "2026-12-31 07:00",
-   "summary": "",
-   "ai_related": true
-  },
-  {
-   "id": "b41977c544ae",
-   "source": "西日本新聞me",
-   "source_id": "gnews_kensetsu_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "騒音や振動…「毎日耳鳴り、逃げ場ない」 データセンター建設反対運動、アメリカで拡大",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ydjRNWjFzSU1HYjYweV9DeGVuelBRN0Myb2diOUhEVmZZS0FiTXlJekV2VFk0SHY1QkgwR3dRdkNHNllrcm1wTTEwcms1eHhFNDIzVXVB?oc=5",
-   "published": "2026-12-30T21:01+00:00",
-   "published_jst": "2026-12-31 06:01",
-   "summary": "",
-   "ai_related": false
-  },
-  {
-   "id": "86e0172f86ea",
-   "source": "Construction Executive",
-   "source_id": "constructionexec",
-   "category": "construction_global",
-   "lang": "en",
-   "title": "DOL Joint-Employer Final Rule a Practical Win for Construction",
-   "url": "https://constructionexec.com/article/dol-joint-employer-final-rule-a-practical-win-for-construction/?utm_source=rss&utm_medium=rss&utm_campaign=dol-joint-employer-final-rule-a-practical-win-for-construction",
-   "published": "2026-12-30T20:44+00:00",
-   "published_jst": "2026-12-31 05:44",
-   "summary": "“The 2026 final rule helps streamline long-established operational processes utilized by construction service providers that work together to build America’s infrastructure.\"",
-   "ai_related": false,
-   "title_ja": "DOLの共同雇用の最終規則、建設業界に朗報",
-   "summary_ja": "2026年の最終規則は、米国のインフラ建設に携わる建設事業者が長年利用してきた業務プロセスの効率化を支援する。"
-  },
-  {
-   "id": "3dc3077d121e",
-   "source": "Dellows News",
-   "source_id": "gnews_kensetsu_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "サファリテック、建設コンサルタント向けAI導入支援を開始",
-   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1iNmxTUlhoVnpjUTk5OTJKXzl2TFB2SjNkcTJoNHYwMUg2TWV3VWlZU2sweFFYX282MFFLaXBDMUdfRWVNYXRV?oc=5",
-   "published": "2026-12-30T20:41+00:00",
-   "published_jst": "2026-12-31 05:41",
-   "summary": "",
-   "ai_related": false
   }
  ]
 }
