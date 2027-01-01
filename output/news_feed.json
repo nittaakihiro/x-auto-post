@@ -1,11 +1,11 @@
 {
- "generated_at": "2027-01-01T18:53+00:00",
- "generated_at_jst": "2027-01-02 03:53",
+ "generated_at": "2027-01-01T20:32+00:00",
+ "generated_at_jst": "2027-01-02 05:32",
  "window_hours": 48,
  "counts": {
-  "ai_global": 24,
-  "ai_japan": 10,
-  "construction_japan": 3,
+  "ai_japan": 11,
+  "ai_global": 25,
+  "construction_japan": 35,
   "construction_global": 2
  },
  "errors": [
@@ -18,31 +18,28 @@
    "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
-   "feed": "gnews_kensetsu_ai",
-   "error": "HTTPError: HTTP Error 503: Service Unavailable"
+   "feed": "buildapp",
+   "error": "URLError: <urlopen error timed out>"
   },
   {
-   "feed": "gnews_sekokan_ai",
-   "error": "HTTPError: HTTP Error 503: Service Unavailable"
-  },
-  {
-   "feed": "gnews_bim_ai",
-   "error": "HTTPError: HTTP Error 503: Service Unavailable"
-  },
-  {
-   "feed": "gnews_zenecon_ai",
-   "error": "HTTPError: HTTP Error 503: Service Unavailable"
-  },
-  {
-   "feed": "gnews_sekisan_ai",
-   "error": "HTTPError: HTTP Error 503: Service Unavailable"
-  },
-  {
-   "feed": "gnews_kensetsu_dx",
-   "error": "HTTPError: HTTP Error 503: Service Unavailable"
+   "feed": "sekokan_navi",
+   "error": "TimeoutError: The read operation timed out"
   }
  ],
  "items": [
+  {
+   "id": "e649bd026ba0",
+   "source": "ITmedia AI+",
+   "source_id": "itmedia_ai",
+   "category": "ai_japan",
+   "lang": "ja",
+   "title": "2027年を“AI実装元年”にできるか否かの分かれ道とは",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2701/02/news005.html",
+   "published": "2027-01-01T20:00+00:00",
+   "published_jst": "2027-01-02 05:00",
+   "summary": "生成AIやAIエージェントが急速に浸透する一方、実務上のさまざまな課題が噴出した2026年。テクノロジーに対する期待と懸念が交錯する中、2027年は何を目指すべきなのでしょうか。",
+   "ai_related": true
+  },
   {
    "id": "141e9de57286",
    "source": "TechCrunch AI",
@@ -83,6 +80,19 @@
    "ai_related": true
   },
   {
+   "id": "511a81fa11bc",
+   "source": "Hacker News (150pt+)",
+   "source_id": "hn_top",
+   "category": "ai_global",
+   "lang": "en",
+   "title": "Newer Claude seems more willing to implement user tracking",
+   "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+   "published": "2027-01-01T16:38+00:00",
+   "published_jst": "2027-01-02 01:38",
+   "summary": "Article URL: https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking Comments URL: https://news.ycombinator.com/item?id=51148557 Points: 155 # Comments: 46",
+   "ai_related": true
+  },
+  {
    "id": "02e246413791",
    "source": "The Decoder",
    "source_id": "the_decoder",
@@ -107,7 +117,7 @@
    "url": "https://timjansen.id/p/feed/post/21",
    "published": "2027-01-01T15:42+00:00",
    "published_jst": "2027-01-02 00:42",
-   "summary": "Article URL: https://timjansen.id/p/feed/post/21 Comments URL: https://news.ycombinator.com/item?id=51147905 Points: 165 # Comments: 115",
+   "summary": "Article URL: https://timjansen.id/p/feed/post/21 Comments URL: https://news.ycombinator.com/item?id=51147905 Points: 193 # Comments: 129",
    "ai_related": true
   },
   {
@@ -120,7 +130,7 @@
    "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
    "published": "2027-01-01T15:04+00:00",
    "published_jst": "2027-01-02 00:04",
-   "summary": "Article URL: https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/ Comments URL: https://news.ycombinator.com/item?id=51147543 Points: 330 # Comments: 250",
+   "summary": "Article URL: https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/ Comments URL: https://news.ycombinator.com/item?id=51147543 Points: 375 # Comments: 323",
    "ai_related": true
   },
   {
@@ -139,6 +149,32 @@
    "summary_ja": "米スタートアップが開発した2.66兆パラメータのモデルがテスト済みのオープンモデルを圧倒。低コストな学習でAI開発競争に挑む。"
   },
   {
+   "id": "89afa54e064f",
+   "source": "Yahoo!ニュース",
+   "source_id": "gnews_kensetsu_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "重機をロボが動かす。建設現場へフィジカルAI導入、人材不足の解決策となるか (ギズモード・ジャパン)",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQc0pLNVU1Ri1lMjdORVRSSldUeFF5YXI0ZFFQYWxjeFhPWVhFSmVNNzAtczQ1RnhKaF9fNXA5cU9OclhOMGR0ZVc2dl8weHc0NWN4QXo3TlhiMjJBc1dmcVhmWWNYTVFpR2lVbDZoMGlxekM4VHJYMVFMVFNWQVE0RTQzRWZJS19fcmRFaTNB?oc=5",
+   "published": "2027-01-01T14:10+00:00",
+   "published_jst": "2027-01-01 23:10",
+   "summary": "",
+   "ai_related": false
+  },
+  {
+   "id": "a4b09ac8ea2b",
+   "source": "Hacker News (150pt+)",
+   "source_id": "hn_top",
+   "category": "ai_global",
+   "lang": "en",
+   "title": "Ask HN: What career will you switch to when AI replaces developers?",
+   "url": "https://news.ycombinator.com/item?id=51146328",
+   "published": "2027-01-01T13:04+00:00",
+   "published_jst": "2027-01-01 22:04",
+   "summary": "Last time I posted this, 11 months ago: https://news.ycombinator.com/item?id=46796779 Comments URL: https://news.ycombinator.com/item?id=51146328 Points: 206 # Comments: 475",
+   "ai_related": true
+  },
+  {
    "id": "c6fd94d5401c",
    "source": "The Verge AI",
    "source_id": "verge_ai",
@@ -154,21 +190,6 @@
    "summary_ja": "メンタルヘルス対策やエネルギー高騰、ディープフェイク対策などを目的としたAIとSNSに関する新しい規制が多くの州で施行された。"
   },
   {
-   "id": "21f74f94fecf",
-   "source": "Hacker News (150pt+)",
-   "source_id": "hn_top",
-   "category": "ai_global",
-   "lang": "en",
-   "title": "Tell HN: You can't ever change your Anthropic email",
-   "url": "https://news.ycombinator.com/item?id=51145835",
-   "published": "2027-01-01T12:02+00:00",
-   "published_jst": "2027-01-01 21:02",
-   "summary": "I am sure this \"isn't news\" to many of you, but until my partner's mail provider locked her out of her account this morning I didn't realise that you cannot ever change your email associated with your Anthropic personal account. She has an active subscription with Claude and downloading / exporting ",
-   "ai_related": true,
-   "title_ja": "Anthropicでメールアドレス変更が不可に",
-   "summary_ja": "Anthropicの個人アカウントに登録したメールアドレスは一度設定すると変更できないことが判明し、ユーザー間で話題に。"
-  },
-  {
    "id": "b9e991443f39",
    "source": "Ars Technica AI",
    "source_id": "arstechnica_ai",
@@ -182,6 +203,45 @@
    "ai_related": true,
    "title_ja": "物理AIの躍進と減速の兆し",
    "summary_ja": "労働環境やロボット供給チェーンを一変させている物理AIの最新動向と、今後の成長鈍化に関する懸念について解説。"
+  },
+  {
+   "id": "d69ee4cbec2e",
+   "source": "中日新聞Web",
+   "source_id": "gnews_kensetsu_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "データセンター建設 米中それぞれの「計算外」",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9aMXhMNk45NUpmTjdiWU5YYUZXWVpCSm5CZHF5akktbElGXzNfZlVnYVhTSWZSM0kzX3JELTMxeXdIMUJIVmN5YlhRdjlNdHM2TjlVZA?oc=5",
+   "published": "2027-01-01T11:42+00:00",
+   "published_jst": "2027-01-01 20:42",
+   "summary": "",
+   "ai_related": false
+  },
+  {
+   "id": "99bd9c8daf9f",
+   "source": "Gizmodo",
+   "source_id": "gnews_kensetsu_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "重機をロボが動かす。建設現場へフィジカルAI導入、人材不足の解決策となるか",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1sN1I1TnczVVp1bWlUOUkzQWczLTViZFhscWs5cjlYVjB6ZG1saTNqYTJZOGZ6alpvVFJxcm5kZkpObVZQc3JIYkJVVElaMnY3QnRhenkwM0pQcFJ1SFdwYVoyTUViZkZSS0thS0RYMA?oc=5",
+   "published": "2027-01-01T10:00+00:00",
+   "published_jst": "2027-01-01 19:00",
+   "summary": "",
+   "ai_related": false
+  },
+  {
+   "id": "9726b07b3bb1",
+   "source": "BigGo ファイナンス",
+   "source_id": "gnews_kensetsu_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "AIインフラに1600兆ウォン規模の賭け…「データセンター確保」が2027年の勝負を分ける",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBMbjJFVVNRN1BFS2dSQnlrajNXb09IOVNsdU4yT3dCem5DaFRBZGl3TkRJWXNPNmUySFNNaEJRakZ0alRGd3NYVU5DdWNVMU1NRjl3MGdZUm9la2o3OERxNXBvRm1HNU92SW5FMlVId2piSVp1?oc=5",
+   "published": "2027-01-01T09:25+00:00",
+   "published_jst": "2027-01-01 18:25",
+   "summary": "",
+   "ai_related": false
   },
   {
    "id": "c425ac571b67",
@@ -227,6 +287,19 @@
    "summary_ja": "詐欺検出ベンダーSiftに関連し、チャットやプロジェクトのタイトルなどのデータが流出していたことをAnthropicが公表。"
   },
   {
+   "id": "4576ebe43192",
+   "source": "BigGo ファイナンス",
+   "source_id": "gnews_kensetsu_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "OpenAIハードウェア担当副社長が言及：自社ウエハー工場建設を排除せず、全面的な垂直統合も視野",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE94WGladXlWTlBLTWU2allnbHgyS1Nucm9ZSU5Hc3hlNDN2ZVJZS0dWY0JJQkJFVENWUHEwNlFzTDF3ZEx2S0pKYXlycHpySjNFZTdyekxCUGFod1VVaVpiVHVGSl9FYV9WTFBnLTN4cE5PMFhT?oc=5",
+   "published": "2027-01-01T07:35+00:00",
+   "published_jst": "2027-01-01 16:35",
+   "summary": "",
+   "ai_related": true
+  },
+  {
    "id": "7a2e941a64a9",
    "source": "GIGAZINE",
    "source_id": "gigazine",
@@ -238,6 +311,32 @@
    "published_jst": "2027-01-01 15:54",
    "summary": "SpaceX Super Intelligence(SpaceXSI)がAIモデル「Grok 5」を現地時間の2026年12月31日に発表しました。OpenAIやAnthropicのフラッグシップモデルと競合する性能を備えており、記事作成時点ではベータ版として一部のユーザーに提供されています。 続きを読む...",
    "ai_related": true
+  },
+  {
+   "id": "ed4f46992373",
+   "source": "デジコン",
+   "source_id": "gnews_kensetsu_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "「現場ドック」に新製品2種。Arent、「建築積算見積」と「土木品質管理（写真管理）」を提供開始",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9aSTR5V0VTUjR4Tm1HVnFlZkFGY2pvOFdzMzdYcE9VdE10RzFTcThReHR6WWRaS3hSQjhnZWh6ZGlMYmwzQ01obkEzTnZ6dTVyNjY4?oc=5",
+   "published": "2027-01-01T03:10+00:00",
+   "published_jst": "2027-01-01 12:10",
+   "summary": "",
+   "ai_related": false
+  },
+  {
+   "id": "3d35c61ed4a8",
+   "source": "BigGo ファイナンス",
+   "source_id": "gnews_kensetsu_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "エヌビディア、68億ドル出資か 韓国のSamsung Electro-MechanicsのAIパッケージ基板2工場建設を支援",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBjN1dKeXJweEs2bjJNcVhuRDd1aElQdWVUV2lZcnNjN1FHajJLMkU0TVo1aVBMOW1QMDdidDgwU0tVYkZOZWVnNWh5SXpZQlJzbi1tVEJMT0lMRk92OHc3V3lQSDhBbE5EaXpLaTc0ZmxpQ0hx?oc=5",
+   "published": "2027-01-01T02:25+00:00",
+   "published_jst": "2027-01-01 11:25",
+   "summary": "",
+   "ai_related": false
   },
   {
    "id": "c530fce9a48a",
@@ -298,6 +397,84 @@
    "ai_related": true
   },
   {
+   "id": "18ffb44cd8ec",
+   "source": "化学工業日報 電子版",
+   "source_id": "gnews_kensetsu_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "新年特集号 人手不足解消へ 現場で広がるロボ導入",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAxZ0lSNXR4bTN3ck9YeWljbnVkdC1uYXMzRWQ5UHFablVhYUtRaUExeEFOTDF4dlBnVGhGbkxJN1lfMGpLbllIQ0l2UnMxYnFnNy1v?oc=5",
+   "published": "2026-12-31T22:26+00:00",
+   "published_jst": "2027-01-01 07:26",
+   "summary": "",
+   "ai_related": false
+  },
+  {
+   "id": "979ac04a0424",
+   "source": "山陽新聞",
+   "source_id": "gnews_kensetsu_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "RIZAPグループ、黒字転換で攻勢へ chocoZAP“AI店長・ちょこあ”の稼働＆220人リスキリングで『RIZAP建設』が急拡大",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5UTk45OU8xcGstbFFNcUtvUlRkZUdXVnZkdkwzTWJEbGJPVTZTZlBCX25yNmhmOXVBVFJmZ2JZYjNaM2RmNEJvN3pQbzZmTDh0R1FwVVFSaFFPQQ?oc=5",
+   "published": "2026-12-31T22:16+00:00",
+   "published_jst": "2027-01-01 07:16",
+   "summary": "",
+   "ai_related": false
+  },
+  {
+   "id": "18bc5023adb2",
+   "source": "建通新聞",
+   "source_id": "gnews_kensetsu_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "香山組 「建設ディレクター室」を新設、ＡＩと融合し現場の働き方を革新",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOOEVHQmJOeGFSY3VTUW1SS25OMDVWZ1E2YjZKdGFub2Y4Wnh0VWc1MkVVOXp2X0xzR051S2ZOM3c0dGstUnBjV1E1WTFNdl9pQUxLUGgwREU5SUU0S3poSGRlQnFWSlBMTFpXNWVoRmtiRkFwRWJSUEZuREZZVDdjcQ?oc=5",
+   "published": "2026-12-31T22:00+00:00",
+   "published_jst": "2027-01-01 07:00",
+   "summary": "",
+   "ai_related": true
+  },
+  {
+   "id": "79d4c0e2e94b",
+   "source": "山陽新聞",
+   "source_id": "gnews_kensetsu_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "ＡＩデータセンター建設促進へ 首相に規制見直しを答申",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5oVlNISEluQ2JSaDZXVkhpdmRXNGd4OFdCVFBvU3ZBUDIyNTBSaWtUd0VjODFaNnY3UXRzd0VFUkVBUWVKMGdpVVdKbkxuLXJaYmE4SVpZTl80TGJZYnpKeUhmWGJzczlMRlJBcTQ4N1I?oc=5",
+   "published": "2026-12-31T21:29+00:00",
+   "published_jst": "2027-01-01 06:29",
+   "summary": "",
+   "ai_related": true
+  },
+  {
+   "id": "d80233124e9e",
+   "source": "山陽新聞",
+   "source_id": "gnews_kensetsu_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "病院のＡＩ活用「５０％以上に」 政府、建設など分野別で目標値",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE94QjlSMnhjbHpSWmNMaWlKeHluWE04TWhaVlh6c1EyeGdKbWJjX2EzUm1BSXlXQ1ZKT01mV0dBdU0wMUtuWXhISERvM0ZDWElzeHVfZFpJVmg3SFZlUHVOd0xPWmhOSGdNZ2l1YU5vN3R6ZTZib2R0akJ1d1o?oc=5",
+   "published": "2026-12-31T21:08+00:00",
+   "published_jst": "2027-01-01 06:08",
+   "summary": "",
+   "ai_related": true
+  },
+  {
+   "id": "a07b0571ad1b",
+   "source": "ニュースイッチ by 日刊工業新聞社",
+   "source_id": "gnews_kensetsu_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "廃炉現場、フィジカルAIの訓練場に…「産業界に展開できれば復興の推進力になる」",
+   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5JQk9ZTDVHdWdpYzNkTVhQaGg5SFZiTmJvVzkzNmRQQm9XXzdMRlkwY09ITm0xQzEyZVNZTG9wODVIQQ?oc=5",
+   "published": "2026-12-31T21:01+00:00",
+   "published_jst": "2027-01-01 06:01",
+   "summary": "",
+   "ai_related": false
+  },
+  {
    "id": "305477208d64",
    "source": "日刊建設工業新聞",
    "source_id": "decn",
@@ -352,6 +529,19 @@
    "summary_ja": "AIが自らアイデアを生み出すようになり、専門家ですら奇妙に感じる新しい数学を発見している。"
   },
   {
+   "id": "921f0335a702",
+   "source": "沖縄タイムス社",
+   "source_id": "gnews_kensetsu_dx",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "建設業DXへ新プロダクト okicom 小渡玠 社長［PR・トップインタビュー］",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5HV3J1NHRPVXRMWlNRZVk4S0pmS005anN5WWp6cHg4UHpzNEFqaUJ3eEEtdUpxOEpmU1UyXzM4ZkxtMmVSVVoyMVg0bGx1NHNvbmE2VEt4X2JoY0N2b0E?oc=5",
+   "published": "2026-12-31T19:00+00:00",
+   "published_jst": "2027-01-01 04:00",
+   "summary": "",
+   "ai_related": true
+  },
+  {
    "id": "90f724a692a3",
    "source": "Hacker News (150pt+)",
    "source_id": "hn_top",
@@ -361,7 +551,7 @@
    "url": "https://river.ai/river-1-base",
    "published": "2026-12-31T18:35+00:00",
    "published_jst": "2027-01-01 03:35",
-   "summary": "https://x.com/river_ai_inc/status/2138699338805301254 Comments URL: https://news.ycombinator.com/item?id=51136885 Points: 1026 # Comments: 258",
+   "summary": "https://x.com/river_ai_inc/status/2138699338805301254 Comments URL: https://news.ycombinator.com/item?id=51136885 Points: 1045 # Comments: 261",
    "ai_related": true,
    "title_ja": "River-1-Base：2.66兆のオープンモデル",
    "summary_ja": "パラメータ数が2.66兆に達するオープンウェイトモデル「River-1-Base」に関する情報。"
@@ -380,6 +570,19 @@
    "ai_related": true,
    "title_ja": "AIの墓場：消えたプロジェクト一覧",
    "summary_ja": "AppleのSiriやOpenAIのアプリなど、閉鎖されたり期待外れに終わったAIプロジェクトのリスト。"
+  },
+  {
+   "id": "c8f280b7a228",
+   "source": "製造現場ドットコム",
+   "source_id": "gnews_kensetsu_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "【令和９年 年頭所感】日本精密機械工業会／日本工作機械販売協会／日本フルードパワー工業会／日本建設機械工業会",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9Dbll6V3ZVMkx1cUFtZFNlSUo1VHNqZVd4bDg3WHFUek9zY1lsLV91SDBxY2JwcDJmYUlJYXRDUVBaU3NMMG52R2Vn?oc=5",
+   "published": "2026-12-31T16:21+00:00",
+   "published_jst": "2027-01-01 01:21",
+   "summary": "",
+   "ai_related": false
   },
   {
    "id": "b48775e7142e",
@@ -412,6 +615,19 @@
    "summary_ja": "1億ドルの研究資金プログラムによるAI生成の仮説について、生物学的制約を無視し疑問のある推論に依存していると専門家が疑問視している。"
   },
   {
+   "id": "7b065826fabf",
+   "source": "스타뉴스",
+   "source_id": "gnews_kensetsu_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "【フォト】ファン・ヨンジュ、Vリーグ通算サーブ得点歴代1位 ヒュンダイ建設が引退式",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE91SVNXTHpYTmJjdGg3a3AyMXJNUjBzVm1tUDNIRGtURjdSaS1zQk1nbEhid1NqOHFMWmZMSWVJcExqdTFtellZM2tPR0N3OF9KZ2U4Rm9EU1U0NXk4RDN3V2xoMmxRWWotSEd3WkJIOVhzTzlZVXZEN3Fn?oc=5",
+   "published": "2026-12-31T13:29+00:00",
+   "published_jst": "2026-12-31 22:29",
+   "summary": "",
+   "ai_related": false
+  },
+  {
    "id": "9a29288387ce",
    "source": "The Decoder",
    "source_id": "the_decoder",
@@ -442,6 +658,71 @@
    "summary_ja": "ルイジアナ州のMetaの新AIデータセンターは、ニューオーリンズ市の電力消費の3倍を消費すると予想され、地元電力会社が対応に追われている。"
   },
   {
+   "id": "f3e52982ead9",
+   "source": "스타뉴스",
+   "source_id": "gnews_kensetsu_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "【フォト】Vリーグ女子部、道路公社のカン・ソフィが現代建設の2枚ブロック越え強打",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0wdjdiVmRwT1MtLVBZMTBBUnFiUU5Ca2lidUk2Ml9Ya3pHMWkzeUQzOTVDQWJ4N1VmTkhEQmV4TmVlWk5HdmdBUmpRai1ac01laHM4bUZhN2JMRjdkY0VJZXh6VDZXSWdTVGJheXNidXY0X0xSNkxFMjln?oc=5",
+   "published": "2026-12-31T12:00+00:00",
+   "published_jst": "2026-12-31 21:00",
+   "summary": "",
+   "ai_related": false
+  },
+  {
+   "id": "3f5a43bb452b",
+   "source": "스타뉴스",
+   "source_id": "gnews_kensetsu_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "【フォト】Vリーグ女子、現代建設のカン・ソンヒョン監督が選手を鼓舞",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1iUnpiMC1uSE1KTURLdU9sQzdjRWJZQXJLeEdUM3JpWnk0b0N0SjN5OW5iMTJQSVJ3X1A2T0dJbTJlN0FCcmJxOGk4S2M4Qk9LOVloMVFYbzBwVXJrV203Q0JiVDA5azRiM3ZZYk1mbmpnRG14aG9pdC13?oc=5",
+   "published": "2026-12-31T11:46+00:00",
+   "published_jst": "2026-12-31 20:46",
+   "summary": "",
+   "ai_related": false
+  },
+  {
+   "id": "b2637783b0e2",
+   "source": "스타뉴스",
+   "source_id": "gnews_kensetsu_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "【フォト】Vリーグ女子、韓国道路公社キム・セビンが現代建設戦で強打",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA0ZVFtOU1uSW1IcWI1aFMtVlFhSkJBZkhUNzkyT2p4RjhUZmMxSG9KQXpkYWJqRXExdDkyVC12ZDFaLVNwamxRVmRHbHdzNnBMc3BfR1Z0bHNVdzdwNHFXTXlBQk5TVmVHSFZBN0pHZWttMHVhYWQ3WkRn?oc=5",
+   "published": "2026-12-31T11:31+00:00",
+   "published_jst": "2026-12-31 20:31",
+   "summary": "",
+   "ai_related": false
+  },
+  {
+   "id": "9fcde300a4c1",
+   "source": "스타뉴스",
+   "source_id": "gnews_kensetsu_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "【フォト】韓国道路公社キム・セビン、Vリーグ現代建設戦でブロック越しに強打",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9PVnVEeVZkS0JBMWM4V3BtRjlJN3NleU1rdi1rTUhzalBIb21CbTJvZzRyZ1g3dE9BUFg0cFZkSVJYaDNJaHBUQ3d1d3h2aWRNLWZoVTFuT2tudnpGc0ZTRWItZDFIZERmLWcwY3RRbGFMT2oxN1prZ3VR?oc=5",
+   "published": "2026-12-31T11:29+00:00",
+   "published_jst": "2026-12-31 20:29",
+   "summary": "",
+   "ai_related": false
+  },
+  {
+   "id": "fe79550101e1",
+   "source": "스타뉴스",
+   "source_id": "gnews_kensetsu_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "【フォト】韓国道路公社のモマ、Vリーグで現代建設の2枚ブロックを強打",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB2eUdYRWIxRWF1T19NanZqRkhxeXlOUFlDVE94c0ktQ25fZFIyVGtDZmpkOU9oME9kcVVVTzZYeFNibHBkNjh6QWdFa1c3RmZBTUNURFpkS0dKOFJ0V3hDdS1ITy01cEhHYW1DYVRKcjY4Q1J1MTRGUTN3?oc=5",
+   "published": "2026-12-31T11:28+00:00",
+   "published_jst": "2026-12-31 20:28",
+   "summary": "",
+   "ai_related": false
+  },
+  {
    "id": "c3abe531a5a6",
    "source": "The Decoder",
    "source_id": "the_decoder",
@@ -457,6 +738,45 @@
    "summary_ja": "Anthropicはハッカーの侵入を防いだものの、CEOのダリオ・アモデイは運の要素も大きかったとし、今後はセキュリティを最優先事項にする。"
   },
   {
+   "id": "54f01c134821",
+   "source": "岐阜新聞デジタル",
+   "source_id": "gnews_kensetsu_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "遠隔監理高度化への取り組み 佐伯綜合建設株式会社 代表取締役 佐伯敏充氏",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5vYTAwZUhtLVZhQzA2dklhVGlCYWdrY2E0Ni0tYTZXRmVsTTk3cE16UnR3Mk82TEZFUXdWSXljVEN6b1Q4b0l5c0pYeldENHhkMno3aVBn?oc=5",
+   "published": "2026-12-31T10:31+00:00",
+   "published_jst": "2026-12-31 19:31",
+   "summary": "",
+   "ai_related": false
+  },
+  {
+   "id": "11eee0465918",
+   "source": "岐阜新聞デジタル",
+   "source_id": "gnews_bim_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "非住宅・木質化で強みを発揮 株式会社サニー建築設計 代表取締役社長 日比野淳氏",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5feDB2aXZteldvQ2hNZ19MTjZwd2h3OXFjb1RpRFgzbFFjMnhNN3FsMDdyZ1p0LW44TTJXSEV5VThGXzY5V3RmV1FfMXdTTklFTG9XY1FB?oc=5",
+   "published": "2026-12-31T10:29+00:00",
+   "published_jst": "2026-12-31 19:29",
+   "summary": "",
+   "ai_related": false
+  },
+  {
+   "id": "2cd892151775",
+   "source": "스타뉴스",
+   "source_id": "gnews_kensetsu_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "【フォト】韓国道路公社のパク・ジョンア、Vリーグ女子部の現代建設戦を前に調整",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5BMHA3YUR3RVdTUTB5Sk1za0RBd3Zab25KejRZQ3JzREk3LXFBaDJtV1lYVmlfdjY2ZmQ5MDV5b09meE03VHpFTGVwNU1KRU5aUndEbkMyZFVMMTF1TmJGNG1JN3dqcTNUVWFXV0dOUmkySWVKYVhxYmF3?oc=5",
+   "published": "2026-12-31T10:14+00:00",
+   "published_jst": "2026-12-31 19:14",
+   "summary": "",
+   "ai_related": false
+  },
+  {
    "id": "e1b61e887c84",
    "source": "The Decoder",
    "source_id": "the_decoder",
@@ -470,6 +790,32 @@
    "ai_related": true,
    "title_ja": "米政府が暗号化の警告、優先して置き換えるべきアルゴリズム",
    "summary_ja": "NSAなど5機関が、ポスト量子暗号への移行に向けて、企業が優先して置き換えるべき暗号アルゴリズムを名指しで警告した。"
+  },
+  {
+   "id": "3cf4b5d880fc",
+   "source": "ライブドアニュース",
+   "source_id": "gnews_kensetsu_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "建設AIの活用例や論文など100件超と公共工事の入札情報が無料 (2026年12月31日掲載)",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB1bnd2X3JVZEhCU0VDWWVzaEJQa25iRWVWQW9DUWpWOEE3M1FFOUpmREVBbEozNjZ1RmNFbzYzZnpsZXBPVkMwenA2YjRIamx4TTQxWjg3RGRuZExJYjNpRmRB?oc=5",
+   "published": "2026-12-31T08:04+00:00",
+   "published_jst": "2026-12-31 17:04",
+   "summary": "",
+   "ai_related": false
+  },
+  {
+   "id": "389b19619b62",
+   "source": "Dellows News",
+   "source_id": "gnews_kensetsu_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "建ログが建設AI・工事公告のライブラリを公開",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE45NGgyWVJxZ3FnMXFoTnl6R0lBME84NzdyZmJrbFhCVXZEYXlkZGpzOHd2azJkQ1pnTFRILVdlM0xUcUd5Z21F?oc=5",
+   "published": "2026-12-31T08:04+00:00",
+   "published_jst": "2026-12-31 17:04",
+   "summary": "",
+   "ai_related": false
   },
   {
    "id": "da75df6b3819",
@@ -513,6 +859,19 @@
    "ai_related": true
   },
   {
+   "id": "5f3910b6b7a1",
+   "source": "BigGo ファイナンス",
+   "source_id": "gnews_kensetsu_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "OpenAIハードウェア担当副社長が示唆、自社ウエハー工場建設も排除せず AIがエンジニアリングの「孤島」を打破",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBkS0N6SlhncnRSbVZLU0dTc1lLOVlSc195TDVJMnR0V3Q1blhoQ3lObjJQTm9xTTREYUxPMWJTU0NDRm0zVHJ1OXpaalRjS3FXZTVLdFU3X1dnbVlJdjIzU1NsS0V4UG00cmgyNEI2YVdhd0Fw?oc=5",
+   "published": "2026-12-31T01:06+00:00",
+   "published_jst": "2026-12-31 10:06",
+   "summary": "",
+   "ai_related": true
+  },
+  {
    "id": "1387ab142542",
    "source": "ITmedia AI+",
    "source_id": "itmedia_ai",
@@ -552,6 +911,19 @@
    "ai_related": true
   },
   {
+   "id": "ed86d077f480",
+   "source": "BigGo ファイナンス",
+   "source_id": "gnews_kensetsu_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "OpenAIハードウェア担当副社長が言及：自社ウエハー工場建設を排除せず ブロードコムの157億ドル融資がJalapeño量産への道を開く",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1Da3MwWi1YTTJUMmgwbWgybFJhNlB0dnhEc2F6dko2MzhzM3Z0aXRBUE50UlF3NjJVODIydEg3QUJmQUV6NF9RaDR5a214eHBFRlNGWDBuaHpWNmdHamJvZlE3UzAtanVySDJOejNKM3hMWHRm?oc=5",
+   "published": "2026-12-30T23:35+00:00",
+   "published_jst": "2026-12-31 08:35",
+   "summary": "",
+   "ai_related": true
+  },
+  {
    "id": "db3a5c20e881",
    "source": "ITmedia AI+",
    "source_id": "itmedia_ai",
@@ -578,6 +950,45 @@
    "ai_related": true
   },
   {
+   "id": "a352c67c509f",
+   "source": "デジコン",
+   "source_id": "gnews_bim_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "フィジカルAIとBIM/CIMをつなぐ。イクシス、「i-Con Walker」特設サイトを開設",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5lN2tJbFF2eC11QUlZbGZDdTRoR1hPYW9tbmJJTU9KOGFoNGVRZXVlVjBJZDFEUGdvRFhQYmIyTHg1cmxlaF9XVDZuT3dLQUNXaTVZ?oc=5",
+   "published": "2026-12-30T22:00+00:00",
+   "published_jst": "2026-12-31 07:00",
+   "summary": "",
+   "ai_related": true
+  },
+  {
+   "id": "03af9e2291bf",
+   "source": "Excite エキサイト",
+   "source_id": "gnews_zenecon_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "相次ぐ倒産「過去最多」、居酒屋やリフォーム工事など ～ 金利上昇や生成AIなど環境激変 ～",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5VS3BlNkNKaWhMVHpDdFpqdFZ5clVVOTNjTy1GNTZZdENBbFBQZmZSSEh6b3NydkVhQmRDSUhUTmwyWVNxQWk2RkRQTmNUX1RHNkJILWhuMFluUlRtdnc?oc=5",
+   "published": "2026-12-30T22:00+00:00",
+   "published_jst": "2026-12-31 07:00",
+   "summary": "",
+   "ai_related": true
+  },
+  {
+   "id": "b41977c544ae",
+   "source": "西日本新聞me",
+   "source_id": "gnews_kensetsu_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "騒音や振動…「毎日耳鳴り、逃げ場ない」 データセンター建設反対運動、アメリカで拡大",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ydjRNWjFzSU1HYjYweV9DeGVuelBRN0Myb2diOUhEVmZZS0FiTXlJekV2VFk0SHY1QkgwR3dRdkNHNllrcm1wTTEwcms1eHhFNDIzVXVB?oc=5",
+   "published": "2026-12-30T21:01+00:00",
+   "published_jst": "2026-12-31 06:01",
+   "summary": "",
+   "ai_related": false
+  },
+  {
    "id": "86e0172f86ea",
    "source": "Construction Executive",
    "source_id": "constructionexec",
@@ -591,6 +1002,19 @@
    "ai_related": false,
    "title_ja": "DOLの共同雇用の最終規則、建設業界に朗報",
    "summary_ja": "2026年の最終規則は、米国のインフラ建設に携わる建設事業者が長年利用してきた業務プロセスの効率化を支援する。"
+  },
+  {
+   "id": "3dc3077d121e",
+   "source": "Dellows News",
+   "source_id": "gnews_kensetsu_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "サファリテック、建設コンサルタント向けAI導入支援を開始",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1iNmxTUlhoVnpjUTk5OTJKXzl2TFB2SjNkcTJoNHYwMUg2TWV3VWlZU2sweFFYX282MFFLaXBDMUdfRWVNYXRV?oc=5",
+   "published": "2026-12-30T20:41+00:00",
+   "published_jst": "2026-12-31 05:41",
+   "summary": "",
+   "ai_related": false
   }
  ]
 }
