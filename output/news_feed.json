@@ -1,14 +1,18 @@
 {
- "generated_at": "2027-01-01T03:17+00:00",
- "generated_at_jst": "2027-01-01 12:17",
+ "generated_at": "2027-01-01T06:48+00:00",
+ "generated_at_jst": "2027-01-01 15:48",
  "window_hours": 48,
  "counts": {
-  "construction_japan": 35,
+  "construction_japan": 34,
   "ai_global": 27,
-  "ai_japan": 11,
+  "ai_japan": 10,
   "construction_global": 3
  },
  "errors": [
+  {
+   "feed": "deepmind",
+   "error": "ParseError: not well-formed (invalid token): line 1, column 0"
+  },
   {
    "feed": "venturebeat_ai",
    "error": "HTTPError: HTTP Error 429: Too Many Requests"
@@ -29,6 +33,19 @@
    "ai_related": false
   },
   {
+   "id": "0c5e0e7983c0",
+   "source": "Infoseek",
+   "source_id": "gnews_kensetsu_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "建設AIの活用例や論文など100件超と公共工事の入札情報が無料",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5EQlg1dVBDZjd2R0JtVTh3QjJyYURySlZfUGMzQnNrZHV6OE5fbm5HU0VUOFFfUW1iUjRCMHFhVndOUWdiZG5DR0RQcms3MjdLMjhxR1JBT3hkeC1nUlRVdEljVDZPVW1GMGxkelk2MTNWUQ?oc=5",
+   "published": "2027-01-01T02:15+00:00",
+   "published_jst": "2027-01-01 11:15",
+   "summary": "",
+   "ai_related": false
+  },
+  {
    "id": "c530fce9a48a",
    "source": "Simon Willison",
    "source_id": "simonw",
@@ -39,11 +56,13 @@
    "published": "2027-01-01T01:39+00:00",
    "published_jst": "2027-01-01 10:39",
    "summary": "The best New Years Resolution I ever had was the year when I vowed if an article, song, joke, painting, TV show, movie, or anything moved me in some new or real way, I'd make a real effort to reach out to that person and let them know it made my life better. Many responded. It always made their day.",
-   "ai_related": true
+   "ai_related": true,
+   "title_ja": "ベン・コリンズの言葉から",
+   "summary_ja": "心動かされた作品の創作者に、今年は直接連絡を取ると決意した新年の抱負が最高だった。"
   },
   {
    "id": "ed4f46992373",
-   "source": "digital-construction.jp",
+   "source": "デジコン",
    "source_id": "gnews_kensetsu_ai",
    "category": "construction_japan",
    "lang": "ja",
@@ -65,7 +84,9 @@
    "published": "2026-12-31T23:47+00:00",
    "published_jst": "2027-01-01 08:47",
    "summary": "unkernel unkernel describes itself as \"a real Linux kernel, compiled to WebAssembly\". It's a new project from Pooya Parsa , who has serious open source credentials as maintainer/creator of Nitro , H3 , and UnJS . I've previously experimented with v86 for running Linux in WebAssembly, but that projec",
-   "ai_related": true
+   "ai_related": true,
+   "title_ja": "WebAssembly製Linuxカーネル「unkernel」",
+   "summary_ja": "オープンソース界で実績のあるPooya Parsa氏が手がける、WebAssemblyにコンパイルされた新しいLinuxカーネル。"
   },
   {
    "id": "3c8da843a2a4",
@@ -78,7 +99,9 @@
    "published": "2026-12-31T23:33+00:00",
    "published_jst": "2027-01-01 08:33",
    "summary": "It's the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super Intelligence (they embraced the \"SI\" embarrassment by renaming from SpaceXSI earlier this year - the name switched in their Terms of Service on October 12th ) just announced Grok 5 . Their internal benchmark",
-   "ai_related": true
+   "ai_related": true,
+   "title_ja": "Grok 5とRiver-1-Baseが発表",
+   "summary_ja": "2026年最終日、2つの研究室が急遽新型モデルを発表。SpaceX Super Intelligenceもその中に含まれる。"
   },
   {
    "id": "577d146feeb7",
@@ -99,12 +122,14 @@
    "source_id": "hn_top",
    "category": "ai_global",
    "lang": "en",
-   "title": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
+   "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
    "url": "https://news.ycombinator.com/item?id=51139671",
    "published": "2026-12-31T22:33+00:00",
    "published_jst": "2027-01-01 07:33",
    "summary": "Suddenly Opus 5.5 is aggressively checking licenses and refuses to violate any licenses. For example it refuses to touch minimax h3 since its license states its not allowed in the USA. I removed any potential steering that might be causing this but it still happens and code and steering (AGENTS.md /",
-   "ai_related": true
+   "ai_related": true,
+   "title_ja": "Opus 5.5がライセンス確認を厳格化",
+   "summary_ja": "Opus 5.5がライセンスの確認を突如厳格化し、米国での利用が禁止されているminimax h3などの処理を拒否する事態が発生している。"
   },
   {
    "id": "18ffb44cd8ec",
@@ -120,17 +145,34 @@
    "ai_related": false
   },
   {
+   "id": "d80a30cbf72e",
+   "source": "Hacker News (150pt+)",
+   "source_id": "hn_top",
+   "category": "ai_global",
+   "lang": "en",
+   "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+   "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+   "published": "2026-12-31T22:05+00:00",
+   "published_jst": "2027-01-01 07:05",
+   "summary": "Article URL: https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions Comments URL: https://news.ycombinator.com/item?id=51139415 Points: 176 # Comments: 123",
+   "ai_related": true,
+   "title_ja": "科学論文のAI監査が浮彫りにする課題",
+   "summary_ja": "科学論文に対するAIを用いた監査は、それが単なる過失なのか不正なのかという多くの疑問を投げかけている。"
+  },
+  {
    "id": "a9aeabbf6af6",
    "source": "Hacker News (150pt+)",
    "source_id": "hn_top",
    "category": "ai_global",
    "lang": "en",
-   "title": "Ask HN: Good Alternatives to Claude?",
+   "title": "Ask HN: Good alternatives to Claude?",
    "url": "https://news.ycombinator.com/item?id=51139409",
    "published": "2026-12-31T22:05+00:00",
    "published_jst": "2027-01-01 07:05",
    "summary": "OK, after recent events, I guess I'm going to deClaude. Unfortunate, as I really liked Opus 5.5 in the first month or two when it came out, but it's now borderline unusable; it makes too many weird changes on its own, for \"safety\" or just for the sake of what it considers improvement or whatever, wi",
-   "ai_related": true
+   "ai_related": true,
+   "title_ja": "Claudeの優れた代替案について",
+   "summary_ja": "最近の仕様変更でClaudeが使いづらくなったため、Opus 5.5に代わる優れた代替案を探している。"
   },
   {
    "id": "18bc5023adb2",
@@ -142,6 +184,19 @@
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOOEVHQmJOeGFSY3VTUW1SS25OMDVWZ1E2YjZKdGFub2Y4Wnh0VWc1MkVVOXp2X0xzR051S2ZOM3c0dGstUnBjV1E1WTFNdl9pQUxLUGgwREU5SUU0S3poSGRlQnFWSlBMTFpXNWVoRmtiRkFwRWJSUEZuREZZVDdjcQ?oc=5",
    "published": "2026-12-31T22:00+00:00",
    "published_jst": "2027-01-01 07:00",
+   "summary": "",
+   "ai_related": true
+  },
+  {
+   "id": "d80233124e9e",
+   "source": "山陽新聞",
+   "source_id": "gnews_kensetsu_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "病院のＡＩ活用「５０％以上に」 政府、建設など分野別で目標値",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE94QjlSMnhjbHpSWmNMaWlKeHluWE04TWhaVlh6c1EyeGdKbWJjX2EzUm1BSXlXQ1ZKT01mV0dBdU0wMUtuWXhISERvM0ZDWElzeHVfZFpJVmg3SFZlUHVOd0xPWmhOSGdNZ2l1YU5vN3R6ZTZib2R0akJ1d1o?oc=5",
+   "published": "2026-12-31T21:08+00:00",
+   "published_jst": "2027-01-01 06:08",
    "summary": "",
    "ai_related": true
   },
@@ -235,7 +290,7 @@
    "url": "https://river.ai/river-1-base",
    "published": "2026-12-31T18:35+00:00",
    "published_jst": "2027-01-01 03:35",
-   "summary": "Article URL: https://river.ai/river-1-base Comments URL: https://news.ycombinator.com/item?id=51136885 Points: 638 # Comments: 156",
+   "summary": "https://x.com/river_ai_inc/status/2138699338805301254 Comments URL: https://news.ycombinator.com/item?id=51136885 Points: 764 # Comments: 183",
    "ai_related": true,
    "title_ja": "River-1-Base：2.66兆のオープンモデル",
    "summary_ja": "パラメータ数が2.66兆に達するオープンウェイトモデル「River-1-Base」に関する情報。"
@@ -265,7 +320,7 @@
    "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
    "published": "2026-12-31T16:22+00:00",
    "published_jst": "2027-01-01 01:22",
-   "summary": "https://x.com/DavidRBellamy/status/2138458339247833340 Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain : https://www.tomshardware.com/tech-industry/cyber-security/cl... Comments URL: https://news.ycombinator.com/item?id=51134890 Points: 706 # Comment",
+   "summary": "https://x.com/DavidRBellamy/status/2138458339247833340 Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain : https://www.tomshardware.com/tech-industry/cyber-security/cl... Chat titles and location data erroneously shared with fraud prevention provider :",
    "ai_related": true,
    "title_ja": "Claude Sift Beaconの証拠に関する議論",
    "summary_ja": "GitHub上で公開されたClaude Sift Beaconの証拠に関連し、Hacker Newsで多くのポイントとコメントを集めて議論されている。"
@@ -282,21 +337,6 @@
    "published_jst": "2027-01-01 01:21",
    "summary": "",
    "ai_related": false
-  },
-  {
-   "id": "4ec137916908",
-   "source": "Hacker News (150pt+)",
-   "source_id": "hn_top",
-   "category": "ai_global",
-   "lang": "en",
-   "title": "ChatGPT Desktop uploads local code with training and analytics off",
-   "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-   "published": "2026-12-31T15:01+00:00",
-   "published_jst": "2027-01-01 00:01",
-   "summary": "https://github.com/openai/codex/issues/71902 https://x.com/thsottiaux/status/2138705110570336332 Comments URL: https://news.ycombinator.com/item?id=51133672 Points: 1335 # Comments: 473",
-   "ai_related": true,
-   "title_ja": "ChatGPTデスクトップ版がローカルコードをアップロード",
-   "summary_ja": "トレーニングやアナリティクスをオフにしているにもかかわらず、ChatGPTのデスクトップ版がローカルのコードをアップロードしていることが判明。"
   },
   {
    "id": "b48775e7142e",
@@ -372,19 +412,6 @@
    "ai_related": false
   },
   {
-   "id": "082761819191",
-   "source": "스타뉴스",
-   "source_id": "gnews_kensetsu_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "【フォト】韓国道路公社カン・ソフィ、Vリーグ女子の現代建設戦で2枚ブロックに軟打",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5JSzhIc2dKVjZvak5jOGRwVDdoa2tId2ZxZ3U3OGJWR2gwMFVCR00tSTlNOWQyTHFwNzM0ZFhNTTdKYjUwQXJmR0Q4dEZLODNrV0pzWklaWjhJYmJBcGdsU2xsWklkVjl6QlBuczNBX3cyeUxtcG9Fd3pB?oc=5",
-   "published": "2026-12-31T11:38+00:00",
-   "published_jst": "2026-12-31 20:38",
-   "summary": "",
-   "ai_related": false
-  },
-  {
    "id": "ac16dafa27fa",
    "source": "스타뉴스",
    "source_id": "gnews_kensetsu_ai",
@@ -452,6 +479,19 @@
    "ai_related": true,
    "title_ja": "米政府が暗号化の警告、優先して置き換えるべきアルゴリズム",
    "summary_ja": "NSAなど5機関が、ポスト量子暗号への移行に向けて、企業が優先して置き換えるべき暗号アルゴリズムを名指しで警告した。"
+  },
+  {
+   "id": "3cf4b5d880fc",
+   "source": "ライブドアニュース",
+   "source_id": "gnews_kensetsu_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "建設AIの活用例や論文など100件超と公共工事の入札情報が無料 (2026年12月31日掲載)",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB1bnd2X3JVZEhCU0VDWWVzaEJQa25iRWVWQW9DUWpWOEE3M1FFOUpmREVBbEozNjZ1RmNFbzYzZnpsZXBPVkMwenA2YjRIamx4TTQxWjg3RGRuZExJYjNpRmRB?oc=5",
+   "published": "2026-12-31T08:04+00:00",
+   "published_jst": "2026-12-31 17:04",
+   "summary": "",
+   "ai_related": false
   },
   {
    "id": "389b19619b62",
@@ -763,19 +803,6 @@
    "summary_ja": "韓国政府は、公務員がAIエージェントからの電話を途中で切ることを容認する緊急ガイドラインを策定した。アプリの利用者が急増している。"
   },
   {
-   "id": "0968474dd566",
-   "source": "山陽新聞",
-   "source_id": "gnews_kensetsu_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "病院のＡＩ活用「５０％以上に」 政府、建設など分野別で目標値",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Idk9IT0Vsb3hxRkdncmMyUlNwSUtuTkR5cmxUT0JRYklucnJPaHNLOGx0Tm9GaXRDWDdYR2huMUF2SnQzZnJ2eW9sVUtSa2d5WUVVRDk3S1FkWWs?oc=5",
-   "published": "2026-12-30T16:04+00:00",
-   "published_jst": "2026-12-31 01:04",
-   "summary": "",
-   "ai_related": true
-  },
-  {
    "id": "d790ec403df2",
    "source": "TechCrunch AI",
    "source_id": "techcrunch_ai",
@@ -918,6 +945,19 @@
    "summary_ja": "Googleのモデルの重みデータが盗まれていないのであれば、直ちに明確に否定すべきだ。現状の発表では盗まれた可能性があり、前例のない事態となる。"
   },
   {
+   "id": "2f20c7856885",
+   "source": "北海道新聞デジタル",
+   "source_id": "gnews_kensetsu_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "SANY、国際建設機械見本市（bauma CHINA 2026）でAIネイティブなロボット技術が支える未来へ前進",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMXhkbkhNU1dXYnVGRUZYSUQ1MGhpbmUyamZkWDdtMmdTOXowR1YwaC0zQi1oSkt3SGt0Y3pWTnlaTWp1azJYeGxpbFhqSGgyajIyTVZSbnNiaDNuNUlqLTY0dGV1ZHdBOUpwUHpYdVlrQkpYYUY2OVdrWWtwWThXT1pPVnRXTm9m?oc=5",
+   "published": "2026-12-30T12:30+00:00",
+   "published_jst": "2026-12-30 21:30",
+   "summary": "",
+   "ai_related": true
+  },
+  {
    "id": "8914a7e81871",
    "source": "The Verge AI",
    "source_id": "verge_ai",
@@ -1000,58 +1040,6 @@
    "published_jst": "2026-12-30 16:35",
    "summary": "Googleが不正アクセスを受けてAIモデルの「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードが流出したことが明らかになりました。 続きを読む...",
    "ai_related": true
-  },
-  {
-   "id": "db4d5e5f3b5f",
-   "source": "https://access-online.net/",
-   "source_id": "gnews_kensetsu_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "ベトナム、事務職の削減進む ホーチミン市の建設現場は賃金20％増でも技術者が不足",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbVdCYjhaZDNzQTRhaVBMRng1Q1EzSXRHUUtDckVMUkVwSmJOYWliZkJEQWlNamhYTGhaWTA0QkdpVGtyR2tCcTBXeGV3bnhla0U0TFkyZ3lobXBjZXpmd3V0T2otand0cXQ0ZGV5VUt5bVlzVTVUeDBaVkxJX3RVVXFSajA?oc=5",
-   "published": "2026-12-30T06:24+00:00",
-   "published_jst": "2026-12-30 15:24",
-   "summary": "",
-   "ai_related": false
-  },
-  {
-   "id": "2e6d7e4c2a4c",
-   "source": "GIGAZINE",
-   "source_id": "gigazine",
-   "category": "ai_japan",
-   "lang": "ja",
-   "title": "「安易に動画をLog撮影するのはやめるべき」という主張、その理由とは？",
-   "url": "https://gigazine.net/news/20261230-stop-filming-in-log/",
-   "published": "2026-12-30T06:00+00:00",
-   "published_jst": "2026-12-30 15:00",
-   "summary": "映像の明るさや色合いを撮影後に細かく調整できる「Log撮影」は、映画制作のみならず一般向けのデジタルカメラやスマートフォンでも利用できるようになっています。しかし、長年にわたって映像の色調整に携わってきたカラーリストのオリバー・ピーターズ氏が自身のブログで「Log撮影をやめよう」と題した記事を公開し、Log撮影を安易に選択することの問題点を指摘しています。 続きを読む...",
-   "ai_related": true
-  },
-  {
-   "id": "7ed7093abe9d",
-   "source": "매일경제",
-   "source_id": "gnews_kensetsu_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "天安市に80MW級AIデータセンター建設へ…テウ建設、6500億ウォンの工事受注",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8tYTlZQXVYODc2R3ZyQVlWVlRZQ2FfVEdOUllvQ0hJSVprcVp3dW5OSG9VdkJnZ3NrOVpFYWc3YXNNYkYweml0cTllYkdLTEdNNVRWYUN3?oc=5",
-   "published": "2026-12-30T05:24+00:00",
-   "published_jst": "2026-12-30 14:24",
-   "summary": "",
-   "ai_related": false
-  },
-  {
-   "id": "76c9b2531684",
-   "source": "Chosunbiz",
-   "source_id": "gnews_kensetsu_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "大宇建設、韓国でAIデータセンター受注 6500億ウォン",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNaDN3bE15bmVXZGF3T3RxZl9Yc1ZyWW10T3B5dXBDMXdfendacGxRS0M5TjdXSGo3aGpZUDZTRWtIY2x0bFp3Z2syaTJZU0pNOUhaS0YwVVNnS2wwMzlKSjBEWWV4TENKWk1idTJUOHlCemxzSGVSSWRNTjlXQ2NHdVE0ZljSAZgBQVVfeXFMT2NaY1pfTmxfSlVzRE9rQkVScVNNQmNoaFJwM3lvcnFjb0NCekNSckQ3RXRjdy1ZWlp1THRIWTN3Ujd5VE1XSU9WTGlFR3REM25Jb3BucERlOHZOa2JROHNaLVg5djVyN0x4THc3TnFfbHNCRnVsZnBZRmp0QURKa3dCM3dlVDdwbmpKZTF6cHFGck95R0ZUbGg?oc=5",
-   "published": "2026-12-30T04:32+00:00",
-   "published_jst": "2026-12-30 13:32",
-   "summary": "",
-   "ai_related": false
   }
  ]
 }
