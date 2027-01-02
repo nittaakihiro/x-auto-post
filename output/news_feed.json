@@ -1,24 +1,37 @@
 {
- "generated_at": "2027-01-01T23:33+00:00",
- "generated_at_jst": "2027-01-02 08:33",
+ "generated_at": "2027-01-02T00:44+00:00",
+ "generated_at_jst": "2027-01-02 09:44",
  "window_hours": 48,
  "counts": {
-  "ai_japan": 10,
-  "ai_global": 24,
-  "construction_japan": 31,
-  "construction_global": 1
+  "construction_japan": 30,
+  "ai_japan": 8,
+  "ai_global": 26,
+  "construction_global": 2
  },
  "errors": [
   {
-   "feed": "venturebeat_ai",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "feed": "deepmind",
+   "error": "ParseError: not well-formed (invalid token): line 1, column 0"
   },
   {
-   "feed": "constructionexec",
+   "feed": "venturebeat_ai",
    "error": "HTTPError: HTTP Error 429: Too Many Requests"
   }
  ],
  "items": [
+  {
+   "id": "6531d5ca8499",
+   "source": "재경일보",
+   "source_id": "gnews_kensetsu_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "大宇建設、6500億ウォン規模の80MW北天安AIデータセンターを受注",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1WUklnNUxIYUJZNmpkNnR4VExGbDNEcmVxVXpWalBwLWlCc3pEeklqRVVjb2d5YzdFSExxLVl4SUU3cDhXdFpfR1ZzS01STk8tb1VLd3JLMmZodWRVZjZ4Y2d6OA?oc=5",
+   "published": "2027-01-02T00:25+00:00",
+   "published_jst": "2027-01-02 09:25",
+   "summary": "",
+   "ai_related": false
+  },
   {
    "id": "4fa1b8e88221",
    "source": "ITmedia AI+",
@@ -91,6 +104,19 @@
    "summary_ja": "ホリデーシーズン中に多数の攻撃が発生し、仏当局が公共サービスを停止、米複数州で非常事態宣言が出されました。"
   },
   {
+   "id": "b3637a1384bb",
+   "source": "Construction Enquirer (UK)",
+   "source_id": "construction_enquirer",
+   "category": "construction_global",
+   "lang": "en",
+   "title": "New Year honours for Skanska and D-Drill bosses",
+   "url": "https://www.constructionenquirer.com/2027/01/01/new-year-honours-for-skanska-and-d-drill-bosses/",
+   "published": "2027-01-01T17:01+00:00",
+   "published_jst": "2027-01-02 02:01",
+   "summary": "Katy Dowding and Julie White receive OBEs",
+   "ai_related": false
+  },
+  {
    "id": "953292800cf8",
    "source": "The Verge AI",
    "source_id": "verge_ai",
@@ -115,7 +141,7 @@
    "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
    "published": "2027-01-01T16:38+00:00",
    "published_jst": "2027-01-02 01:38",
-   "summary": "Article URL: https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking Comments URL: https://news.ycombinator.com/item?id=51148557 Points: 234 # Comments: 81",
+   "summary": "Article URL: https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking Comments URL: https://news.ycombinator.com/item?id=51148557 Points: 249 # Comments: 88",
    "ai_related": true,
    "title_ja": "新版Claudeはユーザー追跡をより受け入れやすい傾向",
    "summary_ja": "新しいClaudeモデルにおけるユーザー追跡の実装意欲に関する議論や記事を紹介するリンク集です。"
@@ -145,7 +171,7 @@
    "url": "https://timjansen.id/p/feed/post/21",
    "published": "2027-01-01T15:42+00:00",
    "published_jst": "2027-01-02 00:42",
-   "summary": "Article URL: https://timjansen.id/p/feed/post/21 Comments URL: https://news.ycombinator.com/item?id=51147905 Points: 257 # Comments: 164",
+   "summary": "Article URL: https://timjansen.id/p/feed/post/21 Comments URL: https://news.ycombinator.com/item?id=51147905 Points: 276 # Comments: 169",
    "ai_related": true,
    "title_ja": "AI時代におけるShow HNのフラストレーション",
    "summary_ja": "AI全盛の現代において、Hacker Newsの「Show HN」セクションが直面している課題やフラストレーションについて議論しています。"
@@ -164,6 +190,19 @@
    "ai_related": true,
    "title_ja": "River AI、超効率的なAI学習モデルを発表",
    "summary_ja": "米スタートアップが開発した2.66兆パラメータのモデルがテスト済みのオープンモデルを圧倒。低コストな学習でAI開発競争に挑む。"
+  },
+  {
+   "id": "0cd76b46ab14",
+   "source": "Hacker News (150pt+)",
+   "source_id": "hn_top",
+   "category": "ai_global",
+   "lang": "en",
+   "title": "Ask HN: What tools are you using to avoid AI lock in?",
+   "url": "https://news.ycombinator.com/item?id=51147014",
+   "published": "2027-01-01T14:12+00:00",
+   "published_jst": "2027-01-01 23:12",
+   "summary": "If 2026 has taught us anything, it's that AI coding agents have become an irreplaceable critical piece of business infrastructure and that they will only become more important moving forward. With Anthropic's recent fall from grace people are also re-learning that relying on a single vendor for crit",
+   "ai_related": true
   },
   {
    "id": "89afa54e064f",
@@ -188,7 +227,7 @@
    "url": "https://news.ycombinator.com/item?id=51146328",
    "published": "2027-01-01T13:04+00:00",
    "published_jst": "2027-01-01 22:04",
-   "summary": "Last time I posted this, 11 months ago: https://news.ycombinator.com/item?id=46796779 Comments URL: https://news.ycombinator.com/item?id=51146328 Points: 360 # Comments: 769",
+   "summary": "Last time I posted this, 11 months ago: https://news.ycombinator.com/item?id=46796779 Comments URL: https://news.ycombinator.com/item?id=51146328 Points: 389 # Comments: 815",
    "ai_related": true,
    "title_ja": "AIが開発者を代替したらどんなキャリアに転職する？",
    "summary_ja": "AIがプログラマーの仕事を奪った際に、どのような職業にキャリアチェンジすべきかについて問いかけるHacker Newsの議論です。"
@@ -561,6 +600,19 @@
    "ai_related": true
   },
   {
+   "id": "90f724a692a3",
+   "source": "Hacker News (150pt+)",
+   "source_id": "hn_top",
+   "category": "ai_global",
+   "lang": "en",
+   "title": "River-1-Base: 2.66T-parameter open-weight model",
+   "url": "https://river.ai/river-1-base",
+   "published": "2026-12-31T18:35+00:00",
+   "published_jst": "2027-01-01 03:35",
+   "summary": "https://x.com/river_ai_inc/status/2138699338805301254 Comments URL: https://news.ycombinator.com/item?id=51136885 Points: 1075 # Comments: 263",
+   "ai_related": true
+  },
+  {
    "id": "787488f77b6e",
    "source": "TechCrunch AI",
    "source_id": "techcrunch_ai",
@@ -604,6 +656,19 @@
    "summary_ja": "Anthropicの数学者がClaudeでリーマン予想を証明したが、芸術やコードに続き数学的証明もプロンプト一つになり、主導の光が失われたと語る。"
   },
   {
+   "id": "12a90b4e6e72",
+   "source": "스타뉴스",
+   "source_id": "gnews_kensetsu_ai",
+   "category": "construction_japan",
+   "lang": "ja",
+   "title": "【フォト】Vリーグのファン・ヨンジュ、通算サーブ得点歴代1位 現代建設が引退式",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE40MVBOWUdoSmdiOUotRFRkYlpmOHlWUDNPeE1RSkN4RFZ4T3dWbDlBVkR3ZXpBM3dSMVFMS25Ddkd3c2RhOWRqb0Y5VUM2OTJ0SGRxVUVtNzB4NE5URTlMbXkwRjI4eWJPMHU0cEJVbUtaYW10c0dYVlR3?oc=5",
+   "published": "2026-12-31T13:49+00:00",
+   "published_jst": "2026-12-31 22:49",
+   "summary": "",
+   "ai_related": false
+  },
+  {
    "id": "0a0f45cb7279",
    "source": "The Decoder",
    "source_id": "the_decoder",
@@ -617,19 +682,6 @@
    "ai_related": true,
    "title_ja": "Claudeによる生物学の仮説、専門家が複雑化を指摘",
    "summary_ja": "1億ドルの研究資金プログラムによるAI生成の仮説について、生物学的制約を無視し疑問のある推論に依存していると専門家が疑問視している。"
-  },
-  {
-   "id": "7b065826fabf",
-   "source": "스타뉴스",
-   "source_id": "gnews_kensetsu_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "【フォト】ファン・ヨンジュ、Vリーグ通算サーブ得点歴代1位 ヒュンダイ建設が引退式",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE91SVNXTHpYTmJjdGg3a3AyMXJNUjBzVm1tUDNIRGtURjdSaS1zQk1nbEhid1NqOHFMWmZMSWVJcExqdTFtellZM2tPR0N3OF9KZ2U4Rm9EU1U0NXk4RDN3V2xoMmxRWWotSEd3WkJIOVhzTzlZVXZEN3Fn?oc=5",
-   "published": "2026-12-31T13:29+00:00",
-   "published_jst": "2026-12-31 22:29",
-   "summary": "",
-   "ai_related": false
   },
   {
    "id": "9a29288387ce",
@@ -697,19 +749,6 @@
    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA0ZVFtOU1uSW1IcWI1aFMtVlFhSkJBZkhUNzkyT2p4RjhUZmMxSG9KQXpkYWJqRXExdDkyVC12ZDFaLVNwamxRVmRHbHdzNnBMc3BfR1Z0bHNVdzdwNHFXTXlBQk5TVmVHSFZBN0pHZWttMHVhYWQ3WkRn?oc=5",
    "published": "2026-12-31T11:31+00:00",
    "published_jst": "2026-12-31 20:31",
-   "summary": "",
-   "ai_related": false
-  },
-  {
-   "id": "9fcde300a4c1",
-   "source": "스타뉴스",
-   "source_id": "gnews_kensetsu_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "【フォト】韓国道路公社キム・セビン、Vリーグ現代建設戦でブロック越しに強打",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9PVnVEeVZkS0JBMWM4V3BtRjlJN3NleU1rdi1rTUhzalBIb21CbTJvZzRyZ1g3dE9BUFg0cFZkSVJYaDNJaHBUQ3d1d3h2aWRNLWZoVTFuT2tudnpGc0ZTRWItZDFIZERmLWcwY3RRbGFMT2oxN1prZ3VR?oc=5",
-   "published": "2026-12-31T11:29+00:00",
-   "published_jst": "2026-12-31 20:29",
    "summary": "",
    "ai_related": false
   },
@@ -886,45 +925,6 @@
    "published": "2026-12-31T01:00+00:00",
    "published_jst": "2026-12-31 10:00",
    "summary": "スマホなら口元に寄せるだけの音声入力も、PCではそうもいかない。そこで欲しくなるのが、5つのボタンとマイクを備えた「SecondBrain VoicePad」だ。声でAIに仕事を頼み、選んだ英文をその場で訳し、会議も議事録にする。便利な機能が多すぎて、今度はボタンが足りない。発売前のサンプルを、背後で動く「Genspark」のサービスごと試した。",
-   "ai_related": true
-  },
-  {
-   "id": "cfd8e9790646",
-   "source": "ITmedia AI+",
-   "source_id": "itmedia_ai",
-   "category": "ai_japan",
-   "lang": "ja",
-   "title": "池田泉州銀行が見直した営業データの残し方 「Excel転記」に頼らない仕組みとは",
-   "url": "https://kn.itmedia.co.jp/kn/article/2612/31/2000004480/",
-   "published": "2026-12-31T00:23+00:00",
-   "published_jst": "2026-12-31 09:23",
-   "summary": "池田泉州銀行では、顧客情報がExcelや担当者の記憶に分散し、営業記録の質や量にもばらつきがあった。SalesforceとbellSalesAIの連携によって、現場の入力負担を抑えながら営業データを蓄積する仕組みに変えたという。",
-   "ai_related": true
-  },
-  {
-   "id": "24f7ed1c4872",
-   "source": "GIGAZINE",
-   "source_id": "gigazine",
-   "category": "ai_japan",
-   "lang": "ja",
-   "title": "iPhoneと同等の薄さでMagSafe対応なので背面にピタッと磁石でくっつく5000mAhの半固体モバイルバッテリー「SMARTCOBY SLIMⅡ Wireless2.0 SS5K」を使ってみた",
-   "url": "https://gigazine.net/news/20261231-cio-smartcoby-slim-ii-wireless-2-ss5k/",
-   "published": "2026-12-31T00:00+00:00",
-   "published_jst": "2026-12-31 09:00",
-   "summary": "スマートフォンにとって欠かせないアクセサリーのひとつとなったモバイルバッテリーですが、重くてかさばったり、容量が物足りなかったり、発火の恐れがあったりと、不満点が簡単に挙げられます。そんなモバイルバッテリーにありがちな欠点を解消してしまったのが、大阪に本社を置くデジタル機器メーカー・CIOの半固体モバイルバッテリーである「SMARTCOBY SLIMⅡ Wireless2.0 SS5K」です。薄さはわずか8.7mmと非常にコンパクトでありながら、容量は5000mAhあるのでスマートフォンのバッテリーを充電するには十分。さらに、従来の液体電解質のバッテリーよりも安全性の高い半固体バッテリーとなっ",
-   "ai_related": true
-  },
-  {
-   "id": "ed86d077f480",
-   "source": "BigGo ファイナンス",
-   "source_id": "gnews_kensetsu_ai",
-   "category": "construction_japan",
-   "lang": "ja",
-   "title": "OpenAIハードウェア担当副社長が言及：自社ウエハー工場建設を排除せず ブロードコムの157億ドル融資がJalapeño量産への道を開く",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1Da3MwWi1YTTJUMmgwbWgybFJhNlB0dnhEc2F6dko2MzhzM3Z0aXRBUE50UlF3NjJVODIydEg3QUJmQUV6NF9RaDR5a214eHBFRlNGWDBuaHpWNmdHamJvZlE3UzAtanVySDJOejNKM3hMWHRm?oc=5",
-   "published": "2026-12-30T23:35+00:00",
-   "published_jst": "2026-12-31 08:35",
-   "summary": "",
    "ai_related": true
   }
  ]
